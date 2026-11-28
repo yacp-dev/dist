@@ -33,7 +33,7 @@ readme_gcc="$(sed -En 's/^[[:space:]]*gcc-(core|g\+\+|fortran)-([0-9][^-]*)-[^-]
 # The mirror now and then serves a truncated setup.xz: retry.
 ini=""
 for _ in 1 2 3; do
-  ini="$(curl -sf https://mirrors.kernel.org/sourceware/cygwin/x86_64/setup.xz | xz -d 2>/dev/null)" && [[ -n "$ini" ]] && break
+  ini="$(curl -sf https://mirrors.edge.kernel.org/sourceware/cygwin/x86_64/setup.xz | xz -d 2>/dev/null)" && [[ -n "$ini" ]] && break
   ini=""; sleep 5
 done
 curr_gcc="$(awk '/^@ gcc-core$/ { f = 1; next } f && /^version:/ { print $2; exit }' <<<"$ini")"

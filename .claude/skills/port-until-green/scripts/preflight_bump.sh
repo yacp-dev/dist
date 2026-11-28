@@ -563,7 +563,7 @@ echo "== Python =="
 if ! grep -q 'python' "$cygport"; then
   echo "the recipe doesn't name python"
 else
-  default_py="$(curl -sL --retry 2 https://mirrors.kernel.org/sourceware/cygwin/x86_64/setup.xz | xz -dc 2>/dev/null |
+  default_py="$(curl -sL --retry 2 https://mirrors.edge.kernel.org/sourceware/cygwin/x86_64/setup.xz | xz -dc 2>/dev/null |
     awk '/^@ /{f=($2=="python3-devel"); next} f&&/^\[/{exit} f&&/^depends2:/{print; exit}' |
     grep -oE 'python3[0-9]+-devel' | head -n 1)" || true
   default_py="${default_py%-devel}"

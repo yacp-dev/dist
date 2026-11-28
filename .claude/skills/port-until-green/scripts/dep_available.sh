@@ -43,7 +43,7 @@ fi
 # The mirror now and then serves a truncated setup.xz: retry.
 cygwin_ini=""
 for _ in 1 2 3; do
-  cygwin_ini="$(curl -sf https://mirrors.kernel.org/sourceware/cygwin/x86_64/setup.xz | xz -d 2>/dev/null)" && [[ -n "$cygwin_ini" ]] && break
+  cygwin_ini="$(curl -sf https://mirrors.edge.kernel.org/sourceware/cygwin/x86_64/setup.xz | xz -d 2>/dev/null)" && [[ -n "$cygwin_ini" ]] && break
   cygwin_ini=""; sleep 5
 done
 [[ -n "$cygwin_ini" ]] || { echo "could not read the Cygwin mirror's setup.xz" >&2; exit 1; }
