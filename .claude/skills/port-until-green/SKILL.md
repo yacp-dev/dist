@@ -935,11 +935,19 @@ LICENSE_URI="COPYING"
   that it exists; it can't take a list), or an `https://` URL. Use the main
   license text file: `COPYING` or `LICENSE` in most recipes. When the
   source sits in a subdirectory (`SRC_DIR`), the path is relative to
-  that.
+  that. If the source contains no standalone license text file (the license
+  is only stated in source file header comments, build scripts, or a README,
+  which cygport should not install as a license file), point `LICENSE_URI`
+  to the license on the SPDX website (`https://spdx.org/licenses/<id>.html`
+  or `https://spdx.org/licenses/<id>.txt`, e.g.
+  `https://spdx.org/licenses/MIT.txt`). Verify that the URL answers 200
+  without redirect.
 
 If the source contradicts itself (the headers don't match the license
-file), has no license file at all, or uses a custom or non-SPDX license,
-don't guess. Leave it out and tell the user what you found.
+file) or uses a custom or non-SPDX license, don't guess. Leave it out and
+tell the user what you found. When the license is clear but the source
+lacks a standalone license file, use the SPDX website URL above rather
+than leaving it out or pointing to a code or build file.
 A license that forbids redistributing binaries (non-commercial only, "may
 not be redistributed without approval") also needs `YACP_NO_REDISTRIBUTE=1`
 in the recipe, with a comment saying why, once the user has decided on the
