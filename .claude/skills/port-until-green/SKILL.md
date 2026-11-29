@@ -462,15 +462,40 @@ normally fine as they are):
   expression (`GPL-2.0-only WITH Classpath-exception-2.0`), in
   `LICENSE` and `LICENSE_SPDX`, in the same `(fix LICENSE)` commit. The
   recipe audit's Recipe section warns about the same thing.
-- **Python** — `lines naming another Python` (e.g. `python39-devel`
-  while Cygwin curr's `python3-devel` pulls in `python312-devel`) →
-  switch `BUILD_REQUIRES` to `python3-devel`, rename the bindings
-  subpackage to the default's name (`python39-${PN}` →
-  `python312-${PN}`, with its `*_CONTENTS`/`*_SUMMARY`; no `OBSOLETES`,
-  the old package stays in dist) and pin its CONTENTS to
-  `usr/lib/python3.N` (log4cplus in ports), in its own commit,
-  `<pkg>-<ver> (switch to python3)`. A build on the old Python goes
-  green, so no run would point it out.
+- **Python** —
+  - **Bindings subpackages** (`lines naming another Python`, e.g. `python39-devel`
+    while Cygwin curr's `python3-devel` pulls in `python312-devel`) →
+    switch `BUILD_REQUIRES` to `python3-devel`, rename the bindings
+    subpackage to the default's name (`python39-${PN}` →
+    `python312-${PN}`, with its `*_CONTENTS`/`*_SUMMARY`; no `OBSOLETES`,
+    the old package stays in dist) and pin its CONTENTS to
+    `usr/lib/python3.N` (log4cplus in ports), in its own commit,
+    `<pkg>-<ver> (switch to python3)`. A build on the old Python goes
+    green, so no run would point it out.
+  - **Pure Python packages (`inherit python-wheel`)** → yacp builds only
+    the newest default Python version (currently 3.12) and does not create
+    virtual meta-packages. Always follow these standard rules:
+    - Set `PYTHON_WHEEL_VERSIONS="3.12"` immediately before `inherit python-wheel`
+      to prevent multi-version builds (`3.9:3.12`).
+    - Drop the virtual meta-package (`python3-<pkg>`) at the end of the recipe:
+      `PKG_NAMES=${PKG_NAMES//python3-${PYTHON_WHEEL_NAME}/}` (so only `python312-<pkg>` is built).
+    - In `src_install()`, install the Cygwin README manually because `python-wheel`
+      does not install it:
+      ```sh
+      src_install()
+      {
+      	cd ${B}
+      	python_wheel_install
+
+      	insinto /usr/share/doc/Cygwin
+      	newins ${C}/README ${PN}.README
+      }
+      ```
+    - Add `usr/share/doc/Cygwin` and `usr/bin` (if it installs console scripts) to
+      `python312_<pkg>_CONTENTS`.
+    - In `BUILD_REQUIRES`, declare `python312-pip`, `python312-wheel`, and the
+      build backend (`python312-hatchling` [with `python312-trove_classifiers`],
+      `python312-flit_core`, `python312-setuptools`, etc.).
 - **SUMMARY** — `summary: N chars (over 80)` → the value of `SUMMARY`
   is too long. The report lists, as `candidate (...)` lines, the short
   descriptions the GitHub repository, the homepage, Debian
@@ -1279,6 +1304,13 @@ and in a recipe you've just bumped even if a run didn't complain:
   line between, and before `BUILD_REQUIRES`.
 - `BUILD_REQUIRES` tab-indented, one package per line, even a short list;
   `PATCH_URI` the same, one patch per line.
+- In a pure Python package (`inherit python-wheel`):
+  - Set `PYTHON_WHEEL_VERSIONS="3.12"` on the line immediately before `inherit python-wheel` (yacp only targets the newest default Python 3.12, no multi-version builds).
+  - Drop the virtual meta-package at the end of the recipe:
+    `PKG_NAMES=${PKG_NAMES//python3-${PYTHON_WHEEL_NAME}/}` (so only `python312-<pkg>` is produced).
+  - Install the Cygwin README in `src_install()`:
+    `newins ${C}/README ${PN}.README` under `insinto /usr/share/doc/Cygwin`.
+  - Add `usr/share/doc/Cygwin` and `usr/bin` (if CLI scripts are installed) to `python312_<pkg>_CONTENTS`.
 - Everything else in the order cygport uses it; each `<sub>_REQUIRES` at
   the end, after the last `*_SUMMARY`. Show where a new variable would go
   before writing it.
