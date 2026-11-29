@@ -90,23 +90,41 @@ def update_src_uri(cygport_path, new_files):
     m = re.search(r'^(SRC_URI=")([^"]*)(")', content, re.M | re.S)
     if not m:
         m = re.search(r"^(SRC_URI=')([^']*)(')", content, re.M | re.S)
-        if not m:
-            return False
+    if not m:
+        m = re.search(r'^(SRC_URI\+=")([^"]*)(")', content, re.M | re.S)
 
-    orig_val = m.group(2).strip()
-    words = orig_val.split()
-    added = []
-    for nf in new_files:
-        if nf not in words:
-            words.append(nf)
-            added.append(nf)
+    if m:
+        orig_val = m.group(2).strip()
+        words = orig_val.split()
+        added = []
+        for nf in new_files:
+            if nf not in words:
+                words.append(nf)
+                added.append(nf)
 
-    if not added:
-        return True
+        if not added:
+            return True
 
-    new_val = "\n\t".join(words)
-    new_block = f'SRC_URI="\n\t{new_val}\n"'
-    new_content = content[: m.start()] + new_block + content[m.end() :]
+        new_val = "\n\t".join(words)
+        op = "+=" if "+=" in m.group(1) else "="
+        new_block = f'SRC_URI{op}"\n\t{new_val}\n"'
+        new_content = content[: m.start()] + new_block + content[m.end() :]
+    else:
+        new_val = "\n\t".join(new_files)
+        inherits = list(re.finditer(r'^inherit\s+.*$', content, re.M))
+        if inherits and re.search(r'^inherit\s+git\b', content, re.M):
+            last_inherit = inherits[-1]
+            idx = last_inherit.end()
+            new_block = f'\n\nSRC_URI+="\n\t{new_val}\n"'
+            new_content = content[:idx] + new_block + content[idx:]
+        else:
+            new_block = f'SRC_URI="\n\t{new_val}\n"'
+            gm = re.search(r'^(GIT_REV=.*|GIT_BRANCH=.*|GIT_URI=.*)$', content, re.M)
+            if gm:
+                idx = gm.end()
+                new_content = content[:idx] + "\n" + new_block + content[idx:]
+            else:
+                new_content = new_block + "\n" + content
     with open(cygport_path, "w", encoding="utf-8") as f:
         f.write(new_content)
     return True

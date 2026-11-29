@@ -127,16 +127,17 @@ fi
 
 old_cygport="$(git -C "$ports" ls-tree --name-only origin/master "$package/" | grep '\.cygport$')" ||
   { echo "No .cygport for $package on origin/master" >&2; exit 1; }
-if git -C "$ports" show "origin/master:$old_cygport" | grep -qE '^GIT_REV="?[0-9a-f]{40}"?[[:space:]]*$'; then
-  echo "$package is a git snapshot (literal GIT_REV) -- use git_snapshot_bump.sh" >&2
-  exit 1
-fi
 
 old_pf="$(basename "$old_cygport" .cygport)"
 old_version="${old_pf%-*}"
 old_version="${old_version#"$package"-}"
 rebuild=""
 [[ "$version" == "$old_version" ]] && rebuild=1
+
+if [[ -z "$rebuild" ]] && git -C "$ports" show "origin/master:$old_cygport" | grep -qE '^GIT_REV="?[0-9a-f]{40}"?[[:space:]]*$'; then
+  echo "$package is a git snapshot (literal GIT_REV) -- use git_snapshot_bump.sh" >&2
+  exit 1
+fi
 
 # 1. Bump.
 mkdir -p "$worktrees"
@@ -202,7 +203,7 @@ fi
 recipe_vars() {
   local file="$1" ver="$2" file_pf="$3" assignments
   assignments="$(perl -0ne '
-    while (/^((?:SRC_URI|SRC_DIR|PATCH_URI|GIT_URI|GIT_TAG|GIT_BRANCH|GIT_MODULE|GIT_SUBDIR)\+?=(?:"(?:[^"\\]|\\.)*"|'\''[^'\'']*'\''|\S*))/mg) {
+    while (/^((?:SRC_URI|SRC_DIR|PATCH_URI|GIT_URI|GIT_TAG|GIT_BRANCH|GIT_REV|GIT_MODULE|GIT_SUBDIR)\+?=(?:"(?:[^"\\]|\\.)*"|'\''[^'\'']*'\''|\S*))/mg) {
       my $a = $1;
       print "$a\n" unless $a =~ /\$\(|`/;
     }' "$file")"
@@ -218,10 +219,10 @@ recipe_vars() {
     PV_MAJ="${PV[1]}"
     PV_MAJ_MIN="${PV[1]}.${PV[2]:-}"
     NAME="$PN" VERSION="$ver" RELEASE="$PR"
-    SRC_URI="" SRC_DIR="" PATCH_URI="" GIT_URI="" GIT_TAG="" GIT_BRANCH="" GIT_MODULE="" GIT_SUBDIR=""
+    SRC_URI="" SRC_DIR="" PATCH_URI="" GIT_URI="" GIT_TAG="" GIT_BRANCH="" GIT_REV="" GIT_MODULE="" GIT_SUBDIR=""
     set +u
     eval "$assignments"
-    for v in SRC_URI SRC_DIR PATCH_URI GIT_URI GIT_TAG GIT_BRANCH GIT_MODULE GIT_SUBDIR; do
+    for v in SRC_URI SRC_DIR PATCH_URI GIT_URI GIT_TAG GIT_BRANCH GIT_REV GIT_MODULE GIT_SUBDIR; do
       printf '%s=%q\n' "$v" "$(echo ${!v})"
     done
   )
@@ -266,7 +267,18 @@ if [[ " $inherits " == *" git "* ]]; then
   [[ -n "$GIT_URI" ]] || { echo "inherit git, but GIT_URI didn't resolve"; }
   module="${GIT_MODULE:-$(basename "${GIT_URI%/}" .git)}"
   SRC_DIR="$module${GIT_SUBDIR:+/$GIT_SUBDIR}"
-  if [[ -z "$GIT_TAG" ]]; then
+  if [[ -n "$GIT_REV" ]]; then
+    mkdir -p "$work/origsrc/$module"
+    if git -C "$work/origsrc/$module" init -q &&
+       git -C "$work/origsrc/$module" fetch -q --depth 1 "$GIT_URI" "$GIT_REV" 2>"$work/dl/git-clone.log" &&
+       git -C "$work/origsrc/$module" checkout -q -f FETCH_HEAD 2>>"$work/dl/git-clone.log"; then
+      echo "git $GIT_URI rev $GIT_REV -> origsrc/$module"
+      source_ok=1
+    else
+      echo "git fetch of $GIT_URI at rev $GIT_REV FAILED:"
+      sed 's/^/  /' "$work/dl/git-clone.log"
+    fi
+  elif [[ -z "$GIT_TAG" ]]; then
     echo "inherit git without GIT_TAG (GIT_BRANCH=${GIT_BRANCH:-<default>}): the version doesn't pick the source -- check by hand"
   elif git clone -q --depth 1 --branch "$GIT_TAG" "$GIT_URI" "$work/origsrc/$module" 2>"$work/dl/git-clone.log"; then
     echo "git $GIT_URI tag $GIT_TAG -> origsrc/$module"
