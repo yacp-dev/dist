@@ -33,8 +33,8 @@ done
 
 while :; do
   if state="$(gh run view "$run" -R "$repo" --json status,conclusion,url \
-      --jq '.status + " " + .conclusion + " " + .url' 2>&1)"; then
-    read -r status conclusion url <<<"$state"
+      --jq '[.status, .conclusion, .url] | join("|")' 2>&1)"; then
+    IFS="|" read -r status conclusion url <<<"$state"
     if [[ "$status" == "completed" ]]; then
       echo "$conclusion $url"
       [[ "$conclusion" == "success" ]]
