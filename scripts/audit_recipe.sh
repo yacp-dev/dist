@@ -363,7 +363,11 @@ audit_license() {
     [[ -f "$f" ]] && texts+=("$f")
   done
   shopt -u nocaseglob
-  if [[ -n "$LICENSE_URI" && "$LICENSE_URI" != http*://* && -f "$S/$LICENSE_URI" ]]; then
+  # Texts named after their license (LGPL_V2, ASF-2.0).
+  while IFS= read -r -d '' f; do
+    texts+=("$f")
+  done < <(license_named_text_files "$S")
+  if [[ -n "$LICENSE_URI"&& "$LICENSE_URI" != http*://* && -f "$S/$LICENSE_URI" ]]; then
     texts+=("$S/$LICENSE_URI")
   fi
   local reuse=("$S"/LICENSES/*.txt)

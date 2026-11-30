@@ -152,11 +152,30 @@ identify_license_text() {
 
 # Prints, NUL-separated and sorted, the license text files under a source
 # tree -- by name, as audit_recipe.sh looks for them at every depth -- in
-# the form <dir>/<relative path>.
+# the form <dir>/<relative path>, with the top-level ones named after
+# their license (license_named_text_files).
 license_text_files() {
-  find "$1" \( -name .git -o -name CYGWIN-PATCHES \) -prune -o -type f \
-    \( -iname 'COPYING*' -o -iname 'LICENSE*' -o -iname 'LICENCE*' -o -iname 'COPYRIGHT*' -o -iname 'UNLICENSE*' \) \
-    -print0 2>/dev/null | sort -z
+  { find "$1" \( -name .git -o -name CYGWIN-PATCHES \) -prune -o -type f \
+      \( -iname 'COPYING*' -o -iname 'LICENSE*' -o -iname 'LICENCE*' -o -iname 'COPYRIGHT*' -o -iname 'UNLICENSE*' \) \
+      -print0 2>/dev/null
+    license_named_text_files "$1"
+  } | sort -z
+}
+
+# Prints, NUL-separated and sorted, the license texts at the top of a source
+# tree that are named after their license rather than COPYING/LICENSE
+# (LGPL_V2, ASF-2.0, GPL-3, APACHE-2.0, MPL-2.0). Only texts
+# identify_license_text recognizes are printed: a name alone doesn't make
+# a license text (a gpl.h, an MPL-licensed source file).
+license_named_text_files() {
+  local f
+  while IFS= read -r -d '' f; do
+    [[ -n "$(identify_license_text "$f")" ]] && printf '%s\0' "$f"
+  done < <(find "$1" -mindepth 1 -maxdepth 1 -type f \
+             \( -iname '*GPL*' -o -iname 'ASF*' -o -iname 'APACHE*' -o -iname 'MPL*' \
+                -o -iname 'EPL*' -o -iname 'ARTISTIC*' \) \
+             ! \( -iname 'COPYING*' -o -iname 'LICENSE*' -o -iname 'LICENCE*' -o -iname 'COPYRIGHT*' -o -iname 'UNLICENSE*' \) \
+             -print0 2>/dev/null | sort -z)
 }
 
 # Prints the "-or-later" GNU license(s) a source file's header names in
