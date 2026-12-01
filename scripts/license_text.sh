@@ -134,6 +134,15 @@ identify_license_text() {
     fi
   fi
   [[ "$text" == *"provided 'as-is', without any express or implied warranty"*"Altered source versions must be plainly marked"* ]] && echo "Zlib"
+  # Henry Spencer's regex licenses. The 1986 and 1994 grants differ in
+  # what they allow ("to redistribute it freely" / "to alter it and
+  # redistribute it"); the 1999 one is a BSD-like grant whose condition
+  # isn't BSD's "Redistributions of source code". A text often carries
+  # one of them next to Berkeley's BSD-3-Clause (OpenBSD's COPYRIGHT of
+  # its regex).
+  [[ "$text" == *"Permission is granted to anyone to use this software for any purpose on any computer system, and to redistribute it freely"* ]] && echo "Spencer-86"
+  [[ "$text" == *"Permission is granted to anyone to use this software for any purpose on any computer system, and to alter it and redistribute it"*"This notice may not be removed or altered"* ]] && echo "Spencer-94"
+  [[ "$text" == *"with or without modification - are permitted for any purpose, provided that redistributions in source form retain this entire copyright notice"* ]] && echo "Spencer-99"
   [[ "$text" == *"Boost Software License - Version 1.0"* ]] && echo "BSL-1.0"
   [[ "$text" == *"This is free and unencumbered software released into the public domain"* ]] && echo "Unlicense"
   # The space after the dash isn't always there ("Eclipse Public
