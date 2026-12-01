@@ -351,7 +351,10 @@ check_automake_runs_nothing() {
 # nothing.
 check_empty_reason_of() {
   local body="$1"
-  if [[ -z "${body//[[:space:]]/}" ]]; then
+  # Not "${body//[[:space:]]/}": bash's global substitution is quadratic in
+  # the string, minutes for a 2.5 MB log. grep -q stops at the first
+  # non-space character.
+  if ! grep -q '[^[:space:]]' <<<"$body"; then
     echo "src_test printed nothing"
   elif grep -q 'No testsuite detected' <<<"$body"; then
     echo "cygtest found no check or test target"
