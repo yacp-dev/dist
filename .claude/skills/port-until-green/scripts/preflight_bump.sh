@@ -291,6 +291,10 @@ else
   set -f
   read -r -a src_entries <<<"$SRC_URI"
   set +f
+  # cygport's unpack copies a file that isn't an archive into ${SRC_DIR}
+  # (`cp -t ${SRC_DIR}`), so a .src.patch hunk on it names
+  # origsrc/<SRC_DIR>/<file>. Copied once SRC_DIR is known.
+  plain_files=()
   [[ -n "$source_override" ]] && src_entries=("$source_override" "${src_entries[@]:1}")
   if [[ ${#src_entries[@]} -eq 0 || "${src_entries[*]}" == *'$'* ]]; then
     echo "SRC_URI didn't resolve here (inherit: ${inherits:-none}; SRC_URI='$SRC_URI') -- rerun with --source <URL>"
@@ -300,8 +304,9 @@ else
       if file="$(fetch "$entry" "$work/dl")"; then
         echo "$entry -> ${file##*/}"
         case "$file" in
+          *.asc|*.md5|*.sig|*.sign) ;;
           *.tar|*.tar.*|*.tgz|*.tbz|*.tbz2|*.txz|*.zip) tar -xf "$file" -C "$work/origsrc" ;;
-          *) cp "$file" "$work/origsrc/" ;;
+          *) plain_files+=("$file") ;;
         esac
       else
         echo "FAILS: $entry ($file)"
@@ -310,6 +315,9 @@ else
     done
   fi
   SRC_DIR="${SRC_DIR:-$package-$version}"
+  if [[ ${#plain_files[@]} -gt 0 && -d "$work/origsrc/$SRC_DIR" ]]; then
+    cp "${plain_files[@]}" "$work/origsrc/$SRC_DIR/"
+  fi
 fi
 if [[ -n "$source_ok" && ! -d "$work/origsrc/$SRC_DIR" ]]; then
   echo "SRC_DIR $SRC_DIR is not in the unpacked source (top level: $(ls "$work/origsrc" | tr '\n' ' ')) -- SRC_DIR needs fixing"
