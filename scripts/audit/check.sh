@@ -361,7 +361,7 @@ check_empty_reason_of() {
     echo "ctest found no tests"
   elif grep -q '^No tests defined\.' <<<"$body"; then
     echo "meson found no tests"
-  elif grep -qE '^# TOTAL: 0$' <<<"$body"; then
+  elif grep -qE '^# TOTAL: 0$' <<<"$body" && ! grep -qE '^# TOTAL: [1-9]' <<<"$body"; then
     echo "automake's test suite has no tests"
   elif grep -qE 'collected 0 items|no tests ran' <<<"$body"; then
     echo "pytest collected no tests"
