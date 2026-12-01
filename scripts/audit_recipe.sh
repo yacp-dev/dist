@@ -725,6 +725,19 @@ audit_build_requires() {
       continue
     fi
 
+    # One of its files named by its full path in a build log: data a tool
+    # reads, which no compiler dependency output lists (a DocBook
+    # stylesheet passed to xsltproc). -w keeps /usr/bin/foo from matching
+    # /usr/bin/foobar, and a path under another prefix from matching.
+    hit=""
+    if (( ${#corpus[@]} > 0 )); then
+      hit="$(grep -ohFw -f "$tmp/files" "${corpus[@]}" 2>/dev/null | sort | uniq -c | sort -rn | head -1 | awk '{print $2}')"
+    fi
+    if [[ -n "$hit" ]]; then
+      say "$pkg: used -- the build logs name its file $hit"
+      continue
+    fi
+
     # Names the package's files go by in a build log; 3+ characters, so
     # a short name doesn't match everything.
     sed -nE \
