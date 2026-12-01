@@ -15,7 +15,7 @@
 # Usage:
 #   run_decision.sh --target openzl-0.3.0 [-f changelog_message="Fix x"]
 # Output (one line):
-#   rerun <run id>                  gh run rerun <id> -R yacp-dev/dist --failed
+#   rerun <run id>                  rerun_run.sh --run <id>, then wait_run.sh --attempt
 #   wait <run id>                   the run is queued or in progress
 #   dispatch <reason>               dispatch_build.sh with the same arguments
 

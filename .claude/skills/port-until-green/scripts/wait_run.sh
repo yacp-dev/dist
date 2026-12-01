@@ -10,8 +10,13 @@
 # take minutes. A failed check (network blip, rate limit) is retried at
 # the next interval rather than aborting the wait.
 #
+# Right after `gh run rerun`, GitHub still reports the previous attempt as
+# completed for a moment, so a plain wait would return that attempt's
+# result. --attempt N waits until attempt N (or a later one) has
+# completed; rerun_run.sh prints the N to pass.
+#
 # Usage:
-#   wait_run.sh --run 123456789 [--interval 90]
+#   wait_run.sh --run 123456789 [--attempt 2] [--interval 90]
 # Output: "<conclusion> <run url>" on stdout once the run completes.
 # Exit status 0 if the conclusion is success, 1 otherwise.
 
@@ -19,23 +24,27 @@ set -euo pipefail
 
 repo="yacp-dev/dist"
 run=""
+attempt=""
 interval=90
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --run) run="$2"; shift 2 ;;
+    --attempt) attempt="$2"; shift 2 ;;
     --interval) interval="$2"; shift 2 ;;
     *) echo "Unknown argument: $1" >&2; exit 1 ;;
   esac
 done
 
 [[ -n "$run" ]] || { echo "--run is required" >&2; exit 1; }
+[[ -z "$attempt" || "$attempt" =~ ^[1-9][0-9]*$ ]] \
+  || { echo "--attempt must be a positive integer: $attempt" >&2; exit 1; }
 
 while :; do
-  if state="$(gh run view "$run" -R "$repo" --json status,conclusion,url \
-      --jq '[.status, .conclusion, .url] | join("|")' 2>&1)"; then
-    IFS="|" read -r status conclusion url <<<"$state"
-    if [[ "$status" == "completed" ]]; then
+  if state="$(gh run view "$run" -R "$repo" --json status,conclusion,url,attempt \
+      --jq '[.status, .conclusion, .url, (.attempt | tostring)] | join("|")' 2>&1)"; then
+    IFS="|" read -r status conclusion url current <<<"$state"
+    if [[ "$status" == "completed" && ( -z "$attempt" || "$current" -ge "$attempt" ) ]]; then
       echo "$conclusion $url"
       [[ "$conclusion" == "success" ]]
       exit

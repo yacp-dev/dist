@@ -90,9 +90,13 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   onto a new source in `cygport diff`'s shape (Step 4).
 - `scripts/branch_state.sh --package P --version V` — the branch, PR,
   newest run and local-only commits, with a verdict (Step 1).
-- `scripts/wait_run.sh --run ID [--interval SECS]` — waits for a run of
-  either workflow (one API call every 90 s), prints `<conclusion> <run
-  url>`, exits 0 only on success.
+- `scripts/wait_run.sh --run ID [--attempt N] [--interval SECS]` — waits
+  for a run of either workflow (one API call every 90 s), prints
+  `<conclusion> <run url>`, exits 0 only on success. `--attempt N` waits
+  for attempt N, after a re-run.
+- `scripts/rerun_run.sh --run ID` — re-runs a completed run's failed
+  jobs and prints `<run id> <attempt>` for `wait_run.sh --attempt`
+  (Step 2).
 - `scripts/failure_summary.sh --run ID --out DIR` — failed steps, the
   audit's diagnostics, the full failed log saved to `DIR` (Step 3).
 - `scripts/check_summary.sh --run ID` — the `cygport check` verdict,
@@ -585,10 +589,14 @@ same `-f` arguments you'd dispatch with:
 scripts/run_decision.sh --target <pkg>-<ver> [-f changelog_message="..."]
 ```
 
-- `rerun <id>` → `gh run rerun <id> -R yacp-dev/dist --failed`, then wait on
-  `<id>`. Same run, attempt N+1. The branch's recipe is fetched afresh, so
+- `rerun <id>` → `scripts/rerun_run.sh --run <id>`, then wait with
+  `scripts/wait_run.sh --run <id> --attempt <attempt>`, the attempt it
+  printed. Same run, attempt N+1. The branch's recipe is fetched afresh, so
   the fix is in; nothing under `.github/` or `scripts/` changed on main and
-  the inputs are the same, so the run's own code is still right.
+  the inputs are the same, so the run's own code is still right. Don't run
+  `gh run rerun` and a plain `wait_run.sh --run <id>` instead: for a moment
+  after the rerun GitHub still reports the previous attempt as completed,
+  and the wait returns that attempt's result.
 - `wait <id>` → a run is still queued or in progress: wait on it, don't
   start another.
 - `dispatch <reason>` → `dispatch_build.sh` as above (a new run). The
@@ -1032,7 +1040,7 @@ Classify it, because the response differs:
 
 | Kind | Typical signs | What to do |
 |---|---|---|
-| Transient | mirror `connection error`, `download error`, HTTP 5xx, runner lost | No commit. Re-run the same run's failed jobs: `gh run rerun <id> -R yacp-dev/dist --failed`. It stays one run with attempt N+1, and uses the same commit and inputs, which is what a transient retry needs. Doesn't count toward the attempt limit, but give up after 3 in a row and report. Wait on the same run id again. |
+| Transient | mirror `connection error`, `download error`, HTTP 5xx, runner lost | No commit. Re-run the same run's failed jobs: `scripts/rerun_run.sh --run <id>`. It stays one run with attempt N+1, and uses the same commit and inputs, which is what a transient retry needs. Doesn't count toward the attempt limit, but give up after 3 in a row and report. Wait on the same run id again, with the attempt it printed (`wait_run.sh --run <id> --attempt <attempt>`). |
 | Unavailable dependency | the new version needs a library/program (or a minimum version of one) that neither the Cygwin mirror's curr nor dist.yacp.dev provides — e.g. `Dependency "rest-1.0" not found` with only `rest-0.7` packaged, `find_package(Boost 1.70 ...)` with curr at 1.66 | **Stop the loop now**, even on the first attempt — no recipe fix can supply it. Confirm first (see "Checking a dependency is unavailable" in Step 4); a `[test]` version doesn't count. Don't work around it by patching out the check, dropping the version requirement, or disabling the feature/tests that need it — that's the user's call. Report as under "Stopping". |
 | Recipe (ports) | missing header/library/program, `.src.patch` hunk fails in `cygport prep`, file list / `PKG_NAMES` mismatch after an ABI soname bump, new configure option, test-only failure | Fix on the branch (Step 4). |
 | dorgann | a step in the workflow itself or `scripts/*.sh` misbehaves regardless of the recipe (e.g. a script crashes, wrong path handling, `generate_readme.sh` writes a wrong README) | Don't edit dorgann — its changes affect every package, so the user wants to review them. If the bug's damage is in the branch content and can be undone there (e.g. `bump_version.sh` mangled a file during the preflight's one-time bump; branch-rebuild runs don't re-bump), fix it on the branch like a recipe fix and carry on, then report the dorgann bug with evidence and a proposed fix at the end. If it would recur on every run, **stop** and report. |
