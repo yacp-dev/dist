@@ -86,7 +86,7 @@ cut_log_lines() {
 }
 
 check_failure_blocks() {
-  local log="$1" failed_nums="${2:-}" sep bad_re
+  local log="$1" failed_nums="${2:-}" sep bad_re hdr_name=""
   case "$log" in
     */testlog.txt)
       sep='^=+ [0-9]+/[0-9]+ =+$'
@@ -96,12 +96,20 @@ check_failure_blocks() {
       sep='^[0-9]+/[0-9]+ Testing: '
       bad_re='Test Failed|^Test Fail Reason:'
       ;;
+    */test-suite.log)
+      # automake's parallel harness: one "FAIL: name" / "=====" section per
+      # test that didn't pass (SKIP and XFAIL ones too, which aren't shown).
+      sep='^(PASS|FAIL|ERROR|XPASS|SKIP|XFAIL): [^ ]'
+      bad_re='^(FAIL|ERROR|XPASS): [^ ]'
+      # The test's name is the header's second word ("FAIL: name").
+      hdr_name=1
+      ;;
     *)
       cut_log_lines "$log" | head -n 40
       return
       ;;
   esac
-  cut_log_lines "$log" | awk -v sep="$sep" -v bad_re="$bad_re" -v failed_nums="$failed_nums" -v max=3 -v cap=40 '
+  cut_log_lines "$log" | awk -v sep="$sep" -v bad_re="$bad_re" -v failed_nums="$failed_nums" -v hdr_name="$hdr_name" -v max=3 -v cap=40 '
     BEGIN { n = split(failed_nums, f, " "); for (i = 1; i <= n; i++) failed[f[i]] = 1 }
     function flush(  i, half) {
       if (!bad) return
@@ -121,6 +129,7 @@ check_failure_blocks() {
       flush(); if (done) exit; delete buf; key = ""; name = ""; lines = 0; bad = 0; body = 0
       # meson "==== 58/320 ====": the test number
       if (n) { num = $0; sub(/^=+ /, "", num); sub(/\/.*/, "", num); bad = (num in failed) }
+      if (hdr_name) { name = $2; gsub(/[][\\.^$*+?(){}|]/, "\\\\&", name) }
     }
     # meson "---- stdout ----"/"---- stderr ----" end the header
     /^-+ std(out|err) -+$/ { body = 1 }
@@ -133,7 +142,7 @@ check_failure_blocks() {
     {
       buf[++lines] = $0
       # ctest: "Test time =   5.58 sec", "\"name\" time elapsed: 00:00:05"
-      if ($0 !~ /^(test|start time|duration|command|[0-9]+\/[0-9]+ Test|Start testing|End testing|Test time|"[^"]*" (start|end) time):/ && $0 !~ /^Test time = |^"[^"]*" time elapsed:/ && $0 !~ sep) {
+      if ($0 !~ /^(test|start time|duration|command|[0-9]+\/[0-9]+ Test|Start testing|End testing|Test time|"[^"]*" (start|end) time):/ && $0 !~ /^Test time = |^"[^"]*" time elapsed:/ && $0 !~ sep && !(hdr_name && /^=+$/)) {
         line = $0
         gsub(/[^ ]*\.exe/, "<exe>", line)
         if (name != "") gsub(name, "<test>", line)
@@ -164,7 +173,7 @@ check_failure_diagnostic() {
   # N tests."; prove's "Files=2, Tests=10" and "Result: FAIL") -- then the first few
   # failing tests, since a suite where everything fails would otherwise
   # bury the totals under dozens of near-identical lines.
-  totals="$(grep -E '^(Ok|Fail|Expected Fail|Unexpected Pass|Skipped|Timeout): |tests passed|^# (TOTAL|PASS|FAIL|ERROR|XPASS):|^\[(=+| +PASSED +| +FAILED +| +SKIPPED +)\] [0-9]+ tests?|^Files=[0-9]+, Tests=[0-9]+|^Result: (PASS|FAIL|NOTESTS)' "${checklog_read:-$checklog}" | head -n 10)"
+  totals="$(grep -E '^(Ok|Fail|Expected Fail|Unexpected Pass|Skipped|Timeout): |tests passed|^# (TOTAL|PASS|FAIL|ERROR|XPASS):|^\[(=+| +PASSED +| +FAILED +| +SKIPPED +)\] [0-9]+ tests?|^Files=[0-9]+, Tests=[0-9]+|^Result: (PASS|FAIL|NOTESTS)' "${checklog_read:-$checklog}" | head -n 20)"
   [[ -z "$totals" ]] || echo "$totals"
   failing="$(grep -E '^ *[0-9]+/[0-9]+ .* (FAIL|TIMEOUT|ERROR|UNEXPECTEDPASS) |\*\*\*(Failed|Exception|Timeout)|^(FAIL|ERROR): |^\[  FAILED  \] [A-Za-z_]|^[^ ]+ +\(Wstat: [0-9]+ .*(Failed|Parse errors|Non-zero)' "${checklog_read:-$checklog}" |
     # googletest prints each failed test twice, with and without "(N ms)".
@@ -181,17 +190,32 @@ check_failure_diagnostic() {
   # meson's verdict lines (" 58/320 suite - name  FAIL  0.45s ..."): the
   # test numbers, for picking testlog.txt's blocks (see check_failure_blocks).
   meson_failed="$(grep -E '^ *[0-9]+/[0-9]+ ' <<<"${failing:-}" | sed -E 's|^ *([0-9]+)/.*|\1|' | tr '\n' ' ')"
+  # Every log with failures, not only the first: a recursive automake
+  # build has a test-suite.log per directory, and stopping at the first
+  # one hid the failures of every other directory. A
+  # test-suite.log counts only when its own totals say something failed,
+  # so a directory that passed isn't shown.
+  local shown_logs=0 any_block=""
   for log in "${test_logs[@]}"; do
     case "$log" in
       */testlog.txt) block="$(check_failure_blocks "$log" "$meson_failed")" ;;
+      */test-suite.log)
+        cut_log_lines "$log" | head -n 20 | grep -qE '^# (FAIL|ERROR|XPASS): +[1-9]' || continue
+        block="$(check_failure_blocks "$log")"
+        # The serial harness, or a log without per-test sections: its head.
+        [[ -n "$block" ]] || block="$(cut_log_lines "$log" | head -n 40)"
+        ;;
       *) block="$(check_failure_blocks "$log")" ;;
     esac
     [[ -n "$block" ]] || continue
+    any_block+="$block"$'\n'
     echo
     echo "--- failures in $log (first 3 distinct) ---"
     echo "$block"
-    break
+    (( ++shown_logs >= 4 )) && break
   done
+  # All shown blocks, for the executable lookup below.
+  block="$any_block"
 
   # No test runner's results anywhere: a src_test that runs its own
   # commands, so what it printed is all there is to go on (e.g.
@@ -455,9 +479,15 @@ check_test_counts() {
     /^Ok: +[0-9]+/ { mok = $2; m += $2; meson = 1 }
     /^(Expected Fail|Fail|Unexpected Pass|Skipped|Timeout): +[0-9]+/ { m += $NF; meson = 1 }
     /^Expected Fail: +[0-9]+/ { mxfail = $NF }
-    /^# TOTAL: [0-9]+/ { at = $3; auto = 1 }
-    /^# PASS: +[0-9]+/ { ap = $3 }
-    /^# XFAIL: +[0-9]+/ { axfail = $3 }
+    # A recursive build prints one "Testsuite summary" block per directory
+    # with tests: summed over those. The same totals also come up in
+    # copies of a test-suite.log (its header), which are not counted; a
+    # log with no summary block keeps the last totals it shows.
+    /Testsuite summary for / { insum = 1 }
+    /^# TOTAL: [0-9]+/ { at = $3; auto = 1; if (insum) { sat += $3; summed = 1 } }
+    /^# PASS: +[0-9]+/ { ap = $3; if (insum) sap += $3 }
+    /^# XFAIL: +[0-9]+/ { axfail = $3; if (insum) saxfail += $3 }
+    /^# ERROR: +[0-9]+/ { insum = 0 }
     # the automake serial harness (and old automake) has no "# TOTAL" block, only
     # "All 5 tests passed" / "1 of 5 tests failed" (or, with XFAIL,
     # "All 5 tests behaved as expected" / "1 of 5 tests did not behave as
@@ -493,6 +523,7 @@ check_test_counts() {
       f = $0; sub(/.* Failed: /, "", f); sub(/\).*/, "", f); pf += f
     }
     END {
+      if (summed) { at = sat; ap = sap; axfail = saxfail }
       if (ctest != "") print "ctest " ctest
       else if (meson) print "meson " mok "/" m " passed" (mxfail > 0 ? " (" mxfail " expected fail" (mxfail > 1 ? "s" : "") ")" : "")
       else if (auto && at > 0) print "automake " ap "/" at " passed" (axfail > 0 ? " (" axfail " expected fail" (axfail > 1 ? "s" : "") ")" : "")
