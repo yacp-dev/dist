@@ -660,6 +660,7 @@ already has them.
     | `== Duplicate files ==` | "Upstream's install duplicates" (Step 4). |
     | `== FHS paths ==` | A directory the FHS doesn't have (`usr/etc`, `usr/man`, `usr/lib64`, ...) → install into the one the warning names. |
     | `== man3 ==` | "man3 belongs in -devel" (Step 4). |
+    | `== Import libraries ==` | An import library with no code thunks: the DLL was linked with LTO, and its programs fail at startup with `Invalid relocation`. Turn LTO off in the recipe (meson `-Db_lto=false`, `-DCMAKE_INTERPROCEDURAL_OPTIMIZATION=OFF`, or `CFLAGS+=" -fno-lto"`), `<pkg>-<ver> (disable LTO)`. |
     | `== LICENSE ==` | "Missing LICENSE". |
     | `== Runtime requirements ==` | The README lists no runtime requirements, or will once an import library's DLL can't be found → "README's runtime requirements empty" (Step 4); a shipped binary imports a DLL that isn't installed → "A shipped binary imports a DLL that isn't installed" (Step 4). |
     | `== CMake config requirements ==` | A package `find_package()` of an installed CMake config needs and its subpackage doesn't require → add it to that `<sub>_REQUIRES`, `<pkg>-<ver> (fix <sub> REQUIRES)`. |

@@ -22,6 +22,10 @@
 # Whether each tarball cygport package made fits GitHub's 100 MiB file
 # limit, which publish has to push it under (audit/package_sizes.sh).
 #
+# Whether each import library has code thunks for its functions: a DLL
+# linked with LTO exports them all as DATA, and programs calling them fail
+# at startup (audit/import_libraries.sh).
+#
 # And six cross-checks of the recipe against the build: whether LICENSE
 # matches what the source itself says, whether every BUILD_REQUIRES
 # package is actually used by the build, what the build looked for that
@@ -150,6 +154,7 @@ source "$(dirname "$0")/audit/active_source.sh"
 source "$(dirname "$0")/audit/recipe_vars.sh"
 source "$(dirname "$0")/audit/installed_files.sh"
 source "$(dirname "$0")/audit/package_sizes.sh"
+source "$(dirname "$0")/audit/import_libraries.sh"
 
 cd "$dir"
 [[ -f "$cygport_file" ]] || { echo "No such file: $dir/$cygport_file" >&2; exit 1; }
@@ -1410,6 +1415,7 @@ else
   audit_etc_defaults
   audit_duplicate_docs
   audit_man3_in_devel
+  audit_import_thunks
   audit_package_sizes
   audit_license
   before=$warnings
