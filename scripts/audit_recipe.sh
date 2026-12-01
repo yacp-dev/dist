@@ -56,7 +56,8 @@
 # source sits below it, as does one in a <name>-src directory CMake's
 # FetchContent cloned into $B,
 # and a REUSE text when a shipped header names it, or a whole license
-# text in a compiled source's header comment with no SPDX line. With no binaries
+# text in a compiled source's header comment with no SPDX line (unless
+# it sits in an #if branch the build's config.h leaves out). With no binaries
 # in $D, $D is all that ships; with binaries but no $D/usr/src/debug --
 # no debuginfo -- what was compiled is unknown, and all of $S counts.
 #
@@ -143,6 +144,7 @@ source "$(dirname "$0")/license_text.sh"
 source "$(dirname "$0")/cygwin_path.sh"
 source "$(dirname "$0")/audit/undefined_macros.sh"
 source "$(dirname "$0")/audit/check.sh"
+source "$(dirname "$0")/audit/active_source.sh"
 source "$(dirname "$0")/audit/recipe_vars.sh"
 source "$(dirname "$0")/audit/installed_files.sh"
 source "$(dirname "$0")/audit/package_sizes.sh"
@@ -480,7 +482,9 @@ audit_license() {
   # with no SPDX line or license file to go with it. Only the top of the file is
   # read; GNU notices ("either version 3 of the License") aren't the
   # license text and aren't recognized. grep picks the candidates first,
-  # since a fork per compiled source is slow on Cygwin.
+  # since a fork per compiled source is slow on Cygwin. Lines in an #if
+  # branch the build's configuration leaves out don't count
+  # (audit/active_source.sh).
   if [[ -s "$tmp/compiled" ]]; then
     declare -A header_text_count=() header_text_example=() notice_count=() notice_example=()
     declare -A name_notice_count=() name_notice_example=()
@@ -490,14 +494,15 @@ audit_license() {
       else
         rel="${f#"$B"/}"
       fi
-      head -n 80 "$f" > "$tmp/header_text"
+      active_source "$f" "$tmp/active_source"
+      head -n 80 "$tmp/active_source" > "$tmp/header_text"
       for id in $(identify_license_text "$tmp/header_text" | sort -u); do
         header_text_count["$id"]=$((${header_text_count[$id]:-0} + 1))
         [[ -n "${header_text_example[$id]:-}" ]] || header_text_example["$id"]="$rel"
       done
       # The GNU paragraph sits below a longer preamble (mt19937.c's is at
       # line 78 and runs to 90), so it gets a wider window.
-      head -n 120 "$f" > "$tmp/header_notice"
+      head -n 120 "$tmp/active_source" > "$tmp/header_notice"
       for id in $(identify_license_notice "$tmp/header_notice" | sort -u); do
         notice_count["$id"]=$((${notice_count[$id]:-0} + 1))
         [[ -n "${notice_example[$id]:-}" ]] || notice_example["$id"]="$rel"
