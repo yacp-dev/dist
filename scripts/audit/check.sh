@@ -67,12 +67,22 @@
 # Without those numbers, "result:" is only looked for in
 # the block's header -- a test's stdout can have a "result:" line of its
 # own.
-# A test log with every line cut to AUDIT_LOG_LINE_BYTES: one test whose
-# output is a line of GBs (a padded printf that overflowed its width) made
-# test-suite.log that size, and reading its head printed all of it. cut
-# streams, so `| head` still stops it early.
+# A log read in bounded time, whatever its size: every line cut to
+# AUDIT_LOG_LINE_BYTES, and a file over CHECK_LOG_LIMIT_BYTES read only at
+# its first and last half of that (tail -c seeks), with a marker between.
+# A test whose message was a printf padded past its width (GBs of spaces
+# on one line) made the check log and test-suite.log 1.2 GB each; one pass
+# over such a file on the Cygwin runner took minutes, and the Check section
+# and the download scan ran out their timeouts on it.
 cut_log_lines() {
-  LC_ALL=C cut -b "1-${AUDIT_LOG_LINE_BYTES:-4096}" "$1"
+  local size limit="${CHECK_LOG_LIMIT_BYTES:-33554432}"
+  size="$(wc -c < "$1" 2>/dev/null | tr -d ' ')"
+  if (( ${size:-0} > limit )); then
+    { head -c "$((limit / 2))" "$1"; printf '\n[... %s bytes of this log left out ...]\n' "$((size - limit))"; tail -c "$((limit / 2))" "$1"; } |
+      LC_ALL=C cut -b "1-${AUDIT_LOG_LINE_BYTES:-4096}"
+  else
+    LC_ALL=C cut -b "1-${AUDIT_LOG_LINE_BYTES:-4096}" "$1"
+  fi
 }
 
 check_failure_blocks() {
