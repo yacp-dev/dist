@@ -62,7 +62,9 @@
 # no debuginfo -- what was compiled is unknown, and all of $S counts.
 #
 # For BUILD_REQUIRES, each package's installed file list
-# (/etc/setup/<pkg>.lst.gz) is matched against evidence of use, strongest
+# (/etc/setup/<pkg>.lst.gz, plus the /usr/bin alternatives links to its
+# files, and for a meta package that ships only docs its requires' lists)
+# is matched against evidence of use, strongest
 # first: a binary in $D (or, for test-only dependencies, in the build
 # trees: $B and meson's ${S}/_build.${CHOST}) importing
 # one of its DLLs; one of its files showing up in the compiler's own
@@ -621,6 +623,32 @@ audit_license() {
   done
 }
 
+# Each package's requires, from the setup.ini files in setup's package
+# cache: "<name> <dep> <dep> ...", one line per setup.ini entry. Read
+# once into $tmp/setup_requires; empty when there's no cache.
+setup_requires_table() {
+  if [[ ! -f "$tmp/setup_requires" ]]; then
+    : > "$tmp/setup_requires"
+    local cache ini
+    cache="$(awk '/^last-cache/ { getline; sub(/^[[:space:]]+/, ""); print; exit }' /etc/setup/setup.rc 2>/dev/null)"
+    if [[ -n "$cache" ]]; then
+      cache="$(cygpath -u "$cache" 2>/dev/null)"
+      while IFS= read -r -d '' ini; do
+        case "$ini" in *.xz) xz -dc "$ini" ;; *) cat "$ini" ;; esac 2>/dev/null | awk '
+          /^@ / { name = $2; first = 1; next }
+          /^\[/ { first = 0 }
+          first && /^(depends2|requires):/ {
+            sub(/^[^:]*:[[:space:]]*/, ""); gsub(/,/, " ")
+            # Version constraints, "foo (>= 1.0)".
+            gsub(/\([^)]*\)/, "")
+            print name, $0
+          }' >> "$tmp/setup_requires"
+      done < <(find "$cache" -maxdepth 4 \( -path '*/x86_64/setup.xz' -o -path '*/x86_64/setup.ini' \) -print0 2>/dev/null)
+    fi
+  fi
+  cat "$tmp/setup_requires"
+}
+
 audit_build_requires() {
   say ""
   say "== BUILD_REQUIRES =="
@@ -705,14 +733,38 @@ audit_build_requires() {
     awk '/^src_test\(\)/ {f=1} f {print} f && /^}/ {exit}' "$cygport_file" > "$src_test_body"
   fi
 
-  local pkg lst dll implib hit names
+  # Commands an alternatives link puts in /usr/bin, which no file list
+  # has: python312's postinstall makes /usr/bin/python3 ->
+  # /etc/alternatives/python3 -> /usr/bin/python3.12. "<target>\t<link>",
+  # .exe dropped, for the target selected now.
+  local link target
+  : > "$tmp/alternatives"
+  while IFS= read -r link; do
+    target="$(readlink "$(readlink "$link")" 2>/dev/null)" || continue
+    printf '%s\t%s\n' "${target%.exe}" "${link%.exe}" >> "$tmp/alternatives"
+  done < <(find /usr/bin -maxdepth 1 -lname '/etc/alternatives/*' 2>/dev/null)
+
+  local pkg lst dll implib hit names dep
   for pkg in $BUILD_REQUIRES; do
     lst="/etc/setup/$pkg.lst.gz"
     if [[ ! -f "$lst" ]]; then
       say "$pkg: no file list at $lst -- not installed?"
       continue
     fi
-    gzip -dc "$lst" | grep -v '/$' | sed 's#^#/#' | sort -u > "$tmp/files"
+    gzip -dc "$lst" | grep -v '/$' | sed 's#^#/#' > "$tmp/files"
+    # A meta package that ships only its docs (python3: a man page, with
+    # python312 required) is used when what it requires is: its requires'
+    # files count as its own.
+    if ! grep -qvE '^/usr/share/(doc|man)/' "$tmp/files"; then
+      for dep in $(setup_requires_table | awk -v p="$pkg" '$1 == p { $1 = ""; print }'); do
+        [[ -f "/etc/setup/$dep.lst.gz" ]] || continue
+        gzip -dc "/etc/setup/$dep.lst.gz" | grep -v '/$' | sed 's#^#/#' >> "$tmp/files"
+      done
+    fi
+    # The alternatives links to its files.
+    sed 's/\.exe$//' "$tmp/files" \
+      | awk -F'\t' 'NR == FNR { f[$0] = 1; next } $1 in f { print $2 }' - "$tmp/alternatives" >> "$tmp/files"
+    sort -u -o "$tmp/files" "$tmp/files"
 
     # In a file, not a process substitution: break 2 would leave that
     # running past the script's exit, reading $tmp after the trap removed it.
@@ -842,15 +894,15 @@ audit_build_requires() {
     fi
 
     # Its commands run by the recipe's src_test: at the start of a command
-    # (after `;`, `&&`, `|`, or variable assignments), e.g.
-    # `FOO_BIN_DIR=... tclsh tests/test_helper.tcl`.
+    # (after `;`, `&&`, `|`, variable assignments, or cygport's
+    # `verbose`), e.g. `FOO_BIN_DIR=... tclsh tests/test_helper.tcl`.
     hit=""
     if [[ -s "$tmp/tools" && -s "$src_test_body" ]]; then
       local cmd_re
       cmd_re="$(sed 's/[][\.*^$+?(){}|]/\\&/g' "$tmp/tools" | paste -sd '|' -)"
-      hit="$(grep -ohE "(^|[;&|(])[[:space:]]*([[:alpha:]_][[:alnum:]_]*=[^[:space:]]*[[:space:]]+)*($cmd_re)([[:space:];&|)]|$)" \
+      hit="$(grep -ohE "(^|[;&|(])[[:space:]]*([[:alpha:]_][[:alnum:]_]*=[^[:space:]]*[[:space:]]+)*(verbose[[:space:]]+)?($cmd_re)([[:space:];&|)]|$)" \
           "$src_test_body" 2>/dev/null \
-        | sed -E 's/^[;&|(]//; s/^[[:space:]]+//; s/^([[:alpha:]_][[:alnum:]_]*=[^[:space:]]*[[:space:]]+)*//; s/[[:space:];&|)]+$//' \
+        | sed -E 's/^[;&|(]//; s/^[[:space:]]+//; s/^([[:alpha:]_][[:alnum:]_]*=[^[:space:]]*[[:space:]]+)*//; s/^verbose[[:space:]]+//; s/[[:space:];&|)]+$//' \
         | sort | uniq -c | sort -rn | head -3 | awk '{print $2}' | tr '\n' ' ')"
     fi
     if [[ -n "$hit" ]]; then
@@ -1161,24 +1213,9 @@ audit_cmake_requires() {
 
   # Every package's requires, for the transitive ones.
   declare -A deps_of=()
-  local cache ini
-  cache="$(awk '/^last-cache/ { getline; sub(/^[[:space:]]+/, ""); print; exit }' /etc/setup/setup.rc 2>/dev/null)"
-  if [[ -n "$cache" ]]; then
-    cache="$(cygpath -u "$cache" 2>/dev/null)"
-    while IFS= read -r -d '' ini; do
-      while read -r name full; do
-        deps_of["$name"]+=" $full"
-      done < <(case "$ini" in *.xz) xz -dc "$ini" ;; *) cat "$ini" ;; esac 2>/dev/null | awk '
-        /^@ / { name = $2; first = 1; next }
-        /^\[/ { first = 0 }
-        first && /^(depends2|requires):/ {
-          sub(/^[^:]*:[[:space:]]*/, ""); gsub(/,/, " ")
-          # Version constraints, "foo (>= 1.0)".
-          gsub(/\([^)]*\)/, "")
-          print name, $0
-        }')
-    done < <(find "$cache" -maxdepth 4 \( -path '*/x86_64/setup.xz' -o -path '*/x86_64/setup.ini' \) -print0 2>/dev/null)
-  fi
+  while read -r name full; do
+    deps_of["$name"]+=" $full"
+  done < <(setup_requires_table)
   for sub in "${!sub_requires[@]}"; do
     deps_of["$sub"]="${sub_requires[$sub]}"
   done
