@@ -157,16 +157,16 @@ check_failure_diagnostic() {
   # sees the PATH cygport check ran with (Windows directories left out,
   # see cygwin_path.sh), so it fails the same way.
   restrict_path_to_cygwin 2>/dev/null
-  echo "cygport check failed. From ${checklog_src:-$checklog}:"
+  echo "cygport check failed. From $checklog:"
   echo
   # Totals first -- meson ("Ok:"/"Fail:"/"Timeout:"), ctest ("% tests
   # passed"), automake ("# FAIL:"/"# ERROR:"), googletest ("[  PASSED  ]
   # N tests."; prove's "Files=2, Tests=10" and "Result: FAIL") -- then the first few
   # failing tests, since a suite where everything fails would otherwise
   # bury the totals under dozens of near-identical lines.
-  totals="$(grep -E '^(Ok|Fail|Expected Fail|Unexpected Pass|Skipped|Timeout): |tests passed|^# (TOTAL|PASS|FAIL|ERROR|XPASS):|^\[(=+| +PASSED +| +FAILED +| +SKIPPED +)\] [0-9]+ tests?|^Files=[0-9]+, Tests=[0-9]+|^Result: (PASS|FAIL|NOTESTS)' "$checklog" | head -n 10)"
+  totals="$(grep -E '^(Ok|Fail|Expected Fail|Unexpected Pass|Skipped|Timeout): |tests passed|^# (TOTAL|PASS|FAIL|ERROR|XPASS):|^\[(=+| +PASSED +| +FAILED +| +SKIPPED +)\] [0-9]+ tests?|^Files=[0-9]+, Tests=[0-9]+|^Result: (PASS|FAIL|NOTESTS)' "${checklog_read:-$checklog}" | head -n 10)"
   [[ -z "$totals" ]] || echo "$totals"
-  failing="$(grep -E '^ *[0-9]+/[0-9]+ .* (FAIL|TIMEOUT|ERROR|UNEXPECTEDPASS) |\*\*\*(Failed|Exception|Timeout)|^(FAIL|ERROR): |^\[  FAILED  \] [A-Za-z_]|^[^ ]+ +\(Wstat: [0-9]+ .*(Failed|Parse errors|Non-zero)' "$checklog" |
+  failing="$(grep -E '^ *[0-9]+/[0-9]+ .* (FAIL|TIMEOUT|ERROR|UNEXPECTEDPASS) |\*\*\*(Failed|Exception|Timeout)|^(FAIL|ERROR): |^\[  FAILED  \] [A-Za-z_]|^[^ ]+ +\(Wstat: [0-9]+ .*(Failed|Parse errors|Non-zero)' "${checklog_read:-$checklog}" |
     # googletest prints each failed test twice, with and without "(N ms)".
     sed -E 's/^(\[  FAILED  \] [^ ]+) \([0-9]+ ms\)$/\1/' | awk '!seen[$0]++')"
   if [[ -n "$failing" ]]; then
@@ -197,7 +197,7 @@ check_failure_diagnostic() {
   # commands, so what it printed is all there is to go on (e.g.
   # `./prog.exe --version` exits 42, and this section said nothing else).
   if [[ -z "$totals$failing${block:-}" ]]; then
-    echo "--- end of ${checklog_src:-$checklog} (no test runner's results in it) ---"
+    echo "--- end of $checklog (no test runner's results in it) ---"
     check_log_body | tail -n 20
   fi
 
@@ -210,7 +210,7 @@ check_failure_diagnostic() {
   # the test. ctest names the test without .exe
   # ("Command: \"/.../build/tests/main\""), so each path is also tried
   # with it added.
-  cmd_line="$(grep -m1 -E '^>>> .*\.exe' "$checklog")"
+  cmd_line="$(grep -m1 -E '^>>> .*\.exe' "${checklog_read:-$checklog}")"
   exe="$(grep -oE '/[^ ]+\.exe' <<<"${cmd_line:-}" | tail -n1)"
   test_path="$(grep -oE '(^| )PATH=[^ ]+' <<<"${cmd_line:-}" | sed -E 's/^ ?PATH=//')"
   if [[ -z "$exe" ]]; then
@@ -219,7 +219,7 @@ check_failure_diagnostic() {
       for path in "$candidate.exe" "$candidate"; do
         [[ -f "$path" ]] && { exe="$path"; break 2; }
       done
-    done < <(cat - "$checklog" <<<"${block:-}" \
+    done < <(cat - "${checklog_read:-$checklog}" <<<"${block:-}" \
       | grep -oE '^Command: "[^"]+"|/[^ "]+\.exe' \
       | sed -E 's/^Command: "(.*)"$/\1/' \
       | awk '!seen[$0]++')
@@ -353,7 +353,7 @@ check_empty_reason_of() {
 # What src_test printed: everything after __log_init's header, whose
 # last variable line is MAKEOPTS, with inform()'s colors stripped.
 check_log_body() {
-  awk 'header_done { print; next } /^MAKEOPTS = / { header_done = 1 }' "$checklog" |
+  awk 'header_done { print; next } /^MAKEOPTS = / { header_done = 1 }' "${checklog_read:-$checklog}" |
     perl -pe 's/\e\[[0-9;]*m//g'
 }
 
@@ -380,7 +380,7 @@ check_log_body() {
 # (`set -x`'s "+ ...") are left out, since they echo the message before
 # the script prints it, and so are totals of "0 skipped".
 check_skipped_tests() {
-  perl -pe 's/\e\[[0-9;]*m//g' "$checklog" | awk '
+  perl -pe 's/\e\[[0-9;]*m//g' "${checklog_read:-$checklog}" | awk '
     # ctest: " 60/63 Test #60: test_cmd_stdin ......***Not Run (Disabled)   0.00 sec"
     # A plain "Not Run" is ctest not finding the executable ("Unable to
     # find executable: foo"): a failure, already in the totals, not a skip.
@@ -440,7 +440,7 @@ check_skipped_tests() {
 # passed", "gtest 120/123 passed", "prove 10/10 passed"); empty when the log has none of these runners' totals.
 check_test_counts() {
   local line total failed ok
-  perl -pe 's/\e\[[0-9;]*m//g' "$checklog" | awk '
+  perl -pe 's/\e\[[0-9;]*m//g' "${checklog_read:-$checklog}" | awk '
     # ctest prints "100% tests passed out of 81" when nothing failed (no
     # failed count), and "97% tests passed, 3 tests failed out of 101" otherwise.
     /^[0-9]+% tests passed out of [0-9]+/ {
@@ -631,7 +631,7 @@ audit_check_body() {
         fi
       fi
       say ""
-      say "--- end of ${checklog_src:-$checklog} ---"
+      say "--- end of $checklog ---"
       say_lines "$(tail -n 20 <<<"$body")"
     elif [[ -n "$failed" && "$failed" != 0 ]]; then
       check_verdict=failed
@@ -687,7 +687,7 @@ audit_check() {
   esac
   out="$(mktemp)"
   vars="$(mktemp)"
-  export checklog checklog_src checklog_note workdir B S D logdir cygport_file check_outcome
+  export checklog checklog_read checklog_note workdir B S D logdir cygport_file check_outcome
   timeout -k 5 "$secs" bash -c '
     source "$1"; source "$2"
     out_file=$3; say() { printf "%s\n" "$*" >> "$out_file"; }

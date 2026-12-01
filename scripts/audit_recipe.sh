@@ -182,16 +182,17 @@ trap 'rm -rf "$tmp"' EXIT
 
 # A check log too large to read in time (see cut_log_lines in
 # audit/check.sh): the sections read a bounded copy instead -- its first and
-# last 16 MB, lines cut at AUDIT_LOG_LINE_BYTES. checklog_src keeps the
-# real path for messages.
-checklog_src="$checklog"
+# last 16 MB, lines cut at AUDIT_LOG_LINE_BYTES. Through checklog_read, not
+# by reassigning checklog: `cygport vars` declares that one readonly, and the
+# assignment failed while the sections went on reading the real log.
+checklog_read="$checklog"
 checklog_note=""
 if [[ -f "$checklog" ]]; then
   checklog_size="$(wc -c < "$checklog" 2>/dev/null | tr -d ' ')"
   if (( ${checklog_size:-0} > ${CHECK_LOG_LIMIT_BYTES:-33554432} )); then
     cut_log_lines "$checklog" > "$tmp/check.log"
     checklog_note="the check log is $((checklog_size / 1048576)) MB: this section reads its first and last $((${CHECK_LOG_LIMIT_BYTES:-33554432} / 2097152)) MB, lines cut at ${AUDIT_LOG_LINE_BYTES:-4096} bytes"
-    checklog="$tmp/check.log"
+    checklog_read="$tmp/check.log"
   fi
   unset checklog_size
 fi
@@ -969,8 +970,8 @@ audit_build_downloads() {
   local logs=()
   shopt -s nullglob
   logs+=("$logdir"/*-compile.log)
-  # $checklog: the line-cut copy when the real one is too large (above).
-  [[ -f "$checklog" ]] && logs+=("$checklog")
+  # The bounded copy when the real check log is too large (above).
+  [[ -f "$checklog_read" ]] && logs+=("$checklog_read")
   shopt -u nullglob
   if [[ ${#logs[@]} -gt 0 ]]; then
     # Bounded: a check log of hundreds of MB must not hold the step up
