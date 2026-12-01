@@ -67,6 +67,14 @@
 # Without those numbers, "result:" is only looked for in
 # the block's header -- a test's stdout can have a "result:" line of its
 # own.
+# A test log with every line cut to AUDIT_LOG_LINE_BYTES: one test whose
+# output is a line of GBs (a padded printf that overflowed its width) made
+# test-suite.log that size, and reading its head printed all of it. cut
+# streams, so `| head` still stops it early.
+cut_log_lines() {
+  LC_ALL=C cut -b "1-${AUDIT_LOG_LINE_BYTES:-4096}" "$1"
+}
+
 check_failure_blocks() {
   local log="$1" failed_nums="${2:-}" sep bad_re
   case "$log" in
@@ -79,11 +87,11 @@ check_failure_blocks() {
       bad_re='Test Failed|^Test Fail Reason:'
       ;;
     *)
-      head -n 40 "$log"
+      cut_log_lines "$log" | head -n 40
       return
       ;;
   esac
-  awk -v sep="$sep" -v bad_re="$bad_re" -v failed_nums="$failed_nums" -v max=3 -v cap=40 '
+  cut_log_lines "$log" | awk -v sep="$sep" -v bad_re="$bad_re" -v failed_nums="$failed_nums" -v max=3 -v cap=40 '
     BEGIN { n = split(failed_nums, f, " "); for (i = 1; i <= n; i++) failed[f[i]] = 1 }
     function flush(  i, half) {
       if (!bad) return
@@ -126,7 +134,7 @@ check_failure_blocks() {
     END {
       if (!done) flush()
       if (dup) printf "\n(%d more failing test(s) with the same output as one above)\n", dup
-    }' "$log"
+    }'
 }
 
 # A function rather than one big $( ... ): bash's parser misreads an
@@ -139,7 +147,7 @@ check_failure_diagnostic() {
   # sees the PATH cygport check ran with (Windows directories left out,
   # see cygwin_path.sh), so it fails the same way.
   restrict_path_to_cygwin 2>/dev/null
-  echo "cygport check failed. From $checklog:"
+  echo "cygport check failed. From ${checklog_src:-$checklog}:"
   echo
   # Totals first -- meson ("Ok:"/"Fail:"/"Timeout:"), ctest ("% tests
   # passed"), automake ("# FAIL:"/"# ERROR:"), googletest ("[  PASSED  ]
@@ -179,7 +187,7 @@ check_failure_diagnostic() {
   # commands, so what it printed is all there is to go on (e.g.
   # `./prog.exe --version` exits 42, and this section said nothing else).
   if [[ -z "$totals$failing${block:-}" ]]; then
-    echo "--- end of $checklog (no test runner's results in it) ---"
+    echo "--- end of ${checklog_src:-$checklog} (no test runner's results in it) ---"
     check_log_body | tail -n 20
   fi
 
@@ -395,7 +403,7 @@ check_skipped_tests() {
   local log
   shopt -s nullglob globstar
   for log in "$workdir"/**/Testing/Temporary/LastTest.log; do
-    perl -pe 's/\e\[[0-9;]*m//g' "$log" | awk '
+    cut_log_lines "$log" | perl -pe 's/\e\[[0-9;]*m//g' | awk '
       /^[0-9]+\/[0-9]+ Testing: / { name = $0; sub(/^[0-9]+\/[0-9]+ Testing: /, "", name); out = 0; n = 0; next }
       /^Output:$/ { out = 1; next }
       /^<end of output>$/ { out = 0; next }
@@ -588,6 +596,7 @@ audit_check_body() {
     say "check: unknown (no check log at '${checklog:-(unset)}' -- check never got as far as running src_test, or timed out before cygport created it)"
     return 0
   fi
+  [[ -z "${checklog_note:-}" ]] || say "note: $checklog_note"
 
   if [[ "$check_outcome" == failure ]]; then
     check_verdict=failed
@@ -612,7 +621,7 @@ audit_check_body() {
         fi
       fi
       say ""
-      say "--- end of $checklog ---"
+      say "--- end of ${checklog_src:-$checklog} ---"
       say_lines "$(tail -n 20 <<<"$body")"
     elif [[ -n "$failed" && "$failed" != 0 ]]; then
       check_verdict=failed
@@ -668,7 +677,7 @@ audit_check() {
   esac
   out="$(mktemp)"
   vars="$(mktemp)"
-  export checklog workdir B S D logdir cygport_file check_outcome
+  export checklog checklog_src checklog_note workdir B S D logdir cygport_file check_outcome
   timeout -k 5 "$secs" bash -c '
     source "$1"; source "$2"
     out_file=$3; say() { printf "%s\n" "$*" >> "$out_file"; }

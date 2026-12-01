@@ -180,6 +180,33 @@ cygport_path="$(eval "$(cygport "$cygport_file" vars PATH 2>/dev/null)"; printf 
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 
+# A check log too large to grep in time: a test that put a huge string in
+# its message (a width-overflowing printf padding to over a GB) made the
+# check log GBs of one line, and the Check section and the download scan,
+# which read it several times, ran out their timeouts with nothing to show.
+# Above the size cygport_build.sh lets into the job log, the sections read
+# a copy with every line cut to AUDIT_LOG_LINE_BYTES: all lines kept, only
+# their tails dropped. checklog_src keeps the real path for messages.
+checklog_src="$checklog"
+checklog_note=""
+if [[ -f "$checklog" ]]; then
+  checklog_size="$(wc -c < "$checklog" 2>/dev/null | tr -d " " || echo 0)"
+  if (( checklog_size > ${CHECK_LOG_LIMIT_BYTES:-33554432} )); then
+    LC_ALL=C timeout -k 5 180 cut -b "1-${AUDIT_LOG_LINE_BYTES:-4096}" "$checklog" > "$tmp/check.log"
+    cut_rc=$?
+    if (( cut_rc == 124 || cut_rc == 137 )); then
+      # Not even one pass in time: the first and last 16 MB, cut the same way.
+      { head -c 16777216 "$checklog"; echo; echo "[... middle of the check log left out ...]"; tail -c 16777216 "$checklog"; } |
+        LC_ALL=C cut -b "1-${AUDIT_LOG_LINE_BYTES:-4096}" > "$tmp/check.log"
+      checklog_note="the check log is $((checklog_size / 1048576)) MB, too large to read in time: this section reads its first and last 16 MB, lines cut at ${AUDIT_LOG_LINE_BYTES:-4096} bytes"
+    else
+      checklog_note="the check log is $((checklog_size / 1048576)) MB: this section reads it with lines cut at ${AUDIT_LOG_LINE_BYTES:-4096} bytes"
+    fi
+    checklog="$tmp/check.log"
+  fi
+  unset checklog_size cut_rc
+fi
+
 report=()
 warnings=0
 say() { report+=("$*"); }
@@ -952,7 +979,9 @@ audit_build_downloads() {
 
   local logs=()
   shopt -s nullglob
-  logs+=("$logdir"/*-compile.log "$logdir"/*-check.log)
+  logs+=("$logdir"/*-compile.log)
+  # $checklog: the line-cut copy when the real one is too large (above).
+  [[ -f "$checklog" ]] && logs+=("$checklog")
   shopt -u nullglob
   if [[ ${#logs[@]} -gt 0 ]]; then
     # Bounded: a check log of hundreds of MB must not hold the step up
