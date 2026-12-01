@@ -71,7 +71,8 @@
 # run through system() that no log shows, like `dot`); once
 # cygport check ran, one of its commands that a test script checks for,
 # spawns or names by path (`type telnet`, expect's `spawn telnet`,
-# `[ -x /usr/bin/pgrep ]`, `command -v nc`). The last three are weak --
+# `[ -x /usr/bin/pgrep ]`, `command -v nc`) or whose Python module it
+# imports (`import numpy as np`). The last three are weak --
 # configure's "checking for foo... no" mentions a tool it then doesn't
 # use, a command name can be just a word in a string, and a test that
 # checks for a command may skip itself without it -- but a package with
@@ -811,6 +812,27 @@ audit_build_requires() {
     fi
     if [[ -n "$hit" ]]; then
       say "$pkg: probably used -- the test scripts check for, spawn, run or name ${hit% } (weak: a test that skips itself without it counts too)"
+      continue
+    fi
+
+    # Its Python modules imported by a test script (`import numpy as np`,
+    # `from numpy.fft import fft`): a test-only module, which no log,
+    # binary or command names.
+    hit=""
+    if [[ ${#scripts[@]} -gt 0 ]]; then
+      sed -nE 's#^/usr/lib/python3[^/]*/site-packages/([[:alpha:]_][[:alnum:]_]*)(/|\.py$).*#\1#p' "$tmp/files" \
+        | grep -v '^__' | sort -u > "$tmp/pymods"
+      if [[ -s "$tmp/pymods" ]]; then
+        local mod_re
+        mod_re="$(paste -sd '|' "$tmp/pymods")"
+        hit="$(grep -ohIE "^[[:space:]]*(import|from)[[:space:]]+($mod_re)([[:space:].,;]|$)" \
+            "${scripts[@]}" 2>/dev/null \
+          | sed -E 's/^[[:space:]]*(import|from)[[:space:]]+//; s/[[:space:].,;]$//' \
+          | sort | uniq -c | sort -rn | head -3 | awk '{print $2}' | tr '\n' ' ')"
+      fi
+    fi
+    if [[ -n "$hit" ]]; then
+      say "$pkg: probably used -- the test scripts import its Python module(s) ${hit% } (weak: a test that isn't run counts too)"
       continue
     fi
 
