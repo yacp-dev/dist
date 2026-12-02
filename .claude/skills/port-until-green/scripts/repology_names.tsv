@@ -22,3 +22,4 @@ fast_float	fast-float
 pcl	pcl-pointclouds
 ykclient	yubico-c-client
 f77_zmq	f77-zmq
+m4rie	libm4rie
