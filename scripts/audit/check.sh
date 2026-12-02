@@ -290,6 +290,8 @@ check_failure_diagnostic() {
 #     file skipped itself: "t/x.t .. skipped: TEST_X must be set")
 #   - a recursive automake `make check` where no directory it entered has
 #     anything to run (check_automake_runs_nothing)
+#   - a qmake SUBDIRS `make check` that only recurses
+#     (check_qmake_runs_nothing)
 # A suite that ran but printed none of the totals these runners print
 # isn't guessed at.
 #
@@ -347,6 +349,18 @@ check_automake_runs_nothing() {
   (( entered ))
 }
 
+# $1 is what src_test printed. True when it is qmake's recursive `make check`
+# (a SUBDIRS project) with no testcase anywhere: nothing but the lines that
+# recurse into each subproject and make[N]'s own, with at least one "Nothing
+# to be done". A testcase runs its program, which adds some other line.
+check_qmake_runs_nothing() {
+  local recurse="^(cd [^ ]+ && )?\( test -e Makefile[^ ]* \|\| [^ ]*qmake[^ ]* .*&& [^ ]*make -f Makefile[^ ]* check[[:space:]]*$"
+  local dirs="^make(\[[0-9]+\])?: (Entering|Leaving) directory "
+  local nothing="^make\[[0-9]+\]: Nothing to be done for [\`'\"]check['\"]"
+  grep -qE "$recurse" <<<"$1" && grep -qE "$nothing" <<<"$1" || return 1
+  ! grep -vE -e "$recurse" -e "$dirs" -e "$nothing" -e '^[[:space:]]*$' <<<"$1" | grep -q .
+}
+
 # $1 is what src_test printed (check_log_body); prints the reason, or
 # nothing.
 check_empty_reason_of() {
@@ -374,6 +388,8 @@ check_empty_reason_of() {
     echo "prove ran no tests"
   elif check_automake_runs_nothing "$body"; then
     echo "automake's Makefiles have no tests"
+  elif check_qmake_runs_nothing "$body"; then
+    echo "qmake's Makefiles have no tests"
   fi
 }
 
