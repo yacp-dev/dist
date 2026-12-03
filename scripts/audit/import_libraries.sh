@@ -24,9 +24,10 @@ audit_import_thunks() {
     # code thunk of the same name. Reserved names (`__...`) are left out:
     # libgcc's __gcc_register_frame and the like get exported too, built
     # without LTO, so they keep their thunks whatever the library's own
-    # objects were.
+    # objects were. gfortran's module procedures, `__<module>_MOD_<name>`,
+    # are reserved names too but are the library's own, so they count.
     counts="$(nm "$implib" 2>/dev/null | awk '
-      NF >= 3 && $3 ~ /^__imp_/ && $3 !~ /^__imp___/ { imp[substr($3, 7)] = 1 }
+      NF >= 3 && $3 ~ /^__imp_/ && ($3 !~ /^__imp___/ || $3 ~ /_MOD_/) { imp[substr($3, 7)] = 1 }
       NF >= 3 && $2 == "T" { code[$3] = 1 }
       END {
         n = 0; t = 0
