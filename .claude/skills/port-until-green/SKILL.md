@@ -541,6 +541,14 @@ normally fine as they are):
   it reads it. The same section says whether the source needs
   `-DCMAKE_POLICY_VERSION_MINIMUM:STRING=3.5` (a `cmake_minimum_required`
   below 3.5) or the recipe's flag is no longer needed: add or drop it.
+- **configure options** (not in the report; look at `CYGCONF_ARGS`
+  yourself) — drop `--enable-maintainer-mode`: it dates from packaging
+  locally, to have edited autotools files regenerated, and isn't needed
+  any more. Drop too an option that has no effect on this build, checked
+  in `configure.ac` (e.g. `--enable-boost` where Boost is only a fallback
+  for a standard header the current gcc has). One commit, `<pkg>-<ver>
+  (drop unneeded CYGCONF_ARGS)`, removing `CYGCONF_ARGS` if nothing is
+  left.
 - **.pc files** (version updates and gcc rebuilds — `gcc-rebuild`, or a
   `rebuild` whose gcc changed; the report doesn't check this, so look
   yourself) — a `.pc`/`.pc.in` that yacp-dev adds (a file in the
