@@ -69,7 +69,9 @@ fi
 # GitHub's log endpoint sometimes loses the step names ("UNKNOWN STEP"),
 # so when no line is attributed to Audit recipe, look for the section
 # marker in every line of the job instead.
-log="$(gh run view "$run" -R "$repo" --log | perl -pe 's/\e\[[0-9;]*m//g')"
+# (run_log.sh also covers a log that leaves Audit recipe out; status 3,
+# nowhere to be found, ends in the "no Check section" verdict below.)
+log="$(bash "$(dirname "${BASH_SOURCE[0]}")/run_log.sh" --run "$run")" || [[ $? == 3 ]]
 if ! awk -F'\t' '$2 == "Audit recipe" { found = 1 } END { exit !found }' <<<"$log"; then
   log="$(awk -F'\t' '$2 == "UNKNOWN STEP"' <<<"$log")"
   audit_filter='any'
@@ -81,7 +83,7 @@ section="$(awk -F'\t' -v f="$audit_filter" 'f == "any" || $2 == "Audit recipe" {
   sed -e :a -e '/^\n*$/{$d;N;ba' -e '}')"
 
 if [[ -z "$section" ]]; then
-  echo "check: unknown (no Check section in Audit recipe's log -- the run predates it; see its Diagnose check failure / Detect empty check / Detect skipped tests steps)"
+  echo "check: unknown (no Check section in Audit recipe's log -- the log lacks it, or the run predates it; see its Diagnose check failure / Detect empty check / Detect skipped tests steps)"
   exit 0
 fi
 echo "$section"

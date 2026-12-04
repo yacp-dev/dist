@@ -12,7 +12,8 @@
 #                       WARNING: line, whole, plus "Dependencies the
 #                       build didn't find" (candidates, not warnings)
 #                       when it names a Cygwin package that has one;
-#                       Check is left to the section above
+#                       Check is left to the section above; "unknown" when
+#                       the run's log has no Audit recipe output
 #   == PR body          the ".src.patch lost changes" block, if any
 # and a last line, "to look at: N" (0 = nothing beyond the Check verdict).
 #
@@ -90,7 +91,9 @@ fi
 # ("UNKNOWN STEP"), every line is searched for the section headers.
 echo
 echo "== Audit"
-log="$(gh run view "$run" -R "$repo" --log | perl -pe 's/\e\[[0-9;]*m//g')"
+audit_status=0
+log="$(bash "$here/run_log.sh" --run "$run")" || audit_status=$?
+(( audit_status == 0 || audit_status == 3 )) || exit "$audit_status"
 if awk -F'\t' '$2 == "Audit recipe" { f = 1 } END { exit !f }' <<<"$log"; then
   filter=audit
 else
@@ -115,7 +118,11 @@ audit="$(awk -F'\t' -v f="$filter" 'f == "any" || $2 == "Audit recipe" { sub(/^[
   ')"
 sections="${audit##*sections: }"
 audit="${audit%sections: *}"
-if (( sections > 0 )); then
+if (( audit_status == 3 )); then
+  # Nothing read is not "no WARNING".
+  echo "unknown: the run's log has no Audit recipe output (see the step on the run's page)"
+  todo=$((todo + 1))
+elif (( sections > 0 )); then
   printf '%s' "$audit"
   todo=$((todo + sections))
 else

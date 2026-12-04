@@ -99,6 +99,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   (Step 2).
 - `scripts/failure_summary.sh --run ID --out DIR` — failed steps, the
   audit's diagnostics, the full failed log saved to `DIR` (Step 3).
+- `scripts/run_log.sh --run ID` — the run's full log, from the jobs'
+  own logs when `gh run view --log` leaves `Audit recipe` out (exit 3:
+  neither has it). The three summary scripts read through it.
 - `scripts/check_summary.sh --run ID` — the `cygport check` verdict,
   diagnostic and skipped tests (Step 2).
 - `scripts/success_checks.sh --run ID --package P --version V` — every

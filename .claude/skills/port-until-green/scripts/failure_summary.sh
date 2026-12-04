@@ -45,7 +45,13 @@ awk -F'\t' '$2 == "failure" { print "- " $1 }' <<<"$steps"
 # GitHub's log endpoint sometimes loses the step names ("UNKNOWN STEP"
 # on every line); then no line is attributed to Audit recipe, so look
 # for the section headers in every line instead.
-fulllog="$(gh run view "$run" -R "$repo" --log | perl -pe 's/\e\[[0-9;]*m//g')"
+audit_status=0
+fulllog="$(bash "$(dirname "${BASH_SOURCE[0]}")/run_log.sh" --run "$run")" || audit_status=$?
+if (( audit_status == 3 )); then
+  echo "note: the run's log has no Audit recipe output"
+elif (( audit_status != 0 )); then
+  exit "$audit_status"
+fi
 if awk -F'\t' '$2 == "Audit recipe" { found = 1 } END { exit !found }' <<<"$fulllog"; then
   audit_filter=audit
 else
