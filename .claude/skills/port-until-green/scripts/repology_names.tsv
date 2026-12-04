@@ -5,6 +5,7 @@ arb	arb-fp
 camp	camp-metaprogramming	Repology's newest (spack) can lag GitHub releases: cross-check gh api repos/LLNL/camp/releases
 Catch2	catch
 cpx	cpcm-x
+dpp	dpp-discord
 duo_unix	duo-unix
 flare-engine	flare-rpg
 janet	janet-lang
@@ -23,3 +24,5 @@ pcl	pcl-pointclouds
 ykclient	yubico-c-client
 f77_zmq	f77-zmq
 m4rie	libm4rie
+BehaviorTree.CPP	behaviortree-cpp
+python-autopep8	autopep8
