@@ -1017,6 +1017,8 @@ audit_missing_deps() {
 #     URL (FetchContent's own populate projects left out).
 #   - download lines in the compile and check logs: git's "Cloning
 #     into", meson's wrap downloads, cargo, go, pip, wget and curl.
+#     pip's "Collecting <requirement or URL>" only: a program's own
+#     "Collecting <words>..." progress line is not a download.
 # Each is a warning; the names go to `downloads=` for the PR body.
 audit_build_downloads() {
   say ""
@@ -1060,7 +1062,7 @@ audit_build_downloads() {
   if [[ ${#logs[@]} -gt 0 ]]; then
     # Bounded: a check log of hundreds of MB must not hold the step up
     # (see audit/check.sh); the scan is cut off, not the audit.
-    timeout -k 5 120 grep -hE "^Cloning into '|Downloading [^ ]+ source from |Downloading [^ ]+ patch from |^ *Downloading crates|^ *Updating crates\.io index|^ *Updating git repository|^go: downloading |^Collecting [A-Za-z0-9_.-]+|^--[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9:]{8}--  https?://|^ *% Total +% Received" "${logs[@]}" > "$tmp/dl-lines" 2>/dev/null
+    timeout -k 5 120 grep -hE "^Cloning into '|Downloading [^ ]+ source from |Downloading [^ ]+ patch from |^ *Downloading crates|^ *Updating crates\.io index|^ *Updating git repository|^go: downloading |^Collecting ([A-Za-z0-9][A-Za-z0-9_.-]*(\[[^]]*\])?( ?[<>=!~;@].*| \(from .*)?|(git\+)?https?://.*)[[:space:]]*$|^--[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9:]{8}--  https?://|^ *% Total +% Received" "${logs[@]}" > "$tmp/dl-lines" 2>/dev/null
     dl_rc=$?
     if (( dl_rc == 124 || dl_rc == 137 )); then
       warn "searching the build logs for downloads didn't finish in 120s (a log too large to read?) -- skipped"
