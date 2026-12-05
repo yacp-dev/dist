@@ -714,6 +714,7 @@ already has them.
     (`pkg_search_module(... a b)`), and one for an example or another OS;
     say which and why in the report.
   - Distro patches still to be added → commit them now and re-run.
+  - **Shadowed doc files with extensions** (`README.md`, `NEWS.md`, `ChangeLog.md`, `AUTHORS.md`, etc.): when an extensionless file with the same stem exists in `${S}` (either in the tarball or generated during `src_compile`, such as `README` from `prebuild.sh`), cygport prioritizes the extensionless file and skips installing the file with the extension (also visible as `- /usr/share/doc/<pkg>/<file>` in `Show diff`). Check the source tree and the `cygport install` / `Show diff` output in the log for any such skipped `<DOC>.<ext>` file; inspect its contents to determine whether it should be installed (e.g. distinct upstream documentation, not a duplicate/symlink of the extensionless file or generic `INSTALL` boilerplate), and if so, add it to `DOCS` in one commit (`<pkg>-<ver> (install <file> in DOCS)`) and re-run.
 
   Then write the final report in the format of "Final report" below,
   filling every row of its table; the license, the dependencies added
