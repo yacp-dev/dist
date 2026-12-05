@@ -29,3 +29,4 @@ python-autopep8	autopep8
 python-empy	python:empy
 magic_enum	magic-enum
 python-more-itertools	python:more-itertools
+mustang	mustang-protein-alignment
