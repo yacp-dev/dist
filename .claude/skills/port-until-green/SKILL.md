@@ -176,7 +176,9 @@ starts with (package names can contain dashes), then splits the rest into
   `version:`. Its `project:` is the Repology name for
   `distro_patches.sh` later. No project (exit 3) → try the candidates it
   lists or a shorter name, and once one fits, add it to
-  `scripts/repology_names.tsv`. Several `newest:` lines, none, or one
+  `scripts/repology_names.tsv` and immediately commit and push any `.tsv`
+  diff in dorgann (`port-until-green: add repology_names.tsv entries`).
+  Several `newest:` lines, none, or one
   that looks like a distro fork/prerelease → ask the user instead of
   guessing — a wrong version means a wrong PR. Follow a `note:`. (Git
   snapshots: see below.)
