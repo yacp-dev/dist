@@ -1426,11 +1426,14 @@ the conversation already holds the details, the report is the summary.
 
 ### Attempts and fixes
 
-<One line per attempt: the failing step, the one-line error, and the
-fix — e.g. "1. `cygport compile`: `/usr/share/gettext/config.rpath`
-missing. **Fix**: added `gettext-devel` to `BUILD_REQUIRES`.">
-<When the first run passed: "No failures — built green on the first attempt."
-with one line on why (preflight had cleared the risk).>
+<Hierarchical list per attempt (top-level numbered item for the attempt and
+run/step, nested bullets for each distinct issue and its fix) — e.g.:
+1. Run `<id>` (`<failing step or check>`):
+   - `<short error or warning>`
+     - **Fix**: `<what was changed>` (`<commit message>`)
+When the first run passed:
+1. Run `<id>`: passed on the first attempt.
+   - `<one line on why, e.g. preflight had cleared the risk>`>
 
 ### Preflight and patches
 
@@ -1456,7 +1459,7 @@ decision needed from the user. Always include it on stop; omit on success.>
   dropped, and a lean report on a stop still keeps the whole table.
 - Drop a whole section rather than leaving an empty heading; keep the
   `### Attempts and fixes` numbering aligned with actual runs (reruns of
-  the same failed job count as one attempt line each).
+  the same failed job count as one top-level item each).
 - Link the PR and run as plain URLs; name the mode (`bump`, `rebuild`,
   `gcc-rebuild`, `deploy`, `new`) so the user can tell what happened
   without opening anything.
