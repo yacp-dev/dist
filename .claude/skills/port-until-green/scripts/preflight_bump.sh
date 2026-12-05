@@ -743,3 +743,32 @@ if [[ -z "$rebuild" ]]; then
     fi
   fi
 fi
+
+# 9. Known check issues (recipe marker comments and recent merged PRs'
+# `cygport check result` comments). Knowing a test already hung on an
+# earlier version saves repeating a `-f check_timeout_minutes=` probe.
+echo
+echo "== Known check issues =="
+hang_markers="$(grep -niE '^#[[:space:]]*(known check (hang|timeout|failure)|YACP_KNOWN_CHECK_)' "$cygport" || true)"
+if [[ -n "$hang_markers" ]]; then
+  echo "recipe markers:"
+  sed 's/^/  /' <<<"$hang_markers"
+else
+  echo "no recipe markers"
+fi
+if command -v gh >/dev/null 2>&1; then
+  pr_notes="$(gh pr list -R yacp-dev/ports --state merged --search "$package- in:title" --limit 3 --json number,url,title --jq '.[] | "\(.number)\t\(.url)\t\(.title)"' 2>/dev/null || true)"
+  found_pr_check=""
+  if [[ -n "$pr_notes" ]]; then
+    while IFS=$'\t' read -r pr_num pr_url pr_title; do
+      [[ -n "$pr_num" ]] || continue
+      comment_head="$(gh pr view "$pr_num" -R yacp-dev/ports --json comments --jq '[.comments[].body | select(contains("cygport check` result") or contains("cygport check result"))] | last // empty' 2>/dev/null | head -n 5 || true)"
+      if [[ -n "$comment_head" ]]; then
+        found_pr_check=1
+        echo "previous PR #$pr_num ($pr_title) $pr_url:"
+        sed 's/^/  /' <<<"$comment_head"
+      fi
+    done <<<"$pr_notes"
+  fi
+  [[ -z "$found_pr_check" ]] && echo "no recent merged PR check-failure comments"
+fi
