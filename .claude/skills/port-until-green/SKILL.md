@@ -1332,7 +1332,7 @@ and in a recipe you've just bumped even if a run didn't complain:
 - `LICENSE`, `LICENSE_SPDX`, `LICENSE_URI` after `DESCRIPTION`, one blank
   line between, and before `BUILD_REQUIRES`.
 - `BUILD_REQUIRES` tab-indented, one package per line, even a short list;
-  `PATCH_URI` the same, one patch per line.
+  `PATCH_URI` (one patch per line) and `CYGCMAKE_ARGS` (one option per line) the same.
 - In a pure Python package (`inherit python-wheel`):
   - Set `PYTHON_WHEEL_VERSIONS="3.12"` on the line immediately before `inherit python-wheel` (yacp only targets the newest default Python 3.12, no multi-version builds).
   - Drop the virtual meta-package at the end of the recipe:
