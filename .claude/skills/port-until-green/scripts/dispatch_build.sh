@@ -9,21 +9,23 @@
 # the inputs, in ~/.local/state/port-until-green/runs/<run id>.
 #
 # Usage:
-#   dispatch_build.sh --target foo-1.2.3
-#   dispatch_build.sh --target foo-1.2.3 -f cygwin_packages=bar-devel
-# Output: "<run id> <run url>" on stdout.
+#   dispatch_build.sh --target foo-1.2.3 [--wait]
+#   dispatch_build.sh --target foo-1.2.3 -f cygwin_packages=bar-devel [--wait]
+# Output: "<run id> <run url>" on stdout (followed by wait_run.sh output with --wait).
 
 set -euo pipefail
 
 repo="yacp-dev/dist"
 workflow="build-package.yml"
 target=""
+wait_after=false
 values=()
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --target) target="$2"; values+=("target=$2"); shift 2 ;;
     -f) values+=("$2"); shift 2 ;;
+    --wait) wait_after=true; shift ;;
     *) echo "Unknown argument: $1" >&2; exit 1 ;;
   esac
 done
@@ -47,3 +49,7 @@ mkdir -p "$state_dir"
 } > "$state_dir/$id"
 
 echo "$id $url"
+
+if [[ "$wait_after" == true ]]; then
+  exec "$(dirname "$0")/wait_run.sh" --run "$id"
+fi

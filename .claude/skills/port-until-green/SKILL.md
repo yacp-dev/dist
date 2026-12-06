@@ -73,8 +73,8 @@ attempt is a workflow run, ~5–30 min each. Key behaviors:
 
 Helpers bundled with this skill (paths relative to this SKILL.md):
 
-- `scripts/dispatch_build.sh --target T [-f key=val ...]` — dispatches,
-  prints `<run id> <run url>`.
+- `scripts/dispatch_build.sh --target T [-f key=val ...] [--wait]` — dispatches,
+  prints `<run id> <run url>` (with `--wait`, chains directly into `wait_run.sh`).
 - `scripts/run_decision.sh --target T [-f key=val ...]` — rerun, wait or
   dispatch (Step 2).
 - `scripts/repology_newest.sh --package P [--current V]` — the newest
@@ -94,9 +94,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   for a run of either workflow (one API call every 90 s), prints
   `<conclusion> <run url>`, exits 0 only on success. `--attempt N` waits
   for attempt N, after a re-run.
-- `scripts/rerun_run.sh --run ID` — re-runs a completed run's failed
+- `scripts/rerun_run.sh --run ID [--wait]` — re-runs a completed run's failed
   jobs and prints `<run id> <attempt>` for `wait_run.sh --attempt`
-  (Step 2).
+  (with `--wait`, chains directly into `wait_run.sh --attempt`) (Step 2).
 - `scripts/failure_summary.sh --run ID --out DIR` — failed steps, the
   audit's diagnostics, the full failed log saved to `DIR` (Step 3).
 - `scripts/run_log.sh --run ID` — the run's full log, from the jobs'
@@ -602,8 +602,8 @@ in one line what the preflight found and fixed before dispatching.
 ## Step 2: Build
 
 ```bash
-scripts/dispatch_build.sh --target <pkg>-<ver>          # bump, rebuild
-scripts/dispatch_build.sh --target <pkg>-<ver>-<rel>    # gcc-rebuild, deploy
+scripts/dispatch_build.sh --target <pkg>-<ver> --wait          # bump, rebuild
+scripts/dispatch_build.sh --target <pkg>-<ver>-<rel> --wait    # gcc-rebuild, deploy
 ```
 
 Before the first dispatch, Step 1's check for an existing green run
@@ -619,9 +619,9 @@ same `-f` arguments you'd dispatch with:
 scripts/run_decision.sh --target <pkg>-<ver> [-f changelog_message="..."]
 ```
 
-- `rerun <id>` → `scripts/rerun_run.sh --run <id>`, then wait with
-  `scripts/wait_run.sh --run <id> --attempt <attempt>`, the attempt it
-  printed. Same run, attempt N+1. The branch's recipe is fetched afresh, so
+- `rerun <id>` → `scripts/rerun_run.sh --run <id> --wait` (run in the
+  background so dispatch/rerun and wait never split across turns). Same run,
+  attempt N+1. The branch's recipe is fetched afresh, so
   the fix is in; nothing under `.github/` or `scripts/` changed on main and
   the inputs are the same, so the run's own code is still right. Not
   `gh run rerun` and a plain `wait_run.sh`: that wait can return the
@@ -655,9 +655,12 @@ style of ports' READMEs (`Fix uvwasi.pc`, `Fix *.cmake`). Fixes the
 preflight makes on its own (unused `-D` variables, LICENSE) don't
 change the packages and leave the message alone.
 
-Then, using the run id it printed (wait for that output — don't guess
-the id), wait for it with `scripts/wait_run.sh --run <id>` run in the
-background (builds take a while). Don't use `gh run watch`: its 3-second
+Always pass `--wait` to `dispatch_build.sh` / `rerun_run.sh` and run that
+single command in the background (with `WaitMsBeforeAsync` ~5000 ms,
+`NotificationTimeoutSeconds` ~1800) so the dispatch and `wait_run.sh`
+never split into two separate tool calls where the wait could be
+forgotten. The run id and URL appear in the background task's initial
+log output. Don't use `gh run watch`: its 3-second
 refresh burns through the GitHub API rate limit that concurrent sessions
 share. For a `bump`, `rebuild` or `gcc-rebuild` whose branch already
 existed, if its `PATCH_URI` doesn't have them yet, use the wait to go
