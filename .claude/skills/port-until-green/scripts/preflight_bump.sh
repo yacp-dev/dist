@@ -53,6 +53,9 @@
 #   6b. Whether SUMMARY is over 80 characters, and if so, the short
 #      descriptions GitHub, the homepage, Debian and Repology give, as
 #      candidates for a shorter one (summary_candidates.sh).
+#   6c. dorgann's audit/recipe_lint.sh on the bumped recipe and the new
+#      source, the same checks as Audit recipe's Recipe section (the
+#      .src.patch is also searched for the version before the bump).
 #   7. For a cmake recipe, the -D<VAR> it passes that no build file in the
 #      patched source reads (unused_cmake_args.sh). CMake only warns about
 #      them in the compile log, which nobody reads on a green run. Also
@@ -616,6 +619,26 @@ fi
 echo
 echo "== SUMMARY =="
 bash "$here/summary_candidates.sh" --recipe "$cygport" --package "$package" || echo "couldn't check SUMMARY -- check by hand"
+
+# 6c. What ports' recipes keep a certain way and no build checks: the
+# same audit/recipe_lint.sh as Audit recipe's Recipe section, so these
+# are fixed before the first run rather than warned about after it.
+echo
+echo "== Recipe lint =="
+lint_args=(--recipe "$cygport")
+[[ -z "$rebuild" ]] && lint_args+=(--old-version "$old_version")
+[[ -n "$source_ok" && -d "$work/src/$SRC_DIR" ]] && lint_args+=(--source "$work/src/$SRC_DIR")
+if lint_out="$(bash "$dorgann/scripts/audit/recipe_lint.sh" "${lint_args[@]}" 2>&1)"; then
+  lint_warn="$(awk -F'\t' '$1 == "warn" { print "WARNING: " $2 }' <<<"$lint_out")"
+  if [[ -n "$lint_warn" ]]; then
+    printf '%s\n' "$lint_warn"
+  else
+    echo "no findings"
+  fi
+else
+  echo "recipe_lint.sh failed -- check by hand:"
+  sed 's/^/  /' <<<"$lint_out"
+fi
 
 # 7. CMake options, read against src/ so that a variable only the
 # .src.patch reads (e.g. -DSOVERSION) counts as read.

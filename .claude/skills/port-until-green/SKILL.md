@@ -552,7 +552,8 @@ normally fine as they are):
   it reads it. The same section says whether the source needs
   `-DCMAKE_POLICY_VERSION_MINIMUM:STRING=3.5` (a `cmake_minimum_required`
   below 3.5) or the recipe's flag is no longer needed: add or drop it.
-- **configure options** (not in the report; look at `CYGCONF_ARGS`
+- **configure options** (`== Recipe lint ==` flags
+  `--enable-maintainer-mode`; look at the rest of `CYGCONF_ARGS`
   yourself) — drop `--enable-maintainer-mode`: it dates from packaging
   locally, to have edited autotools files regenerated, and isn't needed
   any more. Drop too an option that has no effect on this build, checked
@@ -561,8 +562,8 @@ normally fine as they are):
   (drop unneeded CYGCONF_ARGS)`, removing `CYGCONF_ARGS` if nothing is
   left.
 - **.pc files** (version updates and gcc rebuilds — `gcc-rebuild`, or a
-  `rebuild` whose gcc changed; the report doesn't check this, so look
-  yourself) — a `.pc`/`.pc.in` that yacp-dev adds (a file in the
+  `rebuild` whose gcc changed; `== Recipe lint ==` flags it) — a
+  `.pc`/`.pc.in` that yacp-dev adds (a file in the
   package directory listed in `SRC_URI`, or a new file in the
   `.src.patch`) and that a `CMakeLists.txt` of yacp-dev's or a
   `.src.patch` hunk `configure_file()`s → convert it to `file(WRITE ...)`
@@ -572,6 +573,21 @@ normally fine as they are):
   `<pkg>-<ver> (write <pkg>.pc from CMakeLists.txt)`. A `.pc.in`
   upstream ships stays as it is, and so does one an autotools or meson
   build installs.
+- **Recipe lint** — `== Recipe lint ==` runs dorgann's
+  `scripts/audit/recipe_lint.sh`, the same checks as Audit recipe's
+  `== Recipe ==` section, so each `WARNING:` there would come back after
+  the run. Fix each as the rule it names says (a Fedora branch URL →
+  pin it to the commit `distro_patches.sh` prints; the first `SRC_URI`
+  entry's `#/` → "Where things go in a recipe"; `DESCRIPTION` → fold it
+  at 80 columns; `SUMMARY` → "SUMMARY" above; python-wheel → "Pure
+  Python packages" above; `verbose` → Step 4; the `.src.patch`'s version
+  → "The `.src.patch` hardcodes the package version", Step 4;
+  `configure.ac` and `Makefile.am` → Patches above; a `configure_file()`d
+  `.pc` → ".pc files" below; a skipped doc file → "Shadowed doc files"
+  in Step 2), one commit each, `<pkg>-<ver> (<what>)`. A lowercase
+  `SUMMARY` that is a proper or command name, or a version in the
+  `.src.patch` that isn't the package's, stays: say so in the one-line
+  summary.
 - **Known check issues** — `== Known check issues ==` lists any
   `## \`cygport check\` result` comment on the package's recent merged
   PRs. Do not disable or skip those tests preemptively (keep running
@@ -679,7 +695,7 @@ already has them.
 
     | Section / block | What it means → the fix |
     |---|---|
-    | `== Recipe ==` | A `HOMEPAGE` that redirects → the URL the warning names (a redirect that only changes the GitHub user changes `SRC_URI` too). An invalid `CATEGORY`. A `gitweb.gentoo.org` URL → `scripts/gentoo_github_urls.sh --file <cygport>`, `<pkg>-<ver> (take Gentoo patches from GitHub)`. A `git.pld-linux.org` file URL → `scripts/pld_github_urls.sh --file <cygport>`, `<pkg>-<ver> (take PLD patches from GitHub)`. `PATCH_URI`, `*_REQUIRES` or `LICENSE` out of place → "Where things go in a recipe" (Step 4). A `BUILD_REQUIRES` package that isn't installed → a misspelling or not a Cygwin package: correct or drop it. A `LICENSE` mksetupini rejects → as under LICENSE in Step 1b. |
+    | `== Recipe ==` | A `HOMEPAGE` that redirects → the URL the warning names (a redirect that only changes the GitHub user changes `SRC_URI` too). An invalid `CATEGORY`. A `gitweb.gentoo.org` URL → `scripts/gentoo_github_urls.sh --file <cygport>`, `<pkg>-<ver> (take Gentoo patches from GitHub)`. A `git.pld-linux.org` file URL → `scripts/pld_github_urls.sh --file <cygport>`, `<pkg>-<ver> (take PLD patches from GitHub)`. `PATCH_URI`, `*_REQUIRES` or `LICENSE` out of place → "Where things go in a recipe" (Step 4). A `BUILD_REQUIRES` package that isn't installed → a misspelling or not a Cygwin package: correct or drop it. A `LICENSE` mksetupini rejects → as under LICENSE in Step 1b. The rest (`recipe_lint.sh`: `--enable-maintainer-mode`, a Fedora branch URL, the first `SRC_URI`'s `#/`, `DESCRIPTION` width, a lowercase `SUMMARY`, python-wheel rules, `verbose`, the `.src.patch`'s version or `configure.ac`/`Makefile.am`, a `configure_file()`d `.pc`, a skipped doc file) → as under "Recipe lint" in Step 1b. |
     | `== *-config ==`, `== *.pc ==` | Version, prefix or `-l` libraries wrong, or it names the build tree → fix it in `src_install` or a `PATCH_URI` patch. |
     | `== AppStream ==` | A file in `/usr/share/appdata` → move it to `/usr/share/metainfo`. |
     | `== Duplicate files ==` | "Upstream's install duplicates" (Step 4). |
@@ -720,7 +736,7 @@ already has them.
     (`pkg_search_module(... a b)`), and one for an example or another OS;
     say which and why in the report.
   - Distro patches still to be added → commit them now and re-run.
-  - **Shadowed doc files with extensions** (`README.md`, `NEWS.md`, `ChangeLog.md`, `AUTHORS.md`, etc.): when an extensionless file with the same stem exists in `${S}` (either in the tarball or generated during `src_compile`, such as `README` from `prebuild.sh`), cygport prioritizes the extensionless file and skips installing the file with the extension (also visible as `- /usr/share/doc/<pkg>/<file>` in `Show diff`). Check the source tree and the `cygport install` / `Show diff` output in the log for any such skipped `<DOC>.<ext>` file; inspect its contents to determine whether it should be installed (e.g. distinct upstream documentation, not a duplicate/symlink of the extensionless file or generic `INSTALL` boilerplate), and if so, add it to `DOCS` in one commit (`<pkg>-<ver> (install <file> in DOCS)`) and re-run.
+  - **Shadowed doc files with extensions** (`README.md`, `NEWS.md`, `ChangeLog.md`, `AUTHORS.md`, etc.; `== Recipe ==` warns about one in `${S}` that `DOCS` doesn't name): when an extensionless file with the same stem exists in `${S}` (either in the tarball or generated during `src_compile`, such as `README` from `prebuild.sh`), cygport prioritizes the extensionless file and skips installing the file with the extension (also visible as `- /usr/share/doc/<pkg>/<file>` in `Show diff`). Check the source tree and the `cygport install` / `Show diff` output in the log for any such skipped `<DOC>.<ext>` file; inspect its contents to determine whether it should be installed (e.g. distinct upstream documentation, not a duplicate/symlink of the extensionless file or generic `INSTALL` boilerplate), and if so, add it to `DOCS` in one commit (`<pkg>-<ver> (install <file> in DOCS)`) and re-run.
 
   Then write the final report in the format of "Final report" below,
   filling every row of its table; the license, the dependencies added

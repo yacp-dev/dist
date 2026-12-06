@@ -1,0 +1,282 @@
+#!/usr/bin/env bash
+# Checks on a .cygport (and the .src.patch next to it) that need no
+# build: things ports' recipes keep a certain way, which a green build
+# says nothing about. Run by audit/recipe_vars.sh (Audit recipe's Recipe
+# section) and by port-until-green's preflight_bump.sh, so a bump hears
+# about them before the first run as well as after every one.
+#
+#   - CYGCONF_ARGS passes --enable-maintainer-mode (a leftover of local
+#     packaging; nothing needs it now)
+#   - a Fedora URL on a branch (raw/rawhide/f/, raw/f42/f/) instead of a
+#     commit, which moves on under the recipe
+#   - the first SRC_URI entry has a #/<name> rename, which cygport copies
+#     into the README as is
+#   - a DESCRIPTION line is wider than 80 columns
+#   - SUMMARY starts with a lowercase letter (fine for a proper or
+#     command name, so only a warning)
+#   - a python-wheel recipe misses one of yacp's rules: one Python in
+#     PYTHON_WHEEL_VERSIONS on the line before the inherit, the
+#     python3-<name> meta package dropped from PKG_NAMES, the Cygwin
+#     README installed in src_install, usr/share/doc/Cygwin in a CONTENTS
+#   - src_install runs rm/cp/mv/mkdir/rmdir without `verbose`
+#   - the .src.patch adds a line with the version in it (the bump doesn't
+#     touch it, so it goes stale silently)
+#   - the .src.patch creates configure.ac and Makefile.am (a build system
+#     of yacp-dev's own: CMake is the way now)
+#   - a .pc/.pc.in yacp-dev adds (in SRC_URI or new in the .src.patch)
+#     is configure_file()d (it belongs in a file(WRITE) in CMakeLists.txt)
+#   - with --source: a doc file with an extension (README.md) that cygport
+#     skips because the same name without one (README) exists, and DOCS
+#     doesn't name it
+#
+# Usage:
+#   recipe_lint.sh --recipe foo-1.2.3-1bl1.cygport [--source DIR] [--old-version V]
+# DIR is the source tree (${S}); --old-version adds the version before a
+# bump to what the .src.patch is searched for.
+# Output: "warn<TAB><message>" or "ok<TAB><message>" per line. Exit 0
+# unless the arguments are wrong.
+
+set -euo pipefail
+
+recipe="" source_dir="" old_version=""
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --recipe) recipe="$2"; shift 2 ;;
+    --source) source_dir="$2"; shift 2 ;;
+    --old-version) old_version="$2"; shift 2 ;;
+    *) echo "Unknown argument: $1" >&2; exit 1 ;;
+  esac
+done
+[[ -n "$recipe" && -f "$recipe" ]] || { echo "--recipe FILE is required" >&2; exit 1; }
+[[ -z "$source_dir" || -d "$source_dir" ]] || source_dir=""
+
+pkgdir="$(cd "$(dirname "$recipe")" && pwd)"
+pf="$(basename "$recipe" .cygport)"
+rest="${pf%-*}"
+pv="${rest##*-}"
+
+LINT_PKGDIR="$pkgdir" LINT_PV="$pv" LINT_OLD_PV="$old_version" LINT_SOURCE="$source_dir" \
+  perl -CSD -Mutf8 - "$recipe" <<'EOF'
+use strict; use warnings;
+my ($recipe) = @ARGV;
+my ($pkgdir, $pv, $old_pv, $src) = @ENV{qw(LINT_PKGDIR LINT_PV LINT_OLD_PV LINT_SOURCE)};
+open my $fh, "<:encoding(UTF-8)", $recipe or die "$recipe: $!";
+my @lines = <$fh>;
+close $fh;
+chomp @lines;
+my $text = join "\n", @lines;
+
+sub warn_ { print "warn\t$_[0]\n" }
+sub ok_   { print "ok\t$_[0]\n" }
+
+# A line without its comment (a # at the start or after a blank).
+sub code { my $l = shift; $l =~ s/(^|\s)#.*//; $l }
+
+# Top-level assignments: name, operator, value, first and last line (1-based).
+my @assign;
+for (my $i = 0; $i < @lines; $i++) {
+  next unless $lines[$i] =~ /^([A-Za-z_][A-Za-z0-9_]*)(\+?=)(.*)$/;
+  my ($name, $op, $v) = ($1, $2, $3);
+  my $first = $i;
+  if ($v =~ /^"/) {
+    my $val = substr($v, 1);
+    until ($val =~ /(?<!\\)"/) {
+      last if $i + 1 >= @lines;
+      $i++;
+      $val .= "\n" . $lines[$i];
+    }
+    $val =~ s/(?<!\\)".*//s;
+    $v = $val;
+  } else {
+    $v = code($v);
+  }
+  push @assign, { name => $name, op => $op, value => $v, first => $first + 1, last => $i + 1 };
+}
+sub values_of { my $n = shift; map { $_->{value} } grep { $_->{name} eq $n } @assign }
+
+# --enable-maintainer-mode
+my @mm = grep { code($lines[$_ - 1]) =~ /--enable-maintainer-mode\b/ } 1 .. @lines;
+if (@mm) {
+  warn_("CYGCONF_ARGS passes --enable-maintainer-mode (line " . join(", ", @mm) . ") -- drop it: it dates from local packaging and nothing needs it now");
+} else {
+  ok_("Recipe: no --enable-maintainer-mode");
+}
+
+# Fedora URLs on a branch.
+my %fed;
+for my $l (@lines) {
+  next if $l =~ /^\s*#/;
+  while ($l =~ m{(https?://src\.fedoraproject\.org/rpms/[^/\s"]+/raw/([^/\s"]+)/f/[^\s"]*)}g) {
+    $fed{$1} = 1 unless $2 =~ /^[0-9a-f]{40}$/;
+  }
+}
+if (%fed) {
+  warn_("$_ is on a Fedora branch, which moves on -- pin it to a commit (.../raw/<commit>/f/...)") for sort keys %fed;
+} else {
+  ok_("Recipe: no Fedora URL on a branch");
+}
+
+# First SRC_URI entry.
+my ($src_uri) = map { $_->{value} } grep { $_->{name} eq "SRC_URI" && $_->{op} eq "=" } @assign;
+if (defined $src_uri) {
+  my ($first) = split " ", $src_uri;
+  if (defined $first && $first =~ m{#/}) {
+    warn_("the first SRC_URI entry $first has a #/ rename -- cygport copies it into the README as is: use the URL alone (renames are for the other entries)");
+  } else {
+    ok_("Recipe: the first SRC_URI entry has no #/ rename");
+  }
+}
+
+# DESCRIPTION width.
+for my $a (grep { $_->{name} eq "DESCRIPTION" } @assign) {
+  my @wide;
+  for my $n ($a->{first} .. $a->{last}) {
+    (my $l = $lines[$n - 1]) =~ s/\t/        /g;
+    push @wide, "$n (" . length($l) . ")" if length($l) > 80;
+  }
+  if (@wide) {
+    warn_("DESCRIPTION is wider than 80 columns on line " . join(", ", @wide) . " -- fold it at spaces, continuation lines unindented");
+  } else {
+    ok_("Recipe: DESCRIPTION fits in 80 columns");
+  }
+}
+
+# SUMMARY capital.
+for my $s (values_of("SUMMARY")) {
+  if ($s =~ /^\p{Ll}/) {
+    warn_("SUMMARY starts with a lowercase letter (\"" . substr($s, 0, 30) . "...\") -- capitalize it, unless it is a proper or command name written that way");
+  } else {
+    ok_("Recipe: SUMMARY starts with a capital");
+  }
+}
+
+# python-wheel.
+my ($inherit_wheel) = grep { $lines[$_] =~ /^inherit\b.*\bpython-wheel\b/ } 0 .. $#lines;
+if (defined $inherit_wheel) {
+  my $before = $inherit_wheel > 0 ? $lines[$inherit_wheel - 1] : "";
+  my $w0 = 0;
+  if ($before !~ /^PYTHON_WHEEL_VERSIONS="?[0-9]+\.[0-9]+"?\s*$/) {
+    warn_("python-wheel: set PYTHON_WHEEL_VERSIONS to the one default Python (\"3.12\") on the line right before `inherit python-wheel`, not a range");
+    $w0++;
+  }
+  if ($text !~ /PKG_NAMES=\$\{PKG_NAMES\/\/python3-/) {
+    warn_("python-wheel: drop the python3-<name> meta package at the end: PKG_NAMES=\${PKG_NAMES//python3-\${PYTHON_WHEEL_NAME}/}");
+    $w0++;
+  }
+  if ($text !~ /newins\s+["]?\$\{?C\}?\/README\b/) {
+    warn_("python-wheel: python-wheel installs no Cygwin README -- in src_install, insinto /usr/share/doc/Cygwin and newins \${C}/README \${PN}.README");
+    $w0++;
+  }
+  if (!grep { $_->{name} =~ /_CONTENTS$/ && $_->{value} =~ m{usr/share/doc/Cygwin} } @assign) {
+    warn_("python-wheel: no *_CONTENTS lists usr/share/doc/Cygwin (and usr/bin, if it installs console scripts)");
+    $w0++;
+  }
+  ok_("Recipe: python-wheel recipe follows yacp's rules") unless $w0;
+}
+
+# verbose in src_install.
+my ($si) = grep { $lines[$_] =~ /^src_install\s*\(\)/ } 0 .. $#lines;
+if (defined $si) {
+  my @bare;
+  for (my $i = $si + 1; $i < @lines && $lines[$i] !~ /^\}/; $i++) {
+    my $c = code($lines[$i]);
+    for my $seg (split /&&|\|\||;|\bthen\b|\bdo\b/, $c) {
+      push @bare, $i + 1 if $seg =~ /^\s*(rm|cp|mv|mkdir|rmdir)\s/;
+    }
+  }
+  my %seen; @bare = grep { !$seen{$_}++ } @bare;
+  if (@bare) {
+    warn_("src_install runs rm/cp/mv/mkdir/rmdir without verbose on line " . join(", ", @bare) . " -- prefix them with verbose so cygport logs each");
+  } else {
+    ok_("Recipe: src_install prefixes file operations with verbose");
+  }
+}
+
+# The .src.patch.
+my (@new_files, @version_hits, @pc_configure);
+my @patches = glob("$pkgdir/*.src.patch");
+my @versions = grep { defined && $_ ne "" && /\./ } ($pv, $old_pv);
+my %vseen; @versions = grep { !$vseen{$_}++ } @versions;
+for my $p (@patches) {
+  open my $ph, "<:encoding(UTF-8)", $p or next;
+  my ($prev, $file) = ("", "");
+  my $n = 0;
+  (my $pname = $p) =~ s{.*/}{};
+  while (my $l = <$ph>) {
+    $n++;
+    chomp $l;
+    # A file header is a "--- " line followed by a "+++ " line; either
+    # alone may be a removed "-- ..." or an added "++ ..." line.
+    if ($l =~ /^\+\+\+ (\S+)/ && $prev =~ /^--- (\S+)(.*)$/) {
+      my ($old, $stamp) = ($1, $2 // "");
+      ($file = (split " ", substr($l, 4))[0]) =~ s{^(src|b)/}{};
+      push @new_files, $file if $old eq "/dev/null" || $stamp =~ /1970-01-01/;
+      $prev = $l;
+      next;
+    }
+    $prev = $l;
+    next unless $l =~ /^\+/ && $l !~ /^\+\+\+ /;
+    for my $v (@versions) {
+      push @version_hits, "$pname:$n ($file)" if $l =~ /(?<![0-9A-Za-z.])\Q$v\E(?![0-9A-Za-z])/;
+    }
+    push @pc_configure, "$pname:$n" if $l =~ /configure_file\s*\([^)]*\.pc\b/;
+  }
+  close $ph;
+}
+if (@patches) {
+  if (@version_hits) {
+    my @shown = @version_hits[0 .. ($#version_hits < 4 ? $#version_hits : 4)];
+    warn_("the .src.patch adds lines with the version (" . join(", ", @versions) . ") in them: " . join(", ", @shown) . (@version_hits > 5 ? ", ..." : "") . " -- the bump never changes them: substitute \${PV} from a src_patch_hook instead, or keep the version out");
+  } else {
+    ok_("Recipe: the .src.patch adds no line with the version in it");
+  }
+  my %base = map { (my $b = $_) =~ s{.*/}{}; ($b => 1) } @new_files;
+  if ($base{"configure.ac"} && $base{"Makefile.am"}) {
+    warn_("the .src.patch creates configure.ac and Makefile.am -- a build system of yacp-dev's own: write a CMakeLists.txt instead (port-until-green Step 1b, Patches)");
+  }
+}
+
+# A .pc yacp-dev adds that is configure_file()d.
+my @our_pc = grep { /\.pc(\.in)?$/ } @new_files;
+for my $f (glob("$pkgdir/*.pc $pkgdir/*.pc.in")) {
+  (my $b = $f) =~ s{.*/}{};
+  push @our_pc, $b if $text =~ /\Q$b\E/;
+}
+for my $f (glob("$pkgdir/CMakeLists.txt $pkgdir/*.cmake")) {
+  open my $ch, "<", $f or next;
+  my $n = 0;
+  (my $b = $f) =~ s{.*/}{};
+  while (<$ch>) { $n++; push @pc_configure, "$b:$n" if /configure_file\s*\([^)]*\.pc\b/ }
+  close $ch;
+}
+if (@our_pc && @pc_configure) {
+  warn_("yacp-dev adds " . join(", ", @our_pc) . " and configure_file()s it (" . join(", ", @pc_configure) . ") -- write the .pc with file(WRITE ...) in CMakeLists.txt instead and drop the file (port-until-green Step 4, \"A .pc yacp-dev writes itself\")");
+} elsif (@our_pc) {
+  ok_("Recipe: yacp-dev's " . join(", ", @our_pc) . " is not configure_file()d");
+}
+
+# Doc files cygport skips for a same-named one without an extension.
+if ($src ne "") {
+  my $docs = join " ", values_of("DOCS");
+  my @stems = qw(README NEWS ChangeLog CHANGELOG Changelog CHANGES AUTHORS THANKS TODO HISTORY CONTRIBUTORS CREDITS BUGS FAQ NOTES HACKING);
+  my @skipped;
+  opendir my $dh, $src or die "$src: $!";
+  my @entries = sort readdir $dh;
+  closedir $dh;
+  for my $e (@entries) {
+    next unless $e =~ /^(.+)\.(md|markdown|rst|txt|adoc|asciidoc|org)$/;
+    my $stem = $1;
+    next unless grep { $_ eq $stem } @stems;
+    next unless -f "$src/$stem";
+    next if -l "$src/$e" || !-f "$src/$e" || -z "$src/$e";
+    next if system("cmp", "-s", "$src/$stem", "$src/$e") == 0;
+    next if $docs =~ /(^|\s)\Q$e\E(\s|$)/;
+    push @skipped, "$e (beside $stem)";
+  }
+  if (@skipped) {
+    warn_("cygport installs the extensionless file and skips " . join(", ", @skipped) . " -- if it is real documentation (not a copy or boilerplate), add it to DOCS");
+  } else {
+    ok_("Recipe: no doc file is shadowed by one without an extension");
+  }
+}
+EOF

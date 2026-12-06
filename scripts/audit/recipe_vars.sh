@@ -9,7 +9,8 @@
 # the source),
 # every BUILD_REQUIRES package is installed (/etc/setup/installed.db,
 # overridable with AUDIT_INSTALLED_DB for tests), and PATCH_URI, *_REQUIRES
-# and LICENSE are where ports' recipes keep them (audit/recipe_order.awk).
+# and LICENSE are where ports' recipes keep them (audit/recipe_order.awk),
+# and the rest of what audit/recipe_lint.sh checks.
 #
 # None of this needs the build to have got anywhere, so the section runs
 # whichever step failed -- a BUILD_REQUIRES package that isn't installed
@@ -23,6 +24,7 @@
 recipe_vars_categories="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)/data/categories.yml"
 recipe_vars_license_check="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/check_license_expression.sh"
 recipe_vars_order_awk="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/recipe_order.awk"
+recipe_vars_lint="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/recipe_lint.sh"
 
 audit_recipe_vars() {
   local categories="$recipe_vars_categories" installed_db cat pkg header=0
@@ -154,6 +156,22 @@ audit_recipe_vars() {
     [[ -n "$misplaced" ]] && rwarn "$misplaced"
   done < <(awk -f "$recipe_vars_order_awk" "$cygport_file")
   (( warnings > w1 )) || ok "Recipe: PATCH_URI, *_REQUIRES and LICENSE are where ports' recipes keep them"
+
+  # What ports' recipes keep a certain way and a green build doesn't
+  # check (audit/recipe_lint.sh, shared with port-until-green's
+  # preflight). $S, once prep ran, adds the doc files cygport skips.
+  local lint_out kind msg lint_args=(--recipe "$cygport_file")
+  [[ -n "${S:-}" && -d "$S" ]] && lint_args+=(--source "$S")
+  if lint_out="$(bash "$recipe_vars_lint" "${lint_args[@]}" 2>&1)"; then
+    while IFS=$'\t' read -r kind msg; do
+      case "$kind" in
+        warn) rwarn "$msg" ;;
+        ok) ok "$msg" ;;
+      esac
+    done <<<"$lint_out"
+  else
+    rwarn "recipe_lint.sh failed: $lint_out"
+  fi
 
   unset -f rwarn check_url
 }
