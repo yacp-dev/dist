@@ -28,6 +28,9 @@
 #      bot challenge page instead of the file.
 #      Fedora URLs on a branch are pinned to a commit (fedora_pin_urls.sh),
 #      as <pkg>-<ver> (pin Fedora patch in PATCH_URI): a branch moves on.
+#      A git recipe with neither GIT_TAG nor GIT_REV gets GIT_REV, the
+#      commit its version was named from (pin_git_rev.sh), as <pkg>-<ver>
+#      (pin GIT_REV): unpinned, it builds whatever HEAD is.
 #   2. The new version's source, from the bumped recipe's SRC_URI (or
 #      GIT_URI + GIT_TAG), unpacked into <work>/origsrc/ like cygport's
 #      prep does.
@@ -219,6 +222,26 @@ if grep -qE 'src\.fedoraproject\.org/rpms/[^/]+/(blob/|raw/([^/]{0,39}|[^/]*[^0-
     echo "WARNING: Fedora changed a file above since the recipe took it -- check it is the same patch (Patches below tells whether it applies)"
   fi
   (( fedora_rc == 0 )) || echo "WARNING: some Fedora URLs are left on a branch (above) -- pin them by hand"
+fi
+
+# 1e. inherit git with neither GIT_TAG nor GIT_REV builds whatever HEAD
+# is at build time: pin it to the commit the version was named from
+# (pin_git_rev.sh), so the source and patch checks below read that tree.
+if grep -qE '^inherit[[:space:]].*\bgit\b' "$cygport" && ! grep -qE '^GIT_(TAG|REV)=' "$cygport"; then
+  echo
+  echo "== Git HEAD =="
+  pin_rc=0
+  bash "$here/pin_git_rev.sh" --file "$cygport" 2>&1 || pin_rc=$?
+  if ! git -C "$wt" diff --quiet -- "$package"; then
+    git -C "$wt" add -A -- "$package"
+    git -C "$wt" commit -q -m "$package-$version (pin GIT_REV)"
+    echo "committed: $package-$version (pin GIT_REV)"
+  fi
+  case "$pin_rc" in
+    0) ;;
+    3) echo "WARNING: the version names no commit -- pin it by hand (pin_git_rev.sh --rev, or GIT_TAG)" ;;
+    *) echo "WARNING: couldn't pin GIT_REV (above) -- pin it by hand" ;;
+  esac
 fi
 
 # 2. Source. The variables cygport needs to place the source and the

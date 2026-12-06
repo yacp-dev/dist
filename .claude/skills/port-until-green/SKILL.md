@@ -130,6 +130,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   `git.pld-linux.org` file URLs, to `pld-linux/<package>` on GitHub.
 - `scripts/fedora_pin_urls.sh --file F [--dry-run]` — pins a recipe's
   Fedora URLs on a branch (`raw/rawhide/f/`, `blob/`) to a commit.
+- `scripts/pin_git_rev.sh --file F [--rev SHA] [--dry-run]` — adds the
+  `GIT_REV` a git recipe without `GIT_TAG`/`GIT_REV` was named from
+  (Step 1b, "Git HEAD").
 - `scripts/merge_pr.sh <PR | pkg-ver | branch>` — rebase & merge on GitHub,
   delete remote branch, pull master in `$PORTS_DIR`, verify no diff, and delete
   local branch ("Merging").
@@ -388,22 +391,27 @@ normally fine as they are):
   `SRC_URI`/`GIT_TAG`/`SRC_DIR`, then go on with the rest by hand
   against that source.
 - **Git HEAD** — a recipe that `inherit git`s with neither `GIT_REV` nor
-  `GIT_TAG` builds whatever the branch's HEAD is whenever it is built, so
-  its version names no particular source (preflight prints `inherit git
-  without GIT_TAG (GIT_BRANCH=<default>): the version doesn't pick the
-  source`, and can't check patches without it). Pin it: add
-  `GIT_REV="<sha>"` on the line right after `GIT_URI`, the same way
-  ports' other git recipes do (full 40-digit SHA). Use the commit the
-  version was named from: normally the branch tip at the time, whose
-  committer date is the version's `+git<YYYYMMDD>` (a day either way is
-  normal — the timezone or the day the snapshot was taken). `git
-  ls-remote` gives the tip, `git log -1 --format=%cI` on a shallow clone
-  of it the date. If the tip has moved on since the version was made,
-  don't pin that newer tree under the old version: that's a git snapshot
-  update, which `git_snapshot_bump.sh` (Step 1) does — say so and ask.
-  Clone the pinned commit by hand and check the patches against it as
-  under Patches, in one commit, `<pkg>-<ver> (pin GIT_REV)`. Also do this
-  for a new package's draft recipe that inherits git.
+  `GIT_TAG` builds whatever the branch's HEAD is whenever it is built,
+  so its version names no particular source (when the pin below fails,
+  preflight prints `inherit git without GIT_TAG (GIT_BRANCH=<default>):
+  the version doesn't pick the source`). Pin it: `GIT_REV="<sha>"` on
+  the line right after `GIT_URI`, the same way ports' other git recipes
+  do (full 40-digit SHA), the commit the version was named from. The
+  preflight does this itself before the source download (`== Git HEAD
+  ==`, committed as `<pkg>-<ver> (pin GIT_REV)`), so the Source and
+  Patches sections then read the pinned tree: `scripts/pin_git_rev.sh
+  --file <cygport>` takes, for a `+git<YYYYMMDD>` version, the newest
+  commit on the branch dated that day (UTC or the committer's own date;
+  the newest before it when none is). A note that the branch `has moved
+  on since` is for the one-line summary: the pin stays the version's
+  commit, and pinning the tip would be a git snapshot update, which
+  `git_snapshot_bump.sh` (Step 1) does only when the user asks. A
+  version without a `+git` date names no commit (exit 3, nothing
+  written): use `GIT_TAG` if it lists a tag matching the version,
+  otherwise ask the user which commit and pass `--rev <sha>`. Also run
+  it for a new package's draft recipe that inherits git, and on a branch
+  that already existed (then check the patches against the pinned commit
+  by hand, as under Patches).
 - **Patches**, each in the order cygport applies them:
   - `applies` → nothing to do.
   - `ALREADY IN SOURCE` → upstream has it: drop it from `PATCH_URI`, or
