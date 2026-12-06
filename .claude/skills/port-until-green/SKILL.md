@@ -334,10 +334,13 @@ any fix to the branch goes. If the user gave a version that doesn't match HEAD's
 refuses — ask which commit they meant. Then dispatch `<pkg>-<ver>`
 (Step 2), but only once that branch is pushed: it's the existing branch
 that makes the run a branch rebuild; without it the workflow refuses a bump.
-Before dispatching, check the `.src.patch`
-still applies to the new HEAD (shallow-clone it at `GIT_REV` and
-`patch -p0 -N -f --dry-run`; git cygclass trees are `origsrc/<repo>/`, no
-version in the path), and fix it on the branch first if not.
+Before pushing, it checks the patches against the new HEAD as cygport
+applies them (`PATCH_URI`, then the `.src.patch`), and prints the result
+under `== Patches ==`; `--dry-run` runs the same check. A patch that
+`FAILS` or is `ALREADY IN SOURCE` keeps the branch from being pushed
+(exit 4, the bump committed in the worktree): fix it there as under
+Patches in Step 1b, commit, push with `git -C "$wt" push -u origin
+dorgann/<pkg>-<ver>`, then dispatch.
 
 Tell the user in one line what you settled on (mode, package, version,
 new vs. existing branch) before dispatching.

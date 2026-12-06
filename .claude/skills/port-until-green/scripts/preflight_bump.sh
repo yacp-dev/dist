@@ -119,6 +119,9 @@ else
   exit 1
 fi
 
+# recipe_vars, mirror_url, fetch and cygpatch, shared with git_snapshot_bump.sh.
+source "$here/patch_lib.sh"
+
 # identify_license_text and friends, shared with the recipe audit.
 source "$dorgann/scripts/license_text.sh"
 
@@ -244,70 +247,14 @@ if grep -qE '^inherit[[:space:]].*\bgit\b' "$cygport" && ! grep -qE '^GIT_(TAG|R
   esac
 fi
 
-# 2. Source. The variables cygport needs to place the source and the
-# patches are evaluated the way cygport would see them (bin/cygport.in
-# defines PN, PV as an array, P, ... before sourcing the recipe), but only
-# their own assignments, not the whole recipe. Anything with a command
-# substitution is left out. Prints them as assignments to eval.
-recipe_vars() {
-  local file="$1" ver="$2" file_pf="$3" assignments
-  assignments="$(perl -0ne '
-    while (/^((?:SRC_URI|SRC_DIR|PATCH_URI|GIT_URI|GIT_TAG|GIT_BRANCH|GIT_REV|GIT_MODULE|GIT_SUBDIR)\+?=(?:"(?:[^"\\]|\\.)*"|'\''[^'\'']*'\''|\S*))/mg) {
-      my $a = $1;
-      print "$a\n" unless $a =~ /\$\(|`/;
-    }' "$file")"
-  (
-    set -f
-    PN="$package"
-    PR="${file_pf##*-}"
-    PVP=(${ver//[-._]/ })
-    PV=("$ver" "${PVP[@]}")
-    P="$PN-$ver"
-    PVR="$ver-$PR"
-    PF="$file_pf"
-    PV_MAJ="${PV[1]}"
-    PV_MAJ_MIN="${PV[1]}.${PV[2]:-}"
-    NAME="$PN" VERSION="$ver" RELEASE="$PR"
-    SRC_URI="" SRC_DIR="" PATCH_URI="" GIT_URI="" GIT_TAG="" GIT_BRANCH="" GIT_REV="" GIT_MODULE="" GIT_SUBDIR=""
-    set +u
-    eval "$assignments"
-    for v in SRC_URI SRC_DIR PATCH_URI GIT_URI GIT_TAG GIT_BRANCH GIT_REV GIT_MODULE GIT_SUBDIR; do
-      printf '%s=%q\n' "$v" "$(echo ${!v})"
-    done
-  )
-}
+# 2. Source, read through recipe_vars (patch_lib.sh).
 eval "$(recipe_vars "$cygport" "$version" "$pf")"
 
 inherits="$(sed -nE 's/^inherit[[:space:]]+//p' "$cygport" | tr '\n' ' ')"
 
 mkdir -p "$work/dl" "$work/origsrc" "$work/patches"
 
-# cygport's data/mirrors, default mirror of each.
-mirror_url() {
-  local url="$1"
-  case "$url" in
-    mirror://sourceforge/*) echo "https://downloads.sourceforge.net/${url#mirror://sourceforge/}" ;;
-    mirror://gnu/*) echo "https://ftpmirror.gnu.org/${url#mirror://gnu/}" ;;
-    mirror://savannah/*) echo "https://download.savannah.nongnu.org/releases/${url#mirror://savannah/}" ;;
-    mirror://gnome/*) echo "https://download.gnome.org/${url#mirror://gnome/}" ;;
-    mirror://debian/*) echo "https://deb.debian.org/debian/${url#mirror://debian/}" ;;
-    mirror://*) return 1 ;;
-    *) echo "$url" ;;
-  esac
-}
 
-# Downloads one SRC_URI/PATCH_URI entry into a directory, honoring
-# cygport's #/FILENAME fragment, and prints the local path -- or, failing
-# that, why.
-fetch() {
-  local entry="$1" dir="$2" url name code
-  url="${entry%%#/*}"
-  if [[ "$entry" == *'#/'* ]]; then name="${entry##*#/}"; else name="${url##*/}"; name="${name%%\?*}"; fi
-  url="$(mirror_url "$url")" || { echo "unsupported mirror"; return 1; }
-  code="$(curl -sL --retry 2 -o "$dir/$name" -w '%{http_code}' "$url")" || code="${code:-000}"
-  [[ "$code" == 2* ]] || { echo "HTTP $code from $url"; return 1; }
-  echo "$dir/$name"
-}
 
 echo
 echo "== Source =="
@@ -406,38 +353,8 @@ old_source() {
 old_s=""
 [[ -n "$source_ok" && -z "$rebuild" ]] && old_s="$(old_source)"
 
-# 3. Patches, as cygpatch applies them: the first -pN (0..5) whose dry run
-# succeeds, plain then --binary; a reverse dry run succeeding means the
-# change is already in the source.
-cygpatch() {
-  local file="$1" label="$2" level
-  for level in 0 1 2 3 4 5; do
-    if "$gpatch" -N -s --dry-run -p"$level" -i "$file" &>/dev/null; then
-      "$gpatch" -N -s -p"$level" --no-backup-if-mismatch -i "$file" >/dev/null
-      echo "applies (-p$level): $label"
-      return 0
-    elif "$gpatch" -N -s --binary --dry-run -p"$level" -i "$file" &>/dev/null; then
-      "$gpatch" -N -s --binary -p"$level" --no-backup-if-mismatch -i "$file" >/dev/null
-      echo "applies (--binary -p$level): $label"
-      return 0
-    elif "$gpatch" -R -s --dry-run -p"$level" -i "$file" &>/dev/null; then
-      echo "ALREADY IN SOURCE (applies in reverse, -p$level): $label -- drop it"
-      return 0
-    fi
-  done
-  echo "FAILS: $label"
-  # The level whose dry run fails on the fewest hunks is the one meant.
-  local best="" best_count=999999 count out
-  for level in 0 1 2 3 4 5; do
-    out="$("$gpatch" -N -f --dry-run -p"$level" -i "$file" 2>&1 || true)"
-    grep -q "can't find file to patch\|No file to patch" <<<"$out" && continue
-    count="$(grep -c 'FAILED' <<<"$out" || true)"
-    if (( count < best_count )); then best="$out"; best_count="$count"; fi
-  done
-  [[ -n "$best" ]] && sed 's/^/    /' <<<"$best" | head -n 30
-  return 0
-}
 
+# 3. Patches (cygpatch, patch_lib.sh).
 echo
 echo "== Patches =="
 if grep -qE '^(src_unpack_hook|src_patch_hook|src_patch_apply_hook)\(\)|^DISTCLEANFILES=' "$cygport"; then
