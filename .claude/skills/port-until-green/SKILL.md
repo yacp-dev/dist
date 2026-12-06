@@ -511,7 +511,7 @@ normally fine as they are):
   (`debian/control`) and Repology give, each with its length (`fits`
   when at most 80). Prioritize Debian first: if a Debian candidate is
   marked `fits` and describes the package as a whole (not a
-  `-dev`/bindings subpackage's), adopt it and commit as
+  `-dev`/bindings subpackage's), adopt it (capitalizing its first letter) and commit as
   `<pkg>-<ver> (shorten SUMMARY)` (noting it in the one-line summary
   and final report). Otherwise, don't change `SUMMARY` on your own: in
   the one-line summary before dispatching (and in the final report's
@@ -520,7 +520,9 @@ normally fine as they are):
   whole (not a `-dev`/bindings subpackage's), and, when none says
   what upstream's own text does, a shortened version of upstream's
   wording. Each with its length and source. Once the user picks one,
-  commit it as `<pkg>-<ver> (shorten SUMMARY)`. Other `*_SUMMARY`
+  commit it as `<pkg>-<ver> (shorten SUMMARY)`. Always capitalize the first
+  letter of `SUMMARY` (unless it starts with a lowercase proper name or
+  command name). Other `*_SUMMARY`
   variables that only append to `${SUMMARY}` follow it.
 - **gettext** — `configure.ac` (as patched) mentions `AM_GNU_GETTEXT`,
   `AM_ICONV` or `AC_GGZ_INTL` (cygport greps the text, so a comment or an
