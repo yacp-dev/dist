@@ -1,0 +1,6 @@
+category: Libs
+requires: c-stdaux libcrbtree3_0 pkg-config
+sdesc: "Standalone Red-Black Tree Implementation in Standard ISO-C11 (development)"
+ldesc: "Standalone Red-Black Tree Implementation in Standard ISO-C11"
+external-source: c-rbtree
+

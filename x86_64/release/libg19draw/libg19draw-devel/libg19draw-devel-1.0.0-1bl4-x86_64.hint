@@ -1,0 +1,7 @@
+category: Libs
+requires: libg19draw1 pkg-config
+sdesc: "Library that can be used for drawing images, circles, lines and test on the LCD (development)"
+ldesc: "A library that can be used for drawing images, circles, lines and test on the
+LCD."
+external-source: libg19draw
+

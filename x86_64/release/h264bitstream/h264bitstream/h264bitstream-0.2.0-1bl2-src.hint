@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library to read and write H.264 video bitstreams (utilities)"
+ldesc: "A library to read and write H.264 video bitstreams, in particular to
+examine or modify headers."
+skip:
+
+homepage: https://github.com/aizvorski/h264bitstream
+license: LGPL-2.1-or-later

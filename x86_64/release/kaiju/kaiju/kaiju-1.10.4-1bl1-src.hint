@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Fast taxonomic classification of metagenomic reads using a protein database"
+ldesc: "Fast taxonomic classification of metagenomic reads using a protein database"
+skip:
+
+homepage: https://github.com/bioinformatics-centre/kaiju
+license: GPL-3.0-or-later AND MIT

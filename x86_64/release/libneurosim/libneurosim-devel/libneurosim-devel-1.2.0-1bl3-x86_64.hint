@@ -1,0 +1,7 @@
+category: Libs
+requires: libneurosim0
+sdesc: "Common interfaces for neuronal simulators (development)"
+ldesc: "libneurosim is a general library that provides interfaces and common utility
+code for neuronal simulators."
+external-source: libneurosim
+

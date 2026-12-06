@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Genotype format converter"
+ldesc: "Genotype format converter"
+skip:
+
+homepage: https://sourceforge.net/projects/fcgene/
+license: GPL-3.0-or-later

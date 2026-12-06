@@ -1,0 +1,6 @@
+category: Math
+requires: 
+sdesc: "Mersenne Twister Library (licensing & readmes)"
+ldesc: "This library provides a public domain C library that implements the Mersenne
+Twister pseudo random number generator."
+

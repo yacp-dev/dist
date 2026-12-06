@@ -1,0 +1,6 @@
+category: Libs
+requires: liblist3 pkg-config
+sdesc: "Generic C Linked-List Library (development)"
+ldesc: "liblist provides a simple abstraction around doubly-linked lists."
+external-source: liblist
+

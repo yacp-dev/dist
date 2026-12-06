@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libdbus1_3 libglib2.0_0 libid3tag0 libintl8 libvorbisfile3
+sdesc: "Library to handle database creation on iriver H100/H300 devices (runtime)"
+ldesc: "Library to handle database creation on iriver H100/H300 devices"
+external-source: libiriverdb
+

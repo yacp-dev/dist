@@ -1,0 +1,7 @@
+category: Libs
+requires: libhttp_fetcher1 pkg-config
+sdesc: "Library for downloading files via HTTP using the GET method (development)"
+ldesc: "http-fetcher is a small, robust, flexible library for downloading files via
+HTTP using the GET method."
+external-source: http_fetcher
+

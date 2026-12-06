@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Monkeysphere validation library (licensing & readmes)"
+ldesc: "Monkeysphere validation library"
+

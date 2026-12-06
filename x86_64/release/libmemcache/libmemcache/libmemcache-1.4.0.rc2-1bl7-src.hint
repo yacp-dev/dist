@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport check
+sdesc: "The C API for memcached(8) (licensing & readmes)"
+ldesc: "The C API for memcached(8)"
+skip:
+
+homepage: https://people.freebsd.org/~seanc/libmemcache/
+license: MIT

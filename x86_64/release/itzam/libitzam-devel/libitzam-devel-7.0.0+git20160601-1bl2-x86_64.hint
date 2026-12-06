@@ -1,0 +1,9 @@
+category: Libs
+requires: libitzam7.0_7 pkg-config
+sdesc: "Deliberately Portable Embedded Database Engine (development)"
+ldesc: "Itzam/C is a deliberately portable and concise C library for creating and
+manipulating keyed-access database files containing variable-length, random
+access records. Information is referenced by a user-defined key value; indexes
+may be combined with or remain separate from data."
+external-source: itzam
+

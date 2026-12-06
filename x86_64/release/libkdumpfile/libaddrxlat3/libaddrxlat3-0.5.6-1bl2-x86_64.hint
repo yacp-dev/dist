@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Address space translation (runtime)"
+ldesc: "Kernel coredump file access"
+external-source: libkdumpfile
+

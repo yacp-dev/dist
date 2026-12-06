@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport check dbus libdbus-glib_1-devel libdbus1-devel libglib2.0-devel
+sdesc: "Client library for non-graphical feedback (utilities)"
+ldesc: "Client library for non-graphical feedback"
+skip:
+
+homepage: https://github.com/sailfishos/libngf
+license: LGPL-2.1-or-later

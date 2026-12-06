@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for generating assembly code on run time (licensing & readmes)"
+ldesc: "GNU lightning is a library to aid in making portable programs
+that compiles assembly code at run time."
+

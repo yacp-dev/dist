@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Alternative LAZ implementation for C++ and JavaScript (licensing & readmes)"
+ldesc: "LAZperf is an alternative LAZ implementation. It supports compilation to WASM
+via Emscripten so that LAZ data can be decoded in a browser."
+

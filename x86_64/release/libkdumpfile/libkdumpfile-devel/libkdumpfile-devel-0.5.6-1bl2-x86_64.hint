@@ -1,0 +1,6 @@
+category: Libs
+requires: libaddrxlat-devel libkdumpfile12 liblzo2-devel libzstd-devel pkg-config zlib-devel
+sdesc: "Kernel coredump file access (development)"
+ldesc: "Kernel coredump file access"
+external-source: libkdumpfile
+

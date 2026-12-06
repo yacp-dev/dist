@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Generic C Linked-List Library (licensing & readmes)"
+ldesc: "liblist provides a simple abstraction around doubly-linked lists."
+skip:
+
+homepage: https://github.com/JackieXie168/liblist
+license: GPL-2.0-or-later

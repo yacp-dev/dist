@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Geohash implementation in C with neighors and tile bounds (runtime)"
+ldesc: "Geohash implementation in C with neighors and tile bounds"
+external-source: geohash-goodcleanfun
+

@@ -1,0 +1,7 @@
+category: Devel
+requires: libcutter-devel libsoup2.4-devel libsoupcutter0 pkg-config
+sdesc: "Unit Testing Framework for C and C++ (development / SOUP)"
+ldesc: "Cutter is a Unit Testing Framework for C and C++. Cutter's interface is easy
+to write, easy to debug your code and fun to run tests."
+external-source: cutter
+

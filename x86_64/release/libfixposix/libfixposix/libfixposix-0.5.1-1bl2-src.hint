@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check
+sdesc: "Thin wrapper over POSIX syscalls (licensing & readmes)"
+ldesc: "The purpose of libfixposix is to offer replacements for parts of POSIX whose
+behaviour is inconsistent across *NIX flavours."
+skip:
+
+homepage: https://github.com/sionescu/libfixposix
+license: BSL-1.0

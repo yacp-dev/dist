@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Multiarg option parser for C, inspired by python's argparse (licensing & readmes)"
+ldesc: "Narg is an option parser/printer for command line programs in C/C++."
+skip:
+
+homepage: https://github.com/anordal/narg
+license: MPL-2.0

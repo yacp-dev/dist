@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport check libglib2.0-devel libjpeg-devel libpango1.0-devel libpng-devel libX11-devel libXext-devel libXft-devel
+sdesc: "Libraries for the Matchbox Desktop (licensing & readmes)"
+ldesc: "Matchbox is a base environment for the X Window System running on non-desktop
+embedded platforms such as handhelds, set-top boxes, kiosks and anything else
+for which screen space, input mechanisms or system resources are limited."
+skip:
+
+homepage: https://git.yoctoproject.org/libmatchbox/
+license: LGPL-2.0-or-later AND HPND

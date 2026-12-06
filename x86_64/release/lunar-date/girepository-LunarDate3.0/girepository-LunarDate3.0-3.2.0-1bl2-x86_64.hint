@@ -1,0 +1,6 @@
+category: Libs
+requires: girepository-GLib2.0 libglib2.0-devel liblunar-date3.0_1
+sdesc: "Chinese lunar date library (GObject Introspection data)"
+ldesc: "LunarDate is a chinese lunar library."
+external-source: lunar-date
+

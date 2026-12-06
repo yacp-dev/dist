@@ -1,0 +1,6 @@
+category: Libs
+requires: libHSPlasma-devel libHSPlasmaNet0 pkg-config string_theory
+sdesc: "Cross-platform Plasma data and network library (development / net)"
+ldesc: "libHSPlasma, the universal Plasma Game Engine library!"
+external-source: libhsplasma
+

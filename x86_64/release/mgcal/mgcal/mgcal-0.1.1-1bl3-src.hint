@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Support library for geomagnetic field calculation (licensing & readmes)"
+ldesc: "Support library for geomagnetic field calculation"
+skip:
+
+homepage: https://github.com/ellipt01/mgcal
+license: NOASSERTION

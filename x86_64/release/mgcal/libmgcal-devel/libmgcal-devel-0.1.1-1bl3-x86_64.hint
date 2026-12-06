@@ -1,0 +1,6 @@
+category: Libs
+requires: libmgcal0 pkg-config
+sdesc: "Support library for geomagnetic field calculation (development)"
+ldesc: "Support library for geomagnetic field calculation"
+external-source: mgcal
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libcurl-devel libnxml-devel
+sdesc: "C library for RSS/ATOM (licensing & readmes)"
+ldesc: "mRss is a C library for parsing, writing and creating RSS/ATOM files or
+streams."
+skip:
+
+homepage: https://github.com/bakulf/libmrss
+license: LGPL-2.1-or-later

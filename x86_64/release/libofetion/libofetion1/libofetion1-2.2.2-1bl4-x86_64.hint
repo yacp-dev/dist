@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libsqlite3_0 libssl3 libxml2_2
+sdesc: "Free and open source implemention of Fetion protocol library (runtime)"
+ldesc: "Free and open source implemention of Fetion protocol library"
+external-source: libofetion
+

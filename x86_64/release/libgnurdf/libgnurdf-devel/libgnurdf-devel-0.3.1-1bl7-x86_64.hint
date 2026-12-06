@@ -1,0 +1,7 @@
+category: Libs
+requires: bash libgnurdf2 pkg-config
+sdesc: "GNUpdate RDF library (development)"
+ldesc: "The libgnurdf (GNUpdate RDF) library provides quick and easy access to RDF
+(XML Resource Description Format) files."
+external-source: libgnurdf
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libplutovg-devel
+sdesc: "SVG rendering and manipulation library in C++ (licensing & readmes)"
+ldesc: "LunaSVG is an SVG rendering library in C++, designed to be lightweight and
+portable, offering efficient rendering and manipulation of Scalable Vector
+Graphics (SVG) files."
+skip:
+
+homepage: https://github.com/sammycage/lunasvg
+license: MIT

@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport libsqlite3-devel zlib-devel
+sdesc: "Build vector tilesets from collections of GeoJSON features"
+ldesc: "The goal of Tippecanoe is to enable making a scale-independent view of your
+data, so that at any level from the entire world to a single building, you can
+see the density and texture of the data rather than a simplification from
+dropping supposedly unimportant features or clustering or aggregating them."
+skip:
+
+homepage: https://github.com/felt/tippecanoe
+license: BSD-2-Clause AND Apache-2.0 AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT

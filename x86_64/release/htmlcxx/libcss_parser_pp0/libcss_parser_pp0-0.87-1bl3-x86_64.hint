@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcss_parser0 libgcc1 libstdc++6
+sdesc: "Html and css APIs for C++ (runtime / css / c++)"
+ldesc: "htmlcxx is a simple non-validating css1 and html parser for C++."
+external-source: htmlcxx
+

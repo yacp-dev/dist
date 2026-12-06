@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libdbus-glib_1-devel libglib2.0-devel outo mce-dev
+sdesc: "OSSO Application Framework for Maemo (utilities)"
+ldesc: "D-Bus-related functionality for Maemo applications."
+skip:
+
+homepage: https://github.com/maemo-leste/libosso
+license: LGPL-2.1-or-later

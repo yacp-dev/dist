@@ -1,0 +1,10 @@
+category: Libs
+requires: libltl0 pkg-config
+sdesc: "Little Template Library (development)"
+ldesc: "LTL provides dynamic arrays of up to 7-dimensions, subarrays and slicing,
+support for fixed-size vectors and matrices including basic linear algebra
+operations, expression templates-based evaluation, and I/O facilities for
+ascii and FITS format files. Utility classes for command-line processing and
+configuration-file processing are provided as well."
+external-source: ltl
+

@@ -1,0 +1,7 @@
+category: Audio
+requires: libshine4 pkg-config
+sdesc: "Super fast fixed-point MP3 encoder (development)"
+ldesc: "shine is a blazing fast mp3 encoding library implemented in fixed-point
+arithmetic."
+external-source: shine
+

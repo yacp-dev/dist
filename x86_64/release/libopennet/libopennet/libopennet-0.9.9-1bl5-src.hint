@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Libopennet allows you to open_net() files the same way you open() them now (licensing & readmes)"
+ldesc: "Libopennet allows you to open_net() files the same way you open() them now"
+skip:
+
+homepage: https://www.rkeene.org/oss/libopennet/
+license: LGPL-2.1-or-later AND GPL-2.0-or-later

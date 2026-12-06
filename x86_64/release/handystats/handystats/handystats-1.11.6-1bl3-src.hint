@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libboost-devel libgtest-devel
+sdesc: "C++ library for collecting user-defined runtime statistics (licensing & readmes)"
+ldesc: "Handystats is C++ library for collecting user-defined in-process runtime
+statistics with low overhead."
+skip:
+
+homepage: https://github.com/yandex/handystats
+license: LGPL-3.0-or-later

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C++ library to parse/evaluate mathematical expressions (licensing & readmes)"
+ldesc: "C++ library to parse/evaluate mathematical expressions"
+skip:
+
+homepage: https://sourceforge.net/projects/sscilib/
+license: LGPL-2.1-or-later

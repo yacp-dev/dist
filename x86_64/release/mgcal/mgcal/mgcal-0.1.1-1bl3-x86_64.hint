@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Support library for geomagnetic field calculation (licensing & readmes)"
+ldesc: "Support library for geomagnetic field calculation"
+

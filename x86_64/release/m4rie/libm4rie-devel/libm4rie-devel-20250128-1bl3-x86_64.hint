@@ -1,0 +1,9 @@
+category: Math
+requires: libm4ri-devel libm4rie1 pkg-config
+sdesc: "Linear Algebra over F_2^e (development)"
+ldesc: "M4RIE is a library for fast arithmetic with dense matrices over F_2^e.
+It is an add-on to the M4RI library, which implements fast arithmetic
+with dense matrices over F_2.  M4RIE is used by the Sage mathematics
+software."
+external-source: m4rie
+

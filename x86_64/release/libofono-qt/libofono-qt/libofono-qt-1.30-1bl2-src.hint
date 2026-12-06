@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libQt5Core-devel
+sdesc: "Qt bindings for Ofono (licensing & readmes)"
+ldesc: "Qt bindings for Ofono"
+skip:
+
+homepage: https://github.com/Kaffeine/libofono-qt
+license: LGPL-2.1-only

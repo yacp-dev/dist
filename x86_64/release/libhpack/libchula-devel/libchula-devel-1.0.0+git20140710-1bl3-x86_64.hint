@@ -1,0 +1,8 @@
+category: Libs
+requires: libchula1 pkg-config
+sdesc: "Header Compression for HTTP/2.0 protocol specification (development / libchula)"
+ldesc: "libhpack implements HPACK Header Compression for HTTP/2.0, a format adapted to
+efficiently represent HTTP header fields in the context of the upcoming
+HTTP/2.0 protocol."
+external-source: libhpack
+

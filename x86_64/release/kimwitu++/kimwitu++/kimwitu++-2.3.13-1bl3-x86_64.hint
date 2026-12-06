@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Tool for processing trees"
+ldesc: "Kimwitu++ is the successor to Kimwitu."
+

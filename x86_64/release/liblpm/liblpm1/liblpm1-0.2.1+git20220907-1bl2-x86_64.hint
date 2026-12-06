@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Longest Prefix Match (LPM) library (runtime)"
+ldesc: "Longest Prefix Match (LPM) library supporting IPv4 and IPv6."
+external-source: liblpm
+

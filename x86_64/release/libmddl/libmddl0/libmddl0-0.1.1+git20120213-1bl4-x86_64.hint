@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Market Data Definition Language, C library based on libxml2 (runtime)"
+ldesc: "Market Data Definition Language, C library based on libxml2"
+external-source: libmddl
+

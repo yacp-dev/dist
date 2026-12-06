@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libglib2.0_0
+sdesc: "Test library providing test harnesses and mock classes (runtime)"
+ldesc: "libglib-testing is a test library providing test harnesses and mock classes
+which complement the classes provided by GLib. It is intended to be used by
+any project which uses GLib and which wants to write internal unit tests."
+external-source: libglib-testing
+

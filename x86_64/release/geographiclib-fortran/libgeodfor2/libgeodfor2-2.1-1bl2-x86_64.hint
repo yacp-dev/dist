@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Fortran implementation of geodesic routines (runtime)"
+ldesc: "Fortran implementation of the geodesic routines in GeographicLib"
+external-source: geographiclib-fortran
+

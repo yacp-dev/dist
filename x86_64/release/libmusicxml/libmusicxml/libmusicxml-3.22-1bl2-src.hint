@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C/C++ library to support the MusicXML format (utilities)"
+ldesc: "The MusicXML library is a portable C++ library designed close to the MusicXML
+format and intended to facilitate MusicXML support."
+skip:
+
+homepage: https://github.com/grame-cncm/libmusicxml
+license: MPL-2.0 AND GPL-2.0-or-later WITH Bison-exception-2.2

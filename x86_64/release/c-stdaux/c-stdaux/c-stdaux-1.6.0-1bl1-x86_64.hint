@@ -1,0 +1,9 @@
+category: Libs
+requires: pkg-config
+sdesc: "Auxiliary macros and functions for the C standard library"
+ldesc: "The c-stdaux project contains support macros and auxiliary
+functions around the functionality of common C standard libraries. This
+includes helpers for the ISO C Standard Library, but also other common
+specifications like POSIX or common extended features of widespread compilers
+like gcc and clang."
+

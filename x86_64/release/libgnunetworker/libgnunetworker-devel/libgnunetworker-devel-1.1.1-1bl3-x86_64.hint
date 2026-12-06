@@ -1,0 +1,6 @@
+category: Libs
+requires: libgnunet-devel libgnunetworker0 pkg-config
+sdesc: "Multithreading with GNUnet (development)"
+ldesc: "Multithreading with GNUnet"
+external-source: libgnunetworker
+

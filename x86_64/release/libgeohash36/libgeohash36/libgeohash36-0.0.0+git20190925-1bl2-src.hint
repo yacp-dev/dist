@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C implementation of Geohash-36 (licensing & readmes)"
+ldesc: "C implementation of Geohash-36"
+skip:
+
+homepage: https://github.com/rafamdr/libgeohash36
+license: MIT

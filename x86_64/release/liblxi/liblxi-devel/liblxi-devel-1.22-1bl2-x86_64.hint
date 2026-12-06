@@ -1,0 +1,9 @@
+category: Libs
+requires: liblxi1 pkg-config
+sdesc: "Open source LXI library (development)"
+ldesc: "liblxi is an open source software library which offers a simple API for
+communicating with LXI compatible instruments. The API allows applications to
+discover instruments on your network, send SCPI commands, and receive
+responses."
+external-source: liblxi
+

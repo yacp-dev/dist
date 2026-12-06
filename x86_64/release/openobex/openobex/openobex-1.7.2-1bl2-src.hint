@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libusb1.0-devel
+sdesc: "Free implementation of the Object Exchange protocol (licensing & readmes)"
+ldesc: "Free implementation of the Object Exchange protocol"
+skip:
+
+homepage: https://sourceforge.net/projects/openobex/
+license: LGPL-2.1-or-later AND GPL-2.0-or-later

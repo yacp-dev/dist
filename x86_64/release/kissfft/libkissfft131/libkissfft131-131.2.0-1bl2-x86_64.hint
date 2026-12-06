@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgomp1
+sdesc: "Fast Fourier Transform library that tries to Keep it Simple, Stupid (runtime)"
+ldesc: "Fast Fourier Transform library that tries to Keep it Simple, Stupid"
+external-source: kissfft
+

@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin
+sdesc: "C library dealing with point group symmetry in molecules (runtime)"
+ldesc: "libmsym is a C library dealing with point group symmetry in molecules."
+external-source: libmsym
+

@@ -1,0 +1,9 @@
+category: Libs
+requires: liblogcpp1 pkg-config
+sdesc: "Intuitive and highly customizable LGPL library for logging with C++ (development)"
+ldesc: "This library aims to be simple, but highly usable and customizable
+without having a bunch of other unused dependencies, libraries or code. It is a
+simple and intuitive frontend to libstdc++ turning it into a fully featured and
+easy to use general purpose logger."
+external-source: liblogcpp
+

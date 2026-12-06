@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport help2man
+sdesc: "Portable, extensible parser for the Interchange File Format (IFF) (utilities)"
+ldesc: "libiff is a portable, extensible parser library implemented in
+ANSI C, for EA-IFF 85: Electronic Arts' Interchange File Format (IFF)."
+skip:
+
+homepage: https://github.com/svanderburg/libiff
+license: MIT

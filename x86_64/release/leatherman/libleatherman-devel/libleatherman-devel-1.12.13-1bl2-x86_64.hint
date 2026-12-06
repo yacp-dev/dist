@@ -1,0 +1,6 @@
+category: Libs
+requires: libleatherman1 libboost-devel libcurl-devel
+sdesc: "Collection of C++ and CMake utility libraries (development)"
+ldesc: "Collection of C++ and CMake utility libraries"
+external-source: leatherman
+

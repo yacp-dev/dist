@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Standalone Red-Black Tree Implementation in Standard ISO-C11 (licensing & readmes)"
+ldesc: "Standalone Red-Black Tree Implementation in Standard ISO-C11"
+

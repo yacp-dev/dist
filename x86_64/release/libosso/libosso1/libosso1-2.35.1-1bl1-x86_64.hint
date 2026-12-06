@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libdbus-glib_1_2 libdbus1_3 libglib2.0_0
+sdesc: "OSSO Application Framework for Maemo (runtime)"
+ldesc: "D-Bus-related functionality for Maemo applications."
+external-source: libosso
+

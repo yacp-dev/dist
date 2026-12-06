@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport libgmock-devel libgtest-devel
+sdesc: "Compiler infrastructure and toolchain library for WebAssembly (utilities)"
+ldesc: "Binaryen is a compiler and toolchain infrastructure library for WebAssembly,
+written in C++. It aims to make compiling to WebAssembly easy, fast, and
+effective."
+skip:
+
+homepage: https://github.com/WebAssembly/binaryen
+license: Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND MIT AND NCSA

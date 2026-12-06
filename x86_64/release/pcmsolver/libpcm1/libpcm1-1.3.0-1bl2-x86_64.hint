@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libgfortran5 libstdc++6 zlib0
+sdesc: "API for the Polarizable Continuum Model (runtime)"
+ldesc: "PCMSolver is an API for solving the Polarizable Continuum Model
+electrostatic problem."
+external-source: pcmsolver
+

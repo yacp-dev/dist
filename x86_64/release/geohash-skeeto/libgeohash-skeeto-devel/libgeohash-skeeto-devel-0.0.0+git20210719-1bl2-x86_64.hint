@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeohash-skeeto0 pkg-config
+sdesc: "Fast, lean, efficient geohash C library (development)"
+ldesc: "Fast, lean, efficient geohash C library"
+external-source: geohash-skeeto
+

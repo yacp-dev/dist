@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libcairo-devel libgeotiff-devel libjpeg-devel libpng-devel libtiff-devel libxml2-devel
+sdesc: "Graphics canvas for GIS rendering (licensing & readmes)"
+ldesc: "libgaiagraphics is an open source library supporting common-utility raster
+handling methods."
+skip:
+
+homepage: https://www.gaia-gis.it/gaia-sins/
+license: LGPL-3.0-or-later

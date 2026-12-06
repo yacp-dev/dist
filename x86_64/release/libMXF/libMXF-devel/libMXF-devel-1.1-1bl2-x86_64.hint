@@ -1,0 +1,6 @@
+category: Libs
+requires: libMXF1 pkg-config
+sdesc: "MXF I/O library written in C (development)"
+ldesc: "MXF I/O library written in C"
+external-source: libMXF
+

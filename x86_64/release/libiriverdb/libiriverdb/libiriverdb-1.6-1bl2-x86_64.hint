@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libglib2.0_0 libintl8 libiriverdb0
+sdesc: "Library to handle database creation on iriver H100/H300 devices (utilities)"
+ldesc: "Library to handle database creation on iriver H100/H300 devices"
+

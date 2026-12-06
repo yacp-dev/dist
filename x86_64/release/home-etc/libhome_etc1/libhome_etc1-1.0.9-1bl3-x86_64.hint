@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "HOME-ETC support programs and scripts (runtime)"
+ldesc: "HOME-ETC is an idea to keep configuration files in a subdirectory specified by
+user, instead of its home directory. This package provides support for it."
+external-source: home-etc
+

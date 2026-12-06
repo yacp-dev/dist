@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport bison flex libminc-devel libnetcdf-devel libnifti-devel
+sdesc: "Collection of tools that work on MINC format images"
+ldesc: "Collection of tools that work on MINC format images"
+skip:
+
+homepage: https://github.com/BIC-MNI/minc-tools
+license: LicenseRef-MINC AND BSD-3-Clause

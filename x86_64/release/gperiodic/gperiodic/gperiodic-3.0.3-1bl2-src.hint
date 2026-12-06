@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport gettext intltool libglib2.0-devel libgtk2.0-devel libintl-devel libpango1.0-devel
+sdesc: "Periodic table application for Linux"
+ldesc: "Periodic table application for Linux"
+skip:
+
+homepage: https://sourceforge.net/projects/gperiodic/
+license: GPL-2.0-or-later

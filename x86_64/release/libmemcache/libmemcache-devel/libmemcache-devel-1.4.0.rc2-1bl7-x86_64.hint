@@ -1,0 +1,6 @@
+category: Libs
+requires: libmemcache0 pkg-config
+sdesc: "The C API for memcached(8) (development)"
+ldesc: "The C API for memcached(8)"
+external-source: libmemcache
+

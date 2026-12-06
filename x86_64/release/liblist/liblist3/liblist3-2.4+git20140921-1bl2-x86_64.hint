@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Generic C Linked-List Library (runtime)"
+ldesc: "liblist provides a simple abstraction around doubly-linked lists."
+external-source: liblist
+

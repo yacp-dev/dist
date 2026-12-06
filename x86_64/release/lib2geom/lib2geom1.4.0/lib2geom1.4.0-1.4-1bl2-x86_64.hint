@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libcairo2 libdouble-conversion3 libgcc1 libglib2.0_0 libgsl19 libstdc++6
+sdesc: "Easy to use 2D geometry library in C++ (runtime)"
+ldesc: "2Geom is a C++ 2D geometry library geared towards processing data associated
+with vector graphics. The primary design consideration is ease of use and
+clarity. It is dual-licensed under LGPL 2.1 and MPL 1.1."
+external-source: lib2geom
+

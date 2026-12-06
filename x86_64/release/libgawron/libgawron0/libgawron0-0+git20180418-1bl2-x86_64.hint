@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Inflection aware translation library (runtime)"
+ldesc: "Inflection aware translation library"
+external-source: libgawron
+

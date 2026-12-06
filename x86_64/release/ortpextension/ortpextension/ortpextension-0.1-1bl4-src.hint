@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libbctoolbox-devel libortp-devel
+sdesc: "Ortpextension library implement RTP extension (licensing & readmes)"
+ldesc: "Ortpextension library implement RTP extension"
+skip:
+
+homepage: https://github.com/obriante/ortpextension
+license: LGPL-3.0-or-later

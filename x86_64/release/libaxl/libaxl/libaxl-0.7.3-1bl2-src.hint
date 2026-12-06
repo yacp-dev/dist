@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Implementation of the XML 1.0 standard specification (utilities)"
+ldesc: "Implementation of the XML 1.0 standard specification"
+skip:
+
+homepage: https://github.com/ASPLes/libaxl
+license: LGPL-2.1-or-later

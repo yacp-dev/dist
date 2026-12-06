@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Log library for C++ (licensing & readmes)"
+ldesc: "A library of C++ classes for flexible logging to files, syslog, IDSA and other
+destinations. It is modeled after the Log for Java library
+(https://logging.apache.org/), staying as close to their API as is reasonable."
+skip:
+
+homepage: https://sourceforge.net/projects/log4cpp/
+license: LGPL-2.1-or-later

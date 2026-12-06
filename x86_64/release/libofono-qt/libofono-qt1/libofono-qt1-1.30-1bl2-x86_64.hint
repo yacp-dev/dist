@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libQt5Core5 libstdc++6
+sdesc: "Qt bindings for Ofono (runtime)"
+ldesc: "Qt bindings for Ofono"
+external-source: libofono-qt
+

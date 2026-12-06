@@ -1,0 +1,6 @@
+category: Libs
+requires: libkfr7 libalac-devel
+sdesc: "Fast, modern C++ DSP framework (development)"
+ldesc: "Fast, modern C++ DSP framework"
+external-source: kfr
+

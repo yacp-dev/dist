@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libusb1.0
+sdesc: "Library that handles the USB interfacing with the G19 (runtime)"
+ldesc: "Library that handles the USB interfacing with the G19"
+external-source: libg19
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libsnappy1 libstdc++6 zlib0
+sdesc: "C++ client library for Apache Kafka v0.8+ (runtime)"
+ldesc: "A C++ client library for Apache Kafka v0.8+. Also includes C API. With a
+full unit test suite."
+external-source: libkafka
+

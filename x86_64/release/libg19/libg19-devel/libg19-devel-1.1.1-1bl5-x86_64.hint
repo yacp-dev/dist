@@ -1,0 +1,6 @@
+category: Libs
+requires: libg19_1 pkg-config
+sdesc: "Library that handles the USB interfacing with the G19 (development)"
+ldesc: "Library that handles the USB interfacing with the G19"
+external-source: libg19
+

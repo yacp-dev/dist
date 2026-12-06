@@ -1,0 +1,6 @@
+category: Libs
+requires: libglib2.0-devel liblunar-date3.0_1 pkg-config
+sdesc: "Chinese lunar date library (development)"
+ldesc: "LunarDate is a chinese lunar library."
+external-source: lunar-date
+

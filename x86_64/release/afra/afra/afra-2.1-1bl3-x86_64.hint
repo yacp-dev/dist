@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgomp1
+sdesc: "Alignment-Free Support Values"
+ldesc: "This program computes support values from distance matrices without the need
+for a multiple sequence-alignment."
+

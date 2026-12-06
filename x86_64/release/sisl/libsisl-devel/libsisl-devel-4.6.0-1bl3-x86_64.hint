@@ -1,0 +1,7 @@
+category: Science
+requires: libsisl4 pkg-config
+sdesc: "SINTEF Spline Library (development)"
+ldesc: "SISL is a comprehensive NURBS library for the modeling and interrogation of
+curves and surfaces."
+external-source: sisl
+

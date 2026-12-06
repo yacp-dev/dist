@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libonvif1 libstdc++6
+sdesc: "Client side implementation of the ONVIF specification (utilities)"
+ldesc: "Client side implementation of the ONVIF specification"
+

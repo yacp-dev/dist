@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libQt5Core-devel
+sdesc: "XML-RPC lib for Qt (licensing & readmes)"
+ldesc: "libmaia is a easy-to-use XML-RPC library for Qt"
+skip:
+
+homepage: https://github.com/wiedi/libmaia
+license: BSD-2-Clause

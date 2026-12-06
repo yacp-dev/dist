@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel openldap-devel
+sdesc: "C++ interface to ldap.h (licensing & readmes)"
+ldesc: "C++ interface to ldap.h"
+skip:
+
+homepage: https://github.com/de-vri-es/ldapxx
+license: BSD-2-Clause

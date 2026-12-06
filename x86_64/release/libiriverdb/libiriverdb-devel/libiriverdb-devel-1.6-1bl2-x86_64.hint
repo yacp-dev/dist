@@ -1,0 +1,6 @@
+category: Libs
+requires: libdbus1-devel libglib2.0-devel libid3tag-devel libiriverdb0 libvorbis-devel pkg-config
+sdesc: "Library to handle database creation on iriver H100/H300 devices (development)"
+ldesc: "Library to handle database creation on iriver H100/H300 devices"
+external-source: libiriverdb
+

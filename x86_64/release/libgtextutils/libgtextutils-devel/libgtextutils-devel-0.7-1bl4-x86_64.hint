@@ -1,0 +1,6 @@
+category: Libs
+requires: libgtextutils0.7_0 pkg-config
+sdesc: "Assaf Gordon text utilities (development)"
+ldesc: "Text utilities library used by the fastx_toolkit, from the Hannon Lab."
+external-source: libgtextutils
+

@@ -1,0 +1,9 @@
+category: Math
+build-depends: cygport 
+sdesc: "Multi-Dimensional Array Library for C++ (licensing & readmes)"
+ldesc: "Blitz++ is a C++ template class library that provides high-performance
+multidimensional array containers for scientific computing."
+skip:
+
+homepage: https://github.com/blitzpp/blitz
+license: Artistic-2.0 OR BSD-3-Clause OR LGPL-3.0-or-later

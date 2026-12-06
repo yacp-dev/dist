@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "UTF-8 Handling in Standard ISO C11 (runtime)"
+ldesc: "The c-utf8 project implements utility functions around handling
+UTF-8 in standard ISO C11."
+external-source: c-utf8
+

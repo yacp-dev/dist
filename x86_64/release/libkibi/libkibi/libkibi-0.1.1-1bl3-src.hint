@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for byte prefixes (licensing & readmes)"
+ldesc: "This library is designed for formatting sizes in bytes for display. The user
+can configure a preferred prefix style."
+skip:
+
+homepage: https://launchpad.net/libkibi
+license: ISC

@@ -1,0 +1,8 @@
+category: Libs
+requires: libjpeg-devel libmb1 libpango1.0-devel libpng-devel libX11-devel libXext-devel pkg-config
+sdesc: "Libraries for the Matchbox Desktop (development)"
+ldesc: "Matchbox is a base environment for the X Window System running on non-desktop
+embedded platforms such as handhelds, set-top boxes, kiosks and anything else
+for which screen space, input mechanisms or system resources are limited."
+external-source: libmatchbox
+

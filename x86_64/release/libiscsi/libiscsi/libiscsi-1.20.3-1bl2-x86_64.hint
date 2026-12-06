@@ -1,0 +1,6 @@
+category: Libs
+requires: CUnit cygwin libgcrypt20 libiscsi11
+sdesc: "iscsi client library and utilities (utilities)"
+ldesc: "Libiscsi is a client-side library to implement the iSCSI protocol that can be
+used to access the resources of an iSCSI target."
+

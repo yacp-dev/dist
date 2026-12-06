@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libleakbug-devel libxml2-devel
+sdesc: "GNUpdate RDF library (licensing & readmes)"
+ldesc: "The libgnurdf (GNUpdate RDF) library provides quick and easy access to RDF
+(XML Resource Description Format) files."
+skip:
+
+homepage: https://sourceforge.net/projects/gnupdate/
+license: LGPL-2.1-or-later

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Generic Security Token Exchange Client functions based on liboauth2 (licensing & readmes)"
+ldesc: "A security token exchange library which allows for exchanging arbitrary
+security tokens by calling into a remote Security Token Service (STS)."
+

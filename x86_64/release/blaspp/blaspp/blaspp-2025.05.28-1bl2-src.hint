@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport liblapack-devel libtestsweeper-devel
+sdesc: "C++ API for the Basic Linear Algebra Subroutines (licensing & readmes)"
+ldesc: "C++ API for the Basic Linear Algebra Subroutines"
+skip:
+
+homepage: https://github.com/icl-utk-edu/blaspp
+license: BSD-3-Clause

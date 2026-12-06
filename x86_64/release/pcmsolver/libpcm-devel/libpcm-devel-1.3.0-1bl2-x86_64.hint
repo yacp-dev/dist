@@ -1,0 +1,7 @@
+category: Libs
+requires: libpcm1 pkg-config
+sdesc: "API for the Polarizable Continuum Model (development)"
+ldesc: "PCMSolver is an API for solving the Polarizable Continuum Model
+electrostatic problem."
+external-source: pcmsolver
+

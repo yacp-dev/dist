@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "library to read and write files in Norwegian geodata standard format SOSI (licensing & readmes)"
+ldesc: "OpenFYBA is the source code release of the FYBA library, distributed by the
+National Mapping Authority of Norway (Statens kartverk) to read and write
+files in the National geodata standard format SOSI."
+

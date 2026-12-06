@@ -1,0 +1,6 @@
+category: Libs
+requires: libf77zmq0 pkg-config
+sdesc: "Fortran binding for ZeroMQ (development)"
+ldesc: "Fortran binding for ZeroMQ"
+external-source: f77_zmq
+

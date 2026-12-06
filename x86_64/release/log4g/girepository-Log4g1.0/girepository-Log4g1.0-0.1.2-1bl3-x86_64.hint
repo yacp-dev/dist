@@ -1,0 +1,6 @@
+category: Libs
+requires: girepository-GLib2.0 libglib2.0-devel liblog4g1.0_0
+sdesc: "GObject-based logging utility (GObject Introspection data)"
+ldesc: "This is Log4g, a port of Log4j to the GObject framework."
+external-source: log4g
+

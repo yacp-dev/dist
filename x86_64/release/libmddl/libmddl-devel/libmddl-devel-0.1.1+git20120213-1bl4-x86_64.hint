@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin-devel libmddl0 libxml2-devel pkg-config
+sdesc: "Market Data Definition Language, C library based on libxml2 (development)"
+ldesc: "Market Data Definition Language, C library based on libxml2"
+external-source: libmddl
+

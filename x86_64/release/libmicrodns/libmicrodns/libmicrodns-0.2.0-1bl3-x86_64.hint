@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Minimal mDNS resolver library (licensing & readmes)"
+ldesc: "Minimal mDNS resolver (and announcer) library."
+

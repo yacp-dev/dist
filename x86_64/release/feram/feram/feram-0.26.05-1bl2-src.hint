@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport gcc-fortran gnuplot-base libfftw3-devel liblapack-devel
+sdesc: "Fast molecular dynamics (MD) simulator for bulk and thin-film ferroelectrics"
+ldesc: "Fast molecular dynamics (MD) simulator for bulk and thin-film ferroelectrics"
+skip:
+
+homepage: https://sourceforge.net/projects/loto/
+license: GPL-3.0-or-later

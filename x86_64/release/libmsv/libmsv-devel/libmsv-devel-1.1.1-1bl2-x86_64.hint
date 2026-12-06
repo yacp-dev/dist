@@ -1,0 +1,6 @@
+category: Libs
+requires: libmsv1 pkg-config
+sdesc: "Monkeysphere validation library (development)"
+ldesc: "Monkeysphere validation library"
+external-source: libmsv
+

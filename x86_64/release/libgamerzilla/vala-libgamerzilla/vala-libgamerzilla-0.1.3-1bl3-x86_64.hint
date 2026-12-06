@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for updating trophy information in hubzilla (vala bindings)"
+ldesc: "Library for updating trophy information in hubzilla"
+external-source: libgamerzilla
+

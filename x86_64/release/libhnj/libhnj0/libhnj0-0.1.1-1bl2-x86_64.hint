@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Libhnj Library (runtime)"
+ldesc: "Libhnj is a library for high quality hyphenation and justification."
+external-source: libhnj
+

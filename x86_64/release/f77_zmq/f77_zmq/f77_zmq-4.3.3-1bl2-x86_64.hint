@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Fortran binding for ZeroMQ (licensing & readmes)"
+ldesc: "Fortran binding for ZeroMQ"
+

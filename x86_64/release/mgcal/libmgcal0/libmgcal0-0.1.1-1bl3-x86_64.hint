@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgomp1
+sdesc: "Support library for geomagnetic field calculation (runtime)"
+ldesc: "Support library for geomagnetic field calculation"
+external-source: mgcal
+
