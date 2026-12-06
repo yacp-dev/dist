@@ -512,8 +512,12 @@ normally fine as they are):
   named like the source, or all of them once their role -- `-dev`,
   shared library, a binding -- is taken off), when it fits, is adopted
   with a capital first letter and committed as `<pkg>-<ver> (shorten
-  SUMMARY)`. Say so in the one-line summary and the final report.
-  `not adopted` (exit 3) leaves `SUMMARY` to the user: in the one-line
+  SUMMARY)`, unless it says much less than the current `SUMMARY` or has
+  a word no dictionary knows (a typo?). Say so in the one-line summary
+  and the final report. `not adopted` (exit 3) leaves `SUMMARY` to the
+  user; when it names the Debian text it would have given, offer that
+  first, with the reason it gives (what it leaves out, the doubtful
+  word) and a corrected or fuller version of it. In the one-line
   summary before dispatching (and in the final report's `Left as is`),
   give up to three candidates of at most 80 characters from its
   `candidate (...)` lines (GitHub, the homepage, Debian, Repology),
