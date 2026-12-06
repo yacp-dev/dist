@@ -130,6 +130,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   `git.pld-linux.org` file URLs, to `pld-linux/<package>` on GitHub.
 - `scripts/fedora_pin_urls.sh --file F [--dry-run]` — pins a recipe's
   Fedora URLs on a branch (`raw/rawhide/f/`, `blob/`) to a commit.
+- `scripts/block_update.sh --package P --version V --blocked-by T --why-file F --unblock S ... --found-by T [--apply]` —
+  the `update-blocked` Issue, closing the draft PR and deleting the
+  branch ("Stopping"); without `--apply`, only the draft.
 - `scripts/pin_git_rev.sh --file F [--rev SHA] [--dry-run]` — adds the
   `GIT_REV` a git recipe without `GIT_TAG`/`GIT_REV` was named from
   (Step 1b, "Git HEAD").
@@ -1423,18 +1426,32 @@ Then back to Step 2: `run_decision.sh` for `<pkg>-<ver>`, then rerun or dispatch
   and the recipe changes already worked out on the branch. Then ask
   whether to skip the update.
   If the user chooses to skip the update, record it so later dispatches
-  are refused: file an Issue in yacp-dev/dist labelled `update-blocked`
-  whose body starts with `<!-- dorgann-meta: {"package":"<pkg>"} -->` and
-  says what blocks it and how to unblock (yacp-dev/dist#91 is the
-  model). Show the user the Issue draft before filing it. Its "To
-  unblock" section lists only what resolves the blocking dependency
-  (port or publish it) and closing the Issue, ending with a bare "Bump
-  <pkg>"; no recipe changes for the bump (patches, DLL names,
-  `BUILD_REQUIRES`, `LICENSE`): those are the next bump's business. Then
-  close the draft PR, pointing it at the Issue, and delete
-  the branch (`gh api -X DELETE
-  repos/yacp-dev/ports/git/refs/heads/dorgann/<pkg>-<ver>`, plus the
-  local one in `$ports`): the closed PR keeps its diff.
+  are refused, with `scripts/block_update.sh`. Write the Issue's "Why"
+  into a file in the scratchpad: what the new version requires (the
+  build file line), and what Cygwin curr and dist.yacp.dev have instead.
+  Then run it without `--apply`:
+
+  ```bash
+  scripts/block_update.sh --package <pkg> --version <ver> \
+    --blocked-by '<dep> >= <ver>' --why-file <scratchpad>/<pkg>-why.md \
+    --unblock 'Port <dep> >= <ver> to yacp-dev/ports and publish it on dist.yacp.dev' \
+    --found-by '<run URL> (attempted <ver>, failed with `<error>`)'
+  ```
+
+  It prints the Issue draft in the shape of the earlier ones
+  (yacp-dev/dist#91 is the model) and what it would do next. Show the
+  user that draft before going on. `--unblock` lists only what resolves
+  the blocking dependency (port or publish it). The script adds "Close
+  this Issue." and a bare "Bump <pkg>." itself, and refuses a bump step
+  of yours: recipe changes for the bump (patches, DLL names,
+  `BUILD_REQUIRES`, `LICENSE`) are the next bump's business. Once the
+  user OKs the draft, rerun it with `--apply`. That files the Issue
+  (label `update-blocked`, `dorgann-meta` comment), closes the draft PR
+  with `Blocked by <Issue URL>`, and deletes the branch on GitHub and in
+  `$ports`. The closed PR keeps its diff. It refuses, changing nothing,
+  when the package is already blocked, when the branch is checked out in
+  a worktree (remove it first, Step 4), or when the local branch has a
+  commit newer than GitHub's.
 
 When stopping without success, report in the format of "Final report"
 below (a lean report is fine, but always include the PR/Run links and
