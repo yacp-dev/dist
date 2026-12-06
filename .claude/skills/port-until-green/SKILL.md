@@ -297,7 +297,7 @@ or `reset --hard` there can wipe their work. Branch work goes in a
 per-session worktree (Step 4).
 
 **Git snapshots** (`inherit git` with a literal `GIT_REV`, versioned
-`<base>+git<YYYYMMDD>`, e.g. `sfparse-0.0.0+git20251223`) take a different
+`<base>+git<YYYYMMDD>`, e.g. `foo-0.0.0+git20251223`) take a different
 path: they track upstream HEAD, not releases, so in `latest` mode skip
 the Repology lookup (pass no `--version` below), and don't bump them
 with the workflow's version bump either. (A git recipe with neither
@@ -763,8 +763,8 @@ header, then the diff) and **skip** it when:
 
 - **it removes tests or weakens them** — skips, deletes or disables a
   test, marks it XFAIL, lowers what it checks, or drops it from the
-  suite (`skip-memory-greedy-tests`, `no-lessopen-test`, "disable
-  network tests"). A longer timeout isn't a weakening, but it's a CI
+  suite ("skip memory-hungry tests", "disable network
+  tests"). A longer timeout isn't a weakening, but it's a CI
   matter, not the recipe's.
 - **it doesn't concern Cygwin x86_64** — another architecture or OS
   (arm, ppc, s390x, riscv, alpha, i386/32-bit, big-endian, Hurd,
@@ -921,10 +921,8 @@ ctest test whose own output
 says it skipped. cygport's steps run with the Windows directories left
 out of `PATH` (`scripts/cygwin_path.sh`), so a tool the recipe doesn't
 install makes a test skip itself (or fail as `command not found`)
-instead of running a same-named Windows one -- before that, ImageMagick
-tests ran System32's `convert.exe` and failed with
-`Invalid drive specification.`. For each skipped test, find why (the
-line it printed, the test script, or the build file that disabled it):
+instead of running a same-named Windows one. For each skipped test, find
+why (the line it printed, the test script, or the build file that disabled it):
 
 - A tool or library the test looks for and Cygwin has (a script's
   `command -v`, a `find_program()`/`find_package()` that drops the test)
@@ -1360,7 +1358,7 @@ and in a recipe you've just bumped even if a run didn't complain:
 Fix those as `<pkg>-<ver> (fix recipe order)`.
 
 Commit following ports' convention — `<pkg>-<ver> (fix <what>)`, e.g.
-`cpu_features-0.11.0 (fix BUILD_REQUIRES)` — and push:
+`foo-1.2.3 (fix BUILD_REQUIRES)` — and push:
 
 ```bash
 git commit -am "<pkg>-<ver> (fix BUILD_REQUIRES)"   # git add new files first

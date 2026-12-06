@@ -13,9 +13,9 @@
 # mode, doc/spec.md 4.6).
 #
 # The version date is the HEAD commit's committer date in UTC, matching
-# how earlier snapshots in ports were named (e.g. sfparse ff7f230 ->
-# +git20251223). File renames and content substitution go through
-# dorgann's own scripts/bump_version.sh, so the result is exactly what
+# how earlier snapshots in ports were named (a HEAD committed on
+# 2025-12-23 -> +git20251223). File renames and content substitution go
+# through dorgann's own scripts/bump_version.sh, so the result is exactly what
 # the workflow would have produced -- with a stand-in for util-linux's
 # `rename`, which macOS lacks.
 #
