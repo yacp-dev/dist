@@ -16,9 +16,9 @@
 #   - Attempts and fixes: one item per run with its first failed step
 #
 # What only the session knows -- why, what was fixed, what is left -- is
-# marked <<...>> for Claude to fill in or drop. The last line, after the
-# report, says whether the status pill may be cleared as far as these
-# facts go (a "Left as is" or an open question still keeps it).
+# marked <<...>> for Claude to fill in or drop. Once filled in (headings
+# and Item names kept), pill_decision.sh reads it to decide the status
+# pill.
 #
 # Usage:
 #   report_draft.sh --package P --version V [--target T] [--reused RUN] [--publish-run RUN]
@@ -253,10 +253,4 @@ if [[ "$done_word" == Stopped ]]; then
   echo "### Diagnosis and next step"
   echo
   echo "<<the current best diagnosis, what to try next, the decision needed from the user>>"
-fi
-echo
-if [[ "$done_word" == Done && "$check_verdict" != FAILED ]]; then
-  echo "pill: may be cleared, unless the report keeps a Left as is or asks a question"
-else
-  echo "pill: keep (${merge_row})"
 fi

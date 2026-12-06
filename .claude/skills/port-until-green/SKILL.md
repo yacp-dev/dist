@@ -155,6 +155,8 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
 - `scripts/report_draft.sh --package P --version V [--target T] [--reused RUN] [--publish-run RUN]` —
   the Final report with every fact GitHub and ports hold filled in
   ("Final report").
+- `scripts/pill_decision.sh --report FILE [--apply]` — whether the
+  filled-in report leaves the status pill to keep or clear ("Status pill").
 
 ### Status pill
 
@@ -165,14 +167,15 @@ Set it once, at the start of Step 1b, as the bare package name and version,
 `<pkg>-<ver>`, and leave it as is for the rest of the run: no per-phase
 updates (no `build #N running`, `fixing build #N`, `publishing`).
 
-When the run ends, clear it with `scripts/cmux_status.sh --clear` as the last
-action before reporting **only if nothing is left for the user**: the report
-has no `### Diagnosis and next step`, no `### Left as is`, and its Merge row
-is not "Not yet". Keep the pill when the report is a stop awaiting a
-decision, a new-package draft awaiting the user's review, a `cygport check`
-failure or Audit WARNING left to the user, or an open question. Clear it too
-when Step 1 stops early with nothing to follow up (already up to date,
-invalid). When the user comes back and settles the leftover, clear it then.
+When the run ends, clear it as the last action before reporting **only
+if nothing is left for the user**. `scripts/pill_decision.sh --report
+<file> --apply` decides that from the filled-in Final report ("Final
+report") and clears it when so. It keeps the pill for a stop, a
+diagnosis, a `### Left as is`, a Merge row that says "Not yet", a
+`cygport check` FAILED, a new package's compare URL, or a question to
+the user. Clear it by hand (`scripts/cmux_status.sh --clear`) when Step
+1 stops early with nothing to follow up (already up to date, invalid),
+and when the user comes back and settles the leftover.
 
 ## Step 1: Resolve the argument
 
@@ -1434,11 +1437,13 @@ It fills in the PR and Run lines, Target, `cygport check`, Merge (ready
 only when the newest run succeeded on the branch's current head, the PR
 isn't a draft, check passed or is empty, and `success_checks.sh` leaves
 nothing to look at), License, Dependencies, and one Attempts item per
-run attempt with its failed step. Replace every `<<...>>` with what the
-session knows, or drop the section it stands for. Correct a fact only
-when you know better (say why in the report). Translate it into the
-conversation's language. Its last line, `pill:`, isn't part of the
-report: it says whether the facts let the status pill be cleared.
+run attempt with its failed step. Save it in the scratchpad and replace
+every `<<...>>` there with what the session knows, or drop the section
+it stands for. Correct a fact only when you know better (say why in the
+report). Keep the headings and the table's Item names as the draft
+writes them, for `scripts/pill_decision.sh --report <file> --apply`
+("Status pill"). Then give the report to the user in the conversation's
+language, headings included.
 
 ```markdown
 ## <Done|Stopped>: <pkg>-<ver>
