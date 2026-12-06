@@ -1360,9 +1360,11 @@ and in a recipe you've just bumped even if a run didn't complain:
   - `BUILD_REQUIRES`: `python312-pip`, `python312-wheel` and the build
     backend (`python312-hatchling` with `python312-trove_classifiers`,
     `python312-flit_core`, `python312-setuptools`, ...).
-- Everything else in the order cygport uses it; each `<sub>_REQUIRES` at
-  the end, after the last `*_SUMMARY`. Show where a new variable would go
-  before writing it.
+- `src_compile`, `src_test`, and `src_install` go before `PKG_NAMES`
+  (following cygport's execution order: `compile` → `test` → `install` →
+  `package`). Everything else in the order cygport uses it; each
+  `<sub>_REQUIRES` at the end, after the last `*_SUMMARY`. Show where a
+  new variable would go before writing it.
 
 `Audit recipe`'s `== Recipe ==` warns about `PATCH_URI`'s place, the
 blank line before `LICENSE` and each `<sub>_REQUIRES`'s place
