@@ -7,11 +7,11 @@
 # login shells, so they inherit the runner's whole Windows PATH behind
 # Cygwin's /usr/bin. Whatever Cygwin itself has wins, but a tool the
 # recipe's BUILD_REQUIRES leave out is then found under C:\Windows or the
-# runner's own toolchains instead of failing as missing: a package's tests
-# ran System32's convert.exe
-# (the FAT-to-NTFS converter, "Invalid drive specification.") where they
-# meant ImageMagick's. System32 alone also has find, sort, timeout, more,
-# expand, hostname, whoami, tar, curl, ssh and a WSL bash.exe; the runner
+# runner's own toolchains instead of failing as missing: a test that
+# means ImageMagick's convert runs System32's convert.exe (the FAT-to-NTFS
+# converter, "Invalid drive specification.") instead. System32 alone
+# also has find, sort, timeout, more, expand, hostname, whoami, tar,
+# curl, ssh and a WSL bash.exe; the runner
 # image adds Windows builds of python, perl, cmake and more. Without them,
 # a missing tool fails as missing (or a test skips itself, which
 # Audit recipe's Check section reports), and the fix -- a BUILD_REQUIRES

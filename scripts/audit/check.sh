@@ -407,8 +407,8 @@ check_log_body() {
 # A skipped test passes (or isn't counted) just the same, so nothing else
 # on the run says the suite didn't cover it -- and a skip is often a
 # missing BUILD_REQUIRES in disguise: a test script that looks for a tool
-# and exits 0 when it's absent ("Missing ImageMagick, test skipped", which
-# ctest counts as Passed), or
+# and exits 0 when it's absent ("Missing foo, test skipped", which ctest
+# counts as Passed), or
 # a test upstream's build disables when an optional dependency isn't
 # there ("Not Run (Disabled)" without libxml2).
 #

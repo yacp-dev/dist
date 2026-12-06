@@ -134,9 +134,8 @@ new_basename="${pn}-${new_version}-1bl1"
 # A .cygport also gets its PV-derived variable names renamed: cygport
 # derives a PKG_NAMES entry's variable names by turning its -+. into _, so
 # `lib${PN}_${PV}` in PKG_NAMES pairs with literal names like
-# libCatch2_3_15_3_CONTENTS. Before this, the dot-wildcard sed happened to
-# match 3_15_3 and wrote back libCatch2_3.16.1_CONTENTS, an invalid name,
-# leaving the DLL in no package.
+# libfoo_1_2_3_CONTENTS. A plain version substitution would write back
+# libfoo_1.2.4_CONTENTS, an invalid name, leaving the DLL in no package.
 # Each PKG_NAMES entry is expanded the way cygport would for the old and
 # the new PV (${PV}, ${PV[n]}, $PV_MAJ, $PV_MAJ_MIN -- cygport's PV array
 # is the full version followed by its [-._]-separated parts -- plus a

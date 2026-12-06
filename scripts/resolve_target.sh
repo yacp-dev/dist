@@ -76,7 +76,7 @@ fi
 # exactly the target's version. Looked up even when master matched,
 # since a new foo-bar would otherwise be taken for master's foo at
 # version bar-<ver>. A branch can also rename an existing package's directory
-# (e.g. CheMPS2/ -> chemps2/).
+# (e.g. Foo/ -> foo/).
 branch=""
 if [[ "$original_target" =~ ^(.*)-[0-9]+bl[0-9]+$ ]]; then
   branch_candidate="${BASH_REMATCH[1]}"

@@ -21,13 +21,12 @@
 # --branch, i.e. diffed against their merge base, so changes merged
 # into master after the branch was cut aren't reverted), not from the
 # package directory name: a human's fix can rename the package
-# directory itself (e.g. JAGS/ -> jags/), and only overlaying
-# `<package>/` then left the old directory's deletion out of the PR
-# entirely -- worse, on the windows-latest runner's case-insensitive
-# NTFS, a case-only rename like that made `git rm -r jags` miss JAGS/
-# (git pathspecs are case-sensitive) while `git checkout -- jags` wrote
-# into that very same on-disk directory, leaving both versions'
-# .cygport files side by side.
+# directory itself (e.g. Foo/ -> foo/), and overlaying only `<package>/`
+# would leave the old directory's deletion out of the PR. Worse, on the
+# windows-latest runner's case-insensitive NTFS, a case-only rename
+# makes `git rm -r foo` miss Foo/ (git pathspecs are case-sensitive)
+# while `git checkout -- foo` writes into that very same on-disk
+# directory, leaving both versions' .cygport files side by side.
 # Removals (including a rename's old path) are `git rm`'d and
 # everything else is checked out from the branch, all of it staged
 # here: create-pull-request commits the whole index, so a deletion
