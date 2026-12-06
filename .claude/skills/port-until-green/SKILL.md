@@ -145,7 +145,7 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   delete remote branch, pull master in `$PORTS_DIR`, verify no diff, and delete
   local branch ("Merging").
 - `scripts/format_build_requires.sh --dir DIR --file FILE` — rewrites
-  `BUILD_REQUIRES` and `PATCH_URI` into one entry per tab-indented line.
+  `BUILD_REQUIRES`, `PATCH_URI`, and `DOCS` into one entry per tab-indented line.
 - `scripts/add_build_requires.sh --file F PKG ...` — adds packages to
   `BUILD_REQUIRES` in that form (sorted place in a sorted list, else the
   end; a new one after the LICENSE block). Use it for every addition
@@ -1348,7 +1348,8 @@ and in a recipe you've just bumped even if a run didn't complain:
 - `LICENSE`, `LICENSE_SPDX`, `LICENSE_URI` after `DESCRIPTION`, one blank
   line between, and before `BUILD_REQUIRES`.
 - `BUILD_REQUIRES` tab-indented, one package per line, even a short list;
-  `PATCH_URI` (one patch per line) and `CYGCMAKE_ARGS` (one option per line) the same.
+  `PATCH_URI` (one patch per line), `CYGCMAKE_ARGS` (one option per line), and
+  `DOCS` (one file per line) the same.
 - In a pure Python package (`inherit python-wheel`):
   - Set `PYTHON_WHEEL_VERSIONS="3.12"` on the line immediately before `inherit python-wheel` (yacp only targets the newest default Python 3.12, no multi-version builds).
   - Drop the virtual meta-package at the end of the recipe:
