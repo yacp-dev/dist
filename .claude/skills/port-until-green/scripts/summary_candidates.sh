@@ -67,6 +67,8 @@ add() {  # source text
   local text
   text="$(tr -s ' \t\n' ' ' <<<"$2" | sed 's/^ //; s/ $//; s/\.$//')"
   [[ -n "$text" ]] || return 0
+  # An unexpanded substitution (Debian's ${source:Synopsis}) says nothing.
+  [[ "$text" != *'${'* ]] || return 0
   candidates+=("$1"$'\t'"$text")
 }
 

@@ -56,8 +56,10 @@
 #      python3-devel pulls in, and python CONTENTS not pinned to it. A
 #      build on a superseded Python goes green, so no run would say so.
 #   6b. Whether SUMMARY is over 80 characters, and if so, the short
-#      descriptions GitHub, the homepage, Debian and Repology give, as
-#      candidates for a shorter one (summary_candidates.sh).
+#      descriptions GitHub, the homepage, Debian and Repology give
+#      (summary_candidates.sh). Debian's description of the whole package,
+#      when it fits, is adopted and committed as <pkg>-<ver> (shorten
+#      SUMMARY) (adopt_debian_summary.sh); otherwise they are candidates.
 #   6c. dorgann's audit/recipe_lint.sh on the bumped recipe and the new
 #      source, the same checks as Audit recipe's Recipe section (the
 #      .src.patch is also searched for the version before the bump).
@@ -72,7 +74,7 @@
 #      and any dorgann/<dep>-* branch: one upstream has moved past may
 #      have to be ported first.
 #
-# Only reports: nothing beyond the bump is changed, and nothing is
+# Only reports, beyond the bump and the fixes committed above; nothing is
 # pushed. Git snapshots (literal GIT_REV) go through git_snapshot_bump.sh
 # instead.
 #
@@ -578,10 +580,21 @@ else
 fi
 
 # 6b. SUMMARY: over 80 characters, the short descriptions upstream and the
-# distros give, as candidates for the user (summary_candidates.sh).
+# distros give (summary_candidates.sh); Debian's whole-package one is
+# adopted and committed, the rest left for the user (adopt_debian_summary.sh).
 echo
 echo "== SUMMARY =="
-bash "$here/summary_candidates.sh" --recipe "$cygport" --package "$package" || echo "couldn't check SUMMARY -- check by hand"
+summary_rc=0
+bash "$here/adopt_debian_summary.sh" --recipe "$cygport" --package "$package" || summary_rc=$?
+if ! git -C "$wt" diff --quiet -- "$package"; then
+  git -C "$wt" add -A -- "$package"
+  git -C "$wt" commit -q -m "$package-$version (shorten SUMMARY)"
+  echo "committed: $package-$version (shorten SUMMARY)"
+fi
+case "$summary_rc" in
+  0|3) ;;
+  *) echo "couldn't check SUMMARY -- check by hand" ;;
+esac
 
 # 6c. What ports' recipes keep a certain way and no build checks: the
 # same audit/recipe_lint.sh as Audit recipe's Recipe section, so these

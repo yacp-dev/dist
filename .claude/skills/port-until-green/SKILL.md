@@ -113,6 +113,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
 - `scripts/summary_candidates.sh --recipe F [--package P]` — whether
   `SUMMARY` is over 80 characters, with shorter descriptions from GitHub,
   the homepage, Debian and Repology (Step 1b, "SUMMARY").
+- `scripts/adopt_debian_summary.sh --recipe F [--package P] [--dry-run]` —
+  the same, adopting Debian's whole-package description when one fits
+  (Step 1b, "SUMMARY").
 - `scripts/unused_cmake_args.sh --recipe F --source DIR [--old-source DIR]`,
   `scripts/cmake_min_version.sh --recipe F --source DIR` — run by the
   preflight; usable on their own.
@@ -257,8 +260,8 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    `SUMMARY` is at most 80 characters (the value, without `SUMMARY="`):
    take it from the GitHub description or the homepage when one fits,
    and otherwise shorten it as under "SUMMARY" in Step 1b
-   (`scripts/summary_candidates.sh --recipe <cygport>`), giving the
-   candidates in step 3's report.
+   (`scripts/adopt_debian_summary.sh --recipe <cygport>`), giving the
+   candidates in step 3's report when it adopts none.
    The template's `lib<name>0` names assume a plain `lib`-prefixed
    runtime; fix them when upstream says otherwise. Follow ports' style
    (a similar recipe there is the best reference). No README:
@@ -504,24 +507,23 @@ normally fine as they are):
     go in a recipe" (Step 4). The recipe lint checks all but
     `BUILD_REQUIRES`.
 - **SUMMARY** — `summary: N chars (over 80)` → the value of `SUMMARY`
-  is too long. The report lists, as `candidate (...)` lines, the short
-  descriptions the GitHub repository, the homepage, Debian
-  (`debian/control`) and Repology give, each with its length (`fits`
-  when at most 80). Prioritize Debian first: if a Debian candidate is
-  marked `fits` and describes the package as a whole (not a
-  `-dev`/bindings subpackage's), adopt it (capitalizing its first letter) and commit as
-  `<pkg>-<ver> (shorten SUMMARY)` (noting it in the one-line summary
-  and final report). Otherwise, don't change `SUMMARY` on your own: in
-  the one-line summary before dispatching (and in the final report's
-  `Left as is`), give the user up to three candidates of at most 80
-  characters: those marked `fits` that describe the package as a
-  whole (not a `-dev`/bindings subpackage's), and, when none says
-  what upstream's own text does, a shortened version of upstream's
-  wording. Each with its length and source. Once the user picks one,
-  commit it as `<pkg>-<ver> (shorten SUMMARY)`. Always capitalize the first
-  letter of `SUMMARY` (unless it starts with a lowercase proper name or
-  command name). Other `*_SUMMARY`
-  variables that only append to `${SUMMARY}` follow it.
+  is too long. The preflight runs `scripts/adopt_debian_summary.sh`:
+  Debian's description of the package as a whole (the binary package
+  named like the source, or all of them once their role -- `-dev`,
+  shared library, a binding -- is taken off), when it fits, is adopted
+  with a capital first letter and committed as `<pkg>-<ver> (shorten
+  SUMMARY)`. Say so in the one-line summary and the final report.
+  `not adopted` (exit 3) leaves `SUMMARY` to the user: in the one-line
+  summary before dispatching (and in the final report's `Left as is`),
+  give up to three candidates of at most 80 characters from its
+  `candidate (...)` lines (GitHub, the homepage, Debian, Repology),
+  those marked `fits` that describe the package as a whole, and, when
+  none says what upstream's own text does, a shortened version of
+  upstream's wording, each with its length and source. Once the user
+  picks one, commit it as `<pkg>-<ver> (shorten SUMMARY)`. Always
+  capitalize the first letter of `SUMMARY` (unless it starts with a
+  lowercase proper name or command name). Other `*_SUMMARY` variables
+  that only append to `${SUMMARY}` follow it.
 - **gettext** — `configure.ac` (as patched) mentions `AM_GNU_GETTEXT`,
   `AM_ICONV` or `AC_GGZ_INTL` (cygport greps the text, so a comment or an
   `m4_ifdef` counts) and `BUILD_REQUIRES` lacks `gettext-devel` → add it
@@ -671,8 +673,9 @@ already has them.
   - `== Recipe`: a missing `LICENSE*` → "Missing LICENSE"; `inherit git`
     with no pin → "Git HEAD" under Step 1b (the run built whatever HEAD
     was); `summary: N chars (over 80)` → "SUMMARY" under Step 1b
-    (propose the candidates; the PR stays ready, so it doesn't hold up the
-    merge verdict once the user has seen them).
+    (`adopt_debian_summary.sh --recipe <cygport>`, else propose the
+    candidates; the PR stays ready, so it doesn't hold up the merge
+    verdict once the user has seen them).
   - `== Audit` and `== PR body`, by section:
 
     | Section / block | What it means → the fix |
