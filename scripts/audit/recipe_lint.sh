@@ -116,6 +116,21 @@ if (%fed) {
   ok_("Recipe: no Fedora URL on a branch");
 }
 
+# Debian URLs with variables.
+my %deb;
+for my $l (@lines) {
+  next if $l =~ /^\s*#/;
+  while ($l =~ m{(https?://sources\.debian\.org/[^\s"#\x27]*)}g) {
+    my $u = $1;
+    $deb{$u} = 1 if $u =~ /\$/;
+  }
+}
+if (%deb) {
+  warn_("$_ uses variables in a Debian URL -- write literal package name and Debian version instead (port-until-green\x27s debian_expand_urls.sh rewrites it)") for sort keys %deb;
+} else {
+  ok_("Recipe: no variables in Debian URLs");
+}
+
 # First SRC_URI entry.
 my ($src_uri) = map { $_->{value} } grep { $_->{name} eq "SRC_URI" && $_->{op} eq "=" } @assign;
 if (defined $src_uri) {

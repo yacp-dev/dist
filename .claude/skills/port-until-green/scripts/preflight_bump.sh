@@ -28,6 +28,9 @@
 #      bot challenge page instead of the file.
 #      Fedora URLs on a branch are pinned to a commit (fedora_pin_urls.sh),
 #      as <pkg>-<ver> (pin Fedora patch in PATCH_URI): a branch moves on.
+#      Debian URLs with variables (${PN}, ${PV}, ...) are expanded to
+#      literal values (debian_expand_urls.sh), as <pkg>-<ver> (expand
+#      variables in Debian PATCH_URI): Debian versions rarely track PV.
 #      A git recipe with neither GIT_TAG nor GIT_REV gets GIT_REV, the
 #      commit its version was named from (pin_git_rev.sh), as <pkg>-<ver>
 #      (pin GIT_REV): unpinned, it builds whatever HEAD is.
@@ -227,6 +230,22 @@ if grep -qE 'src\.fedoraproject\.org/rpms/[^/]+/(blob/|raw/([^/]{0,39}|[^/]*[^0-
     echo "WARNING: Fedora changed a file above since the recipe took it -- check it is the same patch (Patches below tells whether it applies)"
   fi
   (( fedora_rc == 0 )) || echo "WARNING: some Fedora URLs are left on a branch (above) -- pin them by hand"
+fi
+
+# 1d2. Debian URLs with variables (${PN}, ${PV}, ...) -> literal values:
+# Debian versions rarely track PV, so variables break on bumps or point
+# at the wrong Debian revision.
+if grep -qE 'sources\.debian\.org/[^[:space:]"'\'']*\$' "$cygport"; then
+  echo
+  echo "== Debian URLs =="
+  debian_rc=0
+  bash "$here/debian_expand_urls.sh" --file "$cygport" 2>&1 || debian_rc=$?
+  if ! git -C "$wt" diff --quiet -- "$package"; then
+    git -C "$wt" add -A -- "$package"
+    git -C "$wt" commit -q -m "$package-$version (expand variables in Debian PATCH_URI)"
+    echo "committed: $package-$version (expand variables in Debian PATCH_URI)"
+  fi
+  (( debian_rc == 0 )) || echo "WARNING: some Debian URLs still contain variables (above) -- expand them by hand"
 fi
 
 # 1e. inherit git with neither GIT_TAG nor GIT_REV builds whatever HEAD

@@ -133,6 +133,8 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   `git.pld-linux.org` file URLs, to `pld-linux/<package>` on GitHub.
 - `scripts/fedora_pin_urls.sh --file F [--dry-run]` — pins a recipe's
   Fedora URLs on a branch (`raw/rawhide/f/`, `blob/`) to a commit.
+- `scripts/debian_expand_urls.sh --file F [--dry-run]` — expands `${PN}`,
+  `${PV}`, etc. in a recipe's Debian `PATCH_URI` URLs to literal values.
 - `scripts/block_update.sh --package P --version V --blocked-by T --why-file F --unblock S ... --found-by T [--apply]` —
   the `update-blocked` Issue, closing the draft PR and deleting the
   branch ("Stopping"); without `--apply`, only the draft.
@@ -1341,9 +1343,8 @@ and in a recipe you've just bumped even if a run didn't complain:
   - Debian: use literal package names and Debian versions in `PATCH_URI`
     (e.g. `https://sources.debian.org/data/main/v/velvet/1.2.10%2Bdfsg1-9/debian/patches/...`),
     never `${PN}`, `${PN:0:1}`, or `${PV}` — Debian versions rarely stay
-    in sync with yacp's `PV`. When updating or rebuilding a recipe that
-    already has variables in Debian `PATCH_URI` URLs, expand them to
-    literals (`<pkg>-<ver> (expand variables in Debian PATCH_URI)`).
+    in sync with yacp's `PV` (`scripts/debian_expand_urls.sh --file <cygport>`,
+    `<pkg>-<ver> (expand variables in Debian PATCH_URI)`).
 - `LICENSE`, `LICENSE_SPDX`, `LICENSE_URI` after `DESCRIPTION`, one blank
   line between, and before `BUILD_REQUIRES`.
 - `BUILD_REQUIRES` tab-indented, one package per line, even a short list;
