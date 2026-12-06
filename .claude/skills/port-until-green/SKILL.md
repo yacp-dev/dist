@@ -152,6 +152,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   to `SRC_URI` (Step 1b).
 - `scripts/cmux_status.sh "<text>"` / `--clear` — the status pill (below;
   a no-op outside cmux).
+- `scripts/report_draft.sh --package P --version V [--target T] [--reused RUN] [--publish-run RUN]` —
+  the Final report with every fact GitHub and ports hold filled in
+  ("Final report").
 
 ### Status pill
 
@@ -1475,6 +1478,23 @@ End every run — on success and on stopping alike, and also when Step 1
 stops early (already up to date, blocked, invalid) — with this shaped
 report, in the conversation's language. One report, not a running log:
 the conversation already holds the details, the report is the summary.
+
+Start from the draft, so no row is left out and its facts are read off
+GitHub rather than remembered:
+
+```bash
+scripts/report_draft.sh --package <pkg> --version <ver> [--target <pkg>-<ver>-<rel>] [--reused <run id>] [--publish-run <run id>]
+```
+
+It fills in the PR and Run lines, Target, `cygport check`, Merge (ready
+only when the newest run succeeded on the branch's current head, the PR
+isn't a draft, check passed or is empty, and `success_checks.sh` leaves
+nothing to look at), License, Dependencies, and one Attempts item per
+run attempt with its failed step. Replace every `<<...>>` with what the
+session knows, or drop the section it stands for. Correct a fact only
+when you know better (say why in the report). Translate it into the
+conversation's language. Its last line, `pill:`, isn't part of the
+report: it says whether the facts let the status pill be cleared.
 
 ```markdown
 ## <Done|Stopped>: <pkg>-<ver>
