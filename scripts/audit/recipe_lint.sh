@@ -8,7 +8,7 @@
 #   - CYGCONF_ARGS passes --enable-maintainer-mode (a leftover of local
 #     packaging; nothing needs it now)
 #   - a Fedora URL on a branch (raw/rawhide/f/, raw/f42/f/) instead of a
-#     commit, which moves on under the recipe
+#     commit, which moves on under the recipe, or a blob/ (HTML) one
 #   - the first SRC_URI entry has a #/<name> rename, which cygport copies
 #     into the README as is
 #   - a DESCRIPTION line is wider than 80 columns
@@ -106,12 +106,12 @@ if (@mm) {
 my %fed;
 for my $l (@lines) {
   next if $l =~ /^\s*#/;
-  while ($l =~ m{(https?://src\.fedoraproject\.org/rpms/[^/\s"]+/raw/([^/\s"]+)/f/[^\s"]*)}g) {
-    $fed{$1} = 1 unless $2 =~ /^[0-9a-f]{40}$/;
+  while ($l =~ m{(https?://src\.fedoraproject\.org/rpms/[^/\s"]+/(raw|blob)/([^/\s"]+)/f/[^\s"#]*)}g) {
+    $fed{$1} = 1 unless $2 eq "raw" && $3 =~ /^[0-9a-f]{40}$/;
   }
 }
 if (%fed) {
-  warn_("$_ is on a Fedora branch, which moves on -- pin it to a commit (.../raw/<commit>/f/...)") for sort keys %fed;
+  warn_("$_ is on a Fedora branch, which moves on (or is blob/, the HTML page) -- pin it to a commit, .../raw/<commit>/f/... (port-until-green\x27s fedora_pin_urls.sh rewrites it)") for sort keys %fed;
 } else {
   ok_("Recipe: no Fedora URL on a branch");
 }

@@ -26,6 +26,8 @@
 #      git.pld-linux.org file URLs likewise (pld_github_urls.sh), as
 #      <pkg>-<ver> (take PLD patches from GitHub): that gitweb serves a
 #      bot challenge page instead of the file.
+#      Fedora URLs on a branch are pinned to a commit (fedora_pin_urls.sh),
+#      as <pkg>-<ver> (pin Fedora patch in PATCH_URI): a branch moves on.
 #   2. The new version's source, from the bumped recipe's SRC_URI (or
 #      GIT_URI + GIT_TAG), unpacked into <work>/origsrc/ like cygport's
 #      prep does.
@@ -196,6 +198,27 @@ if grep -qE 'git\.pld-linux\.org/[^[:space:]"]*[?;&]f=' "$cygport"; then
     echo "committed: $package-$version (take PLD patches from GitHub)"
   fi
   (( pld_rc == 0 )) || echo "WARNING: some git.pld-linux.org URLs are left (above) -- rewrite them by hand"
+fi
+
+# 1d. Fedora URLs on a branch (raw/rawhide/f/, blob/) -> pinned to the
+# commit that serves the same file now, so the download can't change
+# under the recipe. Pinning changes nothing about this build, so it is
+# committed; a file Fedora changed since the recipe took it is flagged.
+if grep -qE 'src\.fedoraproject\.org/rpms/[^/]+/(blob/|raw/([^/]{0,39}|[^/]*[^0-9a-f/][^/]*)/f/)' "$cygport"; then
+  echo
+  echo "== Fedora URLs =="
+  fedora_rc=0
+  fedora_out="$(bash "$here/fedora_pin_urls.sh" --file "$cygport" 2>&1)" || fedora_rc=$?
+  printf '%s\n' "$fedora_out"
+  if ! git -C "$wt" diff --quiet -- "$package"; then
+    git -C "$wt" add -A -- "$package"
+    git -C "$wt" commit -q -m "$package-$version (pin Fedora patch in PATCH_URI)"
+    echo "committed: $package-$version (pin Fedora patch in PATCH_URI)"
+  fi
+  if grep -q 'changed since the recipe' <<<"$fedora_out"; then
+    echo "WARNING: Fedora changed a file above since the recipe took it -- check it is the same patch (Patches below tells whether it applies)"
+  fi
+  (( fedora_rc == 0 )) || echo "WARNING: some Fedora URLs are left on a branch (above) -- pin them by hand"
 fi
 
 # 2. Source. The variables cygport needs to place the source and the

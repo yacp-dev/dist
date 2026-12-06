@@ -128,6 +128,8 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   commit ("Where things go in a recipe", Step 4).
 - `scripts/pld_github_urls.sh --file F [--dry-run]` — the same for
   `git.pld-linux.org` file URLs, to `pld-linux/<package>` on GitHub.
+- `scripts/fedora_pin_urls.sh --file F [--dry-run]` — pins a recipe's
+  Fedora URLs on a branch (`raw/rawhide/f/`, `blob/`) to a commit.
 - `scripts/merge_pr.sh <PR | pkg-ver | branch>` — rebase & merge on GitHub,
   delete remote branch, pull master in `$PORTS_DIR`, verify no diff, and delete
   local branch ("Merging").
@@ -577,7 +579,7 @@ normally fine as they are):
   `scripts/audit/recipe_lint.sh`, the same checks as Audit recipe's
   `== Recipe ==` section, so each `WARNING:` there would come back after
   the run. Fix each as the rule it names says (a Fedora branch URL →
-  pin it to the commit `distro_patches.sh` prints; the first `SRC_URI`
+  `fedora_pin_urls.sh`, which the preflight runs itself; the first `SRC_URI`
   entry's `#/` → "Where things go in a recipe"; `DESCRIPTION` → fold it
   at 80 columns; `SUMMARY` → "SUMMARY" above; python-wheel → "Pure
   Python packages" above; `verbose` → Step 4; the `.src.patch`'s version
@@ -1331,9 +1333,16 @@ and in a recipe you've just bumped even if a run didn't complain:
   (`GIT_REV`, `GIT_TAG`, ...).
 - A Fedora patch in `PATCH_URI` pinned to a commit (`.../raw/<commit>/f/...`,
   the URL `distro_patches.sh` prints), not `raw/rawhide/f/`, which moves
-  on. One inherited from master gets pinned on the bump too, once the
-  pinned file is checked to be the same patch, in its own commit,
-  `<pkg>-<ver> (pin Fedora patch in PATCH_URI)`.
+  on. One inherited from master gets pinned on the bump too:
+  `scripts/fedora_pin_urls.sh --file <cygport>` pins each to the newest
+  commit on its branch that touched the file (the content the branch
+  URL serves now; `master`/`main` fall back to `rawhide`); the preflight
+  runs it and commits `<pkg>-<ver> (pin Fedora patch in PATCH_URI)`. A
+  line it marks `changed since the recipe's last change on master` is a
+  patch Fedora changed after the recipe took it: check it is still the
+  same patch (that it applies, and does what the recipe took it for),
+  and if not, take the commit the recipe meant instead. On a branch that
+  already existed, run it and commit the same way.
 - A Gentoo file (`PATCH_URI`, `SRC_URI`) from the GitHub mirror pinned to a
   commit (`https://raw.githubusercontent.com/gentoo/gentoo/<commit>/<path>`,
   `gentoo/guru` for GURU), never `gitweb.gentoo.org`: gitweb answers 503
