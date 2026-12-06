@@ -1004,10 +1004,15 @@ LICENSE_URI="COPYING"
   without redirect.
 
 If the source contradicts itself (the headers don't match the license
-file) or uses a custom or non-SPDX license, don't guess. Leave it out and
-tell the user what you found. When the license is clear but the source
-lacks a standalone license file, use the SPDX website URL above rather
-than leaving it out or pointing to a code or build file.
+file) or uses a custom or non-SPDX license, don't guess. Leave `LICENSE`
+out, insert a brief comment in the recipe at the position where `LICENSE`
+would go (after `DESCRIPTION`, separated by a blank line) explaining why
+it cannot be expressed in SPDX (and when you determine this, add the
+comment right away — before dispatching if found in preflight, or as
+`<pkg>-<ver> (document missing LICENSE)`), and tell the user what you
+found. When the license is clear but the source lacks a standalone license
+file, use the SPDX website URL above rather than leaving it out or
+pointing to a code or build file.
 A license that forbids redistributing binaries (non-commercial only, "may
 not be redistributed without approval") also needs `YACP_NO_REDISTRIBUTE=1`
 in the recipe, with a comment saying why, once the user has decided on the
