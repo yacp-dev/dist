@@ -796,17 +796,17 @@ it's an extra, not the job. Where they do make the same change, remove
 those lines from the `.src.patch` hunk (keep the rest of it) and check
 again that it applies on top of the candidate.
 
-Add the ones that apply to the end of `PATCH_URI` with the pinned URL the
-script printed, as it is (never a branch URL, `gitweb.gentoo.org` or
+Add the ones that apply to the end of `PATCH_URI` with the pinned URL
+the script printed, as it is (never a branch URL, `gitweb.gentoo.org` or
 `git.pld-linux.org`: see "Where things go in a recipe"). Commit them on
-their own, as `<pkg>-<ver> (add distro patches)`, with one line per patch in the body saying what it fixes. If
-a later run fails because of one, drop it rather than fixing it, and say
-so in the report. On a re-run of a branch whose `PATCH_URI` already
-adds URLs pinned for this version to master's, this was done before;
-don't repeat it. (Pinned URLs already in master's `PATCH_URI` — as a
-rebuild usually has, from the version's original bump — don't count:
-they're the "already there" case above, and the newer revisions may
-carry more.)
+their own, as `<pkg>-<ver> (add distro patches)`, with one line per
+patch in the body saying what it fixes. If a later run fails because of
+one, drop it rather than fixing it, and say so in the report. On a
+re-run of a branch whose `PATCH_URI` already adds URLs pinned for this
+version to master's, this was done before; don't repeat it. (Pinned URLs
+already in master's `PATCH_URI` — as a rebuild usually has, from the
+version's original bump — don't count: they're the "already there" case
+above, and the newer revisions may carry more.)
 
 ### Test suite failures
 
