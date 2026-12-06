@@ -141,6 +141,10 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   local branch ("Merging").
 - `scripts/format_build_requires.sh --dir DIR --file FILE` — rewrites
   `BUILD_REQUIRES` and `PATCH_URI` into one entry per tab-indented line.
+- `scripts/add_build_requires.sh --file F PKG ...` — adds packages to
+  `BUILD_REQUIRES` in that form (sorted place in a sorted list, else the
+  end; a new one after the LICENSE block). Use it for every addition
+  below.
 - `scripts/new_recipe.sh --package P --version V --source URL --homepage URL [--dry-run]` —
   a draft recipe for a package not in ports ("New packages", Step 1).
 - `scripts/decompose_patch.py --patch P [--dest DIR] [--cygport FILE] [--drop-patch]` —
@@ -1140,7 +1144,8 @@ unpushed commits would be lost.
 
 Edit only files under the package directory. Common fixes:
 
-- **Missing build dependency** → add the package to `BUILD_REQUIRES`. The
+- **Missing build dependency** → add the package to `BUILD_REQUIRES`
+  (`scripts/add_build_requires.sh --file <cygport> <pkg>`). The
   workflow installs whatever `BUILD_REQUIRES` lists (via `cygport vars`,
   see `scripts/cygport_depends.sh`) from both the Cygwin mirror and
   dist.yacp.dev, so this is the fix — not `-f cygwin_packages=`, which
