@@ -811,7 +811,8 @@ again that it applies on top of the candidate.
 
 Add the ones that apply to the end of `PATCH_URI` with the pinned URL
 the script printed, as it is (never a branch URL, `gitweb.gentoo.org` or
-`git.pld-linux.org`: see "Where things go in a recipe"). Commit them on
+`git.pld-linux.org`, and never `${PN}`/`${PV}` variables in Debian URLs:
+see "Where things go in a recipe"). Commit them on
 their own, as `<pkg>-<ver> (add distro patches)`, with one line per
 patch in the body saying what it fixes. If a later run fails because of
 one, drop it rather than fixing it, and say so in the report. On a
@@ -1337,6 +1338,12 @@ and in a recipe you've just bumped even if a run didn't complain:
     `git.pld-linux.org`, which serves a bot challenge page instead of the
     file (`scripts/pld_github_urls.sh --file <cygport>`, `<pkg>-<ver>
     (take PLD patches from GitHub)`).
+  - Debian: use literal package names and Debian versions in `PATCH_URI`
+    (e.g. `https://sources.debian.org/data/main/v/velvet/1.2.10%2Bdfsg1-9/debian/patches/...`),
+    never `${PN}`, `${PN:0:1}`, or `${PV}` — Debian versions rarely stay
+    in sync with yacp's `PV`. When updating or rebuilding a recipe that
+    already has variables in Debian `PATCH_URI` URLs, expand them to
+    literals (`<pkg>-<ver> (expand variables in Debian PATCH_URI)`).
 - `LICENSE`, `LICENSE_SPDX`, `LICENSE_URI` after `DESCRIPTION`, one blank
   line between, and before `BUILD_REQUIRES`.
 - `BUILD_REQUIRES` tab-indented, one package per line, even a short list;
