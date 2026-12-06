@@ -509,8 +509,12 @@ normally fine as they are):
   is too long. The report lists, as `candidate (...)` lines, the short
   descriptions the GitHub repository, the homepage, Debian
   (`debian/control`) and Repology give, each with its length (`fits`
-  when at most 80). Don't change `SUMMARY` on your own: in the
-  one-line summary before dispatching (and in the final report's
+  when at most 80). Prioritize Debian first: if a Debian candidate is
+  marked `fits` and describes the package as a whole (not a
+  `-dev`/bindings subpackage's), adopt it and commit as
+  `<pkg>-<ver> (shorten SUMMARY)` (noting it in the one-line summary
+  and final report). Otherwise, don't change `SUMMARY` on your own: in
+  the one-line summary before dispatching (and in the final report's
   `Left as is`), give the user up to three candidates of at most 80
   characters: those marked `fits` that describe the package as a
   whole (not a `-dev`/bindings subpackage's), and, when none says
