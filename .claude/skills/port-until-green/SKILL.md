@@ -1220,7 +1220,9 @@ Edit only files under the package directory. Common fixes:
   generate the `.pc` inside that `CMakeLists.txt` with `file(WRITE ...)`.
   Never add a new `.pc` or `.pc.in` file (in `SRC_URI` or the
   `.src.patch`), and no `configure_file()` of one. The same goes for a
-  `.pc` the `.src.patch` adds to upstream's `CMakeLists.txt`.
+  `.pc` the `.src.patch` adds to upstream's `CMakeLists.txt`. Do not
+  wrap the `.pc` generation in `if(CYGWIN)` (or similar platform
+  guards): generate and install it unconditionally.
   Escape the `${...}` that pkg-config expands (`\${prefix}`), let CMake
   expand the rest, and give it `Requires` (or `Requires.private`) for what its
   public headers include:
