@@ -1349,9 +1349,15 @@ and in a recipe you've just bumped even if a run didn't complain:
     `<pkg>-<ver> (expand variables in Debian PATCH_URI)`).
 - `LICENSE`, `LICENSE_SPDX`, `LICENSE_URI` after `DESCRIPTION`, one blank
   line between, and before `BUILD_REQUIRES`.
-- `BUILD_REQUIRES` tab-indented, one package per line, even a short list;
-  `PATCH_URI` (one patch per line), `CYGCMAKE_ARGS` (one option per line), and
-  `DOCS` (one file per line) the same.
+- `BUILD_REQUIRES`, `PATCH_URI`, `CYGCMAKE_ARGS`, and `DOCS` are always formatted
+  as multiline, tab-indented lists with one entry per line — even when there is
+  only a single entry (never on one line like `CYGCMAKE_ARGS="-DFOO=bar"`):
+
+  ```
+  CYGCMAKE_ARGS="
+  	-DFOO=bar
+  "
+  ```
 - In a pure Python package (`inherit python-wheel`):
   - Set `PYTHON_WHEEL_VERSIONS="3.12"` on the line immediately before `inherit python-wheel` (yacp only targets the newest default Python 3.12, no multi-version builds).
   - Drop the virtual meta-package at the end of the recipe:
