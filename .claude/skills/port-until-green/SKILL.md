@@ -249,10 +249,8 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    (`usr/share/man/man1`), not `usr/share`. A `CMakeLists.txt` you
    write for it generates any `.pc` with `file(WRITE ...)`, as in "A
    `.pc` yacp-dev writes itself" (Step 4): no `.pc`/`.pc.in` file.
-   `DESCRIPTION` is folded at 80 columns (every line, the opening
-   `DESCRIPTION="` and the closing quote included, at most 80 wide; break at
-   spaces, continuation lines unindented, as in ports' recipes);
-   `new_recipe.sh` does it, and so must any hand edit.
+   `DESCRIPTION` is folded at 80 columns (`new_recipe.sh` does it; the
+   recipe lint warns about a hand edit that doesn't).
    `SUMMARY` is at most 80 characters (the value, without `SUMMARY="`):
    take it from the GitHub description or the homepage when one fits,
    and otherwise shorten it as under "SUMMARY" in Step 1b
@@ -449,19 +447,12 @@ normally fine as they are):
     source root `${S}`. Preflight automatically decomposes the patch into
     individual files in the package directory, adds them to `SRC_URI` in
     the recipe, removes the `.src.patch`, and commits the change as
-    `<pkg>-<ver> (decompose .src.patch into SRC_URI)`. If doing it by hand,
-    run `scripts/decompose_patch.py --patch "$patch" --cygport "$cygport" --drop-patch`
-    or extract the files into the package directory, add them to `SRC_URI`,
-    drop the `.src.patch`, and commit.
-  - **`.src.patch` creates `configure.ac` and `Makefile.am` from scratch** →
-    when an existing `.src.patch` adds new `configure.ac` and `Makefile.am` files
-    (legacy autotools boilerplate for an upstream project that had no proper build system),
-    rebuild the build system with **CMake** instead of carrying forward the autotools patch:
-    1. Switch the recipe from `inherit autotools` (or plain cygport) to `inherit cmake` (and `inherit git` if tracking git).
-    2. Drop the `.src.patch` (or remove the autotools hunks from it).
-    3. Place `CMakeLists.txt` in the package directory and add it to `SRC_URI` (`SRC_URI+=" CMakeLists.txt"`).
-    4. Implement target building (`add_library(...)`, `target_include_directories(...)`, `target_link_libraries(...)`, `set_target_properties(... PROPERTIES SOVERSION ...)`), headers, and installation in `CMakeLists.txt`.
-    5. For `.pc` (pkg-config), embed and generate it directly inside `CMakeLists.txt` using `file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/<pkg>.pc" "...")` and install it with `install(FILES "${CMAKE_CURRENT_BINARY_DIR}/<pkg>.pc" DESTINATION ${CMAKE_INSTALL_LIBDIR}/pkgconfig)` rather than adding a separate `.pc.in` file to `SRC_URI`.
+    `<pkg>-<ver> (decompose .src.patch into SRC_URI)`. By hand (a branch
+    that already existed): `scripts/decompose_patch.py --patch "$patch"
+    --cygport "$cygport" --drop-patch`, then commit.
+  - **`.src.patch` creates `configure.ac` and `Makefile.am` from scratch**
+    (the recipe lint flags it) → convert the recipe to CMake, as under
+    "The `.src.patch` adds new `configure.ac` and `Makefile.am`" in Step 4.
   - A `note:` about hooks (`src_unpack_hook`, `DISTCLEANFILES`, ...)
     means cygport changes the tree before patching in ways the script
     doesn't reproduce: treat a `FAILS` there as a lead, not a result.
@@ -505,29 +496,10 @@ normally fine as they are):
     `<pkg>-<ver> (switch to python3)`. A build on the old Python goes
     green, so no run would point it out.
   - **Pure Python packages (`inherit python-wheel`)** → yacp builds only
-    the newest default Python version (currently 3.12) and does not create
-    virtual meta-packages. Always follow these standard rules:
-    - Set `PYTHON_WHEEL_VERSIONS="3.12"` immediately before `inherit python-wheel`
-      to prevent multi-version builds (`3.9:3.12`).
-    - Drop the virtual meta-package (`python3-<pkg>`) at the end of the recipe:
-      `PKG_NAMES=${PKG_NAMES//python3-${PYTHON_WHEEL_NAME}/}` (so only `python312-<pkg>` is built).
-    - In `src_install()`, install the Cygwin README manually because `python-wheel`
-      does not install it:
-      ```sh
-      src_install()
-      {
-      	cd ${B}
-      	python_wheel_install
-
-      	insinto /usr/share/doc/Cygwin
-      	newins ${C}/README ${PN}.README
-      }
-      ```
-    - Add `usr/share/doc/Cygwin` and `usr/bin` (if it installs console scripts) to
-      `python312_<pkg>_CONTENTS`.
-    - In `BUILD_REQUIRES`, declare `python312-pip`, `python312-wheel`, and the
-      build backend (`python312-hatchling` [with `python312-trove_classifiers`],
-      `python312-flit_core`, `python312-setuptools`, etc.).
+    the newest default Python (currently 3.12), with no virtual
+    meta-package: follow "In a pure Python package" under "Where things
+    go in a recipe" (Step 4). The recipe lint checks all but
+    `BUILD_REQUIRES`.
 - **SUMMARY** — `summary: N chars (over 80)` → the value of `SUMMARY`
   is too long. The report lists, as `candidate (...)` lines, the short
   descriptions the GitHub repository, the homepage, Debian
@@ -560,19 +532,16 @@ normally fine as they are):
   code includes libintl), remove the gettext block from `configure.ac` in
   the `.src.patch`, and keep `gettext-devel` for `config.rpath` for as long
   as any of the macros (a comment too) is left.
-- **CMake options** — each `-D` variable listed there is one no
-  `CMakeLists.txt`/`*.cmake` in the patched source names outside
-  comments and `message()` calls, and no `configure_file()` header
-  template (`*.h.in`, `*.h.cmake`) names at all. Before
+- **CMake options** — each `-D` variable listed there is one no build
+  file in the patched source reads (`unused_cmake_args.sh`). Before
   dropping it, grep the source for the option's stem: a name built from
   other variables (`${PROJECT_NAME}_BUILD_TESTS`) doesn't show up as a
   word. Then drop it from `CYGCMAKE_ARGS` in its own commit,
   `<pkg>-<ver> (drop unused CYGCMAKE_ARGS)`. The final word is CMake's
   own `Manually-specified variables were not used by the project`
-  warning in the `cygport compile` log, which also lists cygport's
-  `CMAKE_Fortran_*`/`CMAKE_LEGACY_CYGWIN_WIN32` (not the recipe's).
-  It misses one only printed in the configure summary, since printing
-  it reads it. The same section says whether the source needs
+  warning in the `cygport compile` log (cygport's own
+  `CMAKE_Fortran_*`/`CMAKE_LEGACY_CYGWIN_WIN32` there aren't the
+  recipe's). The same section says whether the source needs
   `-DCMAKE_POLICY_VERSION_MINIMUM:STRING=3.5` (a `cmake_minimum_required`
   below 3.5) or the recipe's flag is no longer needed: add or drop it.
 - **configure options** (`== Recipe lint ==` flags
@@ -585,29 +554,17 @@ normally fine as they are):
   (drop unneeded CYGCONF_ARGS)`, removing `CYGCONF_ARGS` if nothing is
   left.
 - **.pc files** (version updates and gcc rebuilds — `gcc-rebuild`, or a
-  `rebuild` whose gcc changed; `== Recipe lint ==` flags it) — a
-  `.pc`/`.pc.in` that yacp-dev adds (a file in the
-  package directory listed in `SRC_URI`, or a new file in the
-  `.src.patch`) and that a `CMakeLists.txt` of yacp-dev's or a
-  `.src.patch` hunk `configure_file()`s → convert it to `file(WRITE ...)`
-  in that `CMakeLists.txt`, as in "A `.pc` yacp-dev writes itself" (Step
-  4): same contents, the `.pc`/`.pc.in` file and its `SRC_URI` entry
-  dropped (the `.src.patch` regenerated as in Step 4). One commit,
-  `<pkg>-<ver> (write <pkg>.pc from CMakeLists.txt)`. A `.pc.in`
-  upstream ships stays as it is, and so does one an autotools or meson
-  build installs.
+  `rebuild` whose gcc changed) — a `.pc`/`.pc.in` of yacp-dev's that is
+  `configure_file()`d (the recipe lint flags it) → convert it as in "A
+  `.pc` yacp-dev writes itself" (Step 4), same contents, the file and its
+  `SRC_URI` entry dropped, in one commit, `<pkg>-<ver> (write <pkg>.pc
+  from CMakeLists.txt)`. A `.pc.in` upstream ships stays as it is.
 - **Recipe lint** — `== Recipe lint ==` runs dorgann's
   `scripts/audit/recipe_lint.sh`, the same checks as Audit recipe's
   `== Recipe ==` section, so each `WARNING:` there would come back after
-  the run. Fix each as the rule it names says (a Fedora branch URL →
-  `fedora_pin_urls.sh`, which the preflight runs itself; the first `SRC_URI`
-  entry's `#/` → "Where things go in a recipe"; `DESCRIPTION` → fold it
-  at 80 columns; `SUMMARY` → "SUMMARY" above; python-wheel → "Pure
-  Python packages" above; `verbose` → Step 4; the `.src.patch`'s version
-  → "The `.src.patch` hardcodes the package version", Step 4;
-  `configure.ac` and `Makefile.am` → Patches above; a `configure_file()`d
-  `.pc` → ".pc files" below; a skipped doc file → "Shadowed doc files"
-  in Step 2), one commit each, `<pkg>-<ver> (<what>)`. A lowercase
+  the run. Each warning says what to do; fix each in its own commit,
+  `<pkg>-<ver> (<what>)` (the rules behind them are in this file:
+  "Where things go in a recipe" and the fixes in Step 4). A lowercase
   `SUMMARY` that is a proper or command name, or a version in the
   `.src.patch` that isn't the package's, stays: say so in the one-line
   summary.
@@ -657,10 +614,9 @@ scripts/run_decision.sh --target <pkg>-<ver> [-f changelog_message="..."]
   `scripts/wait_run.sh --run <id> --attempt <attempt>`, the attempt it
   printed. Same run, attempt N+1. The branch's recipe is fetched afresh, so
   the fix is in; nothing under `.github/` or `scripts/` changed on main and
-  the inputs are the same, so the run's own code is still right. Don't run
-  `gh run rerun` and a plain `wait_run.sh --run <id>` instead: for a moment
-  after the rerun GitHub still reports the previous attempt as completed,
-  and the wait returns that attempt's result.
+  the inputs are the same, so the run's own code is still right. Not
+  `gh run rerun` and a plain `wait_run.sh`: that wait can return the
+  previous attempt's result.
 - `wait <id>` → a run is still queued or in progress: wait on it, don't
   start another.
 - `dispatch <reason>` → `dispatch_build.sh` as above (a new run). The
@@ -718,7 +674,7 @@ already has them.
 
     | Section / block | What it means → the fix |
     |---|---|
-    | `== Recipe ==` | A `HOMEPAGE` that redirects → the URL the warning names (a redirect that only changes the GitHub user changes `SRC_URI` too). An invalid `CATEGORY`. A `gitweb.gentoo.org` URL → `scripts/gentoo_github_urls.sh --file <cygport>`, `<pkg>-<ver> (take Gentoo patches from GitHub)`. A `git.pld-linux.org` file URL → `scripts/pld_github_urls.sh --file <cygport>`, `<pkg>-<ver> (take PLD patches from GitHub)`. `PATCH_URI`, `*_REQUIRES` or `LICENSE` out of place → "Where things go in a recipe" (Step 4). A `BUILD_REQUIRES` package that isn't installed → a misspelling or not a Cygwin package: correct or drop it. A `LICENSE` mksetupini rejects → as under LICENSE in Step 1b. The rest (`recipe_lint.sh`: `--enable-maintainer-mode`, a Fedora branch URL, the first `SRC_URI`'s `#/`, `DESCRIPTION` width, a lowercase `SUMMARY`, python-wheel rules, `verbose`, the `.src.patch`'s version or `configure.ac`/`Makefile.am`, a `configure_file()`d `.pc`, a skipped doc file) → as under "Recipe lint" in Step 1b. |
+    | `== Recipe ==` | A `HOMEPAGE` that redirects → the URL the warning names (a redirect that only changes the GitHub user changes `SRC_URI` too). An invalid `CATEGORY`. A `BUILD_REQUIRES` package that isn't installed → a misspelling or not a Cygwin package: correct or drop it. A `LICENSE` mksetupini rejects → as under LICENSE in Step 1b. Anything else (URLs, recipe order, the recipe lint's) → what the warning names, as under "Recipe lint" in Step 1b. |
     | `== *-config ==`, `== *.pc ==` | Version, prefix or `-l` libraries wrong, or it names the build tree → fix it in `src_install` or a `PATCH_URI` patch. |
     | `== AppStream ==` | A file in `/usr/share/appdata` → move it to `/usr/share/metainfo`. |
     | `== Duplicate files ==` | "Upstream's install duplicates" (Step 4). |
@@ -759,7 +715,14 @@ already has them.
     (`pkg_search_module(... a b)`), and one for an example or another OS;
     say which and why in the report.
   - Distro patches still to be added → commit them now and re-run.
-  - **Shadowed doc files with extensions** (`README.md`, `NEWS.md`, `ChangeLog.md`, `AUTHORS.md`, etc.; `== Recipe ==` warns about one in `${S}` that `DOCS` doesn't name): when an extensionless file with the same stem exists in `${S}` (either in the tarball or generated during `src_compile`, such as `README` from `prebuild.sh`), cygport prioritizes the extensionless file and skips installing the file with the extension (also visible as `- /usr/share/doc/<pkg>/<file>` in `Show diff`). Check the source tree and the `cygport install` / `Show diff` output in the log for any such skipped `<DOC>.<ext>` file; inspect its contents to determine whether it should be installed (e.g. distinct upstream documentation, not a duplicate/symlink of the extensionless file or generic `INSTALL` boilerplate), and if so, add it to `DOCS` in one commit (`<pkg>-<ver> (install <file> in DOCS)`) and re-run.
+  - **Shadowed doc files with extensions** (`README.md` beside a
+    `README`, ...): cygport installs the extensionless one and skips the
+    other (`- /usr/share/doc/<pkg>/<file>` in `Show diff`). `== Recipe ==`
+    warns about one in `${S}` that `DOCS` doesn't name; one a build
+    generates (a `README` from `prebuild.sh`) shows only in `Show diff`.
+    If it is real documentation, not a copy or `INSTALL` boilerplate, add
+    it to `DOCS` in one commit, `<pkg>-<ver> (install <file> in DOCS)`,
+    and re-run.
 
   Then write the final report in the format of "Final report" below,
   filling every row of its table; the license, the dependencies added
@@ -834,14 +797,9 @@ those lines from the `.src.patch` hunk (keep the rest of it) and check
 again that it applies on top of the candidate.
 
 Add the ones that apply to the end of `PATCH_URI` with the pinned URL the
-script printed (`.../debian/<full version>/...`, Fedora's, Gentoo's, AUR's and PLD's
-`.../<commit>/...`), not a branch URL such as `raw/rawhide/f/` that
-moves on, and for Gentoo the GitHub mirror's
-`raw.githubusercontent.com/gentoo/gentoo/<commit>/...` the script prints,
-never `gitweb.gentoo.org`, and for PLD the `pld-linux/<package>` mirror's
-`raw.githubusercontent.com/pld-linux/<package>/<commit>/...`, never
-`git.pld-linux.org`. Commit them on their own, as `<pkg>-<ver> (add distro
-patches)`, with one line per patch in the body saying what it fixes. If
+script printed, as it is (never a branch URL, `gitweb.gentoo.org` or
+`git.pld-linux.org`: see "Where things go in a recipe"). Commit them on
+their own, as `<pkg>-<ver> (add distro patches)`, with one line per patch in the body saying what it fixes. If
 a later run fails because of one, drop it rather than fixing it, and say
 so in the report. On a re-run of a branch whose `PATCH_URI` already
 adds URLs pinned for this version to master's, this was done before;
@@ -1058,12 +1016,10 @@ public), so there is nothing to merge-publish or `deploy`. Propose it; don't
 add it unasked.
 
 Commit as `<pkg>-<ver> (add LICENSE)` and re-run the same target.
-Afterwards, check that `Audit recipe`'s `== Recipe ==` section no
-longer warns about `LICENSE`/`LICENSE_URI`, and that its
-`== LICENSE ==` section has no `WARNING:` lines
-(`gh run view <id> -R yacp-dev/dist --log | grep -i 'licen'`);
-it applies the same shipped-files rule, and says which licenses it left
-out as unshipped.
+Afterwards, `success_checks.sh` shows whether Audit recipe still warns
+about `LICENSE`/`LICENSE_URI` or in its `== LICENSE ==` section, which
+applies the same shipped-files rule and says which licenses it left out
+as unshipped.
 
 ### Deploying
 
@@ -1071,10 +1027,8 @@ A `deploy` run builds the recipe exactly as committed and uploads
 the dist artifact, without bumping anything or touching ports. Once
 `wait_run.sh` reports success, publish that artifact with
 `scripts/publish_dist.sh --run <id>`, which prints the publish run's id
-and URL; wait for it with `wait_run.sh` too. Then write the final report in the format of
-"Final report" below, with the build run and the publish run on the
-Run line and the check result (`check_summary.sh`, as above) in the
-`cygport check` row.
+and URL; wait for it with `wait_run.sh` too. Then the Final report
+(`report_draft.sh --target <pkg>-<ver>-<rel> --publish-run <id>`).
 
 **Do not deploy unmerged dependencies**: `scripts/publish_dist.sh` is strictly
 for publishing an already-merged recipe when explicitly requested via `<pkg>-<ver>-<rel>`
@@ -1335,9 +1289,8 @@ Edit only files under the package directory. Common fixes:
 Keep fixes minimal and in the style of the existing recipe. Don't
 "fix" things the log doesn't show are broken.
 
-When performing basic coreutils file operations in `src_install` (such as
-`rm`, `rmdir`, `cp`, `mv`, `mkdir`), always prefix them with `verbose`
-(e.g. `verbose rm -rf ...`, `verbose rm -f ...`) so cygport logs each command.
+Prefix `rm`, `rmdir`, `cp`, `mv` and `mkdir` in `src_install` with
+`verbose`, so cygport logs each (the recipe lint checks it).
 
 **Where things go in a recipe.** Whenever you add or touch one of these,
 and in a recipe you've just bumped even if a run didn't complain:
@@ -1353,38 +1306,24 @@ and in a recipe you've just bumped even if a run didn't complain:
   like) needs extra sources added after the `inherit`, as `SRC_URI+=`;
   `PATCH_URI` still stays at the top, right after the last source variable
   (`GIT_REV`, `GIT_TAG`, ...).
-- A Fedora patch in `PATCH_URI` pinned to a commit (`.../raw/<commit>/f/...`,
-  the URL `distro_patches.sh` prints), not `raw/rawhide/f/`, which moves
-  on. One inherited from master gets pinned on the bump too:
-  `scripts/fedora_pin_urls.sh --file <cygport>` pins each to the newest
-  commit on its branch that touched the file (the content the branch
-  URL serves now; `master`/`main` fall back to `rawhide`); the preflight
-  runs it and commits `<pkg>-<ver> (pin Fedora patch in PATCH_URI)`. A
-  line it marks `changed since the recipe's last change on master` is a
-  patch Fedora changed after the recipe took it: check it is still the
-  same patch (that it applies, and does what the recipe took it for),
-  and if not, take the commit the recipe meant instead. On a branch that
-  already existed, run it and commit the same way.
-- A Gentoo file (`PATCH_URI`, `SRC_URI`) from the GitHub mirror pinned to a
-  commit (`https://raw.githubusercontent.com/gentoo/gentoo/<commit>/<path>`,
-  `gentoo/guru` for GURU), never `gitweb.gentoo.org`: gitweb answers 503
-  often enough to fail a run on its own (twice in a row on one
-  deploy). `scripts/gentoo_github_urls.sh --file <cygport>` rewrites them
-  (an unpinned URL gets the newest commit that touched the file, a `?id=`
-  keeps its commit); the preflight runs it and commits `<pkg>-<ver> (take
-  Gentoo patches from GitHub)`. On a branch that already existed, run it
-  and commit the same way.
-- A PLD file the same way, from `pld-linux/<package>` on GitHub pinned to a
-  commit (`https://raw.githubusercontent.com/pld-linux/<package>/<commit>/<file>`),
-  never `git.pld-linux.org`: it serves a bot challenge page instead of the
-  file, so cygport downloads HTML and prep fails with `Only garbage was
-  found in the patch input`. `scripts/pld_github_urls.sh
-  --file <cygport>` rewrites them (an `h=` blob gets the newest commit where
-  the file is that blob, a full-SHA `hb=` keeps its commit, otherwise the
-  newest commit that touched the file; a `#/<name>` that repeats the file
-  name is dropped); the preflight runs it and commits `<pkg>-<ver> (take
-  PLD patches from GitHub)`. On a branch that already existed, run it and
-  commit the same way.
+- Distro files pinned to a commit, never on a branch or a host that
+  fails runs on its own. The preflight rewrites each kind and commits it;
+  on a branch that already existed, run the script and commit the same
+  way:
+  - Fedora: `.../raw/<commit>/f/...`, not `raw/rawhide/f/`, which moves on
+    (`scripts/fedora_pin_urls.sh --file <cygport>`, `<pkg>-<ver> (pin
+    Fedora patch in PATCH_URI)`). A line it marks `changed since the
+    recipe's last change on master` is a patch Fedora changed after the
+    recipe took it: check it is still the same patch, and if not, take
+    the commit the recipe meant instead.
+  - Gentoo: the GitHub mirror, `raw.githubusercontent.com/gentoo/gentoo/<commit>/...`
+    (`gentoo/guru` for GURU), never `gitweb.gentoo.org`, whose 503s fail
+    runs (`scripts/gentoo_github_urls.sh --file <cygport>`, `<pkg>-<ver>
+    (take Gentoo patches from GitHub)`).
+  - PLD: `raw.githubusercontent.com/pld-linux/<package>/<commit>/...`, never
+    `git.pld-linux.org`, which serves a bot challenge page instead of the
+    file (`scripts/pld_github_urls.sh --file <cygport>`, `<pkg>-<ver>
+    (take PLD patches from GitHub)`).
 - `LICENSE`, `LICENSE_SPDX`, `LICENSE_URI` after `DESCRIPTION`, one blank
   line between, and before `BUILD_REQUIRES`.
 - `BUILD_REQUIRES` tab-indented, one package per line, even a short list;
@@ -1396,13 +1335,18 @@ and in a recipe you've just bumped even if a run didn't complain:
   - Install the Cygwin README in `src_install()`:
     `newins ${C}/README ${PN}.README` under `insinto /usr/share/doc/Cygwin`.
   - Add `usr/share/doc/Cygwin` and `usr/bin` (if CLI scripts are installed) to `python312_<pkg>_CONTENTS`.
+  - `BUILD_REQUIRES`: `python312-pip`, `python312-wheel` and the build
+    backend (`python312-hatchling` with `python312-trove_classifiers`,
+    `python312-flit_core`, `python312-setuptools`, ...).
 - Everything else in the order cygport uses it; each `<sub>_REQUIRES` at
   the end, after the last `*_SUMMARY`. Show where a new variable would go
   before writing it.
 
-`Audit recipe`'s `== Recipe ==` warns about the first, second and fourth
-(`audit/recipe_order.awk`), a position inherited from master included.
-Fix those as `<pkg>-<ver> (fix recipe order)`.
+`Audit recipe`'s `== Recipe ==` warns about `PATCH_URI`'s place, the
+blank line before `LICENSE` and each `<sub>_REQUIRES`'s place
+(`audit/recipe_order.awk`), a position inherited from master included;
+fix those as `<pkg>-<ver> (fix recipe order)`. The recipe lint warns
+about the rest it can check.
 
 Commit following ports' convention — `<pkg>-<ver> (fix <what>)`, e.g.
 `foo-1.2.3 (fix BUILD_REQUIRES)` — and push:
@@ -1545,21 +1489,11 @@ decision needed from the user. Always include it on stop; omit on success.>
   `n/a` and the reason (e.g. `deploy` doesn't touch the recipe:
   `License: n/a: deploy`); never drop a row. Only sections may be
   dropped, and a lean report on a stop still keeps the whole table.
-- Drop a whole section rather than leaving an empty heading; keep the
-  `### Attempts and fixes` numbering aligned with actual runs (reruns of
-  the same failed job count as one top-level item each).
-- Link the PR and run as plain URLs; name the mode (`bump`, `rebuild`,
-  `gcc-rebuild`, `deploy`, `new`) so the user can tell what happened
-  without opening anything.
-- For `deploy`, the Run line carries the build run and the publish run;
-  keep the Target row naming both.
+- Drop a whole section rather than leaving an empty heading.
 
 ### Merging
 
 When the user asks to merge the ready PR (e.g. "マージして", "merge PR", "マージお願いします"):
-Run `scripts/merge_pr.sh <PR or branch>`:
-1. Rebase & merges the PR on GitHub via `gh pr merge --rebase --delete-branch` (deleting the remote branch).
-2. Updates `$PORTS_DIR` (`git checkout master`, `git fetch --no-write-fetch-head --prune origin`, `git merge --ff-only origin/master`; no `git pull`, whose FETCH_HEAD a concurrent session's fetch can spoil).
-3. Verifies that the changes at HEAD match the local branch `dorgann/<pkg>-<ver>`.
-4. Deletes the local branch safely.
-Report the result to the user.
+run `scripts/merge_pr.sh <PR or branch>` (rebase merge on GitHub,
+remote branch deleted, `$PORTS_DIR`'s master fast-forwarded and checked
+against the branch, local branch deleted), and report the result.
