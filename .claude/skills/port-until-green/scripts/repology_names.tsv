@@ -13,6 +13,7 @@ libconfig	libconfig-hyperrealm
 libixion	ixion
 quill	quill-logging-library
 sz3	sz	ports renamed sz3 to sz, following Repology
+superlu_dist	superlu-dist
 the_Foundation	the-foundation
 tree	tree-steve-baker
 volk	volk-simd
