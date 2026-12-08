@@ -11,6 +11,7 @@ flare-engine	flare-rpg
 janet	janet-lang
 libconfig	libconfig-hyperrealm
 libixion	ixion
+mp++	mppp
 quill	quill-logging-library
 sz3	sz	ports renamed sz3 to sz, following Repology
 superlu_dist	superlu-dist
