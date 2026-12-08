@@ -8,6 +8,8 @@
 #   check: FAILED (N of M unit tests failed, though cygport check passed)
 #                      a test driver that exits 0 on failures and only
 #                      prints "unit testing failed: N"
+#   check: FAILED (N googletest run(s) ended without a summary, though cygport check passed)
+#                      a test program that exits 0 partway through
 #   check: empty (<reason>)
 #                      it passed without running any tests
 #   check: passed
@@ -395,6 +397,26 @@ check_empty_reason_of() {
   fi
 }
 
+# $1 is what src_test printed. Prints how many googletest runs started
+# ("Running N tests from ...") and never reached their "N tests from ...
+# ran." line, or nothing. googletest prints that line however the tests
+# turned out, so without it the program ended partway through, and one
+# that does so with exit status 0 (e.g. after a failed fork) passes
+# cygport check. Counted rather than paired, since programs run in
+# parallel interleave their lines. A log cut in the middle
+# (cut_log_lines) can have lost either line, so there only a start with no
+# end anywhere after it counts.
+check_gtest_unfinished() {
+  awk '
+    /^\[=+\] Running [1-9][0-9]* tests? from / { started++; open = 1 }
+    /^\[=+\] [0-9]+ tests? from .* ran\./ { ended++; open = 0 }
+    /^\[\.\.\. [0-9]+ bytes of this log left out/ { cut = 1 }
+    END {
+      if (cut) { if (open) print 1 }
+      else if (started > ended) print started - ended
+    }' <<<"$1"
+}
+
 # What src_test printed: everything after __log_init's header, whose
 # last variable line is MAKEOPTS, with inform()'s colors stripped.
 check_log_body() {
@@ -649,7 +671,7 @@ say_lines() {
 # and a log of hundreds of MB would otherwise hold the Audit recipe step
 # until its own timeout, losing every other section with it.
 audit_check_body() {
-  local body unit failed total skipped count lines max_lines=30 smoke
+  local body unit failed total skipped count lines max_lines=30 smoke unfinished
   check_verdict="" check_empty_reason="" check_skipped="" check_tests="" check_upstream_tests=""
   say ""
   say "== Check =="
@@ -668,6 +690,7 @@ audit_check_body() {
   else
     body="$(check_log_body)"
     check_empty_reason="$(check_empty_reason_of "$body")"
+    unfinished="$(check_gtest_unfinished "$body")"
     unit="$(grep '^unit testing ' <<<"$body")"
     failed="$(sed -n 's/^unit testing failed: *//p' <<<"$unit")"
     if [[ -n "$check_empty_reason" ]]; then
@@ -691,6 +714,12 @@ audit_check_body() {
       say "check: FAILED ($failed of $total unit tests failed, though cygport check passed)"
       say ""
       say_lines "$unit"
+    elif [[ -n "$unfinished" ]]; then
+      check_verdict=failed
+      say "check: FAILED ($unfinished googletest run(s) ended without a summary, though cygport check passed)"
+      say ""
+      say "--- end of $checklog ---"
+      say_lines "$(tail -n 20 <<<"$body")"
     else
       check_verdict=passed
       say "check: passed"
