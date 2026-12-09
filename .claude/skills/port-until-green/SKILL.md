@@ -1214,6 +1214,16 @@ Edit only files under the package directory. Common fixes:
   `if(NOT DEFINED FOO)` around it, and drop the `-D` it was meant for.
   Check for this on every bump and in the preflight's Patches review, even
   on a green build.
+- **A huge `.src.patch`** (the recipe lint: `the .src.patch is N lines in M
+  files`, or paths that `nest the source directory in itself`; the copy-back
+  step annotates the same) → the build generated or extracted files into the
+  source tree (a test suite CMake unpacks, a generated header), and
+  `cygport diff` recorded them. A patch of only added files also applies one
+  level deeper on every build (`src/<dir>/src/<dir>/...`), so it grows each
+  run. Name the generated files or directory in `DIFF_EXCLUDES` (right after
+  `DOCS`), and delete the `.src.patch` from the branch in the same commit:
+  left there, the next build applies it again. One commit,
+  `<pkg>-<ver> (exclude <what> from diff)`.
 - **The `.src.patch` hardcodes the package version** (e.g. a hunk setting
   `AC_INIT([foo], [1.6.0])`; the bump doesn't touch it, so it goes stale
   silently) → drop that hunk and substitute `${PV}` in `origsrc` from a

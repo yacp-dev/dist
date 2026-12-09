@@ -23,6 +23,11 @@
 #     touch it, so it goes stale silently)
 #   - the .src.patch creates configure.ac and Makefile.am (a build system
 #     of yacp-dev's own: CMake is the way now)
+#   - the .src.patch is huge (over 2000 lines or 100 files: files the
+#     build generated or extracted into the source tree, which
+#     DIFF_EXCLUDES should leave out), or has paths that nest the source
+#     directory in itself (src/<dir>/src/<dir>/...: a patch that only adds
+#     files applies one level deeper on every build, so it grows each run)
 #   - a .pc/.pc.in yacp-dev adds (in SRC_URI or new in the .src.patch)
 #     is configure_file()d (it belongs in a file(WRITE) in CMakeLists.txt)
 #   - with --source: a doc file with an extension (README.md) that cygport
@@ -208,12 +213,13 @@ if (defined $si) {
 }
 
 # The .src.patch.
-my (@new_files, @version_hits, @pc_configure);
+my (@new_files, @version_hits, @pc_configure, @nested_files);
+my ($patch_lines, $patch_files, %patch_dirs) = (0, 0);
 my @patches = glob("$pkgdir/*.src.patch");
 my @versions = grep { defined && $_ ne "" && /\./ } ($pv, $old_pv);
 my %vseen; @versions = grep { !$vseen{$_}++ } @versions;
 for my $p (@patches) {
-  open my $ph, "<:encoding(UTF-8)", $p or next;
+  open my $ph, "<:raw", $p or next;
   my ($prev, $file) = ("", "");
   my $n = 0;
   (my $pname = $p) =~ s{.*/}{};
@@ -226,6 +232,9 @@ for my $p (@patches) {
       my ($old, $stamp) = ($1, $2 // "");
       ($file = (split " ", substr($l, 4))[0]) =~ s{^(src|b)/}{};
       push @new_files, $file if $old eq "/dev/null" || $stamp =~ /1970-01-01/;
+      $patch_files++;
+      push @nested_files, $file if $file =~ m{^([^/]+)/src/\1/};
+      { my @c = split m{/}, $file; $patch_dirs{join("/", @c[0 .. ($#c < 3 ? $#c - 1 : 2)])}++ if @c > 1; }
       $prev = $l;
       next;
     }
@@ -236,9 +245,20 @@ for my $p (@patches) {
     }
     push @pc_configure, "$pname:$n" if $l =~ /configure_file\s*\([^)]*\.pc\b/;
   }
+  $patch_lines += $n;
   close $ph;
 }
 if (@patches) {
+  if ($patch_lines > 2000 || $patch_files > 100) {
+    my @top = (sort { $patch_dirs{$b} <=> $patch_dirs{$a} || $a cmp $b } keys %patch_dirs)[0 .. 2];
+    @top = grep { defined } @top;
+    warn_("the .src.patch is $patch_lines lines in $patch_files files (most in " . join(", ", map { "$_ ($patch_dirs{$_})" } @top) . ") -- files the build generated or extracted into the source tree: leave them out with DIFF_EXCLUDES and delete the .src.patch (port-until-green Step 4, \"A huge .src.patch\")");
+  } else {
+    ok_("Recipe: the .src.patch is $patch_lines lines in $patch_files files");
+  }
+  if (@nested_files) {
+    warn_("the .src.patch has " . scalar(@nested_files) . " paths that nest the source directory in itself (e.g. $nested_files[0]) -- a patch that only adds files applies one level deeper on every build, so it grows each run: delete it and leave generated files out with DIFF_EXCLUDES");
+  }
   if (@version_hits) {
     my @shown = @version_hits[0 .. ($#version_hits < 4 ? $#version_hits : 4)];
     warn_("the .src.patch adds lines with the version (" . join(", ", @versions) . ") in them: " . join(", ", @shown) . (@version_hits > 5 ? ", ..." : "") . " -- the bump never changes them: substitute \${PV} from a src_patch_hook instead, or keep the version out");

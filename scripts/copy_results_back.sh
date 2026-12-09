@@ -85,6 +85,18 @@ if grep -q '^Binary files .* differ$' "$new_patch"; then
   new_patch="$filtered"
 fi
 if [[ -s "$new_patch" ]]; then
+  # A .src.patch of files the build generated or extracted into the source
+  # tree (a test suite unpacked by CMake, say) bloats the repository, and
+  # one that only adds files applies one level deeper on every build.
+  patch_lines="$(wc -l < "$new_patch" | tr -d ' ')"
+  patch_files="$(awk '/^\+\+\+ / { n++ } END { print n + 0 }' "$new_patch")"
+  patch_nested="$(awk '/^\+\+\+ src\// { split($2, a, "/"); if (a[3] == "src" && a[4] == a[2]) n++ } END { print n + 0 }' "$new_patch")"
+  if (( patch_lines > 2000 || patch_files > 100 )); then
+    echo "::warning title=huge .src.patch::the .src.patch is $patch_lines lines in $patch_files files -- files the build generated or extracted into the source tree: leave them out with DIFF_EXCLUDES and delete the .src.patch"
+  fi
+  if (( patch_nested > 0 )); then
+    echo "::warning title=nested .src.patch::$patch_nested paths of the .src.patch nest the source directory in itself -- a patch that only adds files applies one level deeper on every build, so it grows each run"
+  fi
   old_patch="$dir_abs/$PF.src.patch"
   if [[ -f "$old_patch" ]]; then
     dropped="$(comm -23 <(patched_files "$old_patch") <(patched_files "$new_patch") | tr '\n' ' ' | sed 's/ $//')"
