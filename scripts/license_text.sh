@@ -77,6 +77,9 @@ identify_license_text() {
   [[ "$text" == *"CeCILL-B FREE SOFTWARE LICENSE AGREEMENT"* ]] && echo "CECILL-B"
   [[ "$text" == *"CeCILL-C FREE SOFTWARE LICENSE AGREEMENT"* ]] && echo "CECILL-C"
   [[ "$text" == *"Mozilla Public License Version 2.0"* || "$text" == *"Mozilla Public License, v. 2.0"* ]] && echo "MPL-2.0"
+  # MPL 1.x's text has its title in capitals; a header's notice of it
+  # ("subject to the Mozilla Public License Version 1.1") doesn't.
+  [[ "$text" =~ MOZILLA\ PUBLIC\ LICENSE\ Version\ (1\.[01]) ]] && echo "MPL-${BASH_REMATCH[1]}"
   # NCSA opens with MIT's grant but keeps its notice with "the above
   # copyright notice, this list of conditions" instead (LLVM's).
   if [[ "$text" == *"University of Illinois/NCSA Open Source License"* ]]; then
@@ -197,14 +200,24 @@ identify_license_notice() {
   local -x LC_ALL=C
   local text fam ver
   text="$(sed -E -e 's@^[[:space:]]*(#+|//+|/\*+|\*+|;+|--)[[:space:]]?@@' -e 's@[[:space:]]*\*+/[[:space:]]*$@@' "$1" | tr -s '[:space:]' ' ')"
-  if [[ "$text" =~ General\ Public\ License[^.]{0,200}[Vv]ersion\ ([0-9]+(\.[0-9]+)?)[^.\;]{0,80}(any\ later\ version|or\ later) ]]; then
+  # Each "General Public License" up to the next one, so that a sentence
+  # naming two (Mozilla's tri-license: "either the GNU General Public
+  # License Version 2 or later (the "GPL"), or the GNU Lesser General
+  # Public License Version 2.1 or later") gives both, each with the
+  # family the words right before it say.
+  local rest="$text" seg before
+  while [[ "$rest" == *"General Public License"* ]]; do
+    before="${rest%%General Public License*}"
+    rest="${rest#*General Public License}"
+    seg="General Public License${rest%%General Public License*}"
+    [[ "$seg" =~ ^General\ Public\ License[^.]{0,200}[Vv]ersion\ ([0-9]+(\.[0-9]+)?)[^.\;]{0,80}(any\ later\ version|or\ later) ]] || continue
     ver="${BASH_REMATCH[1]}"
     fam=GPL
-    [[ "$text" == *"Lesser General Public"* || "$text" == *"Library General Public"* ]] && fam=LGPL
-    [[ "$text" == *"Affero General Public"* ]] && fam=AGPL
+    [[ "$before" =~ (Lesser|Library)\ $ ]] && fam=LGPL
+    [[ "$before" =~ Affero\ $ ]] && fam=AGPL
     [[ "$ver" == *.* ]] || ver="$ver.0"
     echo "$fam-$ver-or-later"
-  fi
+  done
   if [[ "$text" =~ (^|[^A-Za-z])(AGPL|LGPL|GPL)[\ -]*(version\ |v)?([0-9]+(\.[0-9]+)?)(\ or\ later|\ or\ any\ later|\+) ]]; then
     fam="${BASH_REMATCH[2]}"
     ver="${BASH_REMATCH[4]}"
