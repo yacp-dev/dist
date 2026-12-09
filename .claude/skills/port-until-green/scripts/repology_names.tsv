@@ -29,6 +29,7 @@ m4rie	libm4rie
 BehaviorTree.CPP	behaviortree-cpp
 python-autopep8	autopep8
 python-empy	python:empy
+python-flake8	flake8
 magic_enum	magic-enum
 python-more-itertools	python:more-itertools
 mustang	mustang-protein-alignment
