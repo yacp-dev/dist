@@ -302,7 +302,10 @@ if ($src ne "") {
     next unless $e =~ /^(.+)\.(md|markdown|rst|txt|adoc|asciidoc|org)$/;
     my $stem = $1;
     next unless grep { $_ eq $stem } @stems;
-    next unless -f "$src/$stem";
+    # dodoc takes the first non-empty one of FILE, FILE.md, FILE.rst,
+    # FILE.txt: an empty FILE (the autotools cygclass touches README, NEWS,
+    # ... for automake) hides nothing.
+    next unless -f "$src/$stem" && !-z "$src/$stem";
     next if -l "$src/$e" || !-f "$src/$e" || -z "$src/$e";
     next if system("cmp", "-s", "$src/$stem", "$src/$e") == 0;
     next if $docs =~ /(^|\s)\Q$e\E(\s|$)/;
