@@ -17,6 +17,10 @@
 #   3. <pkg>/<pkg>-<ver>-1bl1.cygport written from the template, and
 #      committed as <pkg>-<ver>. NOT pushed: the caller fits the recipe,
 #      then pushes the branch for review.
+#   With --replaces OLD (a rename: the new package continues OLD), OLD's
+#   tracked README is copied into <pkg>/ so generate_readme.sh carries its
+#   Port Notes over (it reads the package directory's README), and the
+#   OLD directory is deleted on the same branch.
 #
 # Usage:
 #   new_recipe.sh --package openzl --version 0.3.0 \
@@ -34,11 +38,11 @@ shopt -u patsub_replacement 2>/dev/null
 set -euo pipefail
 
 usage() {
-  echo "Usage: $0 --package P --version V --source URL --homepage URL [--category C] [--summary S] [--description D] [--dry-run]" >&2
+  echo "Usage: $0 --package P --version V --source URL --homepage URL [--category C] [--summary S] [--description D] [--replaces OLD] [--dry-run]" >&2
   exit 2
 }
 
-package="" version="" source="" homepage="" category="Libs" summary="" description="" dry_run=0
+package="" version="" source="" homepage="" category="Libs" summary="" description="" replaces="" dry_run=0
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --package) package="$2"; shift 2 ;;
@@ -48,6 +52,7 @@ while [[ $# -gt 0 ]]; do
     --category) category="$2"; shift 2 ;;
     --summary) summary="$2"; shift 2 ;;
     --description) description="$2"; shift 2 ;;
+    --replaces) replaces="$2"; shift 2 ;;
     --dry-run) dry_run=1; shift ;;
     *) usage ;;
   esac
@@ -108,6 +113,15 @@ fi
 mkdir -p "$worktrees"
 git -C "$ports" worktree add -q -B "$branch" "$wt" origin/master
 mkdir -p "$wt/$package"
+if [[ -n "$replaces" ]]; then
+  git -C "$ports" cat-file -e "origin/master:$replaces" 2>/dev/null \
+    || { echo "$replaces is not in yacp-dev/ports" >&2; git -C "$ports" worktree remove --force "$wt"; git -C "$ports" branch -D "$branch" >/dev/null; exit 1; }
+  if git -C "$ports" cat-file -e "origin/master:$replaces/README" 2>/dev/null; then
+    git -C "$ports" show "origin/master:$replaces/README" > "$wt/$package/README"
+    git -C "$wt" add "$package/README"
+  fi
+  git -C "$wt" rm -rq "$replaces"
+fi
 printf '%s\n' "$content" > "$wt/$file"
 bash "$(dirname "$0")/format_build_requires.sh" --dir "$wt/$package" --file "$(basename "$file")" >/dev/null 2>&1 || true
 git -C "$wt" add "$file"

@@ -150,7 +150,7 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   `BUILD_REQUIRES` in that form (sorted place in a sorted list, else the
   end; a new one after the LICENSE block). Use it for every addition
   below.
-- `scripts/new_recipe.sh --package P --version V --source URL --homepage URL [--dry-run]` —
+- `scripts/new_recipe.sh --package P --version V --source URL --homepage URL [--replaces OLD] [--dry-run]` —
   a draft recipe for a package not in ports ("New packages", Step 1).
 - `scripts/decompose_patch.py --patch P [--dest DIR] [--cygport FILE] [--drop-patch]` —
   decomposes a new-file-only `.src.patch` into individual files and adds them
@@ -240,7 +240,11 @@ review on GitHub before anything is built (doc/spec.md 4.8):
 1. Generate the skeleton from `templates/recipe.in` (no xezat needed),
    in a new worktree on `dorgann/<pkg>-<ver>` from master, committed as
    `<pkg>-<ver>` but not pushed:
-   `scripts/new_recipe.sh --package <pkg> --version <ver> --source <SRC_URI> --homepage <HOMEPAGE> [--category C] [--summary S] [--description D]`
+   `scripts/new_recipe.sh --package <pkg> --version <ver> --source <SRC_URI> --homepage <HOMEPAGE> [--category C] [--summary S] [--description D] [--replaces OLD]`
+   For a rename (the new package continues `OLD`), pass `--replaces OLD`: it
+   copies `OLD/README` into the new directory, so the Port Notes carry over
+   (`generate_readme.sh` reads the package directory's README), and deletes
+   the `OLD` directory on the same branch.
    It refuses if the package is already in ports or the branch is on
    origin. `--dry-run` prints the recipe without touching git. Then fit
    the skeleton to the new source, read from the scratchpad: `SRC_DIR`
