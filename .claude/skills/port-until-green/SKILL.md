@@ -1205,6 +1205,15 @@ Edit only files under the package directory. Common fixes:
   few header lines saying why). In the `.src.patch` it builds green
   once, then the copy-back step regenerates the patch without it and the
   next build fails.
+- **A `.src.patch` hunk misuses a CMake command to override a variable**
+  (`set(FOO ...)` turned into `option(FOO "<path>")`, or similar, so that
+  `-DFOO=` from `CYGCMAKE_ARGS` is honored) → `option()` declares a boolean
+  with a help string, not a path, so this is not good CMake. Patch the
+  `set()` to the value Cygwin needs (e.g. `set(CMAKE_MODULES_INSTALL_DIR
+  "${CMAKE_INSTALL_LIBDIR}/cmake/<pkg>")`, as distros do), or to
+  `if(NOT DEFINED FOO)` around it, and drop the `-D` it was meant for.
+  Check for this on every bump and in the preflight's Patches review, even
+  on a green build.
 - **The `.src.patch` hardcodes the package version** (e.g. a hunk setting
   `AC_INIT([foo], [1.6.0])`; the bump doesn't touch it, so it goes stale
   silently) → drop that hunk and substitute `${PV}` in `origsrc` from a
