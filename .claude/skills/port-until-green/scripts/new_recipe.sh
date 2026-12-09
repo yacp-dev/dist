@@ -112,15 +112,19 @@ fi
 
 mkdir -p "$worktrees"
 git -C "$ports" worktree add -q -B "$branch" "$wt" origin/master
-mkdir -p "$wt/$package"
 if [[ -n "$replaces" ]]; then
   git -C "$ports" cat-file -e "origin/master:$replaces" 2>/dev/null \
     || { echo "$replaces is not in yacp-dev/ports" >&2; git -C "$ports" worktree remove --force "$wt"; git -C "$ports" branch -D "$branch" >/dev/null; exit 1; }
+  # Remove OLD before creating the new directory: on a case-insensitive
+  # filesystem the two can be the same directory (HeadsetControl -> headsetcontrol).
+  git -C "$wt" rm -rq "$replaces"
+  mkdir -p "$wt/$package"
   if git -C "$ports" cat-file -e "origin/master:$replaces/README" 2>/dev/null; then
     git -C "$ports" show "origin/master:$replaces/README" > "$wt/$package/README"
     git -C "$wt" add "$package/README"
   fi
-  git -C "$wt" rm -rq "$replaces"
+else
+  mkdir -p "$wt/$package"
 fi
 printf '%s\n' "$content" > "$wt/$file"
 bash "$(dirname "$0")/format_build_requires.sh" --dir "$wt/$package" --file "$(basename "$file")" >/dev/null 2>&1 || true
