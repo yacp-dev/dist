@@ -75,6 +75,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
 
 - `scripts/dispatch_build.sh --target T [-f key=val ...] [--wait]` — dispatches,
   prints `<run id> <run url>` (with `--wait`, chains directly into `wait_run.sh`).
+- `scripts/dispatch_diagnose.sh --run ID --script FILE [--packages P] [--timeout MIN] [--wait]` —
+  runs a diagnostic script in the build tree a run with a failed check
+  kept, without rebuilding (doc/spec.md 4.9; "Test suite failures").
 - `scripts/run_decision.sh --target T [-f key=val ...]` — rerun, wait or
   dispatch (Step 2).
 - `scripts/repology_newest.sh --package P [--current V]` — the newest
@@ -848,6 +851,21 @@ failed:
 
 A guess that a re-run doesn't confirm is a wrong guess: revert it on the
 branch rather than leaving it in the recipe alongside the real fix.
+
+To look into a failing test (gdb, the test again with other arguments
+or seeds, `nm`/`objdump` of what was built), don't push a diagnostic
+`src_test` and rebuild: a run whose check failed keeps its build tree
+for 3 days, and `scripts/dispatch_diagnose.sh --run <id> --script
+<file> --wait` (in the background, like a build) runs a bash script
+in it, in `${B}` with `S`, `B`, `W` and `DIAG_OUT` set and gdb
+installed, in minutes instead of a full build. Write the script to the
+scratchpad; read its output in the `Run diagnostic script` step of
+`gh run view <diagnose run id> -R yacp-dev/dist --log`, and what it
+wrote to `DIAG_OUT` with `gh run download <diagnose run id> -R
+yacp-dev/dist -n diagnose-<build run id>-out`. Write its run URL in
+the message, as for a build. Only a question about a changed recipe or
+compile flag (another configure option, a static build) needs a
+diagnostic `src_test` on the branch, reverted before the final build.
 
 Build again after the fix (Step 2's `run_decision.sh`); the bot updates the same PR. Don't
 disable or skip tests to make check pass — a failing test that tells the

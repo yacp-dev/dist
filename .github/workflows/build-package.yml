@@ -431,6 +431,31 @@ jobs:
         timeout-minutes: ${{ fromJSON(steps.check-timeout.outputs.minutes || '10') }}
         run: bash -- scripts/cygport_build.sh --dir "yacp/${{ needs.gate.outputs.package }}" --file "${{ steps.detect.outputs.cygport_file }}" --step check
 
+      # A failed check keeps its build tree for diagnose.yml (doc/spec.md
+      # 4.9), which unpacks it on a later runner to run gdb or one test
+      # again without the whole compile. `outcome`, not `conclusion`:
+      # continue-on-error turns the latter into success. Packed here,
+      # before install and before cygport clean removes the tree; neither
+      # step may fail the build.
+      - name: Pack build tree (check failed)
+        id: pack-build-tree
+        if: steps.check.outcome == 'failure'
+        continue-on-error: true
+        run: bash -- scripts/pack_build_tree.sh --dir "yacp/${{ needs.gate.outputs.package }}" --file "${{ steps.detect.outputs.cygport_file }}" --out "${{ runner.temp }}/buildtree/${{ needs.gate.outputs.package }}-buildtree.tar" --packages "${{ steps.depends.outputs.extra_packages }} ${{ inputs.cygwin_packages }}"
+
+      # Short retention: the tree is for diagnosing this run's failure,
+      # and it is large (compiled objects included).
+      - name: Upload build tree (check failed)
+        if: steps.pack-build-tree.outcome == 'success'
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ needs.gate.outputs.package }}-${{ steps.detect.outputs.version }}-buildtree
+          path: ${{ runner.temp }}/buildtree/${{ needs.gate.outputs.package }}-buildtree.tar
+          retention-days: 3
+          compression-level: 1
+          if-no-files-found: error
+
       - name: cygport install
         run: bash -- scripts/cygport_build.sh --dir "yacp/${{ needs.gate.outputs.package }}" --file "${{ steps.detect.outputs.cygport_file }}" --step install
 

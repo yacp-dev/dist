@@ -1,0 +1,107 @@
+name: diagnose
+
+# The run list shows this title, so each diagnosis can be told apart.
+run-name: diagnose run ${{ inputs.run_id }}
+
+# Runs a diagnostic script in the build tree a build-package run kept
+# because its cygport check failed (doc/spec.md 4.9): gdb, one test run
+# again with other arguments, nm/objdump of what was built. It skips the
+# compile, which is most of a build's time, so it can't answer what a
+# changed recipe or compile flag would do: that is still a build-package
+# run. Nothing is pushed and no PR is touched.
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "The build-package run whose build tree to use (one whose cygport check failed, within 3 days)"
+        required: true
+        type: string
+      script:
+        description: "Bash script to run with -e in ${B}, with S, B, W (the cygport work directory) and DIAG_OUT (a directory uploaded as an artifact) set"
+        required: true
+        type: string
+      cygwin_packages:
+        description: "Extra Cygwin packages to install besides the build's own and gdb (space-separated)"
+        required: false
+        type: string
+        default: ""
+      timeout_minutes:
+        description: "Timeout (minutes) for the diagnostic script"
+        required: false
+        type: string
+        default: "30"
+
+# actions: read to download the other run's artifact.
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  diagnose:
+    runs-on: windows-latest
+    steps:
+      # See build-package.yml: bash can't read CRLF scripts.
+      - name: Disable line-ending conversion on checkout
+        run: git config --global core.autocrlf false
+
+      - name: Checkout dorgann
+        uses: actions/checkout@v7
+
+      # The base toolchain's tarballs, as in build-package.yml. Only
+      # restored: build-package keeps the cache up to date.
+      - name: Restore Cygwin package cache
+        uses: actions/cache/restore@v6
+        with:
+          path: D:\cygwin-packages
+          key: cygwin-base
+          restore-keys: cygwin-base-
+
+      # The same base toolchain and sites as build-package.yml, whose
+      # comments say why each is there.
+      - name: Install Cygwin (base toolchain)
+        uses: cygwin/cygwin-install-action@v6
+        with:
+          work-vol: "D:"
+          packages: cygport util-linux sed gcc-core gcc-g++ ruby rubygems
+          site: "https://mirrors.edge.kernel.org/sourceware/cygwin/ https://dist.yacp.dev/"
+          check-sig: false
+
+      - name: Download build tree
+        id: tree
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash -- scripts/download_build_tree.sh --repo "${{ github.repository }}" --run "${{ inputs.run_id }}" --dest "${{ runner.temp }}/buildtree"
+
+      - name: Read build tree environment
+        id: env
+        run: bash -- scripts/unpack_build_tree.sh --tar "${{ steps.tree.outputs.tar }}" --env-only
+
+      - name: Install Cygwin (build dependencies and gdb)
+        uses: cygwin/cygwin-install-action@v6
+        with:
+          packages: ${{ steps.env.outputs.packages }} ${{ inputs.cygwin_packages }} gdb
+          site: "https://mirrors.edge.kernel.org/sourceware/cygwin/ https://dist.yacp.dev/"
+          check-sig: false
+
+      - name: Unpack build tree
+        run: bash -- scripts/unpack_build_tree.sh --tar "${{ steps.tree.outputs.tar }}"
+
+      # The script goes through an environment variable into a file, never
+      # into the command line, so its quotes and ${...} reach bash as
+      # written.
+      - name: Run diagnostic script
+        timeout-minutes: ${{ fromJSON(inputs.timeout_minutes || '30') }}
+        env:
+          DIAG_SCRIPT: ${{ inputs.script }}
+        run: bash -- scripts/run_diagnosis.sh --tar "${{ steps.tree.outputs.tar }}" --script-env DIAG_SCRIPT --out "${{ runner.temp }}/diag-out"
+
+      - name: Upload diagnostic output
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: diagnose-${{ inputs.run_id }}-out
+          path: ${{ runner.temp }}/diag-out
+          retention-days: 7
+          if-no-files-found: ignore
