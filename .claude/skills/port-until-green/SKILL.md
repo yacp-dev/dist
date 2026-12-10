@@ -722,9 +722,11 @@ already has them.
     `git` from `BUILD_REQUIRES` if only the clone needed it. Its license
     still counts if it's compiled.
 
-    **Dependencies the build didn't find**: Cygwin packages that provide
-    something the build looked for and went without (the audit's section
-    says which pkg-config module or CMake package each is for). Find the
+    **Dependencies the build didn't find**: Cygwin or dist.yacp.dev
+    packages that provide something the build looked for and went without
+    (the audit's section says which pkg-config module or CMake package
+    each is for; one ports has but dist.yacp.dev doesn't publish is
+    `unpublished`, as under "Checking a dependency is unavailable"). Find the
     lookup in the build files and what it gates: one that builds more of
     the package -- a plugin, a backend, a feature upstream turns on when
     it's found -- or its tests goes into `BUILD_REQUIRES`, `<pkg>-<ver>

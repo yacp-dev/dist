@@ -111,8 +111,9 @@ audit="$(awk -F'\t' -v f="$filter" 'f == "any" || $2 == "Audit recipe" { sub(/^[
     name != "" {
       body = body $0 "\n"
       if ($0 ~ /^WARNING: /) warn = 1
-      # A Cygwin package that has what the build went without.
-      if (name ~ /^Dependencies the build didn/ && $0 ~ /: Cygwin has it in |, which is installed -- /) cand = 1
+      # A Cygwin or dist.yacp.dev package (or an unpublished ports recipe)
+      # that has what the build went without.
+      if (name ~ /^Dependencies the build didn/ && $0 ~ /: Cygwin has it in |: dist.yacp.dev has it in |, not published on dist.yacp.dev$|, which is installed -- /) cand = 1
     }
     END { flush(); print "sections: " n + 0 }
   ')"

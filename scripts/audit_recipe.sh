@@ -115,7 +115,8 @@
 # writes it to a temp file and appends `report_file=<path>` there, plus
 # `oks_file=<path>` and `oks_count=<n>` for what it found fine,
 # `warnings=<n>` when there was at least one warning,
-# `candidates=<pkg> ...` when the build missed a dependency Cygwin has,
+# `candidates=<pkg> ...` when the build missed a dependency Cygwin or
+# dist.yacp.dev has,
 # `downloads=<name> ...` when it downloaded something itself,
 # `check=failed|empty|passed|unknown` when check ran, with
 # `check_empty_reason=<reason>` for empty, `check_skipped=<n>` when it
@@ -928,8 +929,72 @@ audit_build_requires() {
 # configuration file provided by "X"", in the compile log (configure
 # runs there for cmake and meson) and config.log / meson-log.txt, and
 # looked up with cygcheck -p, which searches the file lists of every
-# package on cygwin.com. dist.yacp.dev's packages aren't searched.
+# package on cygwin.com.
 # Candidates, not warnings: adding one changes what the package ships.
+# What cygwin.com doesn't have is looked for in yacp-dev/ports' READMEs
+# (yacp_provider), whose file lists are dist.yacp.dev's packages'.
+
+# Package names in dist.yacp.dev's setup.ini, from setup's package
+# cache (the workflow installs from dist.yacp.dev), one per line. Read
+# once into $tmp/dist_packages; empty when there's no cache.
+dist_packages() {
+  if [[ ! -f "$tmp/dist_packages" ]]; then
+    : > "$tmp/dist_packages"
+    local cache ini
+    cache="$(awk '/^last-cache/ { getline; sub(/^[[:space:]]+/, ""); print; exit }' /etc/setup/setup.rc 2>/dev/null)"
+    if [[ -n "$cache" ]]; then
+      cache="$(cygpath -u "$cache" 2>/dev/null)"
+      while IFS= read -r -d '' ini; do
+        case "$ini" in *.xz) xz -dc "$ini" ;; *) cat "$ini" ;; esac 2>/dev/null \
+          | sed -n 's/^@ //p' >> "$tmp/dist_packages"
+      done < <(find "$cache" -maxdepth 4 -path '*dist.yacp.dev*' \( -path '*/x86_64/setup.xz' -o -path '*/x86_64/setup.ini' \) -print0 2>/dev/null)
+    fi
+  fi
+  cat "$tmp/dist_packages"
+}
+
+# Says which yacp-dev/ports package ships what cygwin.com has no package
+# for -- "<kind> <name>" as in audit_missing_deps -- reading the file
+# lists in the READMEs of the ports checkout $dir sits in, and whether
+# dist.yacp.dev publishes it.
+yacp_provider() {
+  local kind="$1" name="$2" re ports_root found pkg installed="" published=""
+  ports_root="$(dirname -- "$dir")"
+  re="$(printf '%s' "$name" | sed 's/[][\.*^$+?(){}|]/\\&/g')"
+  if [[ "$kind" == pc ]]; then
+    re="^/usr/(lib|share)/pkgconfig/$re\\.pc\$"
+  else
+    re="^/usr/(lib|share)/([^/]*/){1,2}(${re}Config|${re,,}-config)\\.cmake\$"
+  fi
+  # "<subpackage> <ports directory>", from each README's "(<subpackage>)"
+  # sections of indented file paths.
+  found="$(find "$ports_root" -mindepth 2 -maxdepth 2 -name README -print0 2>/dev/null \
+    | xargs -0 awk -v re="$re" '
+        FNR == 1 { pkg = ""; n = split(FILENAME, p, "/"); d = p[n - 1] }
+        /^\([^)]+\)$/ { pkg = substr($0, 2, length($0) - 2); next }
+        pkg != "" && /^  \// { f = $0; sub(/^  /, "", f); if (f ~ re) print pkg, d }
+      ' 2>/dev/null | sort -u)"
+  if [[ -z "$found" ]]; then
+    say "$name ($kind): not in any Cygwin or yacp-dev/ports package"
+    return
+  fi
+  while read -r pkg _; do
+    if [[ -f "/etc/setup/$pkg.lst.gz" ]]; then
+      installed="$pkg"
+    elif dist_packages | grep -qxF "$pkg"; then
+      published+="$pkg "
+    fi
+  done <<< "$found"
+  if [[ -n "$installed" ]]; then
+    say "$name ($kind): in $installed (dist.yacp.dev), which is installed -- a version requirement it doesn't meet?"
+  elif [[ -n "$published" ]]; then
+    say "$name ($kind): dist.yacp.dev has it in ${published% } -- not in BUILD_REQUIRES"
+    candidates+=($published)
+  else
+    say "$name ($kind): yacp-dev/ports has it in $(awk '{ printf "%s%s (%s)", sep, $1, $2; sep = ", " }' <<< "$found"), not published on dist.yacp.dev"
+  fi
+}
+
 audit_missing_deps() {
   say ""
   say "== Dependencies the build didn't find =="
@@ -986,7 +1051,7 @@ audit_missing_deps() {
     pkgs="$(sed -nE 's/^[^ ]+ - ([^:]+): .*/\1/p' "$tmp/found" | sort -u | tr '\n' ' ')"
     pkgs="${pkgs% }"
     if [[ -z "$pkgs" ]]; then
-      say "$name ($kind): not in any Cygwin package"
+      yacp_provider "$kind" "$name"
       continue
     fi
     installed=""
