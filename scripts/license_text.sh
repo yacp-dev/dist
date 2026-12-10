@@ -113,11 +113,11 @@ identify_license_text() {
   # The conditions are the BSD ones only when the list starts with them: a
   # header that adds its own first ("1. This software is only used for
   # private, research, or academic purposes") is a custom license.
-  # Two licenses carry a BSD grant inside a text of their own: CMU's
+  # Three licenses carry a BSD grant inside a text of their own: CMU's
   # (SPDX BSD-Attribution-HPND-disclaimer, Cyrus SASL's), with an
-  # acknowledgment every redistribution keeps and an HPND disclaimer, and
+  # acknowledgment every redistribution keeps and an HPND disclaimer,
   # the Sendmail license, which quotes Berkeley's conditions for the code
-  # it embeds. Their grant is no BSD license of its own unless the text
+  # it embeds, and bzip2's. Their grant is no BSD license of its own unless the text
   # has another one (a file with two headers).
   local own=0 grants phrase="Redistribution and use in source and binary forms"
   if [[ "$text" == *"Redistributions of any form whatsoever must retain the following acknowledgment"* &&
@@ -127,6 +127,15 @@ identify_license_text() {
   fi
   if [[ "$text" == *"SENDMAIL LICENSE"* && "$text" == *"license is obtained from Sendmail, Inc."* ]]; then
     echo "Sendmail"
+    own=1
+  fi
+  # bzip2's license (SPDX bzip2-1.0.6) is BSD's grant with zlib-like
+  # conditions in place of the notice ones; its non-endorsement clause
+  # would read as BSD-3-Clause.
+  if [[ "$text" == *"$phrase"* &&
+        "$text" == *"The origin of this software must not be misrepresented"* &&
+        "$text" == *"Altered source versions must be plainly marked"* ]]; then
+    echo "bzip2-1.0.6"
     own=1
   fi
   grants="${text//"$phrase"/}"
