@@ -863,9 +863,12 @@ scratchpad; read its output in the `Run diagnostic script` step of
 `gh run view <diagnose run id> -R yacp-dev/dist --log`, and what it
 wrote to `DIAG_OUT` with `gh run download <diagnose run id> -R
 yacp-dev/dist -n diagnose-<build run id>-out`. Write its run URL in
-the message, as for a build. Only a question about a changed recipe or
-compile flag (another configure option, a static build) needs a
-diagnostic `src_test` on the branch, reverted before the final build.
+the message, as for a build. cygport maps the compiled sources to
+`/usr/src/debug/<PF>/` in the debug info, so give gdb `-ex 'set
+substitute-path /usr/src/debug/<PF> '"$S"` to have it list them.
+Only a question about a changed recipe or compile flag (another
+configure option, a static build) needs a diagnostic `src_test` on the
+branch, reverted before the final build.
 
 Build again after the fix (Step 2's `run_decision.sh`); the bot updates the same PR. Don't
 disable or skip tests to make check pass — a failing test that tells the
