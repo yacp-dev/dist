@@ -84,6 +84,11 @@ identify_license_text() {
   # copyright notice, this list of conditions" instead (LLVM's).
   if [[ "$text" == *"University of Illinois/NCSA Open Source License"* ]]; then
     echo "NCSA"
+  # Unicode's grant is MIT's, extended to "data files", with the notice
+  # condition worded "this copyright and permission notice appear with
+  # all copies", so without its title it would pass for MIT-0.
+  elif [[ "$text" == *"UNICODE LICENSE V3"* ]]; then
+    echo "Unicode-3.0"
   # MIT-0 is MIT without the condition to keep the notice. The
   # condition may name several notices ("The above copyright notices and
   # this permission notice").
@@ -108,7 +113,27 @@ identify_license_text() {
   # The conditions are the BSD ones only when the list starts with them: a
   # header that adds its own first ("1. This software is only used for
   # private, research, or academic purposes") is a custom license.
-  if [[ "$text" == *"Redistribution and use in source and binary forms"*"provided that"* &&
+  # Two licenses carry a BSD grant inside a text of their own: CMU's
+  # (SPDX BSD-Attribution-HPND-disclaimer, Cyrus SASL's), with an
+  # acknowledgment every redistribution keeps and an HPND disclaimer, and
+  # the Sendmail license, which quotes Berkeley's conditions for the code
+  # it embeds. Their grant is no BSD license of its own unless the text
+  # has another one (a file with two headers).
+  local own=0 grants phrase="Redistribution and use in source and binary forms"
+  if [[ "$text" == *"Redistributions of any form whatsoever must retain the following acknowledgment"* &&
+        "$text" == *"DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE"* ]]; then
+    echo "BSD-Attribution-HPND-disclaimer"
+    own=1
+  fi
+  if [[ "$text" == *"SENDMAIL LICENSE"* && "$text" == *"license is obtained from Sendmail, Inc."* ]]; then
+    echo "Sendmail"
+    own=1
+  fi
+  grants="${text//"$phrase"/}"
+  grants=$(( (${#text} - ${#grants}) / ${#phrase} ))
+  if (( own && grants <= 1 )); then
+    :
+  elif [[ "$text" == *"Redistribution and use in source and binary forms"*"provided that"* &&
         "$text" =~ provided\ that[^.]{0,60}:?\ ?[-*0-9.\(\)\ ]{0,8}Redistributions?\ of\ source\ code ]]; then
     if [[ "$text" == *"advertising materials"* ]]; then
       echo "BSD-4-Clause"
