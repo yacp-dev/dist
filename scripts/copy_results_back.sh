@@ -34,6 +34,15 @@
 # dropped from the copy, with a notice naming the files. A patch left with
 # nothing but such lines counts as empty and isn't copied.
 #
+# A file that is a symlink in the build's source tree (an include/foo.h
+# pointing at ../lib/foo.h) gets a section of its own in cygport diff's
+# output, since diff(1) follows symlinks, with the same change as its
+# target's section. patch(1) refuses to patch a symlink, so the next
+# build's `cygport prep` fails on it ("patch ... will not apply"). Those
+# sections are dropped from the copy, with a notice naming the files (the
+# change stays in its target's section), and the files are left out of
+# the lost-changes comparison.
+#
 # Usage (paths relative to the package directory, e.g. yacp/googletest):
 #   copy_results_back.sh --dir yacp/googletest --file googletest-1.18.0-1bl1.cygport
 
@@ -68,10 +77,10 @@ dir_abs="$(cd "$dir" && pwd)"
 cd "$dir_abs"
 [[ -f "$cygport_file" ]] || { echo "No such file: $dir_abs/$cygport_file" >&2; exit 1; }
 
-vars_decl="$(cygport "$cygport_file" vars C patchdir PF)"
-C="" patchdir="" PF=""
+vars_decl="$(cygport "$cygport_file" vars C patchdir PF workdir)"
+C="" patchdir="" PF="" workdir=""
 eval "$vars_decl"
-[[ -n "$C" && -n "$patchdir" && -n "$PF" ]] || { echo "cygport $cygport_file vars C patchdir PF printed: $vars_decl" >&2; exit 1; }
+[[ -n "$C" && -n "$patchdir" && -n "$PF" && -n "$workdir" ]] || { echo "cygport $cygport_file vars C patchdir PF workdir printed: $vars_decl" >&2; exit 1; }
 
 cp -f "$C/README" "$dir_abs/README"
 
@@ -82,6 +91,37 @@ if grep -q '^Binary files .* differ$' "$new_patch"; then
   echo "::notice title=.src.patch binary files::left out of .src.patch (binary diff lines): $binary"
   filtered="$(mktemp)"
   grep -v '^Binary files .* differ$' "$new_patch" > "$filtered" || true
+  new_patch="$filtered"
+fi
+# cygport diff runs in ${workdir} on origsrc/ and src/, so a `+++ src/...`
+# header names its file relative to ${workdir}.
+symlinks="$(sed -n 's/^+++ \(src\/[^	]*\).*/\1/p' "$new_patch" | while IFS= read -r f; do
+  if [[ -L "$workdir/$f" ]]; then printf '%s\n' "$f"; fi
+done)"
+if [[ -n "$symlinks" ]]; then
+  echo "::notice title=.src.patch symlinks::left out of .src.patch (symlinks in the source tree, which patch refuses to patch): $(sed 's|^src/[^/]*/||' <<< "$symlinks" | tr '\n' ' ' | sed 's/ $//')"
+  filtered="$(mktemp)"
+  # A file's section starts at a `--- ` line followed by a `+++ ` line (or
+  # at a `diff ` line right before them) and runs up to the next one.
+  awk -v list="$symlinks" '
+    BEGIN { n = split(list, a, "\n"); for (i = 1; i <= n; i++) skip[a[i]] = 1 }
+    { line[NR] = $0 }
+    END {
+      drop = 0
+      for (i = 1; i <= NR; i++) {
+        f = ""
+        if (line[i] ~ /^diff / && line[i + 1] ~ /^--- / && line[i + 2] ~ /^\+\+\+ /)
+          f = line[i + 2]
+        else if (line[i] ~ /^--- / && line[i + 1] ~ /^\+\+\+ / && line[i - 1] !~ /^diff /)
+          f = line[i + 1]
+        if (f != "") {
+          sub(/^\+\+\+ /, "", f); sub(/\t.*/, "", f)
+          drop = (f in skip)
+        }
+        if (!drop) print line[i]
+      }
+    }
+  ' "$new_patch" > "$filtered"
   new_patch="$filtered"
 fi
 if [[ -s "$new_patch" ]]; then
@@ -99,7 +139,9 @@ if [[ -s "$new_patch" ]]; then
   fi
   old_patch="$dir_abs/$PF.src.patch"
   if [[ -f "$old_patch" ]]; then
-    dropped="$(comm -23 <(patched_files "$old_patch") <(patched_files "$new_patch") | tr '\n' ' ' | sed 's/ $//')"
+    dropped="$(comm -23 <(patched_files "$old_patch") <(patched_files "$new_patch") \
+      | { grep -vxF -f <(sed 's|^src/[^/]*/||' <<< "$symlinks") || true; } \
+      | tr '\n' ' ' | sed 's/ $//')"
     if [[ -n "$dropped" ]]; then
       echo "::warning title=.src.patch lost changes::cygport diff left out changes the recipe's .src.patch made to: $dropped -- move them into a PATCH_URI patch of their own"
       if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
