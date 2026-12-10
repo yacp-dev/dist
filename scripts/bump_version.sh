@@ -131,6 +131,12 @@ new_basename="${pn}-${new_version}-1bl1"
 # URL still fetches the
 # old patch, and if it no longer applies, the build fails on it.
 #
+# So are a .cygport's comment lines (a line whose first non-blank is #): a
+# version there records when something changed ("<ver> refuses ...",
+# "fixed upstream after <ver>"), which the bump doesn't make any less
+# true. A trailing comment after code is still substituted: telling its #
+# apart from SRC_URI's #/<name> or ${var#...} isn't worth the risk.
+#
 # A .cygport also gets its PV-derived variable names renamed: cygport
 # derives a PKG_NAMES entry's variable names by turning its -+. into _, so
 # `lib${PN}_${PV}` in PKG_NAMES pairs with literal names like
@@ -177,7 +183,7 @@ for f in "${sibling_files[@]}"; do
       "s{^((?:---|\\+\\+\\+) (?:origsrc|src)/)([^/]*)}{my (\$p, \$d) = (\$1, \$2); \$p . (\$d =~ s/${version_re}/\$ENV{NEW}/gr)}e" "$f"
   else
     PN="$pn" OLD="$old_version" NEW="$new_version" perl -0pi -e "$pkg_var_rename" "$f"
-    OLD="$old_version" NEW="$new_version" perl -0pi -e "s{(^PATCH_URI\\+?=(?:\"[^\"]*\"|\\S*))|${version_re}}{defined \$1 ? \$1 : \$ENV{NEW}}gme" "$f"
+    OLD="$old_version" NEW="$new_version" perl -0pi -e "s{(^PATCH_URI\\+?=(?:\"[^\"]*\"|\\S*)|^[ \\t]*#.*)|${version_re}}{defined \$1 ? \$1 : \$ENV{NEW}}gme" "$f"
     if [[ -n "$new_git_rev" ]]; then
       REV="$new_git_rev" perl -pi -e 's/^(GIT_REV="?)[0-9a-f]{40}/$1$ENV{REV}/' "$f"
     fi
