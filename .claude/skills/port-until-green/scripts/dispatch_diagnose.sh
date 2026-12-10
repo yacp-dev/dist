@@ -46,7 +46,8 @@ fields=(-f "run_id=$build_run" -F "script=@$script")
 [[ -n "$packages" ]] && fields+=(-f "cygwin_packages=$packages")
 [[ -n "$timeout" ]] && fields+=(-f "timeout_minutes=$timeout")
 
-url=$(gh workflow run "$workflow" -R "$repo" "${fields[@]}" 2>&1 | grep -o "https://github.com/$repo/actions/runs/[0-9]*" | head -1)
+gh_out=$(gh workflow run "$workflow" -R "$repo" "${fields[@]}" 2>&1) || { printf '%s\n' "$gh_out" >&2; exit 1; }
+url=$(grep -o "https://github.com/$repo/actions/runs/[0-9]*" <<<"$gh_out" | head -1)
 [[ -n "$url" ]] || { echo "Dispatched, but gh printed no run URL (gh older than 2.102?)" >&2; exit 1; }
 id="${url##*/}"
 

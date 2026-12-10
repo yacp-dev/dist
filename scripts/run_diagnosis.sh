@@ -3,10 +3,12 @@
 # for diagnose.yml (doc/spec.md 4.9).
 #
 # The script runs with bash -e in ${B}, with S, B and W (the cygport work
-# directory) set as in the original build, and with the Windows
-# directories left out of PATH as in cygport's own steps
-# (cygwin_path.sh). Whatever it writes to $DIAG_OUT is uploaded as an
-# artifact.
+# directory) set as in the original build, and with the PATH cygport
+# runs with: the one ~/.cygportrc sets (configure_cygport.sh), /usr/bin,
+# /usr/local/bin and system32, with /etc/profile read again for what
+# /etc/profile.d adds for installed packages (lapack's /usr/lib/lapack,
+# without which a test linking LAPACK can't start). Whatever it writes
+# to $DIAG_OUT is uploaded as an artifact.
 #
 # The script comes from a file (--script) or from an environment
 # variable (--script-env NAME): diagnose.yml passes its input that way,
@@ -17,9 +19,6 @@
 #   DIAG_SCRIPT='gdb -batch ...' run_diagnosis.sh --tar /tmp/foo-buildtree.tar --script-env DIAG_SCRIPT --out /tmp/diag-out
 
 set -euo pipefail
-
-source "$(dirname "$0")/cygwin_path.sh"
-restrict_path_to_cygwin
 
 tarball=""
 script=""
@@ -59,6 +58,18 @@ eval "$(tar -xOf "$tarball" diag-env)"
 echo "::group::Diagnostic script"
 cat -n "$script"
 echo "::endgroup::"
+
+# As ~/.cygportrc does (configure_cygport.sh). /etc/profile cds to $HOME
+# and isn't written for set -eu; its output goes to stderr.
+if command -v cygpath > /dev/null; then
+  PATH="/usr/bin:/usr/local/bin:$(cygpath "${SYSTEMROOT:-C:\\Windows}")/system32"
+  set +eu
+  # shellcheck disable=SC1091
+  source /etc/profile >&2
+  set -eu
+  export PATH
+  echo "PATH=$PATH"
+fi
 
 cd "$DIAG_B"
 status=0
