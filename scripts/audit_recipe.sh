@@ -655,6 +655,21 @@ setup_requires_table() {
   cat "$tmp/setup_requires"
 }
 
+# The DLL an import library stands for. Some packages ship the DLL itself
+# under the import library's name (a copy of cygfoo-0.dll as
+# usr/lib/libfoo.dll.a: ld links against a DLL directly), which
+# `dlltool -I` can't read, not being an archive; its export table names
+# the DLL instead.
+implib_dll() {
+  local implib="$1"
+  if [[ "$(head -c 2 "$implib" 2>/dev/null)" == MZ ]]; then
+    objdump -p "$implib" 2>/dev/null \
+      | sed -nE 's/^Name[[:space:]]+[0-9a-fA-F]+[[:space:]]+([^[:space:]]+\.dll)$/\1/Ip' | head -n 1
+  else
+    dlltool -I "$implib" 2>/dev/null
+  fi
+}
+
 audit_build_requires() {
   say ""
   say "== BUILD_REQUIRES =="
@@ -776,7 +791,7 @@ audit_build_requires() {
     # running past the script's exit, reading $tmp after the trap removed it.
     {
       grep -E '^/usr/lib/[^/]+\.dll\.a$' "$tmp/files" | while IFS= read -r implib; do
-        dlltool -I "$implib" 2>/dev/null
+        implib_dll "$implib"
       done
       # A runtime package ships the DLL with no import library (libpq5).
       sed -nE 's#^/usr/bin/([^/]+\.dll)$#\1#Ip' "$tmp/files"
@@ -1156,7 +1171,7 @@ audit_runtime_requires() {
   # cross toolchain's sys-root holds another host's libraries.
   local implib dll d found
   while IFS= read -r -d '' implib; do
-    dll="$(dlltool -I "$implib" 2>/dev/null | head -n 1)"
+    dll="$(implib_dll "$implib" | head -n 1)"
     [[ -n "$dll" ]] || continue
     found=""
     for d in /usr/bin ${DEPS_PATH//:/ }; do
