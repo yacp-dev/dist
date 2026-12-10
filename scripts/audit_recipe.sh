@@ -765,27 +765,55 @@ audit_build_requires() {
     printf '%s\t%s\n' "${target%.exe}" "${link%.exe}" >> "$tmp/alternatives"
   done < <(find /usr/bin -maxdepth 1 -lname '/etc/alternatives/*' 2>/dev/null)
 
-  local pkg lst dll implib hit names dep
-  for pkg in $BUILD_REQUIRES; do
-    lst="/etc/setup/$pkg.lst.gz"
-    if [[ ! -f "$lst" ]]; then
-      say "$pkg: no file list at $lst -- not installed?"
-      continue
-    fi
-    gzip -dc "$lst" | grep -v '/$' | sed 's#^#/#' > "$tmp/files"
+  # Every package's requires, for what a BUILD_REQUIRES package pulls in.
+  local -A requires_of=()
+  local name rest
+  while read -r name rest; do
+    requires_of["$name"]+=" $rest"
+  done < <(setup_requires_table)
+
+  # The files of an installed package, into $2; 1 when it has no file list.
+  pkg_files() {
+    local p="$1" out="$2" dep
+    [[ -f "/etc/setup/$p.lst.gz" ]] || return 1
+    gzip -dc "/etc/setup/$p.lst.gz" | grep -v '/$' | sed 's#^#/#' > "$out"
     # A meta package that ships only its docs (python3: a man page, with
     # python312 required) is used when what it requires is: its requires'
     # files count as its own.
-    if ! grep -qvE '^/usr/share/(doc|man)/' "$tmp/files"; then
-      for dep in $(setup_requires_table | awk -v p="$pkg" '$1 == p { $1 = ""; print }'); do
+    if ! grep -qvE '^/usr/share/(doc|man)/' "$out"; then
+      for dep in ${requires_of[$p]:-}; do
         [[ -f "/etc/setup/$dep.lst.gz" ]] || continue
-        gzip -dc "/etc/setup/$dep.lst.gz" | grep -v '/$' | sed 's#^#/#' >> "$tmp/files"
+        gzip -dc "/etc/setup/$dep.lst.gz" | grep -v '/$' | sed 's#^#/#' >> "$out"
       done
     fi
     # The alternatives links to its files.
-    sed 's/\.exe$//' "$tmp/files" \
-      | awk -F'\t' 'NR == FNR { f[$0] = 1; next } $1 in f { print $2 }' - "$tmp/alternatives" >> "$tmp/files"
-    sort -u -o "$tmp/files" "$tmp/files"
+    sed 's/\.exe$//' "$out" \
+      | awk -F'\t' 'NR == FNR { f[$0] = 1; next } $1 in f { print $2 }' - "$tmp/alternatives" > "$out.alt"
+    cat "$out.alt" >> "$out"
+    sort -u -o "$out" "$out"
+  }
+
+  # The packages the given ones require, themselves included, transitively.
+  requires_closure() {
+    local -A seen=()
+    local queue=("$@") p q
+    while [[ ${#queue[@]} -gt 0 ]]; do
+      p="${queue[0]}"
+      queue=("${queue[@]:1}")
+      [[ -n "${seen[$p]:-}" ]] && continue
+      seen["$p"]=1
+      echo "$p"
+      for q in ${requires_of[$p]:-}; do
+        [[ -n "${seen[$q]:-}" ]] || queue+=("$q")
+      done
+    done
+  }
+
+  # How the build used the package whose files are in $tmp/files:
+  # "used -- <why>" or "probably used -- <why>" on stdout, or 1 when
+  # nothing shows it. Run in a command substitution.
+  pkg_usage() {
+    local tree dll implib hit
 
     # In a file, not a process substitution: break 2 would leave that
     # running past the script's exit, reading $tmp after the trap removed it.
@@ -808,17 +836,17 @@ audit_build_requires() {
     done
     if [[ -n "$hit" ]]; then
       if [[ "$tree" == D ]]; then
-        say "$pkg: used -- the package's binaries import $hit"
+        echo "used -- the package's binaries import $hit"
       else
-        say "$pkg: used -- binaries in the build tree (tests?) import $hit, the package's own don't"
+        echo "used -- binaries in the build tree (tests?) import $hit, the package's own don't"
       fi
-      continue
+      return 0
     fi
 
     hit="$(comm -12 "$tmp/files" "$tmp/deps")"
     if [[ -n "$hit" ]]; then
-      say "$pkg: used -- the build reads $(head -1 <<< "$hit")$( (( $(wc -l <<< "$hit") > 1 )) && echo " and $(( $(wc -l <<< "$hit") - 1 )) more file(s)")"
-      continue
+      echo "used -- the build reads $(head -1 <<< "$hit")$( (( $(wc -l <<< "$hit") > 1 )) && echo " and $(( $(wc -l <<< "$hit") - 1 )) more file(s)")"
+      return 0
     fi
 
     # One of its files named by its full path in a build log: data a tool
@@ -830,8 +858,8 @@ audit_build_requires() {
       hit="$(grep -ohFw -f "$tmp/files" "${corpus[@]}" 2>/dev/null | sort | uniq -c | sort -rn | head -1 | awk '{print $2}')"
     fi
     if [[ -n "$hit" ]]; then
-      say "$pkg: used -- the build logs name its file $hit"
-      continue
+      echo "used -- the build logs name its file $hit"
+      return 0
     fi
 
     # Names the package's files go by in a build log; 3+ characters, so
@@ -849,8 +877,8 @@ audit_build_requires() {
       hit="$(grep -ohFw -f "$tmp/names" "${corpus[@]}" 2>/dev/null | sort | uniq -c | sort -rn | head -3 | awk '{print $2}' | tr '\n' ' ')"
     fi
     if [[ -n "$hit" ]]; then
-      say "$pkg: probably used -- the build logs mention ${hit% } (weak: a configure check that came out \"no\" counts too)"
-      continue
+      echo "probably used -- the build logs mention ${hit% } (weak: a configure check that came out \"no\" counts too)"
+      return 0
     fi
 
     # Its commands named in a binary's strings: run at runtime or by a
@@ -867,11 +895,11 @@ audit_build_requires() {
     fi
     if [[ -n "$hit" ]]; then
       if [[ "$tree" == D ]]; then
-        say "$pkg: probably used -- the package's binaries name its command(s) ${hit% } (weak: run at runtime, or just a word in a string)"
+        echo "probably used -- the package's binaries name its command(s) ${hit% } (weak: run at runtime, or just a word in a string)"
       else
-        say "$pkg: probably used -- binaries in the build tree (tests?) name its command(s) ${hit% } (weak: just a word in a string counts too)"
+        echo "probably used -- binaries in the build tree (tests?) name its command(s) ${hit% } (weak: just a word in a string counts too)"
       fi
-      continue
+      return 0
     fi
 
     # Its commands checked for or spawned by a test script, or named by
@@ -889,8 +917,8 @@ audit_build_requires() {
         | sort | uniq -c | sort -rn | head -3 | awk '{print $2}' | tr '\n' ' ')"
     fi
     if [[ -n "$hit" ]]; then
-      say "$pkg: probably used -- the test scripts check for, spawn, run or name ${hit% } (weak: a test that skips itself without it counts too)"
-      continue
+      echo "probably used -- the test scripts check for, spawn, run or name ${hit% } (weak: a test that skips itself without it counts too)"
+      return 0
     fi
 
     # Its Python modules imported by a test script (`import numpy as np`,
@@ -910,8 +938,8 @@ audit_build_requires() {
       fi
     fi
     if [[ -n "$hit" ]]; then
-      say "$pkg: probably used -- the test scripts import its Python module(s) ${hit% } (weak: a test that isn't run counts too)"
-      continue
+      echo "probably used -- the test scripts import its Python module(s) ${hit% } (weak: a test that isn't run counts too)"
+      return 0
     fi
 
     # Its commands run by the recipe's src_test: at the start of a command
@@ -927,11 +955,51 @@ audit_build_requires() {
         | sort | uniq -c | sort -rn | head -3 | awk '{print $2}' | tr '\n' ' ')"
     fi
     if [[ -n "$hit" ]]; then
-      say "$pkg: used -- the recipe's src_test runs ${hit% }"
+      echo "used -- the recipe's src_test runs ${hit% }"
+      return 0
+    fi
+    return 1
+  }
+
+  # What is installed whatever this package does: what cygport pulls in,
+  # and what BUILD_REQUIRES names itself.
+  local pkg other dep msg via via_msg
+  local -A pulled=()
+  while read -r other; do
+    pulled["$other"]=1
+  done < <(requires_closure cygport)
+  for other in $BUILD_REQUIRES; do
+    pulled["$other"]=1
+  done
+
+  for pkg in $BUILD_REQUIRES; do
+    if ! pkg_files "$pkg" "$tmp/files"; then
+      say "$pkg: no file list at /etc/setup/$pkg.lst.gz -- not installed?"
+      continue
+    fi
+    if msg="$(pkg_usage)"; then
+      say "$pkg: $msg"
       continue
     fi
 
-    warn "$pkg: no evidence of use -- no DLL of it imported, none of its files read by the compiler, not mentioned in the build logs or the test scripts"
+    # Not used itself, but through what it requires (gettext-devel pulls
+    # in gettext, whose msgfmt the build runs): that requirement is what
+    # BUILD_REQUIRES should name. One cygport pulls in or BUILD_REQUIRES
+    # already names needs no entry of its own.
+    via=""
+    for dep in ${requires_of[$pkg]:-}; do
+      [[ -n "${pulled[$dep]:-}" ]] && continue
+      pkg_files "$dep" "$tmp/files" || continue
+      if via_msg="$(pkg_usage)"; then
+        via="$dep"
+        break
+      fi
+    done
+    if [[ -n "$via" ]]; then
+      warn "$pkg: no evidence of use, but its requirement $via is ${via_msg%% -- *}: ${via_msg#* -- } -- list $via in BUILD_REQUIRES instead"
+    else
+      warn "$pkg: no evidence of use -- no DLL of it imported, none of its files read by the compiler, not mentioned in the build logs or the test scripts"
+    fi
   done
 }
 
