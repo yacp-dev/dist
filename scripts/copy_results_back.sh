@@ -130,7 +130,9 @@ if [[ -s "$new_patch" ]]; then
   # one that only adds files applies one level deeper on every build.
   patch_lines="$(wc -l < "$new_patch" | tr -d ' ')"
   patch_files="$(awk '/^\+\+\+ / { n++ } END { print n + 0 }' "$new_patch")"
-  patch_nested="$(awk '/^\+\+\+ src\// { split($2, a, "/"); if (a[3] == "src" && a[4] == a[2]) n++ } END { print n + 0 }' "$new_patch")"
+  # Only new files (origsrc side /dev/null or the epoch): a change to
+  # upstream's own src/<dir>/, named like the source directory, is no nesting.
+  patch_nested="$(awk '/^\+\+\+ src\// && prev ~ /^--- / { split($2, a, "/"); if (a[3] == "src" && a[4] == a[2] && (old == "/dev/null" || prev ~ /1970-01-01/)) n++ } /^--- / { old = $2 } { prev = $0 } END { print n + 0 }' "$new_patch")"
   if (( patch_lines > 2000 || patch_files > 100 )); then
     echo "::warning title=huge .src.patch::the .src.patch is $patch_lines lines in $patch_files files -- files the build generated or extracted into the source tree: leave them out with DIFF_EXCLUDES and delete the .src.patch"
   fi

@@ -26,8 +26,9 @@
 #   - the .src.patch is huge (over 2000 lines or 100 files: files the
 #     build generated or extracted into the source tree, which
 #     DIFF_EXCLUDES should leave out), or has paths that nest the source
-#     directory in itself (src/<dir>/src/<dir>/...: a patch that only adds
-#     files applies one level deeper on every build, so it grows each run)
+#     directory in itself (new files under src/<dir>/src/<dir>/...: a
+#     patch that only adds files applies one level deeper on every build,
+#     so it grows each run)
 #   - a .pc/.pc.in yacp-dev adds (in SRC_URI or new in the .src.patch)
 #     is configure_file()d (it belongs in a file(WRITE) in CMakeLists.txt)
 #   - with --source: a doc file with an extension (README.md) that cygport
@@ -231,9 +232,13 @@ for my $p (@patches) {
     if ($l =~ /^\+\+\+ (\S+)/ && $prev =~ /^--- (\S+)(.*)$/) {
       my ($old, $stamp) = ($1, $2 // "");
       ($file = (split " ", substr($l, 4))[0]) =~ s{^(src|b)/}{};
-      push @new_files, $file if $old eq "/dev/null" || $stamp =~ /1970-01-01/;
+      my $is_new = $old eq "/dev/null" || $stamp =~ /1970-01-01/;
+      push @new_files, $file if $is_new;
       $patch_files++;
-      push @nested_files, $file if $file =~ m{^([^/]+)/src/\1/};
+      # Only a new file: one an adds-only patch misplaced is never in
+      # origsrc, while a change to upstream's own src/<dir>/ (a
+      # subdirectory named like the source directory) is no nesting.
+      push @nested_files, $file if $is_new && $file =~ m{^([^/]+)/src/\1/};
       { my @c = split m{/}, $file; $patch_dirs{join("/", @c[0 .. ($#c < 3 ? $#c - 1 : 2)])}++ if @c > 1; }
       $prev = $l;
       next;
