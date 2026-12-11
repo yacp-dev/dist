@@ -6,7 +6,7 @@
 #
 # It also records what the run was built from, for run_decision.sh: the
 # main SHA the dispatch used (the workflow and scripts/ come from it) and
-# the inputs, in ~/.local/state/port-until-green/runs/<run id>.
+# the inputs, in ~/.local/state/yacp-port-package/runs/<run id>.
 #
 # Usage:
 #   dispatch_build.sh --target foo-1.2.3 [--wait]
@@ -41,7 +41,7 @@ url=$(gh workflow run "$workflow" -R "$repo" "${fields[@]}" 2>&1 | grep -o "http
 [[ -n "$url" ]] || { echo "Dispatched, but gh printed no run URL (gh older than 2.102?)" >&2; exit 1; }
 id="${url##*/}"
 
-state_dir="${XDG_STATE_HOME:-$HOME/.local/state}/port-until-green/runs"
+state_dir="${XDG_STATE_HOME:-$HOME/.local/state}/yacp-port-package/runs"
 mkdir -p "$state_dir"
 {
   echo "main_sha=$main_sha"

@@ -1,5 +1,5 @@
 ---
-name: port-until-green
+name: yacp-port-package
 description: >-
   Drive a yacp-dev/ports package update to a passing PR. Dispatches
   yacp-dev/dist's build-package workflow for the named package
@@ -11,13 +11,13 @@ description: >-
   it's the current one), or <pkg>-<ver>-<rel> (current release: build
   and deploy to dist; next release: gcc rebuild). Use this whenever the
   user names a ports/yacp package and wants it bumped, built, its PR
-  made green, or its draft dorgann PR fixed — e.g. "/port-until-green
+  made green, or its draft dorgann PR fixed — e.g. "/yacp-port-package
   knot", "ngtcp2 の PR 作って", "Catch2 のビルド直して" — even if
   they don't say "skill" or "workflow".
 argument-hint: "<pkg> | <pkg>-<ver> | <pkg>-<ver>-<rel>"
 ---
 
-# port-until-green
+# yacp-port-package
 
 Get one package in [yacp-dev/ports](https://github.com/yacp-dev/ports) to a
 ready (non-draft) PR, by looping: build on dorgann's CI → read the failure →
@@ -203,7 +203,7 @@ starts with (package names can contain dashes), then splits the rest into
   `distro_patches.sh` later. No project (exit 3) → try the candidates it
   lists or a shorter name, and once one fits, add it to
   `scripts/repology_names.tsv` and immediately commit and push any `.tsv`
-  diff in dorgann (`port-until-green: add repology_names.tsv entries`).
+  diff in dorgann (`yacp-port-package: add repology_names.tsv entries`).
   Several `newest:` lines, none, or one
   that looks like a distro fork/prerelease → ask the user instead of
   guessing — a wrong version means a wrong PR. Follow a `note:`. (Git
@@ -282,7 +282,7 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    with what you decided and why. Then remove the worktree as in Step 4
    ("Worktree lifetime"); a review fix recreates it.
 
-Once the user OKs it, `/port-until-green <pkg>-<ver>` resolves to `new`
+Once the user OKs it, `/yacp-port-package <pkg>-<ver>` resolves to `new`
 and carries on from Step 2 like any branch rebuild.
 
 For `bump` (and `latest` carried on as one):
@@ -642,7 +642,7 @@ scripts/run_decision.sh --target <pkg>-<ver> [-f changelog_message="..."]
   main, the last run succeeded, or no earlier run is recorded.
 
 It reads the record `dispatch_build.sh` writes for each run (main SHA and
-inputs, in `~/.local/state/port-until-green/runs/`), so a run dispatched
+inputs, in `~/.local/state/yacp-port-package/runs/`), so a run dispatched
 before that existed counts as no record: dispatch.
 
 For `latest`, pass the version found in Step 1. A `rebuild`/`gcc-rebuild`

@@ -47,7 +47,7 @@
 # a heading, then what the audit found as NG/Warnings/OK blocks, each a heading
 # with its content (the report's "== Section ==" blocks, and the
 # "ok: Section: ..." lines grouped by Section). Deciding what needs fixing
-# is left to whoever reads it (port-until-green's Claude): this only lays
+# is left to whoever reads it (yacp-port-package's Claude): this only lays
 # the findings out.
 #
 # With --pr-body-file it writes the same report, wrapped for a PR body

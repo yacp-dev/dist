@@ -62,10 +62,10 @@ fi
 
 here="$(cd "$(dirname "$0")" && pwd)"
 if [[ -z "$ports_dir" ]]; then
-  ports_dir="$("$here/../.claude/skills/port-until-green/scripts/ports_dir.sh" 2>/dev/null || true)"
+  ports_dir="$("$here/../.claude/skills/yacp-port-package/scripts/ports_dir.sh" 2>/dev/null || true)"
 fi
 [[ -n "$ports_dir" ]] || { echo "Set PORTS_DIR (or --ports-dir) to the yacp-dev/ports clone" >&2; exit 1; }
-wait_run="$here/../.claude/skills/port-until-green/scripts/wait_run.sh"
+wait_run="$here/../.claude/skills/yacp-port-package/scripts/wait_run.sh"
 ref="origin/master"
 tmp="$(mktemp -d)"
 worktree=""
@@ -328,7 +328,7 @@ fi
 if [[ "$in_ports" == 1 ]]; then
   # In the Claude Code session's scratchpad when there is one (a hook
   # refuses worktrees elsewhere), else the temporary folder.
-  worktree="$("$here/../.claude/skills/port-until-green/scripts/worktree_root.sh" 2>/dev/null)/remove-$package-$$" ||
+  worktree="$("$here/../.claude/skills/yacp-port-package/scripts/worktree_root.sh" 2>/dev/null)/remove-$package-$$" ||
     worktree="$tmp/ports"
   mkdir -p "$(dirname "$worktree")"
   git -C "$ports_dir" fetch --quiet origin

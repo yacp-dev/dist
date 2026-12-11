@@ -37,7 +37,7 @@ if line="$(awk -F'\t' -v p="$pkg" '!/^#/ && $1 == p' "$here/repology_names.tsv")
   IFS=$'\t' read -r _ project note <<<"$line"
 fi
 
-ua="port-until-green"
+ua="yacp-port-package"
 entries="$(curl -sf -A "$ua" "https://repology.org/api/v1/project/$project")" || {
   echo "Repology didn't answer for $project" >&2; exit 1; }
 

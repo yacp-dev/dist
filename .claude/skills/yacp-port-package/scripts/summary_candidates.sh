@@ -111,7 +111,7 @@ fi
 sleep 1  # Repology asks for at most one request a second
 while IFS=$'\t' read -r src text; do
   add "$src" "$text"
-done < <(curl -sL --retry 2 -A 'port-until-green' "https://repology.org/api/v1/project/$repology" |
+done < <(curl -sL --retry 2 -A 'yacp-port-package' "https://repology.org/api/v1/project/$repology" |
   perl -MJSON::PP -0e 'my $d = eval { decode_json(<STDIN>) } || []; my %seen;
     for (@$d) { my $s = $_->{summary} // next; next if $_->{repo} eq "yacp" || $seen{$s}++; print "Repology $_->{repo}\t$s\n" }')
 

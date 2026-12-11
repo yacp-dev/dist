@@ -22,7 +22,7 @@
 set -euo pipefail
 
 repo="yacp-dev/dist"
-state_dir="${XDG_STATE_HOME:-$HOME/.local/state}/port-until-green/runs"
+state_dir="${XDG_STATE_HOME:-$HOME/.local/state}/yacp-port-package/runs"
 target=""
 values=()
 

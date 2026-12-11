@@ -10,7 +10,7 @@
 #   cmux_status.sh "<pkg>-<ver>"
 #   cmux_status.sh --clear
 
-key="port-until-green"
+key="yacp-port-package"
 
 [[ -n "${CMUX_WORKSPACE_ID:-}" ]] || exit 0
 cmux="${CMUX_BUNDLED_CLI_PATH:-$(command -v cmux)}"

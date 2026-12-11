@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Splits build-package.yml's single `target` input (`pkg`, `pkg-ver` or
 # `pkg-ver-rel`) into its parts and decides what to build, by comparing
-# against the .cygport committed on yacp's master. The port-until-green
+# against the .cygport committed on yacp's master. The yacp-port-package
 # skill runs it too, before dispatching.
 #
 # Package names can contain dashes themselves, so the package is the

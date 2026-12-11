@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Drafts port-until-green's Final report (SKILL.md, "Final report") from
+# Drafts yacp-port-package's Final report (SKILL.md, "Final report") from
 # what GitHub and the ports clone already say, so no row is left out and
 # the facts in it are read, not remembered:
 #

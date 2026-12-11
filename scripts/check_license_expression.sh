@@ -7,7 +7,7 @@
 # `GPL-2.0-with-classpath-exception`, a deprecated SPDX id, instead of
 # `GPL-2.0-only WITH Classpath-exception-2.0`). This repeats calm's check,
 # including the extra ids it permits, so the failure shows up in the
-# recipe audit and port-until-green's preflight instead.
+# recipe audit and yacp-port-package's preflight instead.
 #
 # Usage: check_license_expression.sh "<LICENSE expression>"
 # Exit status 0 if calm accepts it (what it only warns about -- an id the

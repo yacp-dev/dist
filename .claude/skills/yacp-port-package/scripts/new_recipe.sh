@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Creates the draft recipe for a package that isn't in yacp-dev/ports yet
-# (port-until-green's "New packages"), from scripts/templates/recipe.in,
+# (yacp-port-package's "New packages"), from scripts/templates/recipe.in,
 # without xezat: it needs only bash, git and the ports clone.
 #
 # The skeleton has the fields that can be known from the command line
@@ -98,7 +98,7 @@ file="$package/$package-$version-1bl1.cygport"
 git -C "$ports" fetch -q --no-write-fetch-head origin
 
 if git -C "$ports" cat-file -e "origin/master:$package" 2>/dev/null; then
-  echo "$package is already in yacp-dev/ports; use /port-until-green $package instead" >&2
+  echo "$package is already in yacp-dev/ports; use /yacp-port-package $package instead" >&2
   exit 1
 fi
 if git -C "$ports" ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then

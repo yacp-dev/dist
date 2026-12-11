@@ -499,7 +499,7 @@ fi
 # License texts whose license LICENSE doesn't include, marked when the
 # new version added or changed them since the current one, and the ones
 # it dropped (a license LICENSE may no longer need). A vendored library's
-# text counts only if the build compiles what it covers (port-until-green's
+# text counts only if the build compiles what it covers (yacp-port-package's
 # "Missing LICENSE"), which only the build files tell: a vendored library
 # can be compiled for releases before the recipe's LICENSE said so.
 # Unrecognized texts below the top level are

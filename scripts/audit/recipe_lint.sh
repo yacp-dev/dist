@@ -2,7 +2,7 @@
 # Checks on a .cygport (and the .src.patch next to it) that need no
 # build: things ports' recipes keep a certain way, which a green build
 # says nothing about. Run by audit/recipe_vars.sh (Audit recipe's Recipe
-# section) and by port-until-green's preflight_bump.sh, so a bump hears
+# section) and by yacp-port-package's preflight_bump.sh, so a bump hears
 # about them before the first run as well as after every one.
 #
 #   - CYGCONF_ARGS passes --enable-maintainer-mode (a leftover of local
@@ -117,7 +117,7 @@ for my $l (@lines) {
   }
 }
 if (%fed) {
-  warn_("$_ is on a Fedora branch, which moves on (or is blob/, the HTML page) -- pin it to a commit, .../raw/<commit>/f/... (port-until-green\x27s fedora_pin_urls.sh rewrites it)") for sort keys %fed;
+  warn_("$_ is on a Fedora branch, which moves on (or is blob/, the HTML page) -- pin it to a commit, .../raw/<commit>/f/... (yacp-port-package\x27s fedora_pin_urls.sh rewrites it)") for sort keys %fed;
 } else {
   ok_("Recipe: no Fedora URL on a branch");
 }
@@ -132,7 +132,7 @@ for my $l (@lines) {
   }
 }
 if (%deb) {
-  warn_("$_ uses variables in a Debian URL -- write literal package name and Debian version instead (port-until-green\x27s debian_expand_urls.sh rewrites it)") for sort keys %deb;
+  warn_("$_ uses variables in a Debian URL -- write literal package name and Debian version instead (yacp-port-package\x27s debian_expand_urls.sh rewrites it)") for sort keys %deb;
 } else {
   ok_("Recipe: no variables in Debian URLs");
 }
@@ -257,7 +257,7 @@ if (@patches) {
   if ($patch_lines > 2000 || $patch_files > 100) {
     my @top = (sort { $patch_dirs{$b} <=> $patch_dirs{$a} || $a cmp $b } keys %patch_dirs)[0 .. 2];
     @top = grep { defined } @top;
-    warn_("the .src.patch is $patch_lines lines in $patch_files files (most in " . join(", ", map { "$_ ($patch_dirs{$_})" } @top) . ") -- files the build generated or extracted into the source tree: leave them out with DIFF_EXCLUDES and delete the .src.patch (port-until-green Step 4, \"A huge .src.patch\")");
+    warn_("the .src.patch is $patch_lines lines in $patch_files files (most in " . join(", ", map { "$_ ($patch_dirs{$_})" } @top) . ") -- files the build generated or extracted into the source tree: leave them out with DIFF_EXCLUDES and delete the .src.patch (yacp-port-package Step 4, \"A huge .src.patch\")");
   } else {
     ok_("Recipe: the .src.patch is $patch_lines lines in $patch_files files");
   }
@@ -272,7 +272,7 @@ if (@patches) {
   }
   my %base = map { (my $b = $_) =~ s{.*/}{}; ($b => 1) } @new_files;
   if ($base{"configure.ac"} && $base{"Makefile.am"}) {
-    warn_("the .src.patch creates configure.ac and Makefile.am -- a build system of yacp-dev's own: write a CMakeLists.txt instead (port-until-green Step 1b, Patches)");
+    warn_("the .src.patch creates configure.ac and Makefile.am -- a build system of yacp-dev's own: write a CMakeLists.txt instead (yacp-port-package Step 1b, Patches)");
   }
 }
 
@@ -290,7 +290,7 @@ for my $f (glob("$pkgdir/CMakeLists.txt $pkgdir/*.cmake")) {
   close $ch;
 }
 if (@our_pc && @pc_configure) {
-  warn_("yacp-dev adds " . join(", ", @our_pc) . " and configure_file()s it (" . join(", ", @pc_configure) . ") -- write the .pc with file(WRITE ...) in CMakeLists.txt instead and drop the file (port-until-green Step 4, \"A .pc yacp-dev writes itself\")");
+  warn_("yacp-dev adds " . join(", ", @our_pc) . " and configure_file()s it (" . join(", ", @pc_configure) . ") -- write the .pc with file(WRITE ...) in CMakeLists.txt instead and drop the file (yacp-port-package Step 4, \"A .pc yacp-dev writes itself\")");
 } elsif (@our_pc) {
   ok_("Recipe: yacp-dev's " . join(", ", @our_pc) . " is not configure_file()d");
 }

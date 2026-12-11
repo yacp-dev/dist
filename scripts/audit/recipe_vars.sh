@@ -100,7 +100,7 @@ audit_recipe_vars() {
       *) rwarn "LICENSE can't be checked against mksetupini: no python with license_expression" ;;
     esac
   else
-    rwarn "LICENSE is not defined (see port-until-green's \"Missing LICENSE\")"
+    rwarn "LICENSE is not defined (see yacp-port-package's \"Missing LICENSE\")"
   fi
 
   if [[ -z "$LICENSE_URI" ]]; then
@@ -138,7 +138,7 @@ audit_recipe_vars() {
   # same repository.
   local gitweb
   while IFS= read -r gitweb; do
-    [[ -n "$gitweb" ]] && rwarn "$gitweb is on gitweb.gentoo.org -- take it from the GitHub mirror, pinned to a commit (https://raw.githubusercontent.com/gentoo/gentoo/<commit>/<path>; port-until-green's gentoo_github_urls.sh rewrites it)"
+    [[ -n "$gitweb" ]] && rwarn "$gitweb is on gitweb.gentoo.org -- take it from the GitHub mirror, pinned to a commit (https://raw.githubusercontent.com/gentoo/gentoo/<commit>/<path>; yacp-port-package's gentoo_github_urls.sh rewrites it)"
   done < <(grep -oE 'https?://gitweb\.gentoo\.org/[^[:space:]"'\'']+' "$cygport_file" | sort -u)
   grep -q 'gitweb\.gentoo\.org' "$cygport_file" || ok "Recipe: no gitweb.gentoo.org URL"
 
@@ -147,7 +147,7 @@ audit_recipe_vars() {
   # Only file URLs (f=): a repository link as HOMEPAGE isn't downloaded.
   local pld
   while IFS= read -r pld; do
-    [[ -n "$pld" ]] && rwarn "$pld is on git.pld-linux.org -- take it from the GitHub mirror, pinned to a commit (https://raw.githubusercontent.com/pld-linux/<package>/<commit>/<file>; port-until-green's pld_github_urls.sh rewrites it)"
+    [[ -n "$pld" ]] && rwarn "$pld is on git.pld-linux.org -- take it from the GitHub mirror, pinned to a commit (https://raw.githubusercontent.com/pld-linux/<package>/<commit>/<file>; yacp-port-package's pld_github_urls.sh rewrites it)"
   done < <(grep -oE 'https?://git\.pld-linux\.org/[^[:space:]"'\'']+' "$cygport_file" | grep -E '[?;&]f=' | sort -u)
   grep -E 'git\.pld-linux\.org/[^[:space:]"]*[?;&]f=' "$cygport_file" >/dev/null || ok "Recipe: no git.pld-linux.org file URL"
 
@@ -158,7 +158,7 @@ audit_recipe_vars() {
   (( warnings > w1 )) || ok "Recipe: PATCH_URI, *_REQUIRES and LICENSE are where ports' recipes keep them"
 
   # What ports' recipes keep a certain way and a green build doesn't
-  # check (audit/recipe_lint.sh, shared with port-until-green's
+  # check (audit/recipe_lint.sh, shared with yacp-port-package's
   # preflight). $S, once prep ran, adds the doc files cygport skips.
   local lint_out kind msg lint_args=(--recipe "$cygport_file")
   [[ -n "${S:-}" && -d "$S" ]] && lint_args+=(--source "$S")

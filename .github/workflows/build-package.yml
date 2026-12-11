@@ -34,7 +34,7 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "What to build, decided by its shape (scripts/resolve_target.sh): <pkg>-<ver> updates to <ver>, or bumps only the release (1bl1 -> 1bl2) if <ver> is yacp's current one; <pkg>-<ver>-<rel> builds yacp's current release as is for publishing (no PR), or with the next release does a gcc rebuild. An existing dorgann/<pkg>-<ver> branch is rebuilt instead (doc/spec.md 4.6), and a version update has to come with its branch, which port-until-green's preflight pushes; that is also how a package not in yacp yet is built, from the draft recipe pushed there (4.8)."
+        description: "What to build, decided by its shape (scripts/resolve_target.sh): <pkg>-<ver> updates to <ver>, or bumps only the release (1bl1 -> 1bl2) if <ver> is yacp's current one; <pkg>-<ver>-<rel> builds yacp's current release as is for publishing (no PR), or with the next release does a gcc rebuild. An existing dorgann/<pkg>-<ver> branch is rebuilt instead (doc/spec.md 4.6), and a version update has to come with its branch, which yacp-port-package's preflight pushes; that is also how a package not in yacp yet is built, from the draft recipe pushed there (4.8)."
         required: true
         type: string
       cygwin_packages:
@@ -85,7 +85,7 @@ jobs:
       # `latest` (a bare package name) is refused rather than resolved
       # here: picking the newest upstream version takes judgment (distro
       # forks, prereleases, Repology project names) that the
-      # port-until-green skill makes before dispatching with a version.
+      # yacp-port-package skill makes before dispatching with a version.
       - name: Resolve target
         id: target
         env:
@@ -329,7 +329,7 @@ jobs:
       # `gcc-rebuild`, no branch involved), plus a validate-only build of
       # whatever's already committed (`deploy`, for validating/publishing
       # an already-merged fix dorgann never actually built). A version bump
-      # (`bump`) has no step of its own: its bump is made by port-until-green's
+      # (`bump`) has no step of its own: its bump is made by yacp-port-package's
       # preflight (Step 1b) on dorgann/<pkg>-<ver>, which must already be
       # pushed, so it's refused here when that branch is missing.
       # Every step below reads steps.detect.outputs, which Detect existing
@@ -337,7 +337,7 @@ jobs:
       - name: Require existing branch for version bump
         if: steps.auto-branch.outputs.branch == '' && needs.gate.outputs.mode == 'bump'
         run: |
-          echo "::error::No dorgann/${{ needs.gate.outputs.package }}-${{ needs.gate.outputs.version }} branch. Start the update with port-until-green so its preflight creates and pushes the branch."
+          echo "::error::No dorgann/${{ needs.gate.outputs.package }}-${{ needs.gate.outputs.version }} branch. Start the update with yacp-port-package so its preflight creates and pushes the branch."
           exit 1
 
       # Same-version rebuild (no branch involved): bumps only the release

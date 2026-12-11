@@ -1,4 +1,4 @@
-# License helpers shared by audit_recipe.sh and port-until-green's
+# License helpers shared by audit_recipe.sh and yacp-port-package's
 # preflight_bump.sh (source this file; it defines functions only).
 # Needs bash 4+ (${var,,}).
 

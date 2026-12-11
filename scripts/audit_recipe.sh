@@ -85,7 +85,7 @@
 # checks for a command may skip itself without it -- but a package with
 # none of them is most likely left over. Building fine without a package still doesn't
 # prove it unused (configure may silently drop a feature), so this only
-# warns; a human (or port-until-green) confirms by rebuilding without it
+# warns; a human (or yacp-port-package) confirms by rebuilding without it
 # and comparing the package contents.
 #
 # For the runtime requirements, generate_readme.sh writes what `cygport dep`
@@ -146,7 +146,7 @@ done
 [[ -n "$cygport_file" ]] || { echo "--file is required" >&2; exit 1; }
 
 # spdx_ids, license_base, identify_license_text -- shared with
-# port-until-green's preflight_bump.sh.
+# yacp-port-package's preflight_bump.sh.
 source "$(dirname "$0")/license_text.sh"
 source "$(dirname "$0")/cygwin_path.sh"
 source "$(dirname "$0")/audit/undefined_macros.sh"
@@ -307,7 +307,7 @@ audit_license() {
   say ""
   say "== LICENSE =="
   if [[ -z "$LICENSE" ]]; then
-    say "LICENSE isn't set in the recipe (see port-until-green's \"Missing LICENSE\")"
+    say "LICENSE isn't set in the recipe (see yacp-port-package's \"Missing LICENSE\")"
     return
   fi
   say "Recipe: LICENSE=\"$LICENSE\" LICENSE_URI=\"$LICENSE_URI\""
