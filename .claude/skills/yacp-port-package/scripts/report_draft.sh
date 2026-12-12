@@ -16,9 +16,7 @@
 #   - Attempts and fixes: one item per run with its first failed step
 #
 # What only the session knows -- why, what was fixed, what is left -- is
-# marked <<...>> for Claude to fill in or drop. Once filled in (headings
-# and Item names kept), pill_decision.sh reads it to decide the status
-# pill.
+# marked <<...>> for Claude to fill in or drop.
 #
 # Usage:
 #   report_draft.sh --package P --version V [--target T] [--reused RUN] [--publish-run RUN]

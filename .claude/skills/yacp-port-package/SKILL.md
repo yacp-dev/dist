@@ -158,32 +158,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
 - `scripts/decompose_patch.py --patch P [--dest DIR] [--cygport FILE] [--drop-patch]` —
   decomposes a new-file-only `.src.patch` into individual files and adds them
   to `SRC_URI` (Step 1b).
-- `scripts/cmux_status.sh "<text>"` / `--clear` — the status pill (below;
-  a no-op outside cmux).
 - `scripts/report_draft.sh --package P --version V [--target T] [--reused RUN] [--publish-run RUN]` —
   the Final report with every fact GitHub and ports hold filled in
   ("Final report").
-- `scripts/pill_decision.sh --report FILE [--apply]` — whether the
-  filled-in report leaves the status pill to keep or clear ("Status pill").
-
-### Status pill
-
-Keep the user able to tell at a glance which package this session is
-about. The pill marks what the session is *about*, not what Claude is doing,
-so it stays for as long as anything is left for the user to check or decide.
-Set it once, at the start of Step 1b, as the bare package name and version,
-`<pkg>-<ver>`, and leave it as is for the rest of the run: no per-phase
-updates (no `build #N running`, `fixing build #N`, `publishing`).
-
-When the run ends, clear it as the last action before reporting **only
-if nothing is left for the user**. `scripts/pill_decision.sh --report
-<file> --apply` decides that from the filled-in Final report ("Final
-report") and clears it when so. It keeps the pill for a stop, a
-diagnosis, a `### Left as is`, a Merge row that says "Not yet", a
-`cygport check` FAILED, a new package's compare URL, or a question to
-the user. Clear it by hand (`scripts/cmux_status.sh --clear`) when Step
-1 stops early with nothing to follow up (already up to date, invalid),
-and when the user comes back and settles the leftover.
 
 ## Step 1: Resolve the argument
 
@@ -1515,9 +1492,7 @@ nothing to look at), License, Dependencies, and one Attempts item per
 run attempt with its failed step. Save it in the scratchpad and replace
 every `<<...>>` there with what the session knows, or drop the section
 it stands for. Correct a fact only when you know better (say why in the
-report). Keep the headings and the table's Item names as the draft
-writes them, for `scripts/pill_decision.sh --report <file> --apply`
-("Status pill"). Then give the report to the user in the conversation's
+report). Then give the report to the user in the conversation's
 language, headings included.
 
 ```markdown
