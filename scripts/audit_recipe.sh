@@ -161,12 +161,12 @@ cd "$dir"
 [[ -f "$cygport_file" ]] || { echo "No such file: $dir/$cygport_file" >&2; exit 1; }
 
 # `cygport <file> vars <NAME>` prints a `NAME=...` declaration for each.
-vars_decl="$(cygport "$cygport_file" vars PN PV PVR CATEGORY S B D C logdir checklog workdir BUILD_REQUIRES DEPS_PATH HOMEPAGE LICENSE LICENSE_URI 2>/dev/null)"
+vars_decl="$(cygport "$cygport_file" vars PN PV PVR CATEGORY S B D C logdir checklog workdir BUILD_REQUIRES DEPS_PATH HOMEPAGE LICENSE LICENSE_URI PKG_IGNORE 2>/dev/null)"
 if [[ -z "$vars_decl" ]]; then
   echo "audit_recipe.sh: 'cygport $cygport_file vars ...' returned nothing -- nothing to audit" >&2
   exit 0
 fi
-PN="" PV="" PVR="" CATEGORY="" S="" B="" D="" C="" logdir="" checklog="" workdir="" BUILD_REQUIRES="" DEPS_PATH="" HOMEPAGE="" LICENSE="" LICENSE_URI=""
+PN="" PV="" PVR="" CATEGORY="" S="" B="" D="" C="" logdir="" checklog="" workdir="" BUILD_REQUIRES="" DEPS_PATH="" HOMEPAGE="" LICENSE="" LICENSE_URI="" PKG_IGNORE=""
 eval "$vars_decl"
 
 # Where the build ran: $B, and for meson ${S}/_build.${CHOST}, which isn't

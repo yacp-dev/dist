@@ -278,17 +278,33 @@ audit_etc_defaults() {
   done
 }
 
+# The files PKG_IGNORE keeps out of every package, relative to $D, expanded
+# as cygport's own package check does: from inside $D, globs and whole
+# directories included. An empty list must not reach find, which would then
+# print everything.
+pkg_ignored_files() {
+  [[ "${PKG_IGNORE:-}" == *[![:space:]]* ]] || return 0
+  (cd "$D" && find $PKG_IGNORE ! -type d -print 2>/dev/null)
+}
+
 # A file upstream's install left that has the same content as one cygport
 # put in usr/share/doc/$PN itself (e.g. usr/share/<name>/LICENSE),
 # under any name. Empty files say nothing, usr/share/doc/$PN's own tree is
-# upstream's documentation, and usr/src holds the debuginfo sources.
+# upstream's documentation, and usr/src holds the debuginfo sources. A file
+# in PKG_IGNORE ships in no package, so it duplicates nothing.
 audit_duplicate_docs() {
   local doc_dir="$D/usr/share/doc/$PN" doc size file printed=0 checked=0
   [[ -d "$doc_dir" ]] || return 0
+  local -A ignored=()
+  while IFS= read -r file; do
+    ignored["${file//\/\//\/}"]=1 # "dir//file" from a PKG_IGNORE "dir/"
+  done < <(pkg_ignored_files)
   while IFS= read -r -d '' doc; do
+    [[ -z "${ignored["${doc#"$D"/}"]:-}" ]] || continue
     size="$(wc -c <"$doc" | tr -d '[:space:]')"
     checked=$((checked + 1))
     while IFS= read -r -d '' file; do
+      [[ -z "${ignored["${file#"$D"/}"]:-}" ]] || continue
       cmp -s "$doc" "$file" || continue
       if (( ! printed )); then
         say ""
