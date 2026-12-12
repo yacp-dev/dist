@@ -84,6 +84,14 @@ jobs:
           site: "https://mirrors.edge.kernel.org/sourceware/cygwin/ https://dist.yacp.dev/"
           check-sig: false
 
+      # setup installs nothing when any download fails, and the action
+      # still succeeds (scripts/verify_installed.sh); gdb and the
+      # requested extras tell whether that happened.
+      - name: Verify dependencies
+        env:
+          PACKAGES: ${{ inputs.cygwin_packages }} gdb
+        run: bash -- scripts/verify_installed.sh "$env:PACKAGES"
+
       - name: Unpack build tree
         run: bash -- scripts/unpack_build_tree.sh --tar "${{ steps.tree.outputs.tar }}"
 

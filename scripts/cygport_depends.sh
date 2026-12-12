@@ -100,10 +100,13 @@ done
 # REQUIRES="perl-libwww-perl"). Being installed also lets `cygport dep` find
 # the dependencies it would otherwise miss on a clean runner (it only maps
 # e.g. `use LWP` to a package when LWP.pm is present). A package this same
-# recipe builds can't be installed from anywhere, so it's left out.
+# recipe builds can't be installed from anywhere, so it's left out. These
+# are kept apart from the build's own: one that isn't published yet must
+# not fail the build (verify_installed.sh).
+declare -A runtime=()
 for pkg in $requires; do
   if [[ " $pn $pkg_names " != *" $pkg "* ]]; then
-    extra["$pkg"]=1
+    runtime["$pkg"]=1
   fi
 done
 
@@ -157,10 +160,15 @@ if [[ " $inherited " == *" cross "* ]]; then
   fi
 fi
 
+required_packages="${!extra[*]}"
+for pkg in "${!runtime[@]}"; do
+  extra["$pkg"]=1
+done
 extra_packages="${!extra[*]}"
 echo "Extra packages for $cygport_file: ${extra_packages:-(none)}" >&2
 echo "$extra_packages"
 
 if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
   echo "extra_packages=$extra_packages" >> "$GITHUB_OUTPUT"
+  echo "required_packages=$required_packages" >> "$GITHUB_OUTPUT"
 fi

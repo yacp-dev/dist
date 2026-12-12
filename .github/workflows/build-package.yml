@@ -384,6 +384,13 @@ jobs:
           site: "https://mirrors.edge.kernel.org/sourceware/cygwin/ https://dist.yacp.dev/"
           check-sig: false
 
+      # The action succeeds even when setup couldn't download a package,
+      # so check what actually got installed. See the script.
+      - name: Verify extra dependencies
+        env:
+          PACKAGES: ${{ steps.depends.outputs.required_packages }} ${{ inputs.cygwin_packages }} python312-setuptools
+        run: bash -- scripts/verify_installed.sh "$env:PACKAGES"
+
       # shared-mime-info's postinstall can fail inside the install action
       # without failing the step, leaving GIO/gdk-pixbuf unable to sniff
       # any file type. See the script for the failure it fixes.
