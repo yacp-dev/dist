@@ -158,9 +158,18 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
 - `scripts/decompose_patch.py --patch P [--dest DIR] [--cygport FILE] [--drop-patch]` —
   decomposes a new-file-only `.src.patch` into individual files and adds them
   to `SRC_URI` (Step 1b).
+- `scripts/tab_name.sh "<pkg>-<ver>"` — names this session's Herdr tab
+  ("Tab name"; a no-op outside the Herdr app).
 - `scripts/report_draft.sh --package P --version V [--target T] [--reused RUN] [--publish-run RUN]` —
   the Final report with every fact GitHub and ports hold filled in
   ("Final report").
+
+### Tab name
+
+Run `scripts/tab_name.sh <pkg>-<ver>` once, at the start of Step 1b, or
+of Step 2 when Step 1b is skipped, so the user can tell which package
+each session is about. Leave the name as is for the rest of the run: no
+per-phase updates, and no clearing at the end.
 
 ## Step 1: Resolve the argument
 
