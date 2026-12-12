@@ -6,15 +6,29 @@
 # The variables cygport needs to place the source and the
 # patches are evaluated the way cygport would see them (bin/cygport.in
 # defines PN, PV as an array, P, ... before sourcing the recipe), but only
-# their own assignments, not the whole recipe. Anything with a command
-# substitution is left out. Prints them as assignments to eval.
+# their own assignments and those of the variables they refer to (a
+# recipe's own SOME_REV in SRC_URI), not the whole recipe. Anything with a
+# command substitution is left out. Prints them as assignments to eval.
 recipe_vars() {
   local file="$1" ver="$2" file_pf="$3" assignments
   assignments="$(perl -0ne '
-    while (/^((?:SRC_URI|SRC_DIR|PATCH_URI|GIT_URI|GIT_TAG|GIT_BRANCH|GIT_REV|GIT_MODULE|GIT_SUBDIR)\+?=(?:"(?:[^"\\]|\\.)*"|'\''[^'\'']*'\''|\S*))/mg) {
-      my $a = $1;
-      print "$a\n" unless $a =~ /\$\(|`/;
-    }' "$file")"
+    my @all;
+    while (/^(([A-Za-z_]\w*)\+?=(?:"(?:[^"\\]|\\.)*"|'\''[^'\'']*'\''|\([^)\n]*\)|(?:\$\{[^{}\n]*\}|\S)*))/mg) {
+      my ($a, $name) = ($1, $2);
+      push @all, [$name, $a] unless $a =~ /\$\(|`/;
+    }
+    my %need = map { $_ => 1 } qw(SRC_URI SRC_DIR PATCH_URI GIT_URI GIT_TAG GIT_BRANCH GIT_REV GIT_MODULE GIT_SUBDIR);
+    my $more = 1;
+    while ($more) {
+      $more = 0;
+      for (grep { $need{$_->[0]} } @all) {
+        for my $ref ($_->[1] =~ /\$\{?[#!]?([A-Za-z_]\w*)/g) {
+          $more = 1 unless $need{$ref}++;
+        }
+      }
+    }
+    print "$_->[1]\n" for grep { $need{$_->[0]} } @all;
+  ' "$file")"
   (
     set -f
     PN="$package"
