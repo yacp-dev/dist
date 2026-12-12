@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "LLCP layer for libnfc (licensing & readmes)"
+ldesc: "Libllcp is an implementation of NFC Logical Link Control Protocol (LLCP) for
+libnfc."
+

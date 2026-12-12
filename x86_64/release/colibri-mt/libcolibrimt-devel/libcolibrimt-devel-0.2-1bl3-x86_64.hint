@@ -1,0 +1,7 @@
+category: Science
+requires: libcolibricore-devel libcolibrimt0 pkg-config zlib-devel
+sdesc: "Machine Translation framework using k-NN classifiers with the Moses decoder (development)"
+ldesc: "Machine Translation framework that wraps around the Moses Decoder and
+enables k-NN classifier techniques to be used for modelling source-side-context"
+external-source: colibri-mt
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ class library for evolutionary genetic analysis (runtime)"
+ldesc: "C++ class library for evolutionary genetic analysis"
+external-source: libsequence
+

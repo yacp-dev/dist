@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcurve25519-donna1 libprotobuf-c1
+sdesc: "Signal Protocol C Library (runtime)"
+ldesc: "This is a ratcheting forward secrecy protocol that works in
+synchronous and asynchronous messaging environments."
+external-source: libsignal-protocol-c
+

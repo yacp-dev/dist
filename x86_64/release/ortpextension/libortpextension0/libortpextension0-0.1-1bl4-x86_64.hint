@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libbctoolbox1 libortp15
+sdesc: "Ortpextension library implement RTP extension (runtime)"
+ldesc: "Ortpextension library implement RTP extension"
+external-source: ortpextension
+

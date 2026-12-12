@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ class library for evolutionary genetic analysis (utilities)"
+ldesc: "C++ class library for evolutionary genetic analysis"
+

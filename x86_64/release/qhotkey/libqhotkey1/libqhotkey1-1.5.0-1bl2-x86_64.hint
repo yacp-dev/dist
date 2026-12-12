@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libQt5Core5 libQt5Gui5 libQt5X11Extras5 libstdc++6 libX11_6
+sdesc: "Global shortcut/hotkey for Desktop Qt-Applications (runtime)"
+ldesc: "The QHotkey is a class that can be used to create hotkeys/global
+shortcuts, aka shortcuts that work everywhere, independent of the application
+state. This means your application can be active, inactive, minimized or not
+visible at all and still receive the shortcuts."
+external-source: qhotkey
+

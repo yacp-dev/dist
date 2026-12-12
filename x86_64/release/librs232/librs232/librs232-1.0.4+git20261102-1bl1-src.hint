@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport liblua-devel lua
+sdesc: "Multiplatform library for serial communications over RS-232 (licensing & readmes)"
+ldesc: "Multiplatform library for serial communications over RS-232"
+skip:
+
+homepage: https://github.com/srdgame/librs232
+license: MIT

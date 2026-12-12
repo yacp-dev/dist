@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libCatch2-devel libjpeg-devel libpng-devel libssl-devel python3-devel string_theory zlib-devel
+sdesc: "Cross-platform Plasma data and network library (utilities)"
+ldesc: "libHSPlasma, the universal Plasma Game Engine library!"
+skip:
+
+homepage: https://github.com/H-uru/libhsplasma
+license: GPL-3.0-or-later AND MIT

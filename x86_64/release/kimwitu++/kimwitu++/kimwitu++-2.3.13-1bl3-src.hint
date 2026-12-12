@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Tool for processing trees"
+ldesc: "Kimwitu++ is the successor to Kimwitu."
+skip:
+
+homepage: https://savannah.nongnu.org/projects/kimwitu-pp
+license: GPL-2.0-or-later

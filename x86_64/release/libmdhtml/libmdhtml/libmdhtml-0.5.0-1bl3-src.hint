@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libQt5Core-devel libQt5Gui-devel libQt5WebKit-devel
+sdesc: "Library for converting markdown to html (licensing & readmes)"
+ldesc: "This library provides the possibility to create the easy-to-use markdown
+documents and convert them to HTML documents."
+skip:
+
+homepage: https://github.com/nullptrT/libmdhtml
+license: LGPL-3.0-or-later

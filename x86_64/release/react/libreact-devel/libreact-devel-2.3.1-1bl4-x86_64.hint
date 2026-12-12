@@ -1,0 +1,8 @@
+category: Libs
+requires: libreact2.3 pkg-config
+sdesc: "Realtime call tree for C++ (development)"
+ldesc: "React is a library for measuring time consumption of different
+parts of your program. You can think of it as a real-time callgrind with no
+overhead and user-defined call branches."
+external-source: react
+

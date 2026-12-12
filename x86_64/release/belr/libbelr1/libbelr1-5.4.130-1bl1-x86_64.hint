@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libbctoolbox1 libgcc1 libstdc++6
+sdesc: "Belledonne Communications' language recognition library (runtime)"
+ldesc: "Belr is Belledonne Communications' language recognition library,
+written in C++11."
+external-source: belr
+

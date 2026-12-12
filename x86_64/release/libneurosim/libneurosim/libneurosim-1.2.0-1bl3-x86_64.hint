@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Common interfaces for neuronal simulators (licensing & readmes)"
+ldesc: "libneurosim is a general library that provides interfaces and common utility
+code for neuronal simulators."
+

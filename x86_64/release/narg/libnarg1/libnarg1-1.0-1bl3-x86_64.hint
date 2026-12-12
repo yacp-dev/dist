@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Multiarg option parser for C, inspired by python's argparse (runtime)"
+ldesc: "Narg is an option parser/printer for command line programs in C/C++."
+external-source: narg
+

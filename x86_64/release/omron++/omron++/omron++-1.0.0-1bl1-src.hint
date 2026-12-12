@@ -1,0 +1,11 @@
+category: Games
+build-depends: cygport libGL-devel libGLU-devel libSDL-devel libSDL_gfx-devel
+sdesc: "The simplistic peace-endowing warfare simulation"
+ldesc: "In omron++, you have up to four armies of pixels fighting each
+other. You can choose the number of soldiers on each side and some other
+parameters. If you give them a certain 'mobsize', they will form groups of
+pixels (called mobs) and go hunting together."
+skip:
+
+homepage: https://github.com/bk138/omronplusplus
+license: GPL-2.0-or-later

@@ -1,0 +1,8 @@
+category: Libs
+requires: libpimmel0 pkg-config
+sdesc: "Stateless ad-hoc message propagation via multicast and ZMTP (development)"
+ldesc: "Pimmel is a simple pub-sub messaging library, much like 0mq or
+nanomsg, without all the transports they support and without the reliability
+promise."
+external-source: pimmel
+

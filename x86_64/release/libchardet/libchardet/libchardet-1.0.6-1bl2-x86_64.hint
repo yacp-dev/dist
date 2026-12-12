@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Mozilla's Universal Charset Detector C/C++ API (licensing & readmes)"
+ldesc: "libchardet is based on Mozilla Universal Charset Detector
+library and, detects the character set used to encode data."
+

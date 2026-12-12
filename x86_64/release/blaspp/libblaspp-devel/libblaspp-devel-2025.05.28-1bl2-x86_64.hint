@@ -1,0 +1,6 @@
+category: Libs
+requires: libblaspp2 pkg-config
+sdesc: "C++ API for the Basic Linear Algebra Subroutines (development)"
+ldesc: "C++ API for the Basic Linear Algebra Subroutines"
+external-source: blaspp
+

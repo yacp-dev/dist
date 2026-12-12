@@ -1,0 +1,7 @@
+category: Libs
+requires: libroboint0 pkg-config
+sdesc: "Fischertechnik ROBO Interface Library (development)"
+ldesc: "Open Source version of the fischertechnik ROBO Interface Library
+for Unix like systems"
+external-source: libroboint
+

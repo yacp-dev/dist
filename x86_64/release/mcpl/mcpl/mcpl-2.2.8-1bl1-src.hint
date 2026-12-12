@@ -1,0 +1,10 @@
+category: Science
+build-depends: cygport python3-devel python312-matplotlib python312-numpy python312-pip python312-setuptools python312-wheel zlib-devel
+sdesc: "Monte Carlo Particle Lists (utilities)"
+ldesc: "MCPL is a binary format for lists of particle state information,
+used to interchange or reuse particles between various Monte Carlo simulation
+applications."
+skip:
+
+homepage: https://github.com/mctools/mcpl
+license: Apache-2.0

@@ -1,0 +1,7 @@
+category: Libs
+requires: libqatemcontrol1
+sdesc: "Implements the Protocol used to connect to BlackMagic ATEM switches (development)"
+ldesc: "libqatemcontrol implements the protocol used to connect to
+BlackMagic ATEM switches."
+external-source: libqatemcontrol
+

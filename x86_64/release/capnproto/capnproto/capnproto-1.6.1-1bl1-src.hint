@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libssl-devel zlib-devel
+sdesc: "Cap'n Proto serialization/RPC system (utilities)"
+ldesc: "Cap'n Proto is an insanely fast data interchange format and
+capability-based RPC system. Think JSON, except binary. Or think Protocol
+Buffers, except faster. In fact, in benchmarks, Cap'n Proto is INFINITY TIMES
+faster than Protocol Buffers."
+skip:
+
+homepage: https://capnproto.org/
+license: MIT

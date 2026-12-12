@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libgomp1 libstdc++6 libwebm1 libwebp7 libwebpdemux2 libwebpmux3
+sdesc: "Diffusion model inference in pure C/C++ (runtime)"
+ldesc: "Diffusion model inference in pure C/C++"
+external-source: stable-diffusion.cpp
+

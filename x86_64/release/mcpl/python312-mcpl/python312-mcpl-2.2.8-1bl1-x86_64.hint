@@ -1,0 +1,8 @@
+category: Science
+requires: python312 python312-numpy
+sdesc: "Monte Carlo Particle Lists (Python module)"
+ldesc: "MCPL is a binary format for lists of particle state information,
+used to interchange or reuse particles between various Monte Carlo simulation
+applications."
+external-source: mcpl
+

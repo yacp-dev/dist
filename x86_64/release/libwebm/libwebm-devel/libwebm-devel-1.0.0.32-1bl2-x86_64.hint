@@ -1,0 +1,6 @@
+category: Libs
+requires: libwebm1 pkg-config
+sdesc: "WebM File Parser (development)"
+ldesc: "WebM File Parser"
+external-source: libwebm
+

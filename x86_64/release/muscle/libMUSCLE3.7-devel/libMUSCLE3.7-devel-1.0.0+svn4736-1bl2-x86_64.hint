@@ -1,0 +1,7 @@
+category: Science
+requires: libMUSCLE3.7_1 pkg-config
+sdesc: "Multiple alignment program of protein sequences (development)"
+ldesc: "Refactorization of the popular MUSCLE v3.6 alignment software into a
+development library"
+external-source: muscle
+

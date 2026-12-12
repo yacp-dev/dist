@@ -1,0 +1,6 @@
+category: Libs
+requires: libstable-diffusion0 pkg-config
+sdesc: "Diffusion model inference in pure C/C++ (development)"
+ldesc: "Diffusion model inference in pure C/C++"
+external-source: stable-diffusion.cpp
+

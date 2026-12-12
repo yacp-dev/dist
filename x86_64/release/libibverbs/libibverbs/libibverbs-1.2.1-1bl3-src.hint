@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for direct userspace use of RDMA (InfiniBand/iWARP) hardware (utilities)"
+ldesc: "libibverbs is a library that allows userspace processes to use RDMA verbs as
+described in the InfiniBand Architecture Specification and the RDMA Protocol
+Verbs Specification. This includes direct hardware access from userspace to
+InfiniBand/iWARP adapters (kernel bypass) for fast path operations."
+skip:
+
+homepage: https://www.openfabrics.org/
+license: BSD-2-Clause OR GPL-2.0-only

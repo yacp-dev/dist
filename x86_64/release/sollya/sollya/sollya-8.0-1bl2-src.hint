@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport libfplll-devel libgmp-devel libmpfi-devel libmpfr-devel libqd-devel libxml2-devel
+sdesc: "Environment for the development of numerical codes (utilities)"
+ldesc: "Sollya is a tool environment for safe floating-point code development. It is
+particularily targeted to the automatized implementation of libms. Amongst
+other features, it offers a certified infinite norm and a fast Remez
+algorithm."
+skip:
+
+homepage: https://www.sollya.org/
+license: CECILL-C

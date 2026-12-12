@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Portable library for reading/writing Standard MIDI Files (licensing & readmes)"
+ldesc: "PortSMF is Port Standard MIDI File, a cross-platform, C++ library
+for reading and writing Standard MIDI Files."
+skip:
+
+homepage: https://sourceforge.net/p/portmedia/wiki/portsmf/
+license: MIT

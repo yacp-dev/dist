@@ -1,0 +1,6 @@
+category: Libs
+requires: libgooglepinyin0 pkg-config
+sdesc: "Fork from google pinyin on android (development)"
+ldesc: "Fork from google pinyin on android"
+external-source: libgooglepinyin
+

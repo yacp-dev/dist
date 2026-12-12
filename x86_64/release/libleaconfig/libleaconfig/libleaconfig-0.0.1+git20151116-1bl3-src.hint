@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library that provides basic configuration capabilities (utilities)"
+ldesc: "Library that provides basic configuration capabilities"
+skip:
+
+homepage: https://github.com/Learath2/libleaconfig
+license: BSD-3-Clause

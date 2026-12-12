@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Chinese lunar date library (vala binding)"
+ldesc: "LunarDate is a chinese lunar library."
+external-source: lunar-date
+

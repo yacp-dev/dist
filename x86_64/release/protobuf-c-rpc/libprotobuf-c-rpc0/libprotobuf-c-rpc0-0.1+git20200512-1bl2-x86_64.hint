@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libprotobuf-c1
+sdesc: "Protocol Buffers C RPC implementation (runtime)"
+ldesc: "This is protobuf-c-rpc, a library for performing RPC with
+protobuf-c. It was formerly integrated into the main protobuf-c distribution but
+has now been split out."
+external-source: protobuf-c-rpc
+

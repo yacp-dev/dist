@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Backend library for the maitretarot clients (licensing & readmes)"
+ldesc: "Backend library for the maitretarot clients"
+

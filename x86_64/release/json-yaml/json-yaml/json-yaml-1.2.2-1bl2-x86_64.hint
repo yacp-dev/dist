@@ -1,0 +1,5 @@
+category: Text
+requires: cygwin libyajl2 libyaml0_2
+sdesc: "Convert JSON to YAML"
+ldesc: "Convert JSON to YAML"
+

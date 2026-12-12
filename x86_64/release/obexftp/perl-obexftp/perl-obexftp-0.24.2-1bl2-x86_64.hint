@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libobexftp0 perl5_044 perl_base
+sdesc: "Object Exchange (OBEX) file transfer feature for clients and servers (perl bindings)"
+ldesc: "ObexFTP implements the Object Exchange (OBEX) file transfer feature for
+clients and servers."
+external-source: obexftp
+

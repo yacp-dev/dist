@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libredstone1
+sdesc: "C library for all things Minecraft (utilities)"
+ldesc: "C library for interfacing with Minecraft file formats and
+protocols"
+

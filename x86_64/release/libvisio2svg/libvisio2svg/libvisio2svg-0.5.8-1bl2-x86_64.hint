@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libargp libgcc1 libstdc++6 libvisio2svg0
+sdesc: "Library/Tools to convert Microsoft (MS) Visio documents (VSS and VSD) to SVG (utilities)"
+ldesc: "Library/Utilities to convert Microsoft (MS) Visio Documents and
+Stencils (VSS and VSD) to SVG."
+

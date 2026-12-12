@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Recursive Remove Library (licensing & readmes)"
+ldesc: "Simple library to recursively delete non-empty directories"
+

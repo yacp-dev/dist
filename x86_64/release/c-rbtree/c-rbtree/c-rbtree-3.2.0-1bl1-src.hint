@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport c-stdaux
+sdesc: "Standalone Red-Black Tree Implementation in Standard ISO-C11 (licensing & readmes)"
+ldesc: "Standalone Red-Black Tree Implementation in Standard ISO-C11"
+skip:
+
+homepage: https://github.com/c-util/c-rbtree
+license: Apache-2.0 OR LGPL-2.1-or-later

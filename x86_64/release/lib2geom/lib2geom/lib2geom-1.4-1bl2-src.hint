@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libboost-devel libcairo-devel libdouble-conversion-devel libglib2.0-devel libgsl-devel libgtest-devel ragel
+sdesc: "Easy to use 2D geometry library in C++ (licensing & readmes)"
+ldesc: "2Geom is a C++ 2D geometry library geared towards processing data associated
+with vector graphics. The primary design consideration is ease of use and
+clarity. It is dual-licensed under LGPL 2.1 and MPL 1.1."
+skip:
+
+homepage: https://gitlab.com/inkscape/lib2geom
+license: LGPL-2.1-only AND MPL-1.1 AND BSD-3-Clause

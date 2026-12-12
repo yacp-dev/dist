@@ -1,0 +1,7 @@
+category: Python
+requires: python312
+sdesc: "Modular source code checker: pep8 pyflakes and co"
+ldesc: "Python tool that glues together pep8, pyflakes, mccabe, and
+third-party plugins to check the style and quality of some python code."
+external-source: python-flake8
+

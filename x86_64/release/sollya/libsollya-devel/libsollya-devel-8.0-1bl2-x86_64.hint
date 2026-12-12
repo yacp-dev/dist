@@ -1,0 +1,9 @@
+category: Science
+requires: libsollya8 pkg-config
+sdesc: "Environment for the development of numerical codes (development)"
+ldesc: "Sollya is a tool environment for safe floating-point code development. It is
+particularily targeted to the automatized implementation of libms. Amongst
+other features, it offers a certified infinite norm and a fast Remez
+algorithm."
+external-source: sollya
+

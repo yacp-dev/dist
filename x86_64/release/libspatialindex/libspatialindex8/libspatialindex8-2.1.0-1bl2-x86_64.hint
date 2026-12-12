@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ implementation of R*-tree, an MVR-tree and a TPR-tree with C API (runtime)"
+ldesc: "C++ implementation of R*-tree, an MVR-tree and a TPR-tree with C API"
+external-source: libspatialindex
+

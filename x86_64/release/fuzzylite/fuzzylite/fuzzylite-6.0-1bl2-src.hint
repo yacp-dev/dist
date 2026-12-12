@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fuzzy logic control library in C++ (licensing & readmes)"
+ldesc: "Fuzzy logic control library in C++"
+skip:
+
+homepage: https://github.com/fuzzylite/fuzzylite
+license: GPL-3.0-or-later

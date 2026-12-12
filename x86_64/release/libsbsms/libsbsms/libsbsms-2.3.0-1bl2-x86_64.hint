@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for high quality time and pitch scale modification (licensing & readmes)"
+ldesc: "libsbsms is a library for high quality time and pitch scale
+modification. It uses octave subband sinusoidal modeling."
+

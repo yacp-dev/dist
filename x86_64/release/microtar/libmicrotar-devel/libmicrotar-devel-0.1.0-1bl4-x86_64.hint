@@ -1,0 +1,6 @@
+category: Libs
+requires: libmicrotar0 pkg-config
+sdesc: "Lightweight tar library written in ANSI C (development)"
+ldesc: "Lightweight tar library written in ANSI C"
+external-source: microtar
+

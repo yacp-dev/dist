@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Object Exchange (OBEX) file transfer feature for clients and servers (runtime / bfb)"
+ldesc: "ObexFTP implements the Object Exchange (OBEX) file transfer feature for
+clients and servers."
+external-source: obexftp
+

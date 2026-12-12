@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport doctest
+sdesc: "Starter of styled cli for c++"
+ldesc: "rcli is a powerful C++ library that simplifies the creation of CLI
+applications. It provides convenient user input functions and efficiently
+manages command-line options and subcommands."
+skip:
+
+homepage: https://github.com/RickaPrincy/rcli
+license: MIT

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C library that exports various synchronization primitives (runtime)"
+ldesc: "nsync is a C library that exports various synchronization
+primitives."
+external-source: nsync
+

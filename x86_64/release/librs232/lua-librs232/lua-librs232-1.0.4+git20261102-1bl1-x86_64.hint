@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin liblua5.3 librs232_1
+sdesc: "Multiplatform library for serial communications over RS-232 (lua bindings)"
+ldesc: "Multiplatform library for serial communications over RS-232"
+external-source: librs232
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libepoxy0 libfftw3_3 libgcc1 libstdc++6
+sdesc: "Library for high-quality, high-performance video filters (runtime)"
+ldesc: "Movit is the Modern Video Toolkit, notwithstanding that anything that's called
+“modern” usually isn't, and it's really not a toolkit."
+external-source: movit
+

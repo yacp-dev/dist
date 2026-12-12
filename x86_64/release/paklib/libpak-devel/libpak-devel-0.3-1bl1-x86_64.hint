@@ -1,0 +1,7 @@
+category: Libs
+requires: libpak0 pkg-config
+sdesc: "Quake 2 PAK file library (development)"
+ldesc: "paklib provides easy-to-use pak-file access for the well-known
+Quake 2 PAK files."
+external-source: paklib
+

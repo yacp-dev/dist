@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Quake 2 PAK file library (licensing & readmes)"
+ldesc: "paklib provides easy-to-use pak-file access for the well-known
+Quake 2 PAK files."
+skip:
+
+homepage: https://sourceforge.net/projects/paklib/
+license: GPL-2.0-or-later

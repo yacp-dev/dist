@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport 
+sdesc: "Ansi HTML Adapter"
+ldesc: "Ansi HTML Adapter"
+skip:
+
+homepage: https://github.com/theZiz/aha
+license: LGPL-2.0-or-later OR MPL-1.1

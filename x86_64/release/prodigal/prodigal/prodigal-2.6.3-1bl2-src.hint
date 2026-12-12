@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Microbial gene prediction"
+ldesc: "Fast, reliable protein-coding gene prediction for prokaryotic genomes."
+skip:
+
+homepage: https://github.com/hyattpd/Prodigal
+license: GPL-3.0-or-later

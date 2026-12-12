@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Cross-platform software development kit (licensing & readmes)"
+ldesc: "The libparamset is a software development kit, written in plain C,
+for handling command-line parameters and program tasks. Parameters can be read
+from command line and a task can be extracted that matches with the given
+input. Process is covered with error detection and functions that generate
+helpful feedback messages to the user."
+skip:
+
+homepage: https://github.com/guardtime/libparamset
+license: Apache-2.0

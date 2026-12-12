@@ -1,0 +1,8 @@
+category: Libs
+requires: libglib-testing0_0 libglib2.0-devel pkg-config
+sdesc: "Test library providing test harnesses and mock classes (development)"
+ldesc: "libglib-testing is a test library providing test harnesses and mock classes
+which complement the classes provided by GLib. It is intended to be used by
+any project which uses GLib and which wants to write internal unit tests."
+external-source: libglib-testing
+

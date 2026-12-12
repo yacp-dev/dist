@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check gnutls libcurl-devel libgmp-devel libgnutls-devel libjansson-devel libnettle-devel liborcania-devel libsubunit-devel libulfius-devel libyder-devel zlib-devel
+sdesc: "JWK, JWKS, JWS, JWE and JWT C library (utilities)"
+ldesc: "Create, modify, parse or export Json Web Keys as defined in the RFC
+7517"
+skip:
+
+homepage: https://github.com/babelouest/rhonabwy
+license: LGPL-2.1-or-later

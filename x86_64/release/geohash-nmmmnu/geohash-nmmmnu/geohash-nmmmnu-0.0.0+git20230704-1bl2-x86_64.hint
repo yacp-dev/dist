@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Geohash implementation in C++ (licensing & readmes)"
+ldesc: "Geohash implementation in C++"
+

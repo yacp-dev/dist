@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Non-backtracking NFA-based regular expression library (runtime)"
+ldesc: "librxvm is a C library for matching regular expressions on large
+sets of data."
+external-source: librxvm
+

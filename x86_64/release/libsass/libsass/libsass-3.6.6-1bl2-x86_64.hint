@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "C implementation of a Sass compiler (licensing & readmes)"
+ldesc: "Libsass is a C/C++ port of the Sass CSS precompiler. The original
+version was written in Ruby, but this version is meant for efficiency and
+portability."
+

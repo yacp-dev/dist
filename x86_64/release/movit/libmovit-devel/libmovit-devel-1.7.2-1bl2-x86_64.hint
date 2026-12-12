@@ -1,0 +1,7 @@
+category: Libs
+requires: eigen3 libepoxy-devel libfftw3-devel libmovit8 pkg-config
+sdesc: "Library for high-quality, high-performance video filters (development)"
+ldesc: "Movit is the Modern Video Toolkit, notwithstanding that anything that's called
+“modern” usually isn't, and it's really not a toolkit."
+external-source: movit
+

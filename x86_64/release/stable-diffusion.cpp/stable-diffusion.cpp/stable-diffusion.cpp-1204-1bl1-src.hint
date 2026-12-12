@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libssl-devel libwebm-devel libwebp-devel pkg-config
+sdesc: "Diffusion model inference in pure C/C++ (utilities)"
+ldesc: "Diffusion model inference in pure C/C++"
+skip:
+
+homepage: https://github.com/leejet/stable-diffusion.cpp
+license: MIT AND BSD-2-Clause AND BSD-3-Clause AND Unicode-DFS-2015

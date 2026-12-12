@@ -1,0 +1,7 @@
+category: Libs
+requires: bash libchardet1 pkg-config
+sdesc: "Mozilla's Universal Charset Detector C/C++ API (development)"
+ldesc: "libchardet is based on Mozilla Universal Charset Detector
+library and, detects the character set used to encode data."
+external-source: libchardet
+

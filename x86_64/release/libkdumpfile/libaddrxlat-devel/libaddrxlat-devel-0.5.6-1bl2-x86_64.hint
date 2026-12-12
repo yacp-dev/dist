@@ -1,0 +1,6 @@
+category: Libs
+requires: libaddrxlat3 pkg-config
+sdesc: "Address space translation (development)"
+ldesc: "Kernel coredump file access"
+external-source: libkdumpfile
+

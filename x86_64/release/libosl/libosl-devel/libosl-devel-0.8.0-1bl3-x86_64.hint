@@ -1,0 +1,7 @@
+category: Libs
+requires: libosl1 pkg-config
+sdesc: "Library for Shogi playing programs (development)"
+ldesc: "OpenShogiLib (OSL) provides following features of Shogi playing programs,
+especially for Shogi programming study."
+external-source: libosl
+

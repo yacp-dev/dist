@@ -1,0 +1,7 @@
+category: Libs
+requires: librgxg0 pkg-config
+sdesc: "ReGular eXpression Generator (development)"
+ldesc: "rgxg (ReGular eXpression Generator) is a C library and a
+command-line tool to generate (extended) regular expressions."
+external-source: rgxg
+

@@ -1,0 +1,6 @@
+category: Devel
+requires: pkg-config
+sdesc: "C header file only implementation of a typed linked list"
+ldesc: "tllist is a Typed Linked List C header file only library implemented using
+pre-processor macros."
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ XML library with validating parser, DOM tree, XPath and serialization (runtime)"
+ldesc: "A C++ library offering a full XML implementation with a validating
+parser, a DOM tree, XPath and serialization."
+external-source: zeem
+

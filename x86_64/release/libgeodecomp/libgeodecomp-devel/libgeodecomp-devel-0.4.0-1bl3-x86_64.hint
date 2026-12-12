@@ -1,0 +1,8 @@
+category: Libs
+requires: libboost-devel libboost_mpi-devel libgeodecomp0 libopenmpi-devel libQtCore4-devel libQtGui4-devel libQtOpenGL4-devel pkg-config
+sdesc: "Auto-parallelizing library to speed up computer simulations (development)"
+ldesc: "LibGeoDecomp is an auto-parallelizing library to speed up your
+stencil code based computer simulations. It runs on virtually all current
+architectures, be it multi-cores, GPUs, or large scale MPI clusters."
+external-source: libgeodecomp
+

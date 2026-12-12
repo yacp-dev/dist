@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++ XML library with validating parser, DOM tree, XPath and serialization (licensing & readmes)"
+ldesc: "A C++ library offering a full XML implementation with a validating
+parser, a DOM tree, XPath and serialization."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libsocket99_0 pkg-config
+sdesc: "Wrapper library for the BSD sockets API with a nicer C99 interface (development)"
+ldesc: "Wrapper library for the BSD sockets API with a nicer C99 interface"
+external-source: socket99
+

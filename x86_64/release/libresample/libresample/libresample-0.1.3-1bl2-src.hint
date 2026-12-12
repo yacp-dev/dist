@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libsamplerate-devel libsndfile-devel
+sdesc: "Real-time library for audio sampling rate conversion (utilities)"
+ldesc: "Real-time library for audio sampling rate conversion"
+skip:
+
+homepage: https://ccrma.stanford.edu/~jos/resample/Free_Resampling_Software.html
+license: LGPL-2.1-or-later

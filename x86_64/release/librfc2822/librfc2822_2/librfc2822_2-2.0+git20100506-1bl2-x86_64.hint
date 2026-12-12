@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libboost_system1.66 libgcc1 libstdc++6
+sdesc: "C++ Parsers for Internet Messages (runtime)"
+ldesc: "The C++ library rfc2822 is a collection of Boost.Spirit parsers for
+e-mail addresses, e-mail headers, and other syntactic constructs commonly found
+in Internet messages."
+external-source: librfc2822
+

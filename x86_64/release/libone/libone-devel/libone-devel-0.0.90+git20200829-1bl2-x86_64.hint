@@ -1,0 +1,10 @@
+category: Libs
+requires: libone0 librevenge0.0-devel pkg-config
+sdesc: "Small stab in trying to parse OneNote files (development)"
+ldesc: "This is a library try to parse OneNote files. It currently does not do much,
+besides parsing structures and verifying they are well present in the file
+(mostly, they are, because we use OneNote-generated files to test this stuff,
+as that is all we have). The library is based around librevenge, as the goal
+would be to have something imported to LibreOffice Draw & co."
+external-source: libone
+

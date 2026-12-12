@@ -1,0 +1,7 @@
+category: Libs
+requires: liblazperf3 pkg-config
+sdesc: "Alternative LAZ implementation for C++ and JavaScript (development)"
+ldesc: "LAZperf is an alternative LAZ implementation. It supports compilation to WASM
+via Emscripten so that LAZ data can be decoded in a browser."
+external-source: laz-perf
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Fork from google pinyin on android (runtime)"
+ldesc: "Fork from google pinyin on android"
+external-source: libgooglepinyin
+

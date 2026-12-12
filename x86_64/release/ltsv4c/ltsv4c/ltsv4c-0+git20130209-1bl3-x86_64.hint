@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Ltsv parser in C89 (licensing & readmes)"
+ldesc: "ltsv (http://ltsv.org/) parser in C89."
+

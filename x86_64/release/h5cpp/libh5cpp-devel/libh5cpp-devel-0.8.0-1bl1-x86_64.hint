@@ -1,0 +1,7 @@
+category: Libs
+requires: libh5cpp0 libhdf5-devel pkg-config hdf5 libaec-devel libhdf5-devel zlib-devel
+sdesc: "C++ wrapper for the HDF5 C-library (development)"
+ldesc: "h5cpp is a modern C++ wrapper for the HDF5 C-API. It provides a
+domain-agnostic and easy-to-use interface to the full functionality of HDF5."
+external-source: h5cpp
+

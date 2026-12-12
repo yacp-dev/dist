@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Random name generator (runtime)"
+ldesc: "randomname is a program (and library) that generates random names."
+external-source: randomname
+

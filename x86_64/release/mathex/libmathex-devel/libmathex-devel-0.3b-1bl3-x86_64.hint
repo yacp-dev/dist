@@ -1,0 +1,6 @@
+category: Libs
+requires: libmathex0 pkg-config
+sdesc: "C++ library to parse/evaluate mathematical expressions (development)"
+ldesc: "C++ library to parse/evaluate mathematical expressions"
+external-source: mathex
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libpicosat1
+sdesc: "SAT solver (utilities)"
+ldesc: "SAT solver"
+

@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libgcc1 libstdc++6 zlib0
+sdesc: "Fast and memory-efficient sequencing error corrector"
+ldesc: "Lighter is a kmer-based error correction method for whole genome sequencing
+data. Lighter uses sampling (rather than counting) to obtain a set of kmers
+that are likely from the genome. Using this information, Lighter can correct
+the reads containing sequence errors."
+

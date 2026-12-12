@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for high quality time and pitch scale modification (licensing & readmes)"
+ldesc: "libsbsms is a library for high quality time and pitch scale
+modification. It uses octave subband sinusoidal modeling."
+skip:
+
+homepage: https://github.com/claytonotey/libsbsms
+license: GPL-2.0-or-later

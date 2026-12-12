@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libglib2.0_0 libgtk2.0_0 libintl8 libpango1.0_0
+sdesc: "Periodic table application for Linux"
+ldesc: "Periodic table application for Linux"
+

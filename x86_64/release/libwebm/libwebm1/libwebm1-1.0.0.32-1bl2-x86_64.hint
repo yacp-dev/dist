@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "WebM File Parser (runtime)"
+ldesc: "WebM File Parser"
+external-source: libwebm
+

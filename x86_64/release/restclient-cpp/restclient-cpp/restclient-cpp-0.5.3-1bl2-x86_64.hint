@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++ client for making HTTP/REST requests (licensing & readmes)"
+ldesc: "This is a simple REST client for C++. It wraps libcurl for HTTP
+requests."
+

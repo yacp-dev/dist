@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libssh2_1
+sdesc: "Simple SSH tunnel library (runtime)"
+ldesc: "libsshtunnel is a simple SSH tunnel library to let your networking
+app connect to a host running behind a SSH server."
+external-source: libsshtunnel
+

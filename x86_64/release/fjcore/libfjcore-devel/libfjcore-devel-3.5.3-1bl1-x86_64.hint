@@ -1,0 +1,8 @@
+category: Science
+requires: libfjcore0 pkg-config
+sdesc: "Lightweight access to the core FastJet functionality (development)"
+ldesc: "Lightweight access to the core FastJet functionality (PseudoJet,
+JetDefinition, ClusterSequence and Selector). It consists of just two files,
+fjcore.hh and fjcore.cc, which can easily be included in 3rd party projects."
+external-source: fjcore
+

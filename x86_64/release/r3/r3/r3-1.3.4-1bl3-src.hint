@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check libgvc-devel libjson-c-devel libpcre-devel
+sdesc: "High-performance path dispatching library (licensing & readmes)"
+ldesc: "R3 is an URL router library with high performance, thus, it's
+implemented in C. It compiles your route paths into a prefix trie."
+skip:
+
+homepage: https://github.com/c9s/r3
+license: MIT AND BSD-3-Clause

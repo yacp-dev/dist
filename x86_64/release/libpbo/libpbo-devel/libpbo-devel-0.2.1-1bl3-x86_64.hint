@@ -1,0 +1,6 @@
+category: Libs
+requires: libpbo0 pkg-config
+sdesc: "Library to work with Arma PBO files (development)"
+ldesc: "Library to work with Arma PBO files"
+external-source: libpbo
+

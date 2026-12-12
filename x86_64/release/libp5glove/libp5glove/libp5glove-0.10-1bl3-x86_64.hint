@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libGL1 libGLU1 libglut3 libp5glove0
+sdesc: "Essential Reality P5 Glove Driver (utilities)"
+ldesc: "The Essential Reality P5 Data Glove is a USB device that reports
+5 finger positions, and 8 X/Y/Z IR locations."
+

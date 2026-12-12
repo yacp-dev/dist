@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libQt5Core5 libQt5Gui5 librcssrcg18 libstdc++6 zlib0
+sdesc: "The RoboCup Soccer Simulator Monitor (utilities)"
+ldesc: "The RoboCup Soccer Simulator Monitor (rcssmonitor) is used to view
+the simulation as it takes place by connecting to the rcssserver or to view the
+playback of a simulation by connecting to the rcsslogplayer."
+

@@ -1,0 +1,8 @@
+category: Libs
+requires: librtprocess0 pkg-config
+sdesc: "Raw preprocessing and demosaic library (development)"
+ldesc: "This is a project that aims to make some of RawTherapee's highly
+optimized raw processing routines readily available for other FOSS photo
+editing software."
+external-source: librtprocess
+

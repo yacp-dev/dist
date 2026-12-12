@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Geohash implementation in C++ (runtime)"
+ldesc: "Geohash implementation in C++"
+external-source: geohash-nmmmnu
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libhiredis-devel libjson-c-devel
+sdesc: "Convenience library for using redis server and JSON as IPC mechanism (licensing & readmes)"
+ldesc: "redis-ipc is an example of how redis can be used as an advanced
+IPC mechanism on an embedded Linux system, for instance as a substitute for
+the more common choice of dbus."
+skip:
+
+homepage: https://github.com/VCTLabs/redis-ipc
+license: GPL-2.0-only

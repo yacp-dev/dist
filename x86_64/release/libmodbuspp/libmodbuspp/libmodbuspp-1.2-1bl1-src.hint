@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libUnitTest++-devel libUnitTest++2 libmodbus-devel libmodbus5 nlohmann_json pkg-config
+sdesc: "Much more than a C++ wrapper for libmodbus (licensing & readmes)"
+ldesc: "libmodbuspp is a C++ library on top of libmodbus to implement
+MODBUS clients and servers over RTU (serial) and TCP (Ethernet) communications."
+skip:
+
+homepage: https://github.com/epsilonrt/libmodbuspp
+license: LGPL-2.1-or-later AND MIT

@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport boost.m4 libboost-devel libgmock-devel libgtest-devel libticpp-devel sparsehash
+sdesc: "Lossy Distributed Hash Table (utilities)"
+ldesc: "LDHT implements a simple Lossy Distributed Hash Table aimed
+towards storing very large numbers of small key value pairs. Key-value pairs are
+mapped into ranges and these ranges are handled by concurrently running servers,
+each of which might be running on a different machine."
+skip:
+
+homepage: https://sourceforge.net/projects/randlm/
+license: GPL-3.0-or-later AND MIT AND Zlib

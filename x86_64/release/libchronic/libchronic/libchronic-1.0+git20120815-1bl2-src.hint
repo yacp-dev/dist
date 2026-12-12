@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Chronic-Dev Team Common Code (licensing & readmes)"
+ldesc: "Chronic-Dev Team Common Code"
+skip:
+
+homepage: https://github.com/posixninja/libchronic
+license: GPL-3.0-or-later

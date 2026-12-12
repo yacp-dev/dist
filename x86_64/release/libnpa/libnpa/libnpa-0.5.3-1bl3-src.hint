@@ -1,0 +1,9 @@
+category: Games
+build-depends: cygport bison flex libboost-devel zlib-devel
+sdesc: "Free library for manipulating Nitroplus game files (licensing & readmes)"
+ldesc: "libnpa is a free library for manipulating .npa (NitroPlus Archive) files. It
+can also parse and recompile .nsb and .map scripts from nss.npa archive."
+skip:
+
+homepage: https://github.com/FGRE/libnpa
+license: MIT

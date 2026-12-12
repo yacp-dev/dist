@@ -1,0 +1,7 @@
+category: Devel
+requires: cygwin libffi8 libgcc1 libgit2_1.9 libnanomsg7 libprotobuf-nanopb0
+sdesc: "A cross-platform C and C++ unit testing framework for the 21st century (runtime)"
+ldesc: "Criterion is a cross-platform C and C++ unit testing framework for
+the 21st century."
+external-source: criterion
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libpcre-devel libr3_0 pkg-config
+sdesc: "High-performance path dispatching library (development)"
+ldesc: "R3 is an URL router library with high performance, thus, it's
+implemented in C. It compiles your route paths into a prefix trie."
+external-source: r3
+

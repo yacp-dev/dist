@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Multiarg option parser for C, inspired by python's argparse (licensing & readmes)"
+ldesc: "Narg is an option parser/printer for command line programs in C/C++."
+

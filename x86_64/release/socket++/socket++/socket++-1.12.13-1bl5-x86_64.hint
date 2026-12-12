@@ -1,0 +1,7 @@
+category: Net
+requires: 
+sdesc: "C++ interface for sockets (licensing & readmes)"
+ldesc: "Socket++ library defines a family of C++ classes that can be used
+more effectively than directly calling the underlying low-level system
+functions."
+

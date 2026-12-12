@@ -1,0 +1,7 @@
+category: Libs
+requires: eigen3 libgeometry-central1 pkg-config
+sdesc: "Applied 3D geometry in C++, with a focus on surface meshes (development)"
+ldesc: "Geometry-central is a modern C++ library of data structures and algorithms for
+geometry processing, with a particular focus on surface meshes."
+external-source: geometry-central
+

@@ -1,0 +1,5 @@
+category: Net
+requires: cygwin libcurl4
+sdesc: "Command line tool for URL parsing and manipulation"
+ldesc: "Command line tool for URL parsing and manipulation"
+

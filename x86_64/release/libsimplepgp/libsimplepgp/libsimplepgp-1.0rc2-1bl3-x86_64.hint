@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C library for loading PGP keys and decrypting PGP messages (licensing & readmes)"
+ldesc: "libsimplepgp is a library for loading PGP keys and decrypting PGP
+messages."
+

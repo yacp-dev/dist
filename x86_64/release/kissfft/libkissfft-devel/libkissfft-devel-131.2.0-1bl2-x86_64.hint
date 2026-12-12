@@ -1,0 +1,6 @@
+category: Libs
+requires: libkissfft131 pkg-config
+sdesc: "Fast Fourier Transform library that tries to Keep it Simple, Stupid (development)"
+ldesc: "Fast Fourier Transform library that tries to Keep it Simple, Stupid"
+external-source: kissfft
+

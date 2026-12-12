@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Small, easy-to-use, hard-to-misuse cryptographic library (licensing & readmes)"
+ldesc: "The Hydrogen library is a small, easy-to-use, hard-to-misuse cryptographic
+library."
+

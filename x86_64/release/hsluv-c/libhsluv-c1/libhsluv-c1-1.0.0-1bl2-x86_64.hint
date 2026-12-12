@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C99 implementation of HSLuv (runtime)"
+ldesc: "This is C implementation of HSLuv (revision 4)."
+external-source: hsluv-c
+

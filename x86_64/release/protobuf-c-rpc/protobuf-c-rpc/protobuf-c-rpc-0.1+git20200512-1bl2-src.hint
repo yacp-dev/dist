@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libprotobuf-c-devel protobuf-c
+sdesc: "Protocol Buffers C RPC implementation (licensing & readmes)"
+ldesc: "This is protobuf-c-rpc, a library for performing RPC with
+protobuf-c. It was formerly integrated into the main protobuf-c distribution but
+has now been split out."
+skip:
+
+homepage: https://github.com/protobuf-c/protobuf-c-rpc
+license: BSD-2-Clause

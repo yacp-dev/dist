@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Auxiliary macros and functions for the C standard library"
+ldesc: "The c-stdaux project contains support macros and auxiliary
+functions around the functionality of common C standard libraries. This
+includes helpers for the ISO C Standard Library, but also other common
+specifications like POSIX or common extended features of widespread compilers
+like gcc and clang."
+skip:
+
+homepage: https://github.com/c-util/c-stdaux
+license: Apache-2.0 OR LGPL-2.1-or-later

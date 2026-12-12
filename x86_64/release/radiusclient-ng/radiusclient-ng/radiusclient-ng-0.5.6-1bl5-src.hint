@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libcrypt-devel
+sdesc: "RADIUS Client Library (licensing & readmes)"
+ldesc: "Purpose of this project is to build portable, easy-to-use and
+standard compliant library suitable for developing free and commercial
+software that need support for a RADIUS protocol (RFCs 2138 and 2139)."
+skip:
+
+homepage: https://sourceforge.net/projects/radiusclient-ng.berlios/
+license: BSD-4-Clause AND BSD-2-Clause

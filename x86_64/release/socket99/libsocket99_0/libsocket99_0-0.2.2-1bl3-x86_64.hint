@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Wrapper library for the BSD sockets API with a nicer C99 interface (runtime)"
+ldesc: "Wrapper library for the BSD sockets API with a nicer C99 interface"
+external-source: socket99
+

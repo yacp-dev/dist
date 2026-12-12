@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport 
+sdesc: "Genetic sequence assembler"
+ldesc: "VCAKE is a genetic sequence assembler capable of assembling
+millions of small nucleotide reads even in the presence of sequencing error.
+This software is currently geared towards de novo assembly of Illumina's Solexa
+Sequencing data."
+skip:
+
+homepage: https://sourceforge.net/projects/vcake/
+license: GPL-2.0-or-later AND MIT

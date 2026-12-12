@@ -1,0 +1,8 @@
+category: Libs
+requires: libMeshb8 pkg-config
+sdesc: "Library to handle the *.meshb file format (development)"
+ldesc: "The Gamma Mesh Format (GMF) and the associated library libMeshb provide
+programers of simulation and meshing software with an easy way to store their
+meshes and physical solutions."
+external-source: libMeshb
+

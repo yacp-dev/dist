@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libglib2.0_0 libjson-glib1.0_0 libssl3
+sdesc: "Red Hat Subscription Manager library (runtime)"
+ldesc: "Red Hat Subscription Manager library"
+external-source: librhsm
+

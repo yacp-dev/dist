@@ -1,0 +1,9 @@
+category: Security
+requires: libglib2.0-devel libgsignond1 libsqlite3-devel pkg-config
+sdesc: "SignOn Daemon (GLib) (development)"
+ldesc: "The GSignOn daemon is a D-Bus service which performs user
+authentication on behalf of its clients. There are currently authentication
+plugins for OAuth 1.0 and 2.0, SASL, Digest-MD5, and plain username/password
+combination."
+external-source: gsignond
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: liboctomap2.0 pkg-config
+sdesc: "Efficient Probabilistic 3D Mapping Framework Based on Octrees (development)"
+ldesc: "Efficient Probabilistic 3D Mapping Framework Based on Octrees"
+external-source: octomap
+

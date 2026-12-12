@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libkissfft131 libpng16
+sdesc: "Fast Fourier Transform library that tries to Keep it Simple, Stupid (utilities)"
+ldesc: "Fast Fourier Transform library that tries to Keep it Simple, Stupid"
+

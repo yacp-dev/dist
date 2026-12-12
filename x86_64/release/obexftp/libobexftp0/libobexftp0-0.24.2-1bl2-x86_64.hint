@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libiconv2 libmulticobex1 libopenobex2
+sdesc: "Object Exchange (OBEX) file transfer feature for clients and servers (runtime / obexftp)"
+ldesc: "ObexFTP implements the Object Exchange (OBEX) file transfer feature for
+clients and servers."
+external-source: obexftp
+

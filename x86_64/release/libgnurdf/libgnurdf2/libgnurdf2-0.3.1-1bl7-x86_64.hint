@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libleakbug1 libxml2_2
+sdesc: "GNUpdate RDF library (runtime)"
+ldesc: "The libgnurdf (GNUpdate RDF) library provides quick and easy access to RDF
+(XML Resource Description Format) files."
+external-source: libgnurdf
+

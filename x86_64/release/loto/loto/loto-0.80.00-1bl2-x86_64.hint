@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libfftw3_3 libgfortran5 liblapack0
+sdesc: "Analyzes dipole-dipole interactions in periodic boundary condition systems"
+ldesc: "Analyzes dipole-dipole interactions in periodic boundary condition systems"
+

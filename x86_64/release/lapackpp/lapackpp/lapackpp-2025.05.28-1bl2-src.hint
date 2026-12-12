@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libblaspp-devel liblapack-devel
+sdesc: "C++ API for the Linear Algebra PACKage (licensing & readmes)"
+ldesc: "C++ API for the Linear Algebra PACKage"
+skip:
+
+homepage: https://github.com/icl-utk-edu/lapackpp
+license: BSD-3-Clause

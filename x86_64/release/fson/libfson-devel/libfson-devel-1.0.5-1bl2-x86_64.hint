@@ -1,0 +1,6 @@
+category: Libs
+requires: libfson1 pkg-config
+sdesc: "Fortran 95 JSON Parser (development)"
+ldesc: "Fortran 95 JSON Parser"
+external-source: fson
+

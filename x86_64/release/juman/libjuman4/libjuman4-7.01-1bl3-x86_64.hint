@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Japanese Morphological Analysis System (runtime)"
+ldesc: "Japanese Morphological Analysis System"
+external-source: juman
+

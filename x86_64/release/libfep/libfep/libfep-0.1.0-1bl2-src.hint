@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport gobject-introspection libglib2.0-devel libncurses-devel vala
+sdesc: "Library to implement FEP on ANSI terminals (utilities)"
+ldesc: "The libfep project aims to provide a server and a library to implement
+input method FEP (front end processor), running on ANSI compliant
+terminals."
+skip:
+
+homepage: https://github.com/ueno/libfep
+license: GPL-3.0-or-later AND BSD-3-Clause

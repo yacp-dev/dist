@@ -1,0 +1,10 @@
+category: Science
+build-depends: cygport libboost-devel libbz2-devel zlib-devel
+sdesc: "Exact and Approximate k-mer Counting System"
+ldesc: "Squeakr is a k-mer-counting and multiset-representation system using the
+recently-introduced counting quotient filter (CQF) Pandey et al. (2017), a
+feature-rich approximate membership query (AMQ) data structure."
+skip:
+
+homepage: https://github.com/splatlab/squeakr
+license: BSD-3-Clause AND BSD-2-Clause AND MIT

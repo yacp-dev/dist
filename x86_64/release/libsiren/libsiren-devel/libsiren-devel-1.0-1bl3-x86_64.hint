@@ -1,0 +1,6 @@
+category: Libs
+requires: libsiren0 pkg-config
+sdesc: "Codec library for the Siren7 codec (development)"
+ldesc: "Libsiren is an encoding/decoding library for the Siren7 codec"
+external-source: libsiren
+

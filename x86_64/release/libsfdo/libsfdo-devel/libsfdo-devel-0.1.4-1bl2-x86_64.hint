@@ -1,0 +1,6 @@
+category: Libs
+requires: libsfdo0 pkg-config
+sdesc: "Libraries implementing some of the freedesktop.org specifications (development)"
+ldesc: "Libraries implementing some of the freedesktop.org specifications"
+external-source: libsfdo
+

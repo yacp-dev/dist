@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin-devel libosmodsp0 pkg-config
+sdesc: "Library with SDR DSP primitives (development)"
+ldesc: "C-language library for common DSP (Digital Signal Processing) primitives for
+SDR (Software Defined Radio)."
+external-source: libosmo-dsp
+

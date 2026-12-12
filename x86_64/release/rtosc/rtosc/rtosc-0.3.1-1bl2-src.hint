@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Realtime safe OSC Messaging (licensing & readmes)"
+ldesc: "A realtime safe library for handling OSC messages."
+skip:
+
+homepage: https://github.com/fundamental/rtosc
+license: MIT

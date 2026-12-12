@@ -1,0 +1,6 @@
+category: Libs
+requires: bash libhnj0 pkg-config
+sdesc: "Libhnj Library (development)"
+ldesc: "Libhnj is a library for high quality hyphenation and justification."
+external-source: libhnj
+

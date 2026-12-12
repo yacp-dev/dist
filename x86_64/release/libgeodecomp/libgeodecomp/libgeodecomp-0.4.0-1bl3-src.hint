@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libboost-devel libboost_mpi-devel libevent-devel libhwloc-devel libopenmpi-devel libQtCore4-devel libQtGui4-devel libQtOpenGL4-devel zlib-devel
+sdesc: "Auto-parallelizing library to speed up computer simulations (licensing & readmes)"
+ldesc: "LibGeoDecomp is an auto-parallelizing library to speed up your
+stencil code based computer simulations. It runs on virtually all current
+architectures, be it multi-cores, GPUs, or large scale MPI clusters."
+skip:
+
+homepage: https://github.com/gentryx/libgeodecomp
+license: BSL-1.0

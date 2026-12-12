@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Libraries implementing some of the freedesktop.org specifications (runtime)"
+ldesc: "Libraries implementing some of the freedesktop.org specifications"
+external-source: libsfdo
+

@@ -1,0 +1,13 @@
+category: Mail
+build-depends: cygport 
+sdesc: "Implementation of the Sender Policy Framework for SMTP authorization (utilities)"
+ldesc: "libspf2 implements the Sender Policy Framework, a part of the
+SPF/SRS protocol pair. libspf2 is a library which allows email systems such as
+Sendmail, Postfix, Exim, Zmailer and MS Exchange to check SPF records and make
+sure that the email is authorized by the domain name that it is coming from.
+This prevents email forgery, commonly used by spammers, scammers and email
+viruses/worms."
+skip:
+
+homepage: https://github.com/shevek/libspf2
+license: (LGPL-2.1-or-later OR BSD-2-Clause) AND ISC

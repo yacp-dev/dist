@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libalac-devel
+sdesc: "Fast, modern C++ DSP framework (licensing & readmes)"
+ldesc: "Fast, modern C++ DSP framework"
+skip:
+
+homepage: https://github.com/kfrlib/kfr
+license: GPL-2.0-or-later AND BSL-1.0 AND CC0-1.0

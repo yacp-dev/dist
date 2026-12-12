@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "GObject-based logging utility (licensing & readmes)"
+ldesc: "This is Log4g, a port of Log4j to the GObject framework."
+

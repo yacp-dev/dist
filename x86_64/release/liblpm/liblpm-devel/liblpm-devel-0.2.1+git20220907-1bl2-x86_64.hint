@@ -1,0 +1,6 @@
+category: Libs
+requires: liblpm1 pkg-config
+sdesc: "Longest Prefix Match (LPM) library (development)"
+ldesc: "Longest Prefix Match (LPM) library supporting IPv4 and IPv6."
+external-source: liblpm
+

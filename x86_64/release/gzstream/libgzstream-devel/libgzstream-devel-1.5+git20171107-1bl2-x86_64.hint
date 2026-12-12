@@ -1,0 +1,7 @@
+category: Libs
+requires: libgzstream1 pkg-config zlib-devel
+sdesc: "Zlib C-library in a C++ iostream (development)"
+ldesc: "Gzstream is a small C++ library, basically just a wrapper, that provides the
+functionality of the zlib C-library in a C++ iostream."
+external-source: gzstream
+

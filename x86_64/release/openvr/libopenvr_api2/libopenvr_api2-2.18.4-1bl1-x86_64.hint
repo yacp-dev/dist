@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libjsoncpp27 libstdc++6
+sdesc: "OpenVR SDK (runtime)"
+ldesc: "OpenVR is an API and runtime that allows access to VR hardware from
+multiple vendors without requiring that applications have specific knowledge of
+the hardware they are targeting. This repository is an SDK that contains the API
+and samples. The runtime is under SteamVR in Tools on Steam."
+external-source: openvr
+

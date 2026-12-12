@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libboost-devel libCoin-devel libdmtx-devel libflann-devel libfreenect-devel libGL-devel libglib2.0-devel libGLU-devel libgsl-devel libgtk2.0-devel libICE-devel libjpeg-devel libopencv-devel libpcl-devel libpng-devel libqhull-devel libSM-devel libusb1.0-devel libVTK9.7-devel libX11-devel libXext-devel libxml2-devel libzbar-devel qhull zlib-devel
+sdesc: "Visual Servoing Platform (licensing & readmes)"
+ldesc: "ViSP standing for Visual Servoing Platform is a modular cross
+platform library that allows prototyping and developing applications using
+visual tracking and visual servoing technics at the heart of the researches done
+by Inria Rainbow team (previously Lagadic team)."
+skip:
+
+homepage: https://github.com/lagadic/visp
+license: GPL-2.0-or-later AND GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND MIT

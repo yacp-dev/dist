@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport check
+sdesc: "C library providing multichannel scope interface (licensing & readmes)"
+ldesc: "This package provides a library written in C implementing realtime
+digital filtering functions for multichannel signals (i.e. filtering multiple
+signals with the same filter). The core library implements FIR and IIR filtering
+for float and double data type. Additional functions are also provided to design
+few usual filters: Butterworth, Chebyshev, windowed sinc..."
+skip:
+
+homepage: https://github.com/mmlabs-mindmaze/rtfilter
+license: LGPL-3.0-or-later

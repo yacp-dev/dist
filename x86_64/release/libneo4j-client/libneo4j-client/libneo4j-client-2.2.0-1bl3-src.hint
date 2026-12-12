@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport check libbsd-devel libcypher-parser-devel libedit-devel libssl-devel
+sdesc: "Neo4j Command Line Interface (utilities)"
+ldesc: "neo4j-client is a command shell (CLI) for Neo4j. It supports secure
+connections to Neo4j server, sending of statements (including multiline
+statements), persistent command history, and rendering of results to tables or
+CSV."
+skip:
+
+homepage: https://github.com/cleishm/libneo4j-client
+license: Apache-2.0

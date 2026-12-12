@@ -1,0 +1,8 @@
+category: Libs
+requires: librcssrcg18 pkg-config
+sdesc: "The RoboCup Soccer Simulator Monitor (development)"
+ldesc: "The RoboCup Soccer Simulator Monitor (rcssmonitor) is used to view
+the simulation as it takes place by connecting to the rcssserver or to view the
+playback of a simulation by connecting to the rcsslogplayer."
+external-source: rcssmonitor
+

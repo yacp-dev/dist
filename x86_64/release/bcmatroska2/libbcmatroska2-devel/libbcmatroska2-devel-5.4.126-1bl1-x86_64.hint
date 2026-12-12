@@ -1,0 +1,6 @@
+category: Libs
+requires: libbcmatroska2_0 pkg-config libbctoolbox-devel
+sdesc: "Matroska library for mediastreamer2 (development)"
+ldesc: "Matroska library for mediastreamer2"
+external-source: bcmatroska2
+

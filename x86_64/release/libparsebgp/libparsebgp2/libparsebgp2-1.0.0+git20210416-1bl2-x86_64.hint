@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "Lightweight parser for binary BGP, BMP and MRT routing data (runtime)"
+ldesc: "LIBPARSEBGP is an open-source library for the parsing of BGP(Border
+Gateway Protocol) data from both MRT(Multi Threaded Routing Toolkit) and
+BMP(BGP Monitoring Protocol)."
+external-source: libparsebgp
+

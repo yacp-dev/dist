@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport python3-devel
+sdesc: "Common interfaces for neuronal simulators (licensing & readmes)"
+ldesc: "libneurosim is a general library that provides interfaces and common utility
+code for neuronal simulators."
+skip:
+
+homepage: https://github.com/INCF/libneurosim
+license: GPL-3.0-or-later

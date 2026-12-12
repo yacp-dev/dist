@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "ROC RNA Ontology nomenclature and conformer-list development"
+ldesc: "Suitename is a new C program that supports the ROC RNA Ontology Consortium
+consensus RNA backbone nomenclature and conformer-list development."
+skip:
+
+homepage: https://salsa.debian.org/med-team/suitename

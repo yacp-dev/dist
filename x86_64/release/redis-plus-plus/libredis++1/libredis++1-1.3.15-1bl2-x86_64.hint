@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libhiredis1 libhiredis_ssl1 libstdc++6 libuv1
+sdesc: "Redis client written in C++ (runtime)"
+ldesc: "This is a C++ client library for Redis. It's based on hiredis,
+and is compatible with C++ 17, C++ 14, and C++ 11."
+external-source: redis-plus-plus
+

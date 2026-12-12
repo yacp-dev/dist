@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Codec library for the Siren7 codec (licensing & readmes)"
+ldesc: "Libsiren is an encoding/decoding library for the Siren7 codec"
+skip:
+
+homepage: https://github.com/kakaroto/libsiren
+license: LGPL-2.1-or-later

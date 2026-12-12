@@ -1,0 +1,6 @@
+category: Libs
+requires: bash libonigmo6 pkg-config
+sdesc: "Regular expressions library forked from Oniguruma (development)"
+ldesc: "Onigmo is a regular expressions library forked from Oniguruma."
+external-source: onigmo
+

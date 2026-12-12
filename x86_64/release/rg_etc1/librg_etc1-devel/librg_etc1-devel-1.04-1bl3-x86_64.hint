@@ -1,0 +1,10 @@
+category: Libs
+requires: librg_etc1_1 pkg-config
+sdesc: "Fast, high quality ETC1 (Ericsson Texture Compression) block packer/unpacker (development)"
+ldesc: "rg_etc1.cpp is a ZLIB licensed, performant, easy to use, and high
+quality 4x4 pixel block packer/unpacker for the ETC1 (Ericsson Texture
+Compression) texture compression format written in a single C++ source file. It
+has no external compile-time or run-time dependencies on any other library or
+API, allowing it to be trivially dropped in to other projects."
+external-source: rg_etc1
+

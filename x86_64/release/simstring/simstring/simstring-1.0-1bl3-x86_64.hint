@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Fast and simple algorithm for approximate string matching/retrieval"
+ldesc: "SimString is an implementation of a simple and efficient algorithm for
+approximate string matching."
+

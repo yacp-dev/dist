@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libRandLM0 libstdc++6
+sdesc: "Lossy Distributed Hash Table (utilities)"
+ldesc: "LDHT implements a simple Lossy Distributed Hash Table aimed
+towards storing very large numbers of small key value pairs. Key-value pairs are
+mapped into ranges and these ranges are handled by concurrently running servers,
+each of which might be running on a different machine."
+

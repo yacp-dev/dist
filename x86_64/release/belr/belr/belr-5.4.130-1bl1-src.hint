@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libbctoolbox-devel
+sdesc: "Belledonne Communications' language recognition library (utilities)"
+ldesc: "Belr is Belledonne Communications' language recognition library,
+written in C++11."
+skip:
+
+homepage: https://github.com/BelledonneCommunications/belr
+license: GPL-3.0-or-later

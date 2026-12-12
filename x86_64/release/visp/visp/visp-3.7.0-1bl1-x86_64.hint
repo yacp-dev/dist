@@ -1,0 +1,8 @@
+category: Libs
+requires: 
+sdesc: "Visual Servoing Platform (licensing & readmes)"
+ldesc: "ViSP standing for Visual Servoing Platform is a modular cross
+platform library that allows prototyping and developing applications using
+visual tracking and visual servoing technics at the heart of the researches done
+by Inria Rainbow team (previously Lagadic team)."
+

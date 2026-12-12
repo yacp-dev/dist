@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin zlib0
+sdesc: "Runtime library for reading and writing BAM (genome alignment) files (runtime)"
+ldesc: "Runtime library for reading and writing BAM (genome alignment) files"
+external-source: bambamc
+

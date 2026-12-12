@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libglib2.0-devel
+sdesc: "Library for RTP (Real Time Protocol, RFC 1889) used by gnome-o-phone (licensing & readmes)"
+ldesc: "Library for RTP (Real Time Protocol, RFC 1889) used by gnome-o-phone"
+skip:
+
+homepage: https://sourceforge.net/projects/librtp/
+license: GPL-2.0-or-later

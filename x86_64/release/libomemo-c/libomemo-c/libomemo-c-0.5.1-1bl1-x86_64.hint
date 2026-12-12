@@ -1,0 +1,8 @@
+category: Libs
+requires: 
+sdesc: "Fork of libsignal-protocol-c adding support for OMEMO XEP-0384 0.5.0+ (licensing & readmes)"
+ldesc: "This is a fork of libsignal-protocol-c, an implementation of
+Signal's ratcheting forward secrecy protocol that works in synchronous and
+asynchronous messaging. The fork adds support for OMEMO as defined in XEP-0384
+versions 0.3.0 and later."
+

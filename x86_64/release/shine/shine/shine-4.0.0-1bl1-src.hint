@@ -1,0 +1,9 @@
+category: Audio
+build-depends: cygport ffmpeg
+sdesc: "Super fast fixed-point MP3 encoder (utilities)"
+ldesc: "shine is a blazing fast mp3 encoding library implemented in fixed-point
+arithmetic."
+skip:
+
+homepage: https://github.com/toots/shine
+license: LGPL-2.0-or-later

@@ -1,0 +1,6 @@
+category: Libs
+requires: libmpifx-devel libnegf1 pkg-config
+sdesc: "General library for Non Equilibrium Green's Functions (development)"
+ldesc: "libNEGF is a general library for Non Equilibrium Green's Functions."
+external-source: libnegf
+

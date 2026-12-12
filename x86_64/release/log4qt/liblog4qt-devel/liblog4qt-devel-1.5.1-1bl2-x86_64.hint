@@ -1,0 +1,8 @@
+category: Libs
+requires: liblog4qt1.5 pkg-config
+sdesc: "Logging for the Qt cross-platform application framework (development)"
+ldesc: "Log4Qt is a C++ port of the Apache Software Foundation Log4j package using the
+Qt Framework. It is intended to be used by open source and commercial Qt
+projects."
+external-source: log4qt
+

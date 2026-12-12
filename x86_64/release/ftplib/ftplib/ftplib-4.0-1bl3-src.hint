@@ -1,0 +1,10 @@
+category: Net
+build-depends: cygport 
+sdesc: "Set of routines that implement the FTP protocol (utilities)"
+ldesc: "ftplib is a set of routines that implement the FTP protocol. They allow
+applications to create and access remote files through function calls instead
+of needing to fork and exec an interactive ftp client program."
+skip:
+
+homepage: https://www.mbpfaus.net/~pfau/ftplib/
+license: Artistic-2.0

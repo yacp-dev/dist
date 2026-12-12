@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport libexpat-devel
+sdesc: "Locally Weighted Projection Regression Library (licensing & readmes)"
+ldesc: "Locally Weighted Projection Regression Library"
+skip:
+
+homepage: https://sourceforge.net/projects/lwpr/
+license: LGPL-2.1-or-later

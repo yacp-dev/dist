@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libQt5Core-devel libQt5Gui-devel
+sdesc: "Multicast DNS library for Qt applications (licensing & readmes)"
+ldesc: "This library provides an implementation of multicast DNS as per
+RFC 6762."
+skip:
+
+homepage: https://github.com/nitroshare/qmdnsengine
+license: MIT

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Free LDL factorisation routine (licensing & readmes)"
+ldesc: "A free LDL factorisation routine for quasi-definite linear
+systems: Ax=b"
+skip:
+
+homepage: https://github.com/osqp/qdldl
+license: Apache-2.0

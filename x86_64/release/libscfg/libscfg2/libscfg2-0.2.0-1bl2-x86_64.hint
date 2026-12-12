@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C library for a simple configuration file format (runtime)"
+ldesc: "C library for a simple configuration file format"
+external-source: libscfg
+

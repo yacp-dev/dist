@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport gettext-devel libcurl-devel libgc-devel libgmp-devel libguile3.0-devel
+sdesc: "Guile library for client-side URL transfers based on libcurl"
+ldesc: "guile-curl is a project that has procedures that allow Guile to do
+client-side URL transfers, like requesting documents from http or ftp servers."
+skip:
+
+homepage: https://github.com/spk121/guile-curl
+license: GPL-3.0-or-later

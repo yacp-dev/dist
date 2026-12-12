@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libgcc1 libgomp1 libstdc++6 python3 zlib0
+sdesc: "Paint genomes with taxa-specific k-mer probabilities"
+ldesc: "Paint genomes with taxa-specific k-mer probabilities"
+

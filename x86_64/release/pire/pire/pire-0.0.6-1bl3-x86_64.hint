@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libpire0 libstdc++6
+sdesc: "Perl Incompatible Regular Expressions library (utilities)"
+ldesc: "PIRE is a fast regular expression library written in C++."
+

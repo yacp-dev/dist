@@ -1,0 +1,11 @@
+category: Libs
+requires: libGbxUtilAcfr1.0.0 pkg-config libhokuyo_aist-devel
+sdesc: "Collection of usable peer-reviewed robotics-related libraries (development / Garmin GPS driver)"
+ldesc: "Gearbox provides a collection of usable peer-reviewed robotics-related
+libraries. Gearbox is not an integration framework. It provides a set of
+implementations, without insisting on a standard API, for use by any number of
+existing frameworks.  Gearbox includes cross-platform libraries to communicate
+over TCP, UDP, and serial, and implements the communication protocols of many
+popular sensors."
+external-source: gearbox
+

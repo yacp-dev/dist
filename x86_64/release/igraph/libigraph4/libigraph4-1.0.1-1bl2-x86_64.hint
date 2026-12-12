@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin libarpack0 libgcc1 libglpk40 libgmp10 libgomp1 liblapack0 libopenblas libstdc++6 libxml2_2
+sdesc: "Creating and manipulating undirected and directed graphs (runtime)"
+ldesc: "igraph is a free software package for creating and manipulating
+undirected and directed graphs. It includes implementations for classic graph
+theory problems like minimum spanning trees and network flow, and also
+implements algorithms for some recent network analysis methods, like community
+structure search."
+external-source: igraph
+

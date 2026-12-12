@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport 
+sdesc: "Multiple alignment program of protein sequences (utilities)"
+ldesc: "Refactorization of the popular MUSCLE v3.6 alignment software into a
+development library"
+skip:
+
+homepage: https://darlinglab.org/mauve/mauve.html
+license: Public-Domain

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C99 implementation of HSLuv (licensing & readmes)"
+ldesc: "This is C implementation of HSLuv (revision 4)."
+skip:
+
+homepage: https://github.com/hsluv/hsluv-c
+license: MIT

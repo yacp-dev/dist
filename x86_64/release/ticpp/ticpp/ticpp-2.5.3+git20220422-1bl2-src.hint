@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Completely new interface to TinyXML (licensing & readmes)"
+ldesc: "TiCPP is short for the official name TinyXML++. It is a completely
+new interface to TinyXML that uses MANY of the C++ strengths. Templates,
+exceptions, and much better error handling."
+skip:
+
+homepage: https://github.com/wxFormBuilder/ticpp
+license: MIT AND Zlib

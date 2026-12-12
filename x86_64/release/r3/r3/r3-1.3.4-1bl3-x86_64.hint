@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "High-performance path dispatching library (licensing & readmes)"
+ldesc: "R3 is an URL router library with high performance, thus, it's
+implemented in C. It compiles your route paths into a prefix trie."
+

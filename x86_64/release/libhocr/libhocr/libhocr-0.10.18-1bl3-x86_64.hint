@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libglib2.0_0 libgtk2.0_0 libhocr0
+sdesc: "Hebrew optical character recognition library (utilities)"
+ldesc: "LibHocr is a GNU Hebrew optical character recognition library. It scans
+document images, improve the image, analyzes the page layout, recognizes the
+characters and outputs the text. The output texts are now editable text, ready
+for your blog, word processor or any other use."
+

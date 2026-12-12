@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Multiprecision for modern C++ (licensing & readmes)"
+ldesc: "mp++ is a C++20 library for multiprecision arithmetic, currently
+supporting arbitrary-precision integers, rationals, floats and complex numbers,
+and quadruple-precision floats and complex numbers."
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libexpat-devel libssl-devel
+sdesc: "Fork of libstrophe for use in Profanity (licensing & readmes)"
+ldesc: "libmesode is a fork of libstrophe (http://strophe.im/libstrophe/) for use in
+Profanity (http://www.profanity.im/)."
+skip:
+
+homepage: https://github.com/profanity-im/libmesode
+license: MIT OR GPL-3.0-only

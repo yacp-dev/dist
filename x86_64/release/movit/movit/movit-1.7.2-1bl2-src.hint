@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport eigen3 libbenchmark-devel libEGL-devel libepoxy-devel libfftw3-devel libgtest-devel libpng-devel libSDL2-devel
+sdesc: "Library for high-quality, high-performance video filters (licensing & readmes)"
+ldesc: "Movit is the Modern Video Toolkit, notwithstanding that anything that's called
+“modern” usually isn't, and it's really not a toolkit."
+skip:
+
+homepage: https://movit.sesse.net/
+license: GPL-2.0-or-later

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Inflection aware translation library (licensing & readmes)"
+ldesc: "Inflection aware translation library"
+

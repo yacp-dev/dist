@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgcc1 libstdc++6 zlib0
+sdesc: "Tools for integrating DNA-seq and RNA-seq data to interpret mutations"
+ldesc: "Tools that integrate DNA-seq and RNA-seq data to help interpret
+mutations in a regulatory and splicing context."
+

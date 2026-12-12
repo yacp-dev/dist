@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libboost_serialization1.66 libgcc1 libgomp1 liblapack0 libstdc++6
+sdesc: "Machine leaning library (runtime)"
+ldesc: "Shark is a fast, modular, general open-source C++ machine learning library."
+external-source: shark
+

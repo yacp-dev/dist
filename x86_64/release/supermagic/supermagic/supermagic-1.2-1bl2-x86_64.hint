@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libopenmpi40
+sdesc: "Very simple MPI sanity code"
+ldesc: "Very simple MPI sanity code. Nothing more, nothing less."
+

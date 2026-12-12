@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Multicast DNS library for Qt applications (licensing & readmes)"
+ldesc: "This library provides an implementation of multicast DNS as per
+RFC 6762."
+

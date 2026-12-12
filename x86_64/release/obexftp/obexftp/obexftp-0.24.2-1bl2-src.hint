@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport asciidoc libiconv-devel libopenobex-devel perl ruby-devel swig xmlto
+sdesc: "Object Exchange (OBEX) file transfer feature for clients and servers (utilities)"
+ldesc: "ObexFTP implements the Object Exchange (OBEX) file transfer feature for
+clients and servers."
+skip:
+
+homepage: https://sourceforge.net/projects/openobex/
+license: LGPL-2.1-or-later AND GPL-2.0-or-later

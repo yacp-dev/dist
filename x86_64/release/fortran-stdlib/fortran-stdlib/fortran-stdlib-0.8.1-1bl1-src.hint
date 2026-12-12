@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport gcc-fortran liblapack-devel libtest-drive-devel python312-fypp
+sdesc: "Fortran Standard Library (licensing & readmes)"
+ldesc: "The Fortran Standard Library (stdlib) is a community-driven project to
+provide a comprehensive collection of general-purpose procedures and data
+structures for Fortran, covering areas such as mathematical algorithms,
+string manipulation, and input/output."
+skip:
+
+homepage: https://github.com/fortran-lang/stdlib
+license: MIT AND Apache-2.0 AND BSD-2-Clause AND Unlicense

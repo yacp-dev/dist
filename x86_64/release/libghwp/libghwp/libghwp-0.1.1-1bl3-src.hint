@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcairo-devel libfreetype-devel libglib2.0-devel libgsf1-devel
+sdesc: "GObject based library for handling HWP v5 documents (licensing & readmes)"
+ldesc: "libghwp is a GObject based library for handling HWP v5 documents."
+skip:
+
+homepage: https://github.com/keedi/libghwp
+license: LGPL-3.0-or-later

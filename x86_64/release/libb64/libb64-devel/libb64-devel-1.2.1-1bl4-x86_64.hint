@@ -1,0 +1,8 @@
+category: Libs
+requires: libb64_0 pkg-config
+sdesc: "Base64 Encoding/Decoding Routines (development)"
+ldesc: "libb64 is a library of ANSI C routines for fast encoding/decoding
+data into and from a base64-encoded format. C++ wrappers are included, as well
+as the source code for standalone encoding and decoding executables."
+external-source: libb64
+

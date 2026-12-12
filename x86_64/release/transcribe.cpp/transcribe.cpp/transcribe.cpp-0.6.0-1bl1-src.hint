@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Speech-to-text inference for 16+ model families with ggml (utilities)"
+ldesc: "Speech-to-text inference for 16+ model families with ggml"
+skip:
+
+homepage: https://github.com/handy-computer/transcribe.cpp
+license: MIT AND (Unlicense OR MIT-0)

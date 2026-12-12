@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Lightweight tar library written in ANSI C (licensing & readmes)"
+ldesc: "Lightweight tar library written in ANSI C"
+skip:
+
+homepage: https://github.com/rxi/microtar
+license: MIT

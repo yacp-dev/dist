@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libgcc1 libgfortran5
+sdesc: "Golem95 One-Loop Integral Library (runtime)"
+ldesc: "The program golem95 is a package for the numerical evaluation of integrals
+and tensor form factors entering the calculation of one-loop amplitudes with
+up to six external legs, written in Fortran 95."
+external-source: golem95
+

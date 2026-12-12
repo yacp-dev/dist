@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport libconfig-devel libhoel-devel libjansson-devel liborcania-devel libulfius-devel libyder-devel
+sdesc: "Backend application webservices for logres and angharad applications"
+ldesc: "Carleon implements an interface to control multiple types of house
+automation services (camera, music, etc.). To add a new service, you have to
+create a library with the proper functions, then place the library in the folder
+specified by modules_path in your configuration file, then restart the program."
+skip:
+
+homepage: https://github.com/babelouest/carleon
+license: GPL-3.0-or-later

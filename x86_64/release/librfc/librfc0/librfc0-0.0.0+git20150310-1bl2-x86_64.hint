@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Implementations of core RFC specifications for C++14 (runtime)"
+ldesc: "librfc is a C/C++ shared library containing public domain
+implementations of core RFC data structures and algorithms written in C++11."
+external-source: librfc
+

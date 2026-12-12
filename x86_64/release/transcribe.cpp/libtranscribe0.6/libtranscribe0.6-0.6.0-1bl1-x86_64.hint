@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Speech-to-text inference for 16+ model families with ggml (runtime)"
+ldesc: "Speech-to-text inference for 16+ model families with ggml"
+external-source: transcribe.cpp
+

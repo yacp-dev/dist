@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Expressive regular expression library (licensing & readmes)"
+ldesc: "rationL is a lightweight and quick regular expression (regexp)
+dynamic library written in C."
+

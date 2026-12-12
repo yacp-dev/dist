@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Fast C++ lexer for extracting named exports from CommonJS modules (licensing & readmes)"
+ldesc: "A fast C++ lexer for extracting named exports from CommonJS
+modules. This library performs static analysis to detect CommonJS export
+patterns without executing the code."
+

@@ -1,0 +1,9 @@
+category: Devel
+build-depends: cygport cmake libffi-devel libgit2-devel libnanomsg-devel libprotobuf-nanopb-devel
+sdesc: "A cross-platform C and C++ unit testing framework for the 21st century (licensing & readmes)"
+ldesc: "Criterion is a cross-platform C and C++ unit testing framework for
+the 21st century."
+skip:
+
+homepage: https://github.com/Snaipe/Criterion
+license: MIT AND BSD-2-Clause

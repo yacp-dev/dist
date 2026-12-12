@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libgcc1 libsocketcpp0 libstdc++6
+sdesc: "C++ class library for easily creating TCP/UDP client/server applications (utilities)"
+ldesc: "Libsocketcpp provides a easy-to-use C++ class. With this class, TCP
+and UDP functionality can be added to any program quickly and easily."
+

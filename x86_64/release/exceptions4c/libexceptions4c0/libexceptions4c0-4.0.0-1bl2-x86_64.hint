@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Exception handling framework for C (runtime)"
+ldesc: "Bring the power of exceptions to your C applications with this tiny, portable
+library."
+external-source: exceptions4c
+

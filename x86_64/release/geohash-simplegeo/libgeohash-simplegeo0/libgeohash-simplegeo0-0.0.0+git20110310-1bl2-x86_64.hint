@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Pure C implementation of the Geohash algorithm (runtime)"
+ldesc: "Pure C implementation of the Geohash algorithm"
+external-source: geohash-simplegeo
+

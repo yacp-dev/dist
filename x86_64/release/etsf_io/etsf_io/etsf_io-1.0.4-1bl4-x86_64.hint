@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libetsf_io0 libgfortran5
+sdesc: "Library implementing the Nanoquanta / ETSF file format specifications (utilities)"
+ldesc: "ETSF_IO enables an architecture-independent exchange of crystallographic data,
+electronic wavefunctions, densities and potentials, as well as spectroscopic
+data. It is meant to be used by quantum-physical and quantum-chemical
+applications relying upon the Density Functional Theory (DFT) framework."
+

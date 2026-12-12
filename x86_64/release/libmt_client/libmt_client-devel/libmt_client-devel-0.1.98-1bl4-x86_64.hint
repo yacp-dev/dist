@@ -1,0 +1,6 @@
+category: Libs
+requires: libglib2.0-devel libmaitretarot-devel libmt_client0 pkg-config
+sdesc: "Backend library for the maitretarot clients (development)"
+ldesc: "Backend library for the maitretarot clients"
+external-source: libmt_client
+

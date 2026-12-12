@@ -1,0 +1,6 @@
+category: Libs
+requires: liblogc0 pkg-config
+sdesc: "C Library for video and file log (development)"
+ldesc: "C Library for video and file log"
+external-source: liblogc
+

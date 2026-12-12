@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fast C99 GeoHash library (licensing & readmes)"
+ldesc: "A fast C99 geohash library which only provide int64 as hash result."
+skip:
+
+homepage: https://github.com/yinqiwen/geohash-int
+license: BSD-3-Clause

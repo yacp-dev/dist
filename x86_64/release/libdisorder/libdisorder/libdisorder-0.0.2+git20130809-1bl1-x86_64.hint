@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libdisorder0
+sdesc: "Simple C Library for Entropy Measurement (licensing & readmes)"
+ldesc: "Disorder and chaos are interesting phenomena. Calculating the amount of
+entropy, information, or disorder in an information stream or data collection
+has many interesting applications. libdisorder provides a simple C library for
+calculating classic Shannon entropy (more to come in future releases)."
+

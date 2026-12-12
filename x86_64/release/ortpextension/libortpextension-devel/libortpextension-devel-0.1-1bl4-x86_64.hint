@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin-devel libortp-devel libortpextension0 pkg-config
+sdesc: "Ortpextension library implement RTP extension (development)"
+ldesc: "Ortpextension library implement RTP extension"
+external-source: ortpextension
+

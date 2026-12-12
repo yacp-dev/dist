@@ -1,0 +1,6 @@
+category: Libs
+requires: librandomname0 pkg-config
+sdesc: "Random name generator (development)"
+ldesc: "randomname is a program (and library) that generates random names."
+external-source: randomname
+

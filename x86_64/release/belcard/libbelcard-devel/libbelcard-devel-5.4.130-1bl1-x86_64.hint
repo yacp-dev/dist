@@ -1,0 +1,6 @@
+category: Libs
+requires: libbelcard1 pkg-config libbelr-devel
+sdesc: "C++ library to manipulate VCard standard format (development)"
+ldesc: "Belcard is a C++ library to manipulate VCard standard format."
+external-source: belcard
+

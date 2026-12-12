@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport python3
+sdesc: "RedBlack Balanced Tree Searching and Sorting Library (licensing & readmes)"
+ldesc: "RedBlack Balanced Tree Searching and Sorting Library"
+skip:
+
+homepage: https://sourceforge.net/projects/libredblack/
+license: LGPL-2.1-or-later

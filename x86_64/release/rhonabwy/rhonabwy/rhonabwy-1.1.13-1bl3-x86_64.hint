@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgnutls30 libjansson4 liborcania2.3 librhonabwy1.1 libyder1.4
+sdesc: "JWK, JWKS, JWS, JWE and JWT C library (utilities)"
+ldesc: "Create, modify, parse or export Json Web Keys as defined in the RFC
+7517"
+

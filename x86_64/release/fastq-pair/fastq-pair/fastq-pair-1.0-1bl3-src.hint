@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Fast efficient re-pairing of FASTQ files"
+ldesc: "Fast efficient re-pairing of FASTQ files"
+skip:
+
+homepage: https://github.com/linsalrob/fastq-pair
+license: MIT

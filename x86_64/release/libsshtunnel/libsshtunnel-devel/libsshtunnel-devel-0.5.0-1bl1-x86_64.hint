@@ -1,0 +1,7 @@
+category: Libs
+requires: libssh2-devel libsshtunnel0 pkg-config
+sdesc: "Simple SSH tunnel library (development)"
+ldesc: "libsshtunnel is a simple SSH tunnel library to let your networking
+app connect to a host running behind a SSH server."
+external-source: libsshtunnel
+

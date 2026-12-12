@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Recursive Remove Library (licensing & readmes)"
+ldesc: "Simple library to recursively delete non-empty directories"
+skip:
+
+homepage: https://web.archive.org/web/20120626181736/https://frigidcode.com/code/rremove/
+license: LGPL-3.0-or-later

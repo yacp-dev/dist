@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Expressive regular expression library (runtime)"
+ldesc: "rationL is a lightweight and quick regular expression (regexp)
+dynamic library written in C."
+external-source: rationl
+

@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgcc1 libHepPID0 libstdc++6
+sdesc: "Data about each particle from the Review of Particle Properties (runtime)"
+ldesc: "Data about each particle from the Review of Particle Properties"
+external-source: HepPDT
+

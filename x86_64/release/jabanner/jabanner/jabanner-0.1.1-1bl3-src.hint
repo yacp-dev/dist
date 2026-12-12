@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libgd-devel
+sdesc: "Japanese banner"
+ldesc: "Advanced banner(1). Generate AA (ASCII Art) for given string with
+font file."
+skip:
+
+homepage: https://github.com/takei-yuya/jabanner/
+license: GPL-3.0-or-later

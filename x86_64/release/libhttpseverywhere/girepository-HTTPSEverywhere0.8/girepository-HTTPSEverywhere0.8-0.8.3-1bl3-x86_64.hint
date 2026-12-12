@@ -1,0 +1,8 @@
+category: Libs
+requires: 
+sdesc: "Leverage the power of HTTPS Everywhere (GObject Introspection data)"
+ldesc: "This library enables you to leverage the power of
+[HTTPSEverywhere](https://www.eff.org/https-everywhere) to any
+desktop-application you want"
+external-source: libhttpseverywhere
+

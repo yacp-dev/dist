@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport libassuan-devel libgcrypt-devel libgpg-error-devel
+sdesc: "Tools for Scdaemon and OpenPGP smartcards"
+ldesc: "Scdtools is a set of utility tools to work with Scdaemon, the
+smartcard daemon of the GnuPG project, and OpenPGP smartcards. Scdtotp
+generates time-based one-time passwords (TOTP) from a key stored in the private
+data object of an OpenPGP smartcard."
+skip:
+
+homepage: https://incenp.org/dvlpt/scdtools.html
+license: GPL-3.0-or-later

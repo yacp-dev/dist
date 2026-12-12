@@ -1,0 +1,6 @@
+category: Libs
+requires: libofetion1 libssl-devel libxml2-devel pkg-config
+sdesc: "Free and open source implemention of Fetion protocol library (development)"
+ldesc: "Free and open source implemention of Fetion protocol library"
+external-source: libofetion
+

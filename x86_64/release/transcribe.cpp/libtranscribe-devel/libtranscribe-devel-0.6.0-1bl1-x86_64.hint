@@ -1,0 +1,6 @@
+category: Libs
+requires: libtranscribe0.6 pkg-config
+sdesc: "Speech-to-text inference for 16+ model families with ggml (development)"
+ldesc: "Speech-to-text inference for 16+ model families with ggml"
+external-source: transcribe.cpp
+

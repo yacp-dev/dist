@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Toolkit for processing TAB-delimited format"
+ldesc: "Tabtk is a fast and lightweight tool for processing TAB-delimited formats."
+skip:
+
+homepage: https://github.com/lh3/tabtk
+license: MIT AND LPL-1.02

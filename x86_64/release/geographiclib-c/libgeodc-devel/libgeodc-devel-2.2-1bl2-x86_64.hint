@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeodc2 pkg-config
+sdesc: "C implementation of geodesic routines (development)"
+ldesc: "C implementation of the geodesic routines in GeographicLib"
+external-source: geographiclib-c
+

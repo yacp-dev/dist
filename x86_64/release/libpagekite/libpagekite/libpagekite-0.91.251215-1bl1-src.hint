@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libev-devel libssl-devel
+sdesc: "High performance PageKite implementation (utilities)"
+ldesc: "This is a tight, fast implementation of the PageKite protocol in C,
+suitable for high-performance or embedded applications."
+skip:
+
+homepage: https://github.com/pagekite/libpagekite
+license: Apache-2.0 OR AGPL-3.0-or-later

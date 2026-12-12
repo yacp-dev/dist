@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libdrawtext0
+sdesc: "OpenGL text rendering library (utilities)"
+ldesc: "libdrawtext is a simple library for fast anti-aliased text
+rendering in OpenGL."
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "The world's first auditable high-security cryptographic library (licensing & readmes)"
+ldesc: "The world's first auditable high-security cryptographic library"
+skip:
+
+homepage: https://tweetnacl.cr.yp.to/
+license: LicenseRef-Public-Domain
