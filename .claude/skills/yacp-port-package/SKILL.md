@@ -523,19 +523,26 @@ normally fine as they are):
   capitalize the first letter of `SUMMARY` (unless it starts with a
   lowercase proper name or command name). Other `*_SUMMARY` variables
   that only append to `${SUMMARY}` follow it.
-- **gettext** — `configure.ac` (as patched) mentions `AM_GNU_GETTEXT`,
-  `AM_ICONV` or `AC_GGZ_INTL` (cygport greps the text, so a comment or an
-  `m4_ifdef` counts) and `BUILD_REQUIRES` lacks `gettext-devel` → add it
-  (one commit, `<pkg>-<ver> (add gettext-devel to BUILD_REQUIRES)`). The
-  autotools cygclass copies `/usr/share/gettext/config.rpath` for those
-  macros, and without it `cygport compile` fails on the first run. With
-  `gettext-devel` installed, `autopoint` also runs when there is an
-  `AM_GNU_GETTEXT_VERSION`, and autopoint 0.26 stops on an
-  `AM_GNU_GETTEXT` without `external`. When the source
-  doesn't really use gettext (the report says `no po/`, nothing in the
-  code includes libintl), remove the gettext block from `configure.ac` in
-  the `.src.patch`, and keep `gettext-devel` for `config.rpath` for as long
-  as any of the macros (a comment too) is left.
+- **gettext** —
+  - **autotools**: `configure.ac` (as patched) mentions `AM_GNU_GETTEXT`,
+    `AM_ICONV` or `AC_GGZ_INTL` (cygport greps the text, so a comment or an
+    `m4_ifdef` counts) and `BUILD_REQUIRES` lacks `gettext-devel` → add it
+    (one commit, `<pkg>-<ver> (add gettext-devel to BUILD_REQUIRES)`). The
+    autotools cygclass copies `/usr/share/gettext/config.rpath` for those
+    macros, and without it `cygport compile` fails on the first run. With
+    `gettext-devel` installed, `autopoint` also runs when there is an
+    `AM_GNU_GETTEXT_VERSION`, and autopoint 0.26 stops on an
+    `AM_GNU_GETTEXT` without `external`. When the source
+    doesn't really use gettext (the report says `no po/`, nothing in the
+    code includes libintl), remove the gettext block from `configure.ac` in
+    the `.src.patch`, and keep `gettext-devel` for `config.rpath` for as long
+    as any of the macros (a comment too) is left.
+  - **CMake**: `CMakeLists.txt` or `*.cmake` calls `find_package(Gettext)`,
+    `find_package(Xgettext)`, `GETTEXT_PROCESS_PO_FILES`, or
+    `GETTEXT_CREATE_TRANSLATIONS`, and `BUILD_REQUIRES` lacks `gettext` →
+    add `gettext` (not `gettext-devel`, unless autotools also needs it) so
+    translations (`.mo`) are built instead of silently skipped
+    (`<pkg>-<ver> (add gettext to BUILD_REQUIRES for translations)`).
 - **CMake options** — each `-D` variable listed there is one no build
   file in the patched source reads (`unused_cmake_args.sh`). Before
   dropping it, grep the source for the option's stem: a name built from

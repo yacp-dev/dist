@@ -656,40 +656,78 @@ if [[ " $inherits " == *" cmake "* ]]; then
   fi
 fi
 
-# 7b. gettext. cygport's autotools cygclass copies
-# /usr/share/gettext/config.rpath when configure.ac mentions one of these
-# macros, so a missing gettext-devel fails `cygport compile` on the first
-# run. It greps the text, so a macro in a comment or inside m4_ifdef counts
-# too (e.g. `#AM_ICONV`), and that is what is matched here. Read against
-# src/ (the .src.patch may add the macro itself).
-# With gettext-devel installed, autopoint also runs when configure.ac has
-# AM_GNU_GETTEXT_VERSION, and it stops on an optional (m4_ifdef) or old
-# AM_GNU_GETTEXT without `external` (autopoint 0.26).
-if [[ -n "$source_ok" && -f "$work/src/$SRC_DIR/configure.ac" ]]; then
-  configure_ac="$work/src/$SRC_DIR/configure.ac"
-  gettext_macros="$(grep -oE 'AM_GNU_GETTEXT_VERSION|AM_GNU_GETTEXT|AM_ICONV|AC_GGZ_INTL' "$configure_ac" |
-    grep -vx 'AM_GNU_GETTEXT_VERSION' | sort -u | paste -sd' ' -)" || true
-  autopoint_version="$(grep -c 'AM_GNU_GETTEXT_VERSION' "$configure_ac" || true)"
-  if [[ -n "$gettext_macros" || "$autopoint_version" != 0 ]]; then
-    echo
-    echo "== gettext =="
-    echo "configure.ac mentions: ${gettext_macros:-(only AM_GNU_GETTEXT_VERSION)} (comments and m4_ifdef included: cygport greps the text)"
-    grep -nE 'AM_GNU_GETTEXT|AM_ICONV|AC_GGZ_INTL' "$configure_ac" | sed 's/^/  configure.ac:/'
-    if [[ -d "$work/src/$SRC_DIR/po" ]]; then
-      echo "po/ exists: the source uses gettext for real"
-    else
-      echo "no po/ directory"
+# 7b. gettext.
+# - autotools: cygport's autotools cygclass copies
+#   /usr/share/gettext/config.rpath when configure.ac mentions one of these
+#   macros, so a missing gettext-devel fails `cygport compile` on the first
+#   run. It greps the text, so a macro in a comment or inside m4_ifdef counts
+#   too (e.g. `#AM_ICONV`), and that is what is matched here. Read against
+#   src/ (the .src.patch may add the macro itself).
+#   With gettext-devel installed, autopoint also runs when configure.ac has
+#   AM_GNU_GETTEXT_VERSION, and it stops on an optional (m4_ifdef) or old
+#   AM_GNU_GETTEXT without `external` (autopoint 0.26).
+# - cmake: find_package(Gettext/Xgettext) and GETTEXT_PROCESS_PO_FILES /
+#   GETTEXT_CREATE_TRANSLATIONS invoke msgfmt/xgettext from the `gettext`
+#   package. When missing, CMake often skips translations quietly instead of
+#   failing the build.
+if [[ -n "$source_ok" ]]; then
+  build_requires_gettext="$(perl -0ne '
+    while (/^BUILD_REQUIRES\+?=(?:"((?:[^"\\]|\\.)*)"|'\''([^'\'']*)'\''|(\S*))/mg) {
+      print(($1 // $2 // $3), "\n");
+    }' "$cygport" | tr -s ' \t' '\n\n')"
+  gettext_printed=""
+
+  if [[ -f "$work/src/$SRC_DIR/configure.ac" ]]; then
+    configure_ac="$work/src/$SRC_DIR/configure.ac"
+    gettext_macros="$(grep -oE 'AM_GNU_GETTEXT_VERSION|AM_GNU_GETTEXT|AM_ICONV|AC_GGZ_INTL' "$configure_ac" |
+      grep -vx 'AM_GNU_GETTEXT_VERSION' | sort -u | paste -sd' ' -)" || true
+    autopoint_version="$(grep -c 'AM_GNU_GETTEXT_VERSION' "$configure_ac" || true)"
+    if [[ -n "$gettext_macros" || "$autopoint_version" != 0 ]]; then
+      echo
+      echo "== gettext =="
+      gettext_printed=1
+      echo "configure.ac mentions: ${gettext_macros:-(only AM_GNU_GETTEXT_VERSION)} (comments and m4_ifdef included: cygport greps the text)"
+      grep -nE 'AM_GNU_GETTEXT|AM_ICONV|AC_GGZ_INTL' "$configure_ac" | sed 's/^/  configure.ac:/'
+      if [[ -d "$work/src/$SRC_DIR/po" ]]; then
+        echo "po/ exists: the source uses gettext for real"
+      else
+        echo "no po/ directory"
+      fi
+      if grep -qx 'gettext-devel' <<<"$build_requires_gettext"; then
+        echo "gettext-devel is in BUILD_REQUIRES"
+      else
+        echo "  -> add gettext-devel to BUILD_REQUIRES (cygport copies /usr/share/gettext/config.rpath for it)"
+      fi
+      if [[ "$autopoint_version" != 0 ]]; then
+        echo "  -> AM_GNU_GETTEXT_VERSION: autopoint runs with gettext-devel installed and may stop (\"AM_GNU_GETTEXT without 'external' argument is no longer supported\"); if the source doesn't really use gettext (no po/), the .src.patch removes the gettext block from configure.ac, and gettext-devel stays only for config.rpath while a macro (even in a comment) remains"
+      fi
     fi
-    if perl -0ne '
-        while (/^BUILD_REQUIRES\+?=(?:"((?:[^"\\]|\\.)*)"|'\''([^'\'']*)'\''|(\S*))/mg) {
-          print(($1 // $2 // $3), "\n");
-        }' "$cygport" | tr -s ' \t' '\n\n' | grep -qx 'gettext-devel'; then
-      echo "gettext-devel is in BUILD_REQUIRES"
-    else
-      echo "  -> add gettext-devel to BUILD_REQUIRES (cygport copies /usr/share/gettext/config.rpath for it)"
+  fi
+
+  cmake_gettext_hits="$(find "$work/src/$SRC_DIR" -maxdepth 3 -type f \( -name 'CMakeLists.txt' -o -name '*.cmake' \) \
+    ! -path '*/3rdparty/*' ! -path '*/vendor/*' ! -path '*/vendored/*' ! -path '*/third_party/*' \
+    -exec grep -nHiE 'find_package[[:space:]]*\([[:space:]]*(Gettext|Xgettext)\b|GETTEXT_(PROCESS_PO_FILES|CREATE_TRANSLATIONS)\b' {} + 2>/dev/null |
+    grep -vE '^[^:]+:[0-9]+:[[:space:]]*#' |
+    sed "s|^$work/src/$SRC_DIR/|  |" | head -n 10)" || true
+  if [[ -n "$cmake_gettext_hits" ]]; then
+    if [[ -z "$gettext_printed" ]]; then
+      echo
+      echo "== gettext =="
+      gettext_printed=1
     fi
-    if [[ "$autopoint_version" != 0 ]]; then
-      echo "  -> AM_GNU_GETTEXT_VERSION: autopoint runs with gettext-devel installed and may stop (\"AM_GNU_GETTEXT without 'external' argument is no longer supported\"); if the source doesn't really use gettext (no po/), the .src.patch removes the gettext block from configure.ac, and gettext-devel stays only for config.rpath while a macro (even in a comment) remains"
+    echo "CMake build files use Gettext:"
+    echo "$cmake_gettext_hits"
+    if [[ -d "$work/src/$SRC_DIR/po" ]] || find "$work/src/$SRC_DIR" -maxdepth 3 -name '*.po' -print -quit 2>/dev/null | grep -q .; then
+      echo "po/ or *.po files exist: translations are built when gettext is installed"
+    else
+      echo "no po/ or *.po files found"
+    fi
+    if grep -qx 'gettext' <<<"$build_requires_gettext"; then
+      echo "gettext is in BUILD_REQUIRES"
+    elif grep -qx 'gettext-devel' <<<"$build_requires_gettext"; then
+      echo "gettext-devel is in BUILD_REQUIRES (note: Audit prefers \`gettext\` when only msgfmt/xgettext commands are used)"
+    else
+      echo "  -> add gettext to BUILD_REQUIRES (CMake uses msgfmt/xgettext to build translations)"
     fi
   fi
 fi

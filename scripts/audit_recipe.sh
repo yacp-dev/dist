@@ -1104,6 +1104,8 @@ audit_missing_deps() {
       | sed -E 's/^[Dd]ependency ([^ ]+) found: NO/pc \1/'
     grep -ohE 'Could not find a package configuration file provided by "[^"]+"' "${logs[@]}" 2>/dev/null \
       | sed -E 's/.*"([^"]+)"/cmake \1/'
+    grep -ohE 'Could NOT find (Gettext|Xgettext)\b' "${logs[@]}" 2>/dev/null \
+      | sed -E 's/.*Could NOT find /cmake-gettext /'
   } | sort -u > "$tmp/missing"
   if [[ ! -s "$tmp/missing" ]]; then
     say "nothing the build looked for went missing"
@@ -1120,22 +1122,26 @@ audit_missing_deps() {
     # no ^ to anchor them: usr/lib or usr/share leaves out the mingw64
     # cross packages' sys-root. A CMake config sits one or two
     # directories down (lib/cmake/<name>/, share/<name>/cmake/).
-    re="$(printf '%s' "$name" | sed 's/[][\.*^$]/\\&/g')"
-    if [[ "$kind" == pc ]]; then
-      re="usr/\\(lib\\|share\\)/pkgconfig/$re\\.pc\$"
+    if [[ "$kind" == cmake-gettext ]]; then
+      pkgs="gettext"
     else
-      re="usr/\\(lib\\|share\\)/\\([^/]*/\\)\\{1,2\\}\\(${re}Config\\|${re,,}-config\\)\\.cmake\$"
-    fi
-    cygcheck -p "$re" > "$tmp/found" 2>/dev/null
-    if ! grep -qE '^Found [0-9]+ match' "$tmp/found"; then
-      say "$name ($kind): cygcheck -p couldn't look it up"
-      continue
-    fi
-    pkgs="$(sed -nE 's/^[^ ]+ - ([^:]+): .*/\1/p' "$tmp/found" | sort -u | tr '\n' ' ')"
-    pkgs="${pkgs% }"
-    if [[ -z "$pkgs" ]]; then
-      yacp_provider "$kind" "$name"
-      continue
+      re="$(printf '%s' "$name" | sed 's/[][\.*^$]/\\&/g')"
+      if [[ "$kind" == pc ]]; then
+        re="usr/\\(lib\\|share\\)/pkgconfig/$re\\.pc\$"
+      else
+        re="usr/\\(lib\\|share\\)/\\([^/]*/\\)\\{1,2\\}\\(${re}Config\\|${re,,}-config\\)\\.cmake\$"
+      fi
+      cygcheck -p "$re" > "$tmp/found" 2>/dev/null
+      if ! grep -qE '^Found [0-9]+ match' "$tmp/found"; then
+        say "$name ($kind): cygcheck -p couldn't look it up"
+        continue
+      fi
+      pkgs="$(sed -nE 's/^[^ ]+ - ([^:]+): .*/\1/p' "$tmp/found" | sort -u | tr '\n' ' ')"
+      pkgs="${pkgs% }"
+      if [[ -z "$pkgs" ]]; then
+        yacp_provider "$kind" "$name"
+        continue
+      fi
     fi
     installed=""
     for pkg in $pkgs; do
