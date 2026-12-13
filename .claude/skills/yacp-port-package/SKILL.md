@@ -1408,6 +1408,26 @@ and in a recipe you've just bumped even if a run didn't complain:
   - `BUILD_REQUIRES`: `python312-pip`, `python312-wheel` and the build
     backend (`python312-hatchling` with `python312-trove_classifiers`,
     `python312-flit_core`, `python312-setuptools`, ...).
+- In a Rust / Cargo package (`Cargo.toml` in `${S}`, e.g. `bat`, `eza`, `fclock` in ports):
+  - `BUILD_REQUIRES`: `cargo` (add `git` only if `Cargo.toml` or `Cargo.lock` has git dependencies).
+  - For a single-binary crate, drop the template's `PKG_NAMES` and `lib<name>*` variables.
+  - Leave `src_compile()` as `:` and build/install in `src_install()`, exporting `CARGO_HOME="${B}/cargo-home"` and `CARGO_TARGET_DIR="${B}/cargo-target"` in both `src_install()` and `src_test()`.
+  - Define a `cargo_retry()` helper to work around proc-macro DLL address-space collisions on Cygwin CI (`rustc` forks to run the linker, which can fail with `"address space needed by ... is already occupied"`):
+    ```bash
+    cargo_retry()
+    {
+    	"$@" || {
+    		find "${CARGO_TARGET_DIR}" -name '*.dll' > "${B}/dlls.txt"
+    		rebase -b 0x400000000 -T "${B}/dlls.txt"
+    		"$@"
+    	}
+    }
+    ```
+  - Check whether upstream ships `Cargo.lock`:
+    - If `Cargo.lock` is present, pass `--locked` to `cargo install` and `cargo test`.
+    - If `Cargo.lock` is absent, omit `--locked` and add `Cargo.lock` to `DIFF_EXCLUDES` (tab-indented multiline list) so `cygport diff` does not record the generated lockfile as a new-file-only `.src.patch`.
+  - In `src_install()`: `cargo_retry cargo install --path "${S}" --root "${D}/usr" --force --no-track` (plus `--locked` when applicable).
+  - In `src_test()` (when unit/integration tests exist): `cd "${S}"` and `cargo_retry cargo test --release` (plus `--locked` when applicable).
 - `src_compile`, `src_test`, and `src_install` go before `PKG_NAMES`
   (following cygport's execution order: `compile` → `test` → `install` →
   `package`). Everything else in the order cygport uses it; each
