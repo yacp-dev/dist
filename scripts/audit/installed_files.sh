@@ -109,8 +109,20 @@ audit_pc_files() {
   local p pcdir pcfile pc_path="" name modversion prefix libs hits hit line before pv="${PV%%+*}"
   shopt -s nullglob
   local -a pcfiles=("$D"/usr/lib/pkgconfig/*.pc "$D"/usr/share/pkgconfig/*.pc)
+  local -a import_libs=("$D"/usr/lib/lib*.dll.a)
   shopt -u nullglob
-  (( ${#pcfiles[@]} > 0 )) || return 0
+  if (( ${#pcfiles[@]} == 0 )); then
+    if (( ${#import_libs[@]} > 0 )); then
+      local -a names=()
+      for p in "${import_libs[@]}"; do
+        names+=("${p#"$D"/}")
+      done
+      say ""
+      say "== *.pc =="
+      warn "import library (${names[*]}) installed without any *.pc under usr/lib/pkgconfig or usr/share/pkgconfig -- ask the user whether to generate a .pc"
+    fi
+    return 0
+  fi
 
   for pcdir in "$D/usr/lib/pkgconfig" "$D/usr/share/pkgconfig"; do
     [[ -d "$pcdir" ]] && pc_path="${pc_path:+$pc_path:}$pcdir"

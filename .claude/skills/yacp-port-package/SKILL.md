@@ -690,7 +690,7 @@ already has them.
     | Section / block | What it means → the fix |
     |---|---|
     | `== Recipe ==` | A `HOMEPAGE` that redirects → the URL the warning names (a redirect that only changes the GitHub user changes `SRC_URI` too). An invalid `CATEGORY`. A `BUILD_REQUIRES` package that isn't installed → a misspelling or not a Cygwin package: correct or drop it. A `LICENSE` mksetupini rejects → as under LICENSE in Step 1b. Anything else (URLs, recipe order, the recipe lint's) → what the warning names, as under "Recipe lint" in Step 1b. |
-    | `== *-config ==`, `== *.pc ==` | Version, prefix or `-l` libraries wrong, or it names the build tree → fix it in `src_install` or a `PATCH_URI` patch. |
+    | `== *-config ==`, `== *.pc ==` | Version, prefix or `-l` libraries wrong, or it names the build tree → fix it in `src_install` or a `PATCH_URI` patch. An import library without any `*.pc` → ask the user whether to generate a `.pc` ("A `.pc` yacp-dev writes itself", Step 4). |
     | `== AppStream ==` | A file in `/usr/share/appdata` → move it to `/usr/share/metainfo`. |
     | `== Duplicate files ==` | "Upstream's install duplicates" (Step 4). |
     | `== FHS paths ==` | A directory the FHS doesn't have (`usr/etc`, `usr/man`, `usr/lib64`, ...) → install into the one the warning names. |
