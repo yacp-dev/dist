@@ -259,7 +259,11 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    candidates in step 3's report when it adopts none.
    The template's `lib<name>0` names assume a plain `lib`-prefixed
    runtime; fix them when upstream says otherwise. Follow ports' style
-   (a similar recipe there is the best reference). No README:
+   (a similar recipe there is the best reference). Run
+   `scripts/audit/recipe_lint.sh --recipe <cygport> --source <src>` and
+   `awk -f scripts/audit/recipe_order.awk <cygport>` before committing so
+   new recipes pass the same checks as `preflight_bump.sh` and `Audit
+   recipe`. No README:
    `generate_readme.sh` writes it on the first green build.
 2. Commit the fitted recipe on that branch, then push it. No PR, no
    dispatch.
@@ -1391,11 +1395,13 @@ and in a recipe you've just bumped even if a run didn't complain:
   line between, and before `BUILD_REQUIRES`.
 - `BUILD_REQUIRES`, `PATCH_URI`, `CYGCMAKE_ARGS`, and `DOCS` are always formatted
   as multiline, tab-indented lists with one entry per line — even when there is
-  only a single entry (never on one line like `CYGCMAKE_ARGS="-DFOO=bar"`):
+  only a single entry (never on one line like `CYGCMAKE_ARGS="-DFOO=bar"`).
+  Every `-D` entry in `CYGCMAKE_ARGS` includes its CMake cache type
+  (`-D<VAR>:<TYPE>=<VALUE>`, e.g. `:BOOL=ON`, `:STRING=bar`, `:PATH=/usr/...`):
 
   ```
   CYGCMAKE_ARGS="
-  	-DFOO=bar
+  	-DFOO:STRING=bar
   "
   ```
 - In a pure Python package (`inherit python-wheel`):

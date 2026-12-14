@@ -108,6 +108,21 @@ if (@mm) {
   ok_("Recipe: no --enable-maintainer-mode");
 }
 
+# CYGCMAKE_ARGS -D flags without :<TYPE>=.
+my $cmake_args = join " ", values_of("CYGCMAKE_ARGS");
+if ($cmake_args =~ /\S/) {
+  my @untyped;
+  for my $tok (split /\s+/, $cmake_args) {
+    next unless $tok =~ /^-D([A-Za-z0-9_]+)=(.*)$/;
+    push @untyped, $tok;
+  }
+  if (@untyped) {
+    warn_("CYGCMAKE_ARGS has -D without :<TYPE>= (" . join(", ", @untyped) . ") -- include the CMake cache type, e.g. :BOOL=ON, :STRING=..., :PATH=...");
+  } else {
+    ok_("Recipe: CYGCMAKE_ARGS -D flags specify types");
+  }
+}
+
 # Fedora URLs on a branch.
 my %fed;
 for my $l (@lines) {
