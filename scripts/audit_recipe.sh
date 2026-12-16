@@ -1416,11 +1416,14 @@ audit_cmake_requires() {
         # files' names from ${CMAKE_FIND_PACKAGE_NAME} (e.g.
         # foo-config.cmake including Foo-targets.cmake): take the
         # spelling of its targets file when that differs only in case.
-        local alt
-        alt="$(find "$(dirname "$cfg")" -maxdepth 1 -type f \( -name '*-targets.cmake' -o -name '*Targets.cmake' \) \
-                 -exec basename {} \; \
-                 | sed -E 's/(-targets|Targets)\.cmake$//' \
-                 | awk -v want="$(tr '[:upper:]' '[:lower:]' <<<"$pkgname")" 'tolower($0) == want { print; exit }')"
+        # A <Name>Config.cmake is only found under its own spelling
+        # (COTPConfig.cmake beside cotpTargets.cmake).
+        local alt=""
+        [[ "$cfg" == *-config.cmake ]] && \
+          alt="$(find "$(dirname "$cfg")" -maxdepth 1 -type f \( -name '*-targets.cmake' -o -name '*Targets.cmake' \) \
+                   -exec basename {} \; \
+                   | sed -E 's/(-targets|Targets)\.cmake$//' \
+                   | awk -v want="$(tr '[:upper:]' '[:lower:]' <<<"$pkgname")" 'tolower($0) == want { print; exit }')"
         [[ -n "$alt" ]] && pkgname="$alt"
         echo "find_package($pkgname REQUIRED CONFIG)"
       fi
