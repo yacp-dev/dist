@@ -145,8 +145,8 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   `GIT_REV` a git recipe without `GIT_TAG`/`GIT_REV` was named from
   (Step 1b, "Git HEAD").
 - `scripts/merge_pr.sh <PR | pkg-ver | branch>` — rebase & merge on GitHub,
-  delete remote branch, pull master in `$PORTS_DIR`, verify no diff, and delete
-  local branch ("Merging").
+  delete remote branch, pull master in `$PORTS_DIR`, and delete the local
+  branch unless it holds unpushed work ("Merging").
 - `scripts/format_build_requires.sh --dir DIR --file FILE` — rewrites
   `BUILD_REQUIRES`, `PATCH_URI`, and `DOCS` into one entry per tab-indented line.
 - `scripts/add_build_requires.sh --file F PKG ...` — adds packages to
@@ -1593,5 +1593,6 @@ decision needed from the user. Always include it on stop; omit on success.>
 
 When the user asks to merge the ready PR (e.g. "マージして", "merge PR", "マージお願いします"):
 run `scripts/merge_pr.sh <PR or branch>` (rebase merge on GitHub,
-remote branch deleted, `$PORTS_DIR`'s master fast-forwarded and checked
-against the branch, local branch deleted), and report the result.
+remote branch deleted, `$PORTS_DIR`'s master fast-forwarded, local branch
+deleted when all its commits were pushed or its files match master), and
+report the result.

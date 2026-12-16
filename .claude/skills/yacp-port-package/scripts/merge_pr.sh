@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Merge a yacp-dev/ports PR via rebase & merge, delete the remote branch,
-# fast-forward the local ports clone ($PORTS_DIR) to origin/master,
-# verify that the commit at HEAD matches the local branch, and delete the local branch.
+# fast-forward the local ports clone ($PORTS_DIR) to origin/master, and delete
+# the local branch -- if every commit on it was pushed (the bot squashes and
+# force-pushes, so it may well differ from what was merged), or else if the
+# files it changed match HEAD.
 #
 # Usage:
 #   merge_pr.sh <pr-number | pr-url | pkg-ver | branch>
@@ -156,6 +158,10 @@ echo "Branch: $branch"
 echo "Status: $pr_state"
 echo "URL: $pr_url"
 
+# Every SHA the remote branch has had, as far as this clone saw it. Read now:
+# the fetch --prune below deletes the remote-tracking ref and its reflog.
+pushed="$(git -C "$ports" reflog show --format=%H "refs/remotes/origin/$branch" 2>/dev/null || true)"
+
 # 2. Check mergeability and perform Rebase & Merge
 if [[ "$pr_state" == "OPEN" ]]; then
   if [[ "$mergeable" == "CONFLICTING" ]]; then
@@ -210,8 +216,14 @@ if [[ -n "$wt" ]]; then
   }
 fi
 
-# 5. Check differences between HEAD and local branch, then delete local branch
-if git -C "$ports" show-ref --verify --quiet "refs/heads/$branch"; then
+# 5. Delete the local branch, unless that would lose work
+# shellcheck disable=SC2086
+if git -C "$ports" show-ref --verify --quiet "refs/heads/$branch" \
+   && [[ -z "$(git -C "$ports" rev-list "refs/heads/$branch" --not HEAD $pushed)" ]]; then
+  echo "Confirmation passed: every commit on $branch was pushed."
+  git -C "$ports" branch -D "$branch"
+  echo "==> Successfully deleted local branch '$branch'."
+elif git -C "$ports" show-ref --verify --quiet "refs/heads/$branch"; then
   echo "==> Verifying differences between HEAD and local branch '$branch'..."
 
   # Complete tree diff
