@@ -1,7 +1,7 @@
 # Sourced by audit_recipe.sh: the "Recipe" section, on what the
 # .cygport file itself says. These checks used to be the Validate build
 # step (validate_recipe.sh, which replaced `xezat validate`): the file
-# has no BOM, CATEGORY is one of data/categories.yml's (xezat's list,
+# has no BOM, CATEGORY is one of data/categories.yml's (calm's list,
 # copied into dorgann), HOMEPAGE and LICENSE_URI answer 200 (a HOMEPAGE
 # that redirects is warned with the URL to set instead), LICENSE is set
 # and an expression mksetupini accepts (check_license_expression.sh: publish
