@@ -619,14 +619,17 @@ check_upstream_tests_hint() {
 # with exit status 0 and some output, one "<exe> <flag>" per line (at
 # most 5). A smoke test src_test could run, proposed to a human, never
 # added on its own: an exe that happens to ignore its arguments and run
-# for real is cut off by the timeout and left out.
+# for real is cut off by the timeout and left out. Each runs in a scratch
+# directory: one that ignores the flag may write files where it runs, and
+# the package directory's get committed.
 check_smoke_candidates() {
-  local f flag found=0 out
+  local f flag found=0 out scratch
   [[ -d "${D:-}/usr/bin" ]] || return 0
+  scratch="$(mktemp -d)" || return 0
   for f in "$D"/usr/bin/*.exe; do
     [[ -f "$f" ]] || continue
     for flag in --version --help; do
-      out="$(PATH="$D/usr/bin:$PATH" timeout -k 2 10 "$f" "$flag" </dev/null 2>&1)" || continue
+      out="$(cd "$scratch" && PATH="$D/usr/bin:$PATH" timeout -k 2 10 "$f" "$flag" </dev/null 2>&1)" || continue
       [[ -n "$out" ]] || continue
       echo "$(basename "$f" .exe) $flag"
       found=$((found + 1))
@@ -634,6 +637,7 @@ check_smoke_candidates() {
     done
     (( found < 5 )) || break
   done
+  rm -rf "$scratch"
   return 0
 }
 
