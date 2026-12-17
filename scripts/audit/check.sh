@@ -491,6 +491,9 @@ check_skipped_tests() {
         # An option prompt or usage text ("[select 0 to skip]", "(null to
         # skip)") says nothing about this run.
         if (l ~ /to skip/) next
+        # A test case named after its parameters ("OP(n=1,skip=0,k=2): OK"):
+        # "skip" there is a parameter name, not a verdict.
+        gsub(/[(,]skip=[0-9]+[,)]/, ",", l)
         if (l ~ /(^|[^a-z_])skip(ped|ping|s)?([^a-z_]|$)/) {
           print name ": " $0; n++
         }
