@@ -64,7 +64,7 @@ jobs:
         with:
           work-vol: "D:"
           packages: cygport util-linux sed gcc-core gcc-g++ ruby rubygems
-          site: "https://mirrors.edge.kernel.org/sourceware/cygwin/ https://dist.yacp.dev/"
+          site: "https://mirrors.rit.edu/cygwin/ https://dist.yacp.dev/"
           check-sig: false
 
       - name: Download build tree
@@ -81,7 +81,7 @@ jobs:
         uses: cygwin/cygwin-install-action@v6
         with:
           packages: ${{ steps.env.outputs.packages }} ${{ inputs.cygwin_packages }} gdb
-          site: "https://mirrors.edge.kernel.org/sourceware/cygwin/ https://dist.yacp.dev/"
+          site: "https://mirrors.rit.edu/cygwin/ https://dist.yacp.dev/"
           check-sig: false
 
       # setup installs nothing when any download fails, and the action
