@@ -232,7 +232,7 @@ on:
 
 It stops, removing nothing, if anything still needs the package:
 
-- **setup.ini** (`setup_ini_dependents.sh`): another source package's `depends2`, `requires` or `build-depends`. A binary package belongs to the source package whose release directory holds its files, and a dependency among one source package's own subpackages doesn't count.
+- **setup.ini** (`setup_ini_dependents.sh`): another source package's `depends2`, `requires` or `build-depends`. A binary package belongs to the source package whose release directory holds its files, and a dependency among one source package's own subpackages doesn't count. A binary package that another source package's directory holds files of too (the other side of a case-only rename) stays in dist after the removal, so it isn't looked for, here or in ports.
 - **ports master**: another recipe's `BUILD_REQUIRES`, `DEPEND` or `*_REQUIRES`, or a README's requirement lists. setup.ini can't answer this alone, since it only knows published packages, a fraction of ports: a recipe can build against a package from master that was never published, which setup.ini then shows as having no dependents.
 - **a `dorgann/<package>-<version>` branch**: merging its PR would publish the package again (4.4.1).
 

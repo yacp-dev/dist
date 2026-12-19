@@ -16,7 +16,8 @@
 #
 # The names to look for are the binary packages in setup.ini plus the
 # recipe's PKG_NAMES, since master can have subpackages dist doesn't yet,
-# and an unpublished recipe has only those. PKG_NAMES is read rather than
+# and an unpublished recipe has only those. A name that another source
+# package publishes too stays in dist, so it isn't looked for. PKG_NAMES is read rather than
 # evaluated (no cygport here), knowing ${PN}, ${PV} and ${PV[n]}. Anything
 # else in it stops the script: looking for the wrong names would report
 # "no dependents" with nothing behind it. --names gives them by hand then.
@@ -231,6 +232,8 @@ if [[ "$in_ports" == 0 && "$in_dist" == 0 ]]; then
   exit 1
 fi
 
+surviving="$(bash "$here/setup_ini_dependents.sh" --setup-ini "$setup_ini" --package "$package" --surviving)"
+
 names_file="$tmp/names"
 {
   [[ -z "$owned" ]] || printf '%s\n' "$owned"
@@ -239,7 +242,7 @@ names_file="$tmp/names"
   elif [[ "$in_ports" == 1 ]]; then
     recipe_package_names "$package"
   fi
-} | grep -v -- '-src$' | sort -u > "$names_file"
+} | { grep -v -- '-src$' || true; } | { grep -F -x -v -e "$surviving" || true; } | sort -u > "$names_file"
 
 echo "$package: in ports: $([[ "$in_ports" == 1 ]] && echo yes || echo no), in dist: $([[ "$in_dist" == 1 ]] && echo yes || echo no)"
 echo "Binary packages looked for: $(tr '\n' ' ' < "$names_file")"
@@ -256,7 +259,8 @@ if [[ -n "$dist_dependents" ]]; then
   printf '%s\n' "$dist_dependents" | sed 's/^/  /'
 fi
 
-recipe_dependents="$(ports_dependents "$names_file")"
+recipe_dependents=""
+[[ ! -s "$names_file" ]] || recipe_dependents="$(ports_dependents "$names_file")"
 if [[ -n "$recipe_dependents" ]]; then
   blocked=1
   echo
