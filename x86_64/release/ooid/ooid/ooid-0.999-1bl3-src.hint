@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport 
+sdesc: "C++ UUID compliant to RFC 4122"
+ldesc: "C++ UUID compliant to RFC 4122"
+skip:
+
+homepage: https://sourceforge.net/projects/ooid/
+license: BSL-1.0 AND RSA-MD

@@ -1,0 +1,10 @@
+category: Publishing
+build-depends: cygport gettext libcairo-devel libfontconfig-devel libfreetype-devel libglib2.0-devel libintl-devel libpango1.0-devel
+sdesc: "PDF and PostScript font samples generator"
+ldesc: "fntsample is a tool that can be used to make font samples that show
+coverage of the font and are similar in appearance to Unicode Charts. It was
+developed for use with DejaVu Fonts project."
+skip:
+
+homepage: https://github.com/eugmes/fntsample
+license: GPL-3.0-or-later

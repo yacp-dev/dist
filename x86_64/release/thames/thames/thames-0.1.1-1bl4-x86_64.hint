@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin
+sdesc: "ISIS-II emulator"
+ldesc: "thames is an ISIS-II emulator, allowing the tools used to build
+CP/M 3 to be run under Unix."
+

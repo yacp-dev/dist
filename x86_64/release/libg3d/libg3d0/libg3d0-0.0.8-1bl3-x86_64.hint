@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgdk_pixbuf2.0_0 libglib2.0_0 libgsf1_114 libxml2_2 zlib0
+sdesc: "Glib-based library for loading and manipulating 3D objects (runtime)"
+ldesc: "Libg3d is a glib-based library for loading and manipulating 3D objects. It
+supports a wide range of file formats for 3D objects and textures. Its plugin
+interface makes it easily expandable. The code has been split off from the
+g3dviewer project, which now depends on this library."
+external-source: libg3d
+

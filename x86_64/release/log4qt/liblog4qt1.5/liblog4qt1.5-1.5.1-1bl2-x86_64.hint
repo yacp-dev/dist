@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libQt5Core5 libQt5Sql5 libstdc++6
+sdesc: "Logging for the Qt cross-platform application framework (runtime)"
+ldesc: "Log4Qt is a C++ port of the Apache Software Foundation Log4j package using the
+Qt Framework. It is intended to be used by open source and commercial Qt
+projects."
+external-source: log4qt
+

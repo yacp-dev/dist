@@ -1,0 +1,7 @@
+category: Libs
+requires: python312
+sdesc: "C library for all things Minecraft (python312 bindings)"
+ldesc: "C library for interfacing with Minecraft file formats and
+protocols"
+external-source: libredstone
+

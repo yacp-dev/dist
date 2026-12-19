@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libperseus-sdr0 libusb1.0
+sdesc: "Perseus Software Defined Radio Control Library for Linux (utilities)"
+ldesc: "Perseus Software Defined Radio Control Library for Linux"
+

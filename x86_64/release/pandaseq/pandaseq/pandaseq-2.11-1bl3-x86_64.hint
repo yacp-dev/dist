@@ -1,0 +1,6 @@
+category: Science
+requires: bash cygwin libpandaseq7
+sdesc: "PAired-eND Assembler for DNA sequences (licensing & readmes)"
+ldesc: "PANDASEQ is a program to align Illumina reads, optionally with PCR primers
+embedded in the sequence, and reconstruct an overlapping sequence."
+

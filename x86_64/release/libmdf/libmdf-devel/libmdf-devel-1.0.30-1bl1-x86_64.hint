@@ -1,0 +1,6 @@
+category: Libs
+requires: libmdf0 pkg-config
+sdesc: "Millistream Data Feed C/C++ API (development)"
+ldesc: "Millistream Data Feed C/C++ API"
+external-source: libmdf
+

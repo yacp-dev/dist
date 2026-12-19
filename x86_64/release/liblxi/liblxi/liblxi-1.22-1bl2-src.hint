@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libtirpc-devel libxml2-devel
+sdesc: "Open source LXI library (licensing & readmes)"
+ldesc: "liblxi is an open source software library which offers a simple API for
+communicating with LXI compatible instruments. The API allows applications to
+discover instruments on your network, send SCPI commands, and receive
+responses."
+skip:
+
+homepage: https://github.com/lxi-tools/liblxi
+license: BSD-3-Clause

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Simple implementation of msgpack in C (runtime)"
+ldesc: "libmpack is a small binary serialization/RPC library that implements both the
+msgpack and msgpack-rpc specifications."
+external-source: libmpack
+

@@ -1,0 +1,9 @@
+category: Libs
+requires: libfortran_stdlib0 pkg-config
+sdesc: "Fortran Standard Library (development)"
+ldesc: "The Fortran Standard Library (stdlib) is a community-driven project to
+provide a comprehensive collection of general-purpose procedures and data
+structures for Fortran, covering areas such as mathematical algorithms,
+string manipulation, and input/output."
+external-source: fortran-stdlib
+

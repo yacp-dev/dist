@@ -1,0 +1,6 @@
+category: Science
+requires: libHepPDT0 libHepPID-devel pkg-config
+sdesc: "Data about each particle from the Review of Particle Properties (development)"
+ldesc: "Data about each particle from the Review of Particle Properties"
+external-source: HepPDT
+

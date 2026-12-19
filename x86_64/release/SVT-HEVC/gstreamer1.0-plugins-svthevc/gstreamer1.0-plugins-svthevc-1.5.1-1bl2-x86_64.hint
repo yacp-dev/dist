@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libglib2.0_0 libgstinterfaces1.0_0 libgstreamer1.0_0 libSvtHevc1
+sdesc: "GStreamer 1.0 svthevc plugin"
+ldesc: "The Scalable Video Technology for HEVC Encoder (SVT-HEVC Encoder)
+is an HEVC-compliant encoder library core that achieves excellent
+density-quality tradeoffs, and is highly optimized for Intel® Xeon™ Scalable
+Processor and Xeon™ D processors."
+external-source: SVT-HEVC
+

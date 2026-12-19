@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport libCatch2-devel libgsl-devel zlib-devel
+sdesc: "Fast alignment-free computation of whole-genome Average Nucleotide Identity"
+ldesc: "Fast alignment-free computation of whole-genome Average Nucleotide Identity"
+skip:
+
+homepage: https://github.com/ParBLiSS/FastANI
+license: Apache-2.0 AND BSL-1.0 AND MIT

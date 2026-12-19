@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libCoin80 libdmtx0 libfreenect0 libgcc1 libgomp1 libgsl19 libgtk2.0_0 libintl8 libjpeg8 libopencv3.4 libpcl1.15 libpng16 libstdc++6 libVTK9.7_1 libX11_6 libxml2_2 libzbar0
+sdesc: "Visual Servoing Platform (runtime)"
+ldesc: "ViSP standing for Visual Servoing Platform is a modular cross
+platform library that allows prototyping and developing applications using
+visual tracking and visual servoing technics at the heart of the researches done
+by Inria Rainbow team (previously Lagadic team)."
+external-source: visp
+

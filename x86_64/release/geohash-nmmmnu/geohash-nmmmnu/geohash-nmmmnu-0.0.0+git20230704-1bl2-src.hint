@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Geohash implementation in C++ (licensing & readmes)"
+ldesc: "Geohash implementation in C++"
+skip:
+
+homepage: https://github.com/nmmmnu/geohash

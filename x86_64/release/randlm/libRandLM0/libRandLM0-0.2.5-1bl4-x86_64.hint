@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libboost_thread1.66 libgcc1 libstdc++6
+sdesc: "Randomised Language Models (runtime)"
+ldesc: "LDHT implements a simple Lossy Distributed Hash Table aimed
+towards storing very large numbers of small key value pairs. Key-value pairs are
+mapped into ranges and these ranges are handled by concurrently running servers,
+each of which might be running on a different machine."
+external-source: randlm
+

@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin
+sdesc: "Utilities to assist running batch processing jobs"
+ldesc: "cronutils is a set of tools to assist the reliable running of
+periodic and batch jobs."
+

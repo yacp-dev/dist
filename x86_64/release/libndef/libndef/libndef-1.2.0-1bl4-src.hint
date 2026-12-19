@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libQt5Core-devel
+sdesc: "Qt library to encode/decode NDEF (NFC Data Exchange Format) messages (utilities)"
+ldesc: "This is a C++ library for use in reading and writing messages based on NDEF
+(NFC Data Exchange Format) Specification."
+skip:
+
+homepage: https://github.com/nfc-tools/libndef
+license: LGPL-3.0-or-later

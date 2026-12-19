@@ -1,0 +1,7 @@
+category: Libs
+requires: libmrss0 libnxml-devel pkg-config
+sdesc: "C library for RSS/ATOM (development)"
+ldesc: "mRss is a C library for parsing, writing and creating RSS/ATOM files or
+streams."
+external-source: libmrss
+

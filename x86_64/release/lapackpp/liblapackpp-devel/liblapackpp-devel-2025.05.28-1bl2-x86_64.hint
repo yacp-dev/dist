@@ -1,0 +1,6 @@
+category: Libs
+requires: libblaspp-devel liblapackpp2 pkg-config liblapack-devel
+sdesc: "C++ API for the Linear Algebra PACKage (development)"
+ldesc: "C++ API for the Linear Algebra PACKage"
+external-source: lapackpp
+

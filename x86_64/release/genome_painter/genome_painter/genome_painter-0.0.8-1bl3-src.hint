@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Paint genomes with taxa-specific k-mer probabilities"
+ldesc: "Paint genomes with taxa-specific k-mer probabilities"
+skip:
+
+homepage: https://github.com/scwatts/genome_painter
+license: GPL-3.0-or-later

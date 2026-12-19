@@ -1,0 +1,6 @@
+category: Security
+requires: cygwin
+sdesc: "Password Recovery Tool for PDF-files"
+ldesc: "PDFCrack is a GNU/Linux (other POSIX-compatible systems
+should work too) tool for recovering passwords and content from PDF-files."
+

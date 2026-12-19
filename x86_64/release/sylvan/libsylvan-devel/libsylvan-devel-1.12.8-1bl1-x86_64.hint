@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin-devel libgmp-devel libsylvan1 pkg-config libgmp-devel liblace1-devel
+sdesc: "Implementation of multi-core (binary) decision diagrams (development)"
+ldesc: "Sylvan is a parallel (multi-core) MTBDD library written in C.
+Sylvan implements parallelized operations on BDDs, MTBDDs and LDDs. Both
+sequential and parallel BDD-based algorithms can benefit from parallelism.
+Sylvan uses the work-stealing framework Lace and parallel datastructures to
+implement scalable multi-core operations on decision diagrams."
+external-source: sylvan
+

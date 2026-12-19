@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin
+sdesc: "GPU resistant algorithm for proof-of-work and client puzzles (runtime)"
+ldesc: "HashWX is an algorithm designed for client puzzles and
+proof-of-work schemes. While traditional cryptographic hash functions use a
+fixed one-way compression function, each HashWX instance represents a unique
+pseudorandomly generated one-way function."
+external-source: hashwx
+

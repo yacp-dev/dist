@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin
+sdesc: "Coronavirus disease caused by SARS-CoV-2"
+ldesc: "Coronavirus disease caused by SARS-CoV-2"
+

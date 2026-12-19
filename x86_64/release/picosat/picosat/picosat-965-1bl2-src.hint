@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "SAT solver (utilities)"
+ldesc: "SAT solver"
+skip:
+
+homepage: https://fmv.jku.at/picosat/
+license: MIT

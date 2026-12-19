@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libboost-devel
+sdesc: "Library to provide Python-like interfaces for C++11 (licensing & readmes)"
+ldesc: "Proton is a library to provide Python-like interfaces for C++11,
+which try to make porting from Python to C++11 easier, and make programming in
+C++11 more convenient :)"
+skip:
+
+homepage: https://github.com/LenxWei/libproton
+license: BSD-2-Clause

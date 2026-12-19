@@ -1,0 +1,6 @@
+category: Libs
+requires: libccif0 pkg-config
+sdesc: "CCP4 ccif lib (development)"
+ldesc: "mmCIF toolbox for CCP4."
+external-source: ccif
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "GObject based library for handling HWP v5 documents (licensing & readmes)"
+ldesc: "libghwp is a GObject based library for handling HWP v5 documents."
+

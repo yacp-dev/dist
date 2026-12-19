@@ -1,0 +1,8 @@
+category: Net
+requires: libsocket++1 pkg-config
+sdesc: "C++ interface for sockets (development)"
+ldesc: "Socket++ library defines a family of C++ classes that can be used
+more effectively than directly calling the underlying low-level system
+functions."
+external-source: socket++
+

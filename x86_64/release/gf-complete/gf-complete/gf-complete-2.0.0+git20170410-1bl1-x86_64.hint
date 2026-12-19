@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgf_complete1
+sdesc: "Comprehensive Library for Galois Field Arithmetic (licensing & readmes)"
+ldesc: "Comprehensive Library for Galois Field Arithmetic"
+

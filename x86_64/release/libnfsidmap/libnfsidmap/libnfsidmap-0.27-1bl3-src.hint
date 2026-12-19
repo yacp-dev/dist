@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport openldap-devel
+sdesc: "NFSv4 User and Group ID Mapping Library (licensing & readmes)"
+ldesc: "Library that handles mapping between names and ids for NFSv4."
+skip:
+
+homepage: https://wiki.linux-nfs.org/wiki/index.php/Main_Page
+license: BSD-3-Clause AND BSD-2-Clause

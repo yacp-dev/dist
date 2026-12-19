@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libboost-devel libgmp-devel libmpc-devel libmpfr-devel
+sdesc: "Multiprecision for modern C++ (licensing & readmes)"
+ldesc: "mp++ is a C++20 library for multiprecision arithmetic, currently
+supporting arbitrary-precision integers, rationals, floats and complex numbers,
+and quadruple-precision floats and complex numbers."
+skip:
+
+homepage: https://github.com/bluescarni/mppp
+license: MPL-2.0

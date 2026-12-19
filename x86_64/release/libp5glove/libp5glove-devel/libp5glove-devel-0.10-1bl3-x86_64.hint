@@ -1,0 +1,7 @@
+category: Libs
+requires: libp5glove0 pkg-config
+sdesc: "Essential Reality P5 Glove Driver (development)"
+ldesc: "The Essential Reality P5 Data Glove is a USB device that reports
+5 finger positions, and 8 X/Y/Z IR locations."
+external-source: libp5glove
+

@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport ferite libcurl-devel libferite-devel libpcre-devel
+sdesc: "Ferite curl module"
+ldesc: "This is the ferite interface to the CURL library."
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/

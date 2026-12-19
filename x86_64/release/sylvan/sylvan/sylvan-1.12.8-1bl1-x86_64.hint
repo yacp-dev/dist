@@ -1,0 +1,9 @@
+category: Libs
+requires: 
+sdesc: "Implementation of multi-core (binary) decision diagrams (licensing & readmes)"
+ldesc: "Sylvan is a parallel (multi-core) MTBDD library written in C.
+Sylvan implements parallelized operations on BDDs, MTBDDs and LDDs. Both
+sequential and parallel BDD-based algorithms can benefit from parallelism.
+Sylvan uses the work-stealing framework Lace and parallel datastructures to
+implement scalable multi-core operations on decision diagrams."
+

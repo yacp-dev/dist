@@ -1,0 +1,7 @@
+category: Libs
+requires: libflcl0 pkg-config
+sdesc: "Fortran Language Compatibility Layer (development)"
+ldesc: "API for Fortran to C and C to Fortran multi-dimensional array
+interoperability."
+external-source: kokkos-fortran-interop
+

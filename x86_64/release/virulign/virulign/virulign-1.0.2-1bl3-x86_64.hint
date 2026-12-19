@@ -1,0 +1,7 @@
+category: Science
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Fast codon-correct alignment and annotation of viral genomes"
+ldesc: "VIRULIGN is a tool for codon-correct pairwise alignments, with an
+augmented functionality to annotate the alignment according the positions of
+the proteins."
+

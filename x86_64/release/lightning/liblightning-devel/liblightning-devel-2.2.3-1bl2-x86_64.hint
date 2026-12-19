@@ -1,0 +1,7 @@
+category: Libs
+requires: liblightning2 pkg-config
+sdesc: "Library for generating assembly code on run time (development)"
+ldesc: "GNU lightning is a library to aid in making portable programs
+that compiles assembly code at run time."
+external-source: lightning
+

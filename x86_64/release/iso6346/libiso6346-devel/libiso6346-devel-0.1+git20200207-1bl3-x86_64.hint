@@ -1,0 +1,6 @@
+category: Libs
+requires: libiso6346_0 pkg-config
+sdesc: "Validate a ISO6346 compliant container number against the supplied check digit (development)"
+ldesc: "Validate a ISO6346 compliant container number against the supplied check digit"
+external-source: iso6346
+

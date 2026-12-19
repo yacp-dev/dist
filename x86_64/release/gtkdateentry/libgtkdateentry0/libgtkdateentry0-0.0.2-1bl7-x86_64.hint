@@ -1,0 +1,6 @@
+category: X11
+requires: cygwin libglib2.0_0 libgtk2.0_0 libgtkmaskedentry0
+sdesc: "Gtk+'s widget that simplifies date entry (runtime)"
+ldesc: "Gtk+ widget that simplifies date input."
+external-source: gtkdateentry
+

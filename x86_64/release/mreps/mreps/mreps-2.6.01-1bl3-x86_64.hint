@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin
+sdesc: "Identifying serial/tandem in DNA sequences"
+ldesc: "Identifying serial/tandem in DNA sequences"
+

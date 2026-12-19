@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Single signon authentication library for GLib applications (utilities)"
+ldesc: "This project is a library for managing single signon credentials
+which can be used from GLib applications. It is effectively a GLib binding for
+the D-Bus API provided by signond. It is part of the accounts-sso project."
+

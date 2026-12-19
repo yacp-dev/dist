@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "ISIS-II emulator"
+ldesc: "thames is an ISIS-II emulator, allowing the tools used to build
+CP/M 3 to be run under Unix."
+skip:
+
+homepage: https://www.seasip.info/Unix/Thames/
+license: GPL-2.0-or-later

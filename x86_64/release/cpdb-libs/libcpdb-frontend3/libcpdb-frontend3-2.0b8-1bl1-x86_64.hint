@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libcpdb3 libglib2.0_0
+sdesc: "Frontend and Backend Libraries for the common printing dialog (runtime / frontend)"
+ldesc: "Frontend and backend libraries for the Common Print Dialog
+Backends (CPDB) project. They allow CPDB frontends (the print dialogs) and
+backends (the modules communicating with the different printing systems) to
+communicate with each other via D-Bus."
+external-source: cpdb-libs
+

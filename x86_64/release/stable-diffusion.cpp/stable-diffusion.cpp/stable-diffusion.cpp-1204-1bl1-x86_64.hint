@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libssl3 libstable-diffusion0 libstdc++6
+sdesc: "Diffusion model inference in pure C/C++ (utilities)"
+ldesc: "Diffusion model inference in pure C/C++"
+

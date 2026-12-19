@@ -1,0 +1,13 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Set of cross-platform tools to computer hashes"
+ldesc: "This is md5deep, a set of cross-platform tools to computer hashes,
+or message digests, for any number of files while optionally recursively digging
+through the directory structure. It can also take a list of known hashes and
+display the filenames of input files whose hashes either do or do not match any
+of the known hashes. This version supports MD5, SHA-1, SHA-256, Tiger, and
+Whirlpool hashes."
+skip:
+
+homepage: https://github.com/jessek/hashdeep
+license: GPL-2.0-or-later AND LGPL-2.1-or-later AND BSL-1.0

@@ -1,0 +1,7 @@
+category: Web
+requires: cygwin libsass1
+sdesc: "Wrapper around libsass"
+ldesc: "SassC is a wrapper around libsass used to generate a useful
+command-line application that can be installed and packaged for several
+operating systems."
+

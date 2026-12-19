@@ -1,0 +1,8 @@
+category: Video
+requires: cygwin
+sdesc: "Utility to convert sgi and rgb raw video files"
+ldesc: "sgi2yuv converts a sequence of 16-bit RGB SGI image files to 8-bit
+or 10-bit YUV video, either as one planar YUV file or as Abekas files, with
+4:4:4, 4:2:2 or 4:2:0 color subsampling.  It reads its settings from sgi2yuv.cfg
+in the current directory."
+

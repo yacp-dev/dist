@@ -1,0 +1,7 @@
+category: Devel
+requires: libcriterion4 libffi-devel libgit2-devel libnanomsg-devel pkg-config
+sdesc: "A cross-platform C and C++ unit testing framework for the 21st century (development)"
+ldesc: "Criterion is a cross-platform C and C++ unit testing framework for
+the 21st century."
+external-source: criterion
+

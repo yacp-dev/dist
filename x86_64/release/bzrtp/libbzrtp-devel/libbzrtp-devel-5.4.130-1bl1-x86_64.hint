@@ -1,0 +1,7 @@
+category: Libs
+requires: libbctoolbox-devel libbzrtp0 pkg-config libsqlite3-devel
+sdesc: "Opensource implementation of ZRTP keys exchange protocol (development)"
+ldesc: "BZRTP is an opensource implementation of ZRTP keys exchange
+protocol."
+external-source: bzrtp
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgmock-devel libgtest-devel liblz4-devel libxml2-devel libzstd-devel
+sdesc: "Flow Data Storage library (licensing & readmes)"
+ldesc: "libfds is a library for processing IPFIX flow data. It provides tools for
+processing records and management of templates and Information Elements."
+skip:
+
+homepage: https://github.com/CESNET/libfds
+license: BSD-3-Clause

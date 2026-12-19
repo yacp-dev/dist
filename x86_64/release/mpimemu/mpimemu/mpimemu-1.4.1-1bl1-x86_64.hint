@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libopenmpi40 perl_base
+sdesc: "Simple MPI application that approximates memory usage of MPI libraries"
+ldesc: "This distribution contains the source code for mpimemu, a simple tool that
+helps approximate MPI library memory usage as a function of scale."
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport xmlto
+sdesc: "Parallel port communication library (utilities)"
+ldesc: "This library is intended to be used by applications that need to
+communicate with (or at least identify) devices that are attached via a
+parallel port."
+skip:
+
+homepage: https://github.com/twaugh/libieee1284
+license: GPL-2.0-or-later

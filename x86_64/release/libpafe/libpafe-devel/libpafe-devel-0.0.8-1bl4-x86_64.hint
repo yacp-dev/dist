@@ -1,0 +1,6 @@
+category: Libs
+requires: libpafe0 pkg-config
+sdesc: "Library to access FeliCa with SONY PaSoRi (development)"
+ldesc: "Library to access FeliCa with SONY PaSoRi"
+external-source: libpafe
+

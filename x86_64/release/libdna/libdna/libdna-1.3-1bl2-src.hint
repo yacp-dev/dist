@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libCatch2-devel
+sdesc: "Essential Functions for DNA Manipulation (licensing & readmes)"
+ldesc: "The aim of this project is to unify functionality commonly found in
+bioinformatics projects working on DNA. As DNA sequences tend to be long, most
+functions are designed to be very efficient, including SIMD optimizations
+where appropriate."
+skip:
+
+homepage: https://github.com/kloetzl/libdna
+license: MIT

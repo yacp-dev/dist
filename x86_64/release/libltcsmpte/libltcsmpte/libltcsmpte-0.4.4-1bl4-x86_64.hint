@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Linear timecode and framerate conversion library (licensing & readmes)"
+ldesc: "Linear (or Longitudinal) Timecode (LTC) is an encoding of SMPTE
+timecode data as a Manchester-Biphase encoded audio signal. The audio signal is
+commonly recorded on a VTR track or other storage media."
+

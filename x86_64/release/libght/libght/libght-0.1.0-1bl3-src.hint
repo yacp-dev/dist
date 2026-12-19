@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport CUnit libxml2-devel
+sdesc: "Library for storing and accessing multi-dimensional point clouds (licensing & readmes)"
+ldesc: "A file format and library for storing and rapidly accessing point cloud data,
+in particular LIDAR data."
+skip:
+
+homepage: https://github.com/pramsey/libght
+license: BSD-3-Clause

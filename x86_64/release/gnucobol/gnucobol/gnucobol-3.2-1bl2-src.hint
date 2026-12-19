@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport gettext-devel help2man libcjson-devel libdb-devel libgmp-devel libintl-devel libncurses-devel libxml2-devel
+sdesc: "Free and open-source COBOL compiler (utilities)"
+ldesc: "GnuCOBOL (formerly OpenCOBOL) is a free COBOL compiler. cobc
+translates COBOL source to executable using intermediate C, designated C
+compiler and linker."
+skip:
+
+homepage: https://sourceforge.net/projects/gnucobol/
+license: GPL-3.0-or-later AND LGPL-3.0-or-later AND LGPL-2.1-or-later AND GFDL-1.3-only

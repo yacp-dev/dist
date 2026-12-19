@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 liblz4_1 libstdc++6 libxml2_2 libzstd1
+sdesc: "Flow Data Storage library (runtime)"
+ldesc: "libfds is a library for processing IPFIX flow data. It provides tools for
+processing records and management of templates and Information Elements."
+external-source: libfds
+

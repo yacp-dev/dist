@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libplplot17 libplplotqt2 libQt5Core5 libQt5Gui5 libQt5Svg5 libstdc++6
+sdesc: "Scientific plotting library (Qt5 driver)"
+ldesc: "PLplot is a cross-platform library for creating scientific plots:
+x-y plots, semi-log and log-log plots, contour plots, 3D surface and mesh plots,
+bar charts and pie charts. It writes to many file formats and interactive
+devices, and has bindings for C, C++, Fortran, Lua, Python and Tcl/Tk."
+external-source: plplot
+

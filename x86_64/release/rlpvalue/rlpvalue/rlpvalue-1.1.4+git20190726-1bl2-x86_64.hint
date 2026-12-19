@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Ethereum RLP value stream C++ library (licensing & readmes)"
+ldesc: "A universal value class for use with Ethereum RLP
+encoding/decoding."
+

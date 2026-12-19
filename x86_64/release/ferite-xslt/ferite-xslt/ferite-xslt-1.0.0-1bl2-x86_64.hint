@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libferite1 libxml2_2 libxslt
+sdesc: "Ferite xslt module"
+ldesc: "It allows you to apply xslt transforms to the trees created using
+the ferite supplied xml module."
+

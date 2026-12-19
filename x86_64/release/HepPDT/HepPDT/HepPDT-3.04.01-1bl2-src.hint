@@ -1,0 +1,7 @@
+category: Science
+build-depends: cygport 
+sdesc: "Data about each particle from the Review of Particle Properties (data)"
+ldesc: "Data about each particle from the Review of Particle Properties"
+skip:
+
+homepage: https://web.archive.org/web/20191230195200/http://lcgapp.cern.ch/project/simu/HepPDT/

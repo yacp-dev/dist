@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin
+sdesc: "ROC RNA Ontology nomenclature and conformer-list development"
+ldesc: "Suitename is a new C program that supports the ROC RNA Ontology Consortium
+consensus RNA backbone nomenclature and conformer-list development."
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C implementation of geodesic routines (licensing & readmes)"
+ldesc: "C implementation of the geodesic routines in GeographicLib"
+

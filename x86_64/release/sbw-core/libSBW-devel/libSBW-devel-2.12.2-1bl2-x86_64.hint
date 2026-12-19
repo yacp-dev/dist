@@ -1,0 +1,9 @@
+category: Science
+requires: libSBW2.12 pkg-config
+sdesc: "C++ Broker library (development)"
+ldesc: "The Systems Biology Workbench (SBW) is a framework for application
+intercommunications. It uses a broker-based, distributed, message-passing
+architecture, supports many languages including Java, C++, Perl & Python, and
+runs under Linux,OSX & Win32."
+external-source: sbw-core
+

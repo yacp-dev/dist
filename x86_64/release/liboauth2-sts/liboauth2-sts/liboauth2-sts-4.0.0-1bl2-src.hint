@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check libjansson-devel liboauth2-devel libxml2-devel
+sdesc: "Generic Security Token Exchange Client functions based on liboauth2 (licensing & readmes)"
+ldesc: "A security token exchange library which allows for exchanging arbitrary
+security tokens by calling into a remote Security Token Service (STS)."
+skip:
+
+homepage: https://github.com/OpenIDC/liboauth2-sts
+license: Apache-2.0

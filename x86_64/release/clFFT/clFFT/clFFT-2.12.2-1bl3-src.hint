@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libboost-devel libfftw3-devel libOpenCL-devel libgtest-devel
+sdesc: "Software library containing FFT functions written in OpenCL (licensing & readmes)"
+ldesc: "clFFT is a software library containing FFT functions written in
+OpenCL. In addition to GPU devices, the library also supports running on CPU
+devices to facilitate debugging and heterogeneous programming."
+skip:
+
+homepage: https://github.com/clMathLibraries/clFFT
+license: Apache-2.0

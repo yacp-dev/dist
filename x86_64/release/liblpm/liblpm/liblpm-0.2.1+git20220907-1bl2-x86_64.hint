@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Longest Prefix Match (LPM) library (licensing & readmes)"
+ldesc: "Longest Prefix Match (LPM) library supporting IPv4 and IPv6."
+

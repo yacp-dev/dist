@@ -1,0 +1,13 @@
+category: Libs
+build-depends: cygport gcc-fortran liblapack-devel libtrexio-devel
+sdesc: "Quantum Monte Carlo Kernel Library (licensing & readmes)"
+ldesc: "The ultimate goal of the QMCkl library is to provide a
+high-performance implementation of the main kernels of Quantum Monte Carlo
+methods. In this particular implementation of the library, we focus on the
+definition of the API and the tests, and on a pedagogical presentation of the
+algorithms. We expect the HPC experts to use this repository as a reference for
+re-writing optimized libraries."
+skip:
+
+homepage: https://github.com/TREX-CoE/qmckl
+license: BSD-3-Clause

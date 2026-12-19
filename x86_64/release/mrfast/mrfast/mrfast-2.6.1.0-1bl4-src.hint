@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Micro Read Fast Alignment Search Tool"
+ldesc: "Our alternative Illumina read mapper that finds both mismatches/indel."
+skip:
+
+homepage: https://github.com/BilkentCompGen/mrfast
+license: BSD-3-Clause

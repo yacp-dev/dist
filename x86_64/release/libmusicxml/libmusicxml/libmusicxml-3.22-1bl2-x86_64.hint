@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libmusicxml3 libstdc++6
+sdesc: "C/C++ library to support the MusicXML format (utilities)"
+ldesc: "The MusicXML library is a portable C++ library designed close to the MusicXML
+format and intended to facilitate MusicXML support."
+

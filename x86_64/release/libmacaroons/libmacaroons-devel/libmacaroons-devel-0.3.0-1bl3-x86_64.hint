@@ -1,0 +1,9 @@
+category: Libs
+requires: libmacaroons0 pkg-config
+sdesc: "C library supporting generation and use of macaroons (development)"
+ldesc: "This library provides an implementation of macaroons, which are flexible
+authorization tokens that work great in distributed systems. Like cookies,
+macaroons are bearer tokens that enable applications to ascertain whether
+their holders' actions are authorized.  But macaroons are better than cookies!"
+external-source: libmacaroons
+

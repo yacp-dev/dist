@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport libboost-devel libbz2-devel zlib-devel
+sdesc: "Create DSSP and HSSP files"
+ldesc: "The source code for building the mkhssp and hsspconv programs is
+bundled in the hssp project. The mkhssp executable creates stockholm files with
+hssp annotations in them. The hsspconv executable converts stockholm to the
+original hssp format."
+skip:
+
+homepage: https://github.com/cmbi/hssp
+license: BSL-1.0 AND GPL-3.0-only

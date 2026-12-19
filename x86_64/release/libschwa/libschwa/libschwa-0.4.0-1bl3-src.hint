@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libtcmalloc-devel libzmq-devel
+sdesc: "Schwa Lab core C++ library and tools (utilities)"
+ldesc: "Schwa Lab core NLP tools, including the C++ implementation of
+docrep and the docrep command-line tools."
+skip:
+
+homepage: https://github.com/schwa-lab/libschwa
+license: MIT AND BSD-3-Clause

@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libQt5Core-devel libQt5Gui-devel libQt5X11Extras-devel libX11-devel
+sdesc: "Global shortcut/hotkey for Desktop Qt-Applications (licensing & readmes)"
+ldesc: "The QHotkey is a class that can be used to create hotkeys/global
+shortcuts, aka shortcuts that work everywhere, independent of the application
+state. This means your application can be active, inactive, minimized or not
+visible at all and still receive the shortcuts."
+skip:
+
+homepage: https://github.com/Skycoder42/QHotkey
+license: BSD-3-Clause

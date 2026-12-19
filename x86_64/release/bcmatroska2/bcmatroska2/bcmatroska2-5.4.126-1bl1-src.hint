@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libbctoolbox-devel
+sdesc: "Matroska library for mediastreamer2 (licensing & readmes)"
+ldesc: "Matroska library for mediastreamer2"
+skip:
+
+homepage: https://github.com/BelledonneCommunications/bcmatroska2
+license: BSD-3-Clause

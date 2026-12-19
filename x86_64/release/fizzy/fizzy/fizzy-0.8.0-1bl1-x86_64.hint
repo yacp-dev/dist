@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libfizzy0 libgcc1 libstdc++6 libuvwasi0
+sdesc: "Fast, deterministic, and pedantic WebAssembly interpreter written in C++ (utilities)"
+ldesc: "Fizzy aims to be a fast, deterministic, and pedantic WebAssembly
+interpreter written in C++."
+

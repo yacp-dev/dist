@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library written in C++ with common features (utilities)"
+ldesc: "Library written in C++ with common features"
+skip:
+
+homepage: https://github.com/AperLambda/lambdacommon
+license: MIT

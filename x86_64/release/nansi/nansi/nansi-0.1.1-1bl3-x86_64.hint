@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Filter ansi escape sequences and format text streams"
+ldesc: "Filter ansi escape sequences and format text streams"
+

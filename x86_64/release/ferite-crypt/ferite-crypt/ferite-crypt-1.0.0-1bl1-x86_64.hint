@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libferite1 libmcrypt4 libmhash2
+sdesc: "Ferite crypt module"
+ldesc: "This package provides tools to allow the encryption and decryption
+of strings within ferite."
+

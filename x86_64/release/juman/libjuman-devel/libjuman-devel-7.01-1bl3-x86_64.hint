@@ -1,0 +1,6 @@
+category: Libs
+requires: libjuman4 pkg-config
+sdesc: "Japanese Morphological Analysis System (development)"
+ldesc: "Japanese Morphological Analysis System"
+external-source: juman
+

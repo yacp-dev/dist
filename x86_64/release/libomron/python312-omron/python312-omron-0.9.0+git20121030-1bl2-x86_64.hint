@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libomron0.9.0 libstdc++6 python312
+sdesc: "Libraries for accessing data from Omron medical devices (python312 bindings)"
+ldesc: "Libraries for accessing data from Omron medical devices"
+external-source: libomron
+

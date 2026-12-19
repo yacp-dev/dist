@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Codec library for the Siren7 codec (licensing & readmes)"
+ldesc: "Libsiren is an encoding/decoding library for the Siren7 codec"
+

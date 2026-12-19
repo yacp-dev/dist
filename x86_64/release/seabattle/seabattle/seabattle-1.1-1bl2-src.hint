@@ -1,0 +1,8 @@
+category: Games
+build-depends: cygport libncurses-devel
+sdesc: "Text console curses sea battle game"
+ldesc: "Text console curses sea battle game"
+skip:
+
+homepage: https://github.com/deater/seabattle
+license: MIT

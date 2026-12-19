@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libideviceactivation1.0_2 libimobiledevice1.0_6 libplist2.0_12
+sdesc: "Library to handle the activation process of iOS devices (utilities)"
+ldesc: "This project provides an interface to activate and deactivate iOS
+devices by talking to Apple's webservice alongside a command-line utility
+named ideviceactivation."
+

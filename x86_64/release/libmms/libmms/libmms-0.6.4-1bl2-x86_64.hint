@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for parsing mms:// and mmsh:// network streams (licensing & readmes)"
+ldesc: "libmms is a library for downloading (streaming) media files
+using the mmst and mmsh protocols."
+

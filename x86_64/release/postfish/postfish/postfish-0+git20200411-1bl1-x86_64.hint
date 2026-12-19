@@ -1,0 +1,7 @@
+category: Audio
+requires: cygwin libao4 libfftw3_3 libglib2.0_0 libgtk2.0_0 libpango1.0_0
+sdesc: "Digital audio post-processing, restoration, filtering and mixdown tool"
+ldesc: "The Postfish is a digital audio post-processing, restoration,
+filtering and mixdown tool.  It works as a linear audio filter, much like a
+rack of analog effects."
+

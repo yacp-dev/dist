@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libcurl-devel libimobiledevice1.0-devel libplist2.0-devel libxml2-devel
+sdesc: "Library to handle the activation process of iOS devices (utilities)"
+ldesc: "This project provides an interface to activate and deactivate iOS
+devices by talking to Apple's webservice alongside a command-line utility
+named ideviceactivation."
+skip:
+
+homepage: https://github.com/libimobiledevice/libideviceactivation
+license: GPL-3.0-or-later AND LGPL-2.1-or-later

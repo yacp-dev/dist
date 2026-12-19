@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fork of zerofrog's fast C++ reimplementation of Lowe's SIFT algorithm (utilities)"
+ldesc: "Fork of zerofrog's fast SIFT C++ reimplementation of Bill Lowe's
+original smash-hit image-analysis algorithm"
+skip:
+
+homepage: https://github.com/fish2000/libsiftfast
+license: LGPL-3.0-or-later

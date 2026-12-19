@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for Shogi playing programs (licensing & readmes)"
+ldesc: "OpenShogiLib (OSL) provides following features of Shogi playing programs,
+especially for Shogi programming study."
+

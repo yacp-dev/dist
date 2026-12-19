@@ -1,0 +1,6 @@
+category: Libs
+requires: libnfsidmap0 pkg-config
+sdesc: "NFSv4 User and Group ID Mapping Library (development)"
+ldesc: "Library that handles mapping between names and ids for NFSv4."
+external-source: libnfsidmap
+

@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgcc1 libglib2.0_0 libgomp1 libstdc++6 libxrl11
+sdesc: "Monte Carlo simulation of X-ray imaging and spectroscopy experiments (runtime)"
+ldesc: "Monte Carlo simulation of X-ray imaging and spectroscopy experiments"
+external-source: xrmc
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Codec library for the Siren7 codec (runtime)"
+ldesc: "Libsiren is an encoding/decoding library for the Siren7 codec"
+external-source: libsiren
+

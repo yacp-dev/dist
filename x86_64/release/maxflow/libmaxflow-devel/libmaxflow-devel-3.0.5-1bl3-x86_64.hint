@@ -1,0 +1,6 @@
+category: Libs
+requires: libmaxflow1 pkg-config
+sdesc: "Software for computing mincut/maxflow in a graph (development)"
+ldesc: "Software for computing mincut/maxflow in a graph"
+external-source: maxflow
+

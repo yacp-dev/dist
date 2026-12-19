@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libexpat-devel
+sdesc: "C++ library for SOAP (licensing & readmes)"
+ldesc: "EasySoap++ is a C++ library for SOAP, the Simple Object Access Protocol
+released under the GNU LGPL."
+skip:
+
+homepage: https://sourceforge.net/projects/easysoap/
+license: LGPL-2.0-or-later

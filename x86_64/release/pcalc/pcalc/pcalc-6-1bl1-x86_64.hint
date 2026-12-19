@@ -1,0 +1,6 @@
+category: Math
+requires: cygwin
+sdesc: "Command line util for doing hex/dec/oct/bin math quickly"
+ldesc: "There was always a loophole when it came to a need to covert
+between hexadecimal / decimal / octal / binary."
+

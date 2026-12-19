@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libmacho1.0_0
+sdesc: "Small C library capable of parsing and altering Mach-O binaries (utilities)"
+ldesc: "Small C library capable of parsing and altering Mach-O binaries"
+

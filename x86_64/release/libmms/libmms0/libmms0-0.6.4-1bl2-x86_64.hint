@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Library for parsing mms:// and mmsh:// network streams (runtime)"
+ldesc: "libmms is a library for downloading (streaming) media files
+using the mmst and mmsh protocols."
+external-source: libmms
+

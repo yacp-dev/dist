@@ -1,0 +1,9 @@
+category: Science
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Coalescent simulator for biological sequences"
+ldesc: "scrm is a coalescent simulator for biological sequences. Different to similar
+programs, it can approximate the Ancestral Recombination Graph as closely as
+needed, but still has only linear runtime cost for long sequences. It allows
+you to rapidly simulate chromosome scale sequences with essentially correct
+genetic linkage."
+

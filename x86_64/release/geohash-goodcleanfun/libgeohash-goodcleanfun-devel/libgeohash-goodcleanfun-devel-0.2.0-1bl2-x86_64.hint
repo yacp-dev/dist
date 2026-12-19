@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeohash-goodcleanfun0 pkg-config
+sdesc: "Geohash implementation in C with neighors and tile bounds (development)"
+ldesc: "Geohash implementation in C with neighors and tile bounds"
+external-source: geohash-goodcleanfun
+

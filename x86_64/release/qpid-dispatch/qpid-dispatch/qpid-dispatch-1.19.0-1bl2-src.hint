@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libqpid-proton-core-devel libqpid-proton-devel libqpid-proton-proactor-devel libssl-devel libwebsockets-devel python3-devel python312-qpid-proton
+sdesc: "High-performance, lightweight AMQP 1.0 message router (utilities)"
+ldesc: "A high-performance, lightweight AMQP 1.0 message router,
+written in C and built on Qpid Proton. It provides flexible and scalable
+interconnect between any AMQP endpoints, whether they be clients, brokers or
+other AMQP-enabled services."
+skip:
+
+homepage: https://github.com/apache/qpid-dispatch
+license: Apache-2.0

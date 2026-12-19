@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport gcc-fortran libkokkos-devel
+sdesc: "Fortran Language Compatibility Layer (licensing & readmes)"
+ldesc: "API for Fortran to C and C to Fortran multi-dimensional array
+interoperability."
+skip:
+
+homepage: https://github.com/kokkos/kokkos-fortran-interop
+license: BSD-3-Clause

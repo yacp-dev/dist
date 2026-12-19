@@ -1,0 +1,6 @@
+category: Libs
+requires: libonvif1 libxml2-devel pkg-config
+sdesc: "Client side implementation of the ONVIF specification (development)"
+ldesc: "Client side implementation of the ONVIF specification"
+external-source: libonvif
+

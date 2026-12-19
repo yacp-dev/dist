@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "General library for Non Equilibrium Green's Functions (licensing & readmes)"
+ldesc: "libNEGF is a general library for Non Equilibrium Green's Functions."
+

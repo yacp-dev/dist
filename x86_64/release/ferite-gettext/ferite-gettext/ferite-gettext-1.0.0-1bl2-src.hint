@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport ferite libferite-devel libintl-devel libpcre-devel
+sdesc: "Ferite gettext module"
+ldesc: "Ferite gettext module"
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/
+license: BSD-3-Clause

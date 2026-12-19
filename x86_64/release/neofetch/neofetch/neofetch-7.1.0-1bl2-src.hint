@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Command-line system information tool written in bash 3.2+"
+ldesc: "Neofetch is a command-line system information tool written in
+bash 3.2+. Neofetch displays information about your operating system,
+software and hardware in an aesthetic and visually pleasing way."
+skip:
+
+homepage: https://github.com/dylanaraps/neofetch
+license: MIT

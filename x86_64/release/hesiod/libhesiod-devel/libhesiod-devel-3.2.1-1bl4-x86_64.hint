@@ -1,0 +1,9 @@
+category: Libs
+requires: libhesiod0 pkg-config
+sdesc: "Library for Project Athena's service name resolution protocol (development)"
+ldesc: "Hesiod is a system which uses existing DNS functionality to provide access
+to databases of information that changes infrequently.  It is often used to
+distribute information kept in the /etc/passwd, /etc/group, and /etc/printcap
+files, among others."
+external-source: hesiod
+

@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin zlib0
+sdesc: "Proof-of-concept seq-to-graph mapper and graph generator"
+ldesc: "Proof-of-concept seq-to-graph mapper and graph generator"
+

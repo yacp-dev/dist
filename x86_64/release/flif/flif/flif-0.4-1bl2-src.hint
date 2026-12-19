@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport ImageMagick libgdk_pixbuf2.0-devel libglib2.0-devel libpng-devel libSDL2-devel
+sdesc: "Free Lossless Image Format (utilities)"
+ldesc: "FLIF is a lossless image format based on MANIAC compression. MANIAC
+(Meta-Adaptive Near-zero Integer Arithmetic Coding) is a variant of CABAC
+(context-adaptive binary arithmetic coding), where the contexts are nodes of
+decision trees which are dynamically learned at encode time."
+skip:
+
+homepage: https://github.com/FLIF-hub/FLIF
+license: Apache-2.0 AND CC0-1.0 AND GPL-3.0-or-later AND LGPL-3.0-or-later AND Zlib

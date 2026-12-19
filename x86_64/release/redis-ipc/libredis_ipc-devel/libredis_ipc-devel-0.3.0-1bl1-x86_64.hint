@@ -1,0 +1,8 @@
+category: Libs
+requires: libredis_ipc0 pkg-config
+sdesc: "Convenience library for using redis server and JSON as IPC mechanism (development)"
+ldesc: "redis-ipc is an example of how redis can be used as an advanced
+IPC mechanism on an embedded Linux system, for instance as a substitute for
+the more common choice of dbus."
+external-source: redis-ipc
+

@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libncurses-devel util-linux
+sdesc: "Simulates the digital rain from 'The Matrix'"
+ldesc: "neo recreates the digital rain effect from 'The Matrix'. Streams of
+random characters will endlessly scroll down your terminal screen."
+skip:
+
+homepage: https://github.com/st3w/neo
+license: GPL-3.0-or-later

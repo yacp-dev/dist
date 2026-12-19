@@ -1,0 +1,7 @@
+category: Science
+build-depends: cygport libopenmpi-devel pkg-config
+sdesc: "Very simple MPI sanity code"
+ldesc: "Very simple MPI sanity code. Nothing more, nothing less."
+skip:
+
+homepage: http://hpc.github.io/supermagic/

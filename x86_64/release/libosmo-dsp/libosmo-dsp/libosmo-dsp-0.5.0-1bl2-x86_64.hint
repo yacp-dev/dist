@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library with SDR DSP primitives (licensing & readmes)"
+ldesc: "C-language library for common DSP (Digital Signal Processing) primitives for
+SDR (Software Defined Radio)."
+

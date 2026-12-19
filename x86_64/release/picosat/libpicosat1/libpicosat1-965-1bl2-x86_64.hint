@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "SAT solver (runtime)"
+ldesc: "SAT solver"
+external-source: picosat
+

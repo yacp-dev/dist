@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Minimal Acyclic Finite-State Automata (licensing & readmes)"
+ldesc: "libMAFSA is an implementation of the minimal finit state automaton using as
+storage for dictionaries."
+skip:
+
+homepage: https://github.com/bachan/libMAFSA
+license: LicenseRef-libMAFSA

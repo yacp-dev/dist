@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport fast_float libexpat-devel libfmt-devel libminiz-devel libstudxml-devel pkg-config utf8cpp-devel
+sdesc: "Cross-platform user-friendly xlsx library for C++11+ (licensing & readmes)"
+ldesc: "xlnt is a modern C++ library (requiring C++11 or above) for
+manipulating spreadsheets in memory and reading/writing them from/to XLSX
+(Microsoft Excel) files as described in ECMA-376 5th edition."
+skip:
+
+homepage: https://xlnt-community.gitbook.io/xlnt
+license: MIT AND BSD-2-Clause AND BSD-3-Clause

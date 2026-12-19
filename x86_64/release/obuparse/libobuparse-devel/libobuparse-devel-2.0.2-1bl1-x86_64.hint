@@ -1,0 +1,7 @@
+category: Libs
+requires: libobuparse2 pkg-config
+sdesc: "Simple and portable single file AV1 OBU parser (development)"
+ldesc: "A simple and portable single file AV1 OBU parser written in
+mostly C89 with a tiny bit of C99, with a permissive license."
+external-source: obuparse
+

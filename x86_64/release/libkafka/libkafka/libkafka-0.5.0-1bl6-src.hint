@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgtest-devel libgtest0 libsnappy-devel zlib-devel
+sdesc: "C++ client library for Apache Kafka v0.8+ (licensing & readmes)"
+ldesc: "A C++ client library for Apache Kafka v0.8+. Also includes C API. With a
+full unit test suite."
+skip:
+
+homepage: https://github.com/adobe-research/libkafka
+license: Apache-2.0

@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin
+sdesc: "Maximum likelihood phylogenetic tree builder for DNA sequences"
+ldesc: "fastDNAml is a program for estimating maximum likelihood phylogenetic trees
+from nucleotide sequences. Much of this program is based on version 3.3 of
+Joseph Felsenstein's DNAML program (this is to give him credit, not to have
+you contact him for information on fastDNAml)."
+

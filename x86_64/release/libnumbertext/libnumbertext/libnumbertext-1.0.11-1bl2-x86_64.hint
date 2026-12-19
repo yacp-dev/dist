@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libnumbertext1.0_0 libstdc++6
+sdesc: "Number to number name and money text conversion libraries (utilities)"
+ldesc: "Number to number name and money text conversion libraries in C++, Java,
+JavaScript and Python & LibreOffice Calc Extension."
+

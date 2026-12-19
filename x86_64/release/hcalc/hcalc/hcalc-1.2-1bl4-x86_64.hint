@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libX11_6 libXpm4
+sdesc: "Fork of DJs Hex Calculator"
+ldesc: "Fork of DJs Hex Calculator"
+

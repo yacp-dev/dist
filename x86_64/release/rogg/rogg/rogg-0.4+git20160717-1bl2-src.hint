@@ -1,0 +1,9 @@
+category: Audio
+build-depends: cygport 
+sdesc: "Small library for manipulating Ogg streams in memory (utilities)"
+ldesc: "Rogg is a small library I wrote for manipulating Ogg
+streams in memory."
+skip:
+
+homepage: https://gitlab.xiph.org/xiph/rogg
+license: BSD-2-Clause

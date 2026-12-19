@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgfortran5 libscalapack2.2
+sdesc: "Modern Fortran wrappers around ScaLAPACK routines (runtime)"
+ldesc: "The open source library ScalapackFx provides convenient modern
+Fortran (Fortran 2003) wrappers for the routines of the ScaLAPACK library.
+Currently mostly the routines related to diagonalization are covered."
+external-source: scalapackfx
+

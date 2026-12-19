@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Modern library that provides a C interface for the CPUID opcode (utilities)"
+ldesc: "Modern library that provides a C interface for the CPUID opcode"
+skip:
+
+homepage: https://github.com/x64architecture/libicuid
+license: ISC

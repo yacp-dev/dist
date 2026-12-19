@@ -1,0 +1,6 @@
+category: Libs
+requires: libfixc0 pkg-config
+sdesc: "Simple fix<->fixml<->memory converter (development)"
+ldesc: "Simple fix<->fixml<->memory converter"
+external-source: libfixc
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libuiomux1 pkg-config
+sdesc: "Conflict manager for system resources, including UIO devices (development)"
+ldesc: "UIOMux multiplexes access to named resources, including devices
+which are available via UIO."
+external-source: libuiomux
+

@@ -1,0 +1,7 @@
+category: Audio
+requires: cygwin
+sdesc: "Super fast fixed-point MP3 encoder (runtime)"
+ldesc: "shine is a blazing fast mp3 encoding library implemented in fixed-point
+arithmetic."
+external-source: shine
+

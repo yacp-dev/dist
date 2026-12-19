@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libfftw3-devel libpng-devel python312-numpy
+sdesc: "Fast Fourier Transform library that tries to Keep it Simple, Stupid (utilities)"
+ldesc: "Fast Fourier Transform library that tries to Keep it Simple, Stupid"
+skip:
+
+homepage: https://github.com/mborgerding/kissfft
+license: BSD-3-Clause

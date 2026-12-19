@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libzmq5
+sdesc: "Fortran binding for ZeroMQ (runtime)"
+ldesc: "Fortran binding for ZeroMQ"
+external-source: f77_zmq
+

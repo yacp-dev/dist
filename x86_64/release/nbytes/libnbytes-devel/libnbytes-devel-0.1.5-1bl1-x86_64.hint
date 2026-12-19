@@ -1,0 +1,8 @@
+category: Libs
+requires: libnbytes0 pkg-config
+sdesc: "Library of byte handling functions extracted from Node.js core (development)"
+ldesc: "A library of byte handling functions extracted from Node.js core,
+such as byte swapping, base64 and hex encoding and decoding, string search and
+ASCII conversion, for implementing byte manipulation compatible with Node.js."
+external-source: nbytes
+

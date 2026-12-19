@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Minimal Acyclic Finite-State Automata (runtime)"
+ldesc: "libMAFSA is an implementation of the minimal finit state automaton using as
+storage for dictionaries."
+external-source: libMAFSA
+

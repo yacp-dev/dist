@@ -1,0 +1,6 @@
+category: Libs
+requires: libfastops1 pkg-config
+sdesc: "Vector operations library (development)"
+ldesc: "Vector operations library (development)"
+external-source: fastops
+

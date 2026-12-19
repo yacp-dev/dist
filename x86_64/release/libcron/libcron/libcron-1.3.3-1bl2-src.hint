@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libCatch2-devel libdate-tz-devel
+sdesc: "A C++ scheduling library using cron formatting. (licensing & readmes)"
+ldesc: "libcron is a C++ scheduling library using cron formatting."
+skip:
+
+homepage: https://github.com/PerMalmberg/libcron
+license: MIT

@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin libidn2_0 libjsmn0 libssl3 libunbound8 libyxml0
+sdesc: "Modern asynchronous DNS API (runtime)"
+ldesc: "getdns is a modern asynchronous DNS API. It implements DNS entry
+points from a design developed and vetted by application developers, in an API
+specification. The open source C implementation of getdns is developed and
+maintained in collaboration by NLnet Labs, Sinodun and No Mountain Software.
+This implementation is licensed under the New BSD License."
+external-source: getdns
+

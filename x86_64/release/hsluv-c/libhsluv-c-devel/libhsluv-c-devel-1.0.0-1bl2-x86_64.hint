@@ -1,0 +1,6 @@
+category: Libs
+requires: libhsluv-c1 pkg-config
+sdesc: "C99 implementation of HSLuv (development)"
+ldesc: "This is C implementation of HSLuv (revision 4)."
+external-source: hsluv-c
+

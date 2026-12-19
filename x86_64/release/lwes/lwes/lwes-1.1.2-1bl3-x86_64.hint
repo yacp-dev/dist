@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin liblwes1 perl_base
+sdesc: "Light Weight Event System C library (utilities)"
+ldesc: "The LWES Light Weight Event System is a framework for allowing the exchange of
+information from many machines to many machines in a controlled, platform
+neutral, language neutral way. The exchange of information is done in a
+connectless fashion using multicast or unicast UDP, and using self describing
+data so that any platform or language can translate it to it's local dialect."
+

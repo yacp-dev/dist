@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport libboost-devel libhts-devel
+sdesc: "Structural variant annotation"
+ldesc: "Structural variant annotation"
+skip:
+
+homepage: https://github.com/dellytools/sansa
+license: BSD-3-Clause

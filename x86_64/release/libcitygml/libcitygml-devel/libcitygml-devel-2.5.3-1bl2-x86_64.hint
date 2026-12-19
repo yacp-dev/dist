@@ -1,0 +1,8 @@
+category: Libs
+requires: libcitygml2 libgdal-devel libGLU-devel libxerces-c-devel pkg-config
+sdesc: "C++ CityGML parser for 3D applications (development)"
+ldesc: "CityGML (City Geography Markup Language) is an XML-based schema for
+the modelling and exchange of georeferenced 3D city and landscape models that is
+quickly being adopted on an international level."
+external-source: libcitygml
+

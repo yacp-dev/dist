@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ logging library (runtime)"
+ldesc: "RLog is a flexible message logging facility for C++ programs and
+libraries. It is highly optimized for the case where no log messages are
+output, so that it can be left in production code and enabled on-demand."
+external-source: rlog
+

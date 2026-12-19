@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport autoconf-archive
+sdesc: "Portable filesystem benchmark"
+ldesc: "Blogbench is a portable filesystem benchmark that tries to
+reproduce the load of a real-world busy file server."
+skip:
+
+homepage: https://github.com/jedisct1/Blogbench
+license: ISC

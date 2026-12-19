@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libfftw3-devel libglib2.0-devel libgtk2.0-devel libtiff-devel pkg-config
+sdesc: "Hebrew optical character recognition library (utilities)"
+ldesc: "LibHocr is a GNU Hebrew optical character recognition library. It scans
+document images, improve the image, analyzes the page layout, recognizes the
+characters and outputs the text. The output texts are now editable text, ready
+for your blog, word processor or any other use."
+skip:
+
+homepage: https://sourceforge.net/projects/hocr.berlios/
+license: GPL-3.0-or-later

@@ -1,0 +1,8 @@
+category: Security
+requires: cygwin libglib2.0_0 libintl8 libsqlite3_0 libusb1.0 libuuid1
+sdesc: "Biometric authentication framework (runtime)"
+ldesc: "A biometric identification framework. It provides a unified D-Bus
+interface for applications, used for various kinds of biometric identification
+and authentication."
+external-source: biometric-authentication
+

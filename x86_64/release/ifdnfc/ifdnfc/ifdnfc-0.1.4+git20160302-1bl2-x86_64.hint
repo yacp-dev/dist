@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libnfc5 libpcsclite1
+sdesc: "PC/SC IFD Handler"
+ldesc: "Aim of this project is to bring PC/SC support for all readers
+supported by libnfc."
+

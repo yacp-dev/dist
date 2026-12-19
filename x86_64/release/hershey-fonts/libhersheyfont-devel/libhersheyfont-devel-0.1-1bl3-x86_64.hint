@@ -1,0 +1,6 @@
+category: Libs
+requires: libhersheyfont0 pkg-config
+sdesc: "Hershey vector fonts library, tools, and glyphs (development)"
+ldesc: "Hershey vector fonts library, tools, and glyphs"
+external-source: hershey-fonts
+

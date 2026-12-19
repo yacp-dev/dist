@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libAlembic1.8 libgcc1 libstdc++6
+sdesc: "Open framework for storing and sharing scene data (utilities)"
+ldesc: "Alembic is an open computer graphics interchange framework. Alembic
+distills complex, animated scenes into a non-procedural,
+application-independent set of baked geometric results. This 'distillation' of
+scenes into baked geometry is exactly analogous to the distillation of lighting
+and rendering scenes into rendered image data."
+

@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libncurses-devel
+sdesc: "Cozy fireplace in your terminal"
+ldesc: "Cozy fireplace in your terminal"
+skip:
+
+homepage: https://github.com/Wyatt915/fireplace
+license: MIT

@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libleaconfig0
+sdesc: "Library that provides basic configuration capabilities (utilities)"
+ldesc: "Library that provides basic configuration capabilities"
+

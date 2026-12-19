@@ -1,0 +1,8 @@
+category: Utils
+requires: cygwin libconfig15 libhoel1.4 libjansson4 liborcania2.3 libulfius2.7 libyder1.4
+sdesc: "Backend application webservices for logres and angharad applications"
+ldesc: "Carleon implements an interface to control multiple types of house
+automation services (camera, music, etc.). To add a new service, you have to
+create a library with the proper functions, then place the library in the folder
+specified by modules_path in your configuration file, then restart the program."
+

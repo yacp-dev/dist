@@ -1,0 +1,6 @@
+category: Science
+requires: libxrl-devel libxrmc0 pkg-config
+sdesc: "Monte Carlo simulation of X-ray imaging and spectroscopy experiments (development)"
+ldesc: "Monte Carlo simulation of X-ray imaging and spectroscopy experiments"
+external-source: xrmc
+

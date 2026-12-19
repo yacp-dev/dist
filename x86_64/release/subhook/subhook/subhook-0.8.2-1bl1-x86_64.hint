@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Simple hooking library for C/C++ (licensing & readmes)"
+ldesc: "SubHook is a super-simple hooking library for C and C++ that
+works on Windows, Linux and macOS. It supports x86 only (32-bit and 64-bit)."
+

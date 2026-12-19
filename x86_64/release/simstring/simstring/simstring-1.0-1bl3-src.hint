@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport 
+sdesc: "Fast and simple algorithm for approximate string matching/retrieval"
+ldesc: "SimString is an implementation of a simple and efficient algorithm for
+approximate string matching."
+skip:
+
+homepage: https://www.chokkan.org/software/simstring/
+license: BSD-3-Clause AND Zlib

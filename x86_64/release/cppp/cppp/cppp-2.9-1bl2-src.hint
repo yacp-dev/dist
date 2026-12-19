@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport 
+sdesc: "Partial Preprocessor for C"
+ldesc: "Partial Preprocessor for C"
+skip:
+
+homepage: https://www.muppetlabs.com/~breadbox/software/cppp.html
+license: GPL-2.0-or-later

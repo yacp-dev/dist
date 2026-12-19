@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport 
+sdesc: "Celestial Mechanics and Astronomical Calculation Library (licensing & readmes)"
+ldesc: "libnova is a general purpose, double precision, Celestial Mechanics,
+Astrometry and Astrodynamics library."
+skip:
+
+homepage: https://sourceforge.net/projects/libnova/
+license: LGPL-2.0-or-later

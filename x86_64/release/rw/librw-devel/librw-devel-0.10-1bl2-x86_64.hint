@@ -1,0 +1,6 @@
+category: Libs
+requires: librw0 pkg-config
+sdesc: "Compute rank-width decompositions of graphs (development)"
+ldesc: "Compute rank-width decompositions of graphs"
+external-source: rw
+

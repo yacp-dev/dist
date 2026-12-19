@@ -1,0 +1,8 @@
+category: Libs
+requires: libpinelog0 pkg-config
+sdesc: "Lightweight logging API for C programs (development)"
+ldesc: "Pinelog is a lightweight logging API for C programs that's
+designed to be included in your program source code. Parameters for Pinelog are
+configured at build time by means of preprocessor flags."
+external-source: pinelog
+

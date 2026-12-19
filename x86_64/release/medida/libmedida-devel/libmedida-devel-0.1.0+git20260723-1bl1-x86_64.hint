@@ -1,0 +1,6 @@
+category: Libs
+requires: libmedida0 pkg-config
+sdesc: "Simple metrics library for C++ programs (development)"
+ldesc: "Simple metrics library for C++ programs"
+external-source: medida
+

@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport bison flex libxml2-devel
+sdesc: "Misc tools for newick format"
+ldesc: "Misc tools for newick format"
+skip:
+
+homepage: https://github.com/lindenb/newicktools
+license: Apache-2.0

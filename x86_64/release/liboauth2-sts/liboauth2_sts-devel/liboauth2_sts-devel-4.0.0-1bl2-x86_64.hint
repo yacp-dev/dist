@@ -1,0 +1,7 @@
+category: Libs
+requires: liboauth2-devel liboauth2_sts0 pkg-config
+sdesc: "Generic Security Token Exchange Client functions based on liboauth2 (development)"
+ldesc: "A security token exchange library which allows for exchanging arbitrary
+security tokens by calling into a remote Security Token Service (STS)."
+external-source: liboauth2-sts
+

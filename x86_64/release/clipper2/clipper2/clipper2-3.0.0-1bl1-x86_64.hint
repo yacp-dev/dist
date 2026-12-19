@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Polygon clipping and offsetting library (licensing & readmes)"
+ldesc: "The Clipper2 library performs intersection, union, difference and
+XOR boolean operations on both simple and complex polygons. It also performs
+polygon offsetting."
+

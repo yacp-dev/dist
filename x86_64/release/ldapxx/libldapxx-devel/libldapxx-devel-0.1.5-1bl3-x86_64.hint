@@ -1,0 +1,6 @@
+category: Libs
+requires: libldapxx0 openldap-devel pkg-config libboost-devel
+sdesc: "C++ interface to ldap.h (development)"
+ldesc: "C++ interface to ldap.h"
+external-source: ldapxx
+

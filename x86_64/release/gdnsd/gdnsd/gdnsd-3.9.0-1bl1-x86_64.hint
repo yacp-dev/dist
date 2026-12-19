@@ -1,0 +1,7 @@
+category: Net
+requires: cygwin libev4 libgcc1 libmaxminddb0 libsodium26 liburcu8
+sdesc: "Authoritative DNS Server"
+ldesc: "gdnsd is an Authoritative-only DNS server which does geographic
+(or other sorts of) balancing, redirection, weighting, and
+service-state-conscious failover at the DNS layer."
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Library for handling various encoding, used in PHP's mbstring extension (runtime)"
+ldesc: "This is Libmbfl, a streamable multibyte character code filter and converter
+library."
+external-source: libmbfl
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libsodium26 libstdc++6
+sdesc: "Memory-hard PoW with fast verification (runtime)"
+ldesc: "Memory-hard PoW with fast verification"
+external-source: equihash
+

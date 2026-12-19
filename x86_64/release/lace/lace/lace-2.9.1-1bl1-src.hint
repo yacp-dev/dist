@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Implementation of work-stealing in C (licensing & readmes)"
+ldesc: "Lace is a C framework for fine-grained fork-join parallelism on
+multi-core computers."
+skip:
+
+homepage: https://github.com/trolando/lace
+license: Apache-2.0

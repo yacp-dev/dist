@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Ltsv parser in C89 (licensing & readmes)"
+ldesc: "ltsv (http://ltsv.org/) parser in C89."
+skip:
+
+homepage: https://github.com/9re/ltsv4c
+license: MIT

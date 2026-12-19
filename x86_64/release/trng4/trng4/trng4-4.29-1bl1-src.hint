@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport libCatch2-devel
+sdesc: "Tina's Random Number Generator Library (licensing & readmes)"
+ldesc: "Tina's Random Number Generator Library (TRNG) is a state of the
+art C++ pseudo-random number generator library for sequential and parallel
+Monte Carlo simulations. Its design principles are based on a proposal for an
+extensible random number generator facility, that has become part of the C++11
+standard."
+skip:
+
+homepage: https://github.com/rabauke/trng4
+license: BSD-3-Clause

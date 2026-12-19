@@ -1,0 +1,5 @@
+category: X11
+requires: 
+sdesc: "Gtk+'s widget that simplifies date entry (licensing & readmes)"
+ldesc: "Gtk+ widget that simplifies date input."
+

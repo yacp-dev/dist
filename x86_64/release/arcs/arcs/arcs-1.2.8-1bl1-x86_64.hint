@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libbtllib1 libgcc1 libgomp1 libstdc++6 zlib0
+sdesc: "Scaffold genome sequence assemblies using linked or long read sequencing data"
+ldesc: "Scaffold genome sequence assemblies using linked or long read sequencing data"
+

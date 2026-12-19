@@ -1,0 +1,6 @@
+category: Libs
+requires: libfuzzylite6 pkg-config
+sdesc: "Fuzzy logic control library in C++ (development)"
+ldesc: "Fuzzy logic control library in C++"
+external-source: fuzzylite
+

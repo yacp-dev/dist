@@ -1,0 +1,6 @@
+category: Libs
+requires: libglib2.0-devel libmaitretarot0 libxml2-devel pkg-config
+sdesc: "Backend library for the maitretarot games (development)"
+ldesc: "Backend library for the maitretarot games"
+external-source: libmaitretarot
+

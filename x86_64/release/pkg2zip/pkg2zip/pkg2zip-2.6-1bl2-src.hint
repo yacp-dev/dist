@@ -1,0 +1,10 @@
+category: Archive
+build-depends: cygport 
+sdesc: "Decrypts PlayStation Vita pkg file and packages to zip archive"
+ldesc: "Utility that decrypts PlayStation Vita pkg file and creates zip
+package. Supported pkg files - main application, DLC, patch and PSM files.
+Also supports PSX and PSP pkg files for use with Adrenaline."
+skip:
+
+homepage: https://github.com/lusid1/pkg2zip
+license: Unlicense

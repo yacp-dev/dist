@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport libcfitsio-devel
+sdesc: "Resample and coadd astronomical FITS images"
+ldesc: "SWarp is a program that resamples and co-adds together FITS images using any
+arbitrary astrometric projection defined in the WCS standard."
+skip:
+
+homepage: https://github.com/astromatic/swarp
+license: GPL-3.0-or-later AND LGPL-2.0-or-later

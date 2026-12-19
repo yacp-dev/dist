@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libstdc++6
+sdesc: "Vector operations library (runtime)"
+ldesc: "Vector operations library (runtime)"
+external-source: fastops
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libHSPlasma0 libstdc++6 python312
+sdesc: "Cross-platform Plasma data and network library (python312 bindings)"
+ldesc: "libHSPlasma, the universal Plasma Game Engine library!"
+external-source: libhsplasma
+

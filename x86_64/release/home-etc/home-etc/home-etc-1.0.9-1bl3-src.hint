@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "HOME-ETC support programs and scripts (utilities)"
+ldesc: "HOME-ETC is an idea to keep configuration files in a subdirectory specified by
+user, instead of its home directory. This package provides support for it."
+skip:
+
+homepage: https://ftp.pld-linux.org/people/siefca/
+license: LGPL-2.0-or-later AND GFDL-1.2-no-invariants-or-later

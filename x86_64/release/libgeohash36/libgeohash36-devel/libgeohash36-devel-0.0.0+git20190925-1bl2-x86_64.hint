@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeohash36_0 pkg-config
+sdesc: "C implementation of Geohash-36 (development)"
+ldesc: "C implementation of Geohash-36"
+external-source: libgeohash36
+

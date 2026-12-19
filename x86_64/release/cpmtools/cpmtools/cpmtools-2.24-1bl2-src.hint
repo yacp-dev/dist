@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport libdsk-devel libncurses-devel
+sdesc: "Tools to access CP/M file systems"
+ldesc: "This package allows to access CP/M file systems similar to the
+well-known mtools package, which accesses MSDOS file systems. I use it for file
+exchange with a Z80-PC simulator, but it works on floppy devices as well."
+skip:
+
+homepage: https://www.moria.de/~michael/cpmtools/
+license: GPL-3.0-or-later

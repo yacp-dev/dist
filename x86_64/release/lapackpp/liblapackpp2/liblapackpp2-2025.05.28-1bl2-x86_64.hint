@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 liblapack0 libstdc++6
+sdesc: "C++ API for the Linear Algebra PACKage (runtime)"
+ldesc: "C++ API for the Linear Algebra PACKage"
+external-source: lapackpp
+

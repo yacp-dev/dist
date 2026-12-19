@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Easy and fast C++11 logging library (licensing & readmes)"
+ldesc: "logg is an easy and fast logging library for C++11. It logs to
+standard output with optional colors and can save the log to a file."
+

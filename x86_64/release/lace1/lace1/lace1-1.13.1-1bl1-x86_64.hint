@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Implementation of work-stealing in C (1.x) (licensing & readmes)"
+ldesc: "Lace is a C framework for fine-grained fork-join parallelism on
+multi-core computers."
+

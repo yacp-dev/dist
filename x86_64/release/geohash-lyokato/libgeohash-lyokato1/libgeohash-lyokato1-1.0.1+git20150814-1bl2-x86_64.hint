@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "GeoHash C Library (runtime)"
+ldesc: "GeoHash C Library"
+external-source: geohash-lyokato
+

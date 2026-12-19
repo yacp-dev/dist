@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libsixel1
+sdesc: "Lightweight, fast implementation of DEC SIXEL graphics codec (utilities)"
+ldesc: "This package provides encoder/decoder implementation for DEC SIXEL
+graphics, and some converter programs."
+

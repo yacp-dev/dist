@@ -1,0 +1,7 @@
+category: Libs
+requires: libgaiagraphics1 pkg-config
+sdesc: "Graphics canvas for GIS rendering (development)"
+ldesc: "libgaiagraphics is an open source library supporting common-utility raster
+handling methods."
+external-source: libgaiagraphics
+

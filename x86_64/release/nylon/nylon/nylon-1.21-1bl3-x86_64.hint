@@ -1,0 +1,7 @@
+category: Net
+requires: cygwin libevent2.1_7
+sdesc: "Lightweight SOCKS proxy server"
+ldesc: "nylon is a proxy server, developed on OpenBSD. It supports SOCKS
+version 4 and 5, as well as a mirror mode so that services can be mirrored
+directly."
+

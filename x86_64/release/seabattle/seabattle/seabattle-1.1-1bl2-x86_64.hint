@@ -1,0 +1,5 @@
+category: Games
+requires: cygwin libncursesw10
+sdesc: "Text console curses sea battle game"
+ldesc: "Text console curses sea battle game"
+

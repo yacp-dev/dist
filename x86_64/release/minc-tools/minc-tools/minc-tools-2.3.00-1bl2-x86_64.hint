@@ -1,0 +1,5 @@
+category: Science
+requires: bash cygwin libminc5.3.0 libnetcdf22 libnifti2 perl_base
+sdesc: "Collection of tools that work on MINC format images"
+ldesc: "Collection of tools that work on MINC format images"
+

@@ -1,0 +1,7 @@
+category: Database
+requires: cygwin libiconv2
+sdesc: "Converter of XBase/FoxPro tables to PostgreSQL"
+ldesc: "PgDBF is a program for converting XBase databases - particularly
+FoxPro tables with memo files - into a format that PostgreSQL can directly
+import."
+

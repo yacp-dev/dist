@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libQt5Core5 libQt5Gui5 libstdc++6
+sdesc: "Implements the Protocol used to connect to BlackMagic ATEM switches (runtime)"
+ldesc: "libqatemcontrol implements the protocol used to connect to
+BlackMagic ATEM switches."
+external-source: libqatemcontrol
+

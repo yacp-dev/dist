@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Realtime safe OSC Messaging (licensing & readmes)"
+ldesc: "A realtime safe library for handling OSC messages."
+

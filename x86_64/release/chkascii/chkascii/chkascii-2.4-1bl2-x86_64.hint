@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libstdc++6
+sdesc: "Check an ASCII text file for invalid characters"
+ldesc: "Check an ASCII text file for invalid characters"
+

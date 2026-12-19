@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport 
+sdesc: "Simple unit tester for C/C++"
+ldesc: "A simple unit tester for C (or C++ as well) on Linux."
+skip:
+
+homepage: https://sourceforge.net/projects/outo/
+license: LGPL-2.1-or-later

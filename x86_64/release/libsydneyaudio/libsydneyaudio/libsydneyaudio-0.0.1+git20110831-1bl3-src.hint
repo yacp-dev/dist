@@ -1,0 +1,11 @@
+category: Audio
+build-depends: cygport 
+sdesc: "Sydneyaudio abstraction library (licensing & readmes)"
+ldesc: "The idea is to have a powerful, but easy to use cross-platform API
+for PCM audio capture and playback. So it would sit right on top of ALSA,
+pulseaudio, OSS, ... and abstract away all hardware-related complexity (e.g.
+having to check whether a card supports XYZ on ALSA before using it)."
+skip:
+
+homepage: https://gitlab.xiph.org/xiph/libsydneyaudio
+license: MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later

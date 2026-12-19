@@ -1,0 +1,6 @@
+category: Libs
+requires: librtosc0 pkg-config
+sdesc: "Realtime safe OSC Messaging (development)"
+ldesc: "A realtime safe library for handling OSC messages."
+external-source: rtosc
+

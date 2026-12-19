@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libtoxcore2
+sdesc: "Extension library for tox (runtime)"
+ldesc: "Extension library for tox"
+external-source: toxext
+

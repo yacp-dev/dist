@@ -1,0 +1,9 @@
+category: Libs
+requires: libcapnp1.6.1 libssl-devel pkg-config
+sdesc: "Cap'n Proto serialization/RPC system (development)"
+ldesc: "Cap'n Proto is an insanely fast data interchange format and
+capability-based RPC system. Think JSON, except binary. Or think Protocol
+Buffers, except faster. In fact, in benchmarks, Cap'n Proto is INFINITY TIMES
+faster than Protocol Buffers."
+external-source: capnproto
+

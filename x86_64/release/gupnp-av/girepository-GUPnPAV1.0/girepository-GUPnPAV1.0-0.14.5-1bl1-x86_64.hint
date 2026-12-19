@@ -1,0 +1,7 @@
+category: Net
+requires: girepository-GLib2.0 girepository-x11 libglib2.0-devel libgupnp-av1.0_3
+sdesc: "GObject-based AV specific UPnP library (GObject Introspection data)"
+ldesc: "GUPnP A/V is a small utility library that aims to ease the handling
+and implementation of UPnP A/V profiles."
+external-source: gupnp-av
+

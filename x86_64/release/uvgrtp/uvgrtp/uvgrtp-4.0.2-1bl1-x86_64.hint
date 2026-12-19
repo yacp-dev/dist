@@ -1,0 +1,9 @@
+category: Net
+requires: 
+sdesc: "An open-source library for RTP/SRTP media delivery (licensing & readmes)"
+ldesc: "uvgRTP is a Real-Time Transport Protocol (RTP) library written in
+C++ with a focus on simple to use and high-efficiency media delivery over the
+Internet. It features built-in support for transporting VVC, HEVC, AVC encoded
+video, V3C volumetric video, and Opus encoded audio, as well as end-to-end
+encrypted media delivery using SRTP and ZRTP."
+

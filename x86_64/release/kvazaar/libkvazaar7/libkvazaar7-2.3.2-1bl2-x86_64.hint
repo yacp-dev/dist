@@ -1,0 +1,6 @@
+category: Video
+requires: cygwin
+sdesc: "Open-source HEVC encoder (runtime)"
+ldesc: "Open-source HEVC encoder"
+external-source: kvazaar
+

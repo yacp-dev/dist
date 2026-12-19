@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libglib2.0-devel libgstinterfaces1.0-devel libgstreamer1.0-devel yasm
+sdesc: "Scalable Video Technology for HEVC (utilities)"
+ldesc: "The Scalable Video Technology for HEVC Encoder (SVT-HEVC Encoder)
+is an HEVC-compliant encoder library core that achieves excellent
+density-quality tradeoffs, and is highly optimized for Intel® Xeon™ Scalable
+Processor and Xeon™ D processors."
+skip:
+
+homepage: https://github.com/OpenVisualCloud/SVT-HEVC
+license: BSD-2-Clause-Patent AND BSD-3-Clause AND MIT AND LGPL-2.1-or-later

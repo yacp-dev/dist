@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libiksemel4 python312
+sdesc: "Fast and portable XML parser and Jabber protocol library (python bindings)"
+ldesc: "An XML parser library designed for Jabber applications. It provides
+SAX and DOM APIs and is coded in ANSI C, thus highly portable."
+external-source: iksemel
+

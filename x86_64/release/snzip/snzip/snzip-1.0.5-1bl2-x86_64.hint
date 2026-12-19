@@ -1,0 +1,9 @@
+category: Archive
+requires: cygwin libgcc1 libsnappy1 libstdc++6
+sdesc: "Compression/decompression tool based on snappy"
+ldesc: "Snzip is one of command line tools using snappy. This supports
+several file formats; framing-format, old framing-format, hadoop-snappy format,
+raw format and obsolete three formats used by snzip, snappy-java and
+snappy-in-java before official framing-format was defined. The default format is
+framing-format."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libchronic1.0_0
+sdesc: "Small C library capable of parsing and altering Mach-O binaries (runtime)"
+ldesc: "Small C library capable of parsing and altering Mach-O binaries"
+external-source: libmacho
+

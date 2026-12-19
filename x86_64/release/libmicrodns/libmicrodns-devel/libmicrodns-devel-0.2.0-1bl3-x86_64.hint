@@ -1,0 +1,6 @@
+category: Libs
+requires: libmicrodns1 pkg-config
+sdesc: "Minimal mDNS resolver library (development)"
+ldesc: "Minimal mDNS resolver (and announcer) library."
+external-source: libmicrodns
+

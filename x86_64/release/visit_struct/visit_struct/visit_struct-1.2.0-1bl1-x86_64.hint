@@ -1,0 +1,8 @@
+category: Devel
+requires: 
+sdesc: "A miniature library for struct-field reflection in C++"
+ldesc: "visit_struct is a header-only library providing structure visitors for C++11
+and C++14. It lets a program iterate over the members of a registered struct
+and apply a visitor to them, for example to serialize, deserialize or print
+them."
+

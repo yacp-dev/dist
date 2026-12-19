@@ -1,0 +1,6 @@
+category: Science
+requires: libmsym0.2 pkg-config
+sdesc: "C library dealing with point group symmetry in molecules (development)"
+ldesc: "libmsym is a C library dealing with point group symmetry in molecules."
+external-source: libmsym
+

@@ -1,0 +1,9 @@
+category: Libs
+requires: liberfa1 pkg-config
+sdesc: "Essential Routines for Fundamental Astronomy (development)"
+ldesc: "This is the source code repository for ERFA (Essential Routines for
+Fundamental Astronomy). ERFA is a C library containing key algorithms for
+astronomy, and is based on the SOFA library published by the International
+Astronomical Union (IAU)."
+external-source: erfa
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libcurl4 libferite1
+sdesc: "Ferite curl module"
+ldesc: "This is the ferite interface to the CURL library."
+

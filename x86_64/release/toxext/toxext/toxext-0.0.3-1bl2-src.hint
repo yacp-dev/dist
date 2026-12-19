@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libtoxcore-devel
+sdesc: "Extension library for tox (licensing & readmes)"
+ldesc: "Extension library for tox"
+skip:
+
+homepage: https://github.com/toxext/toxext
+license: GPL-3.0-or-later

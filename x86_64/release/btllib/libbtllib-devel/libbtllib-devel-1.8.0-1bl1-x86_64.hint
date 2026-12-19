@@ -1,0 +1,6 @@
+category: Libs
+requires: libbtllib1 pkg-config
+sdesc: "Bioinformatics Technology Lab common code library (development)"
+ldesc: "Bioinformatics Technology Lab common code library"
+external-source: btllib
+

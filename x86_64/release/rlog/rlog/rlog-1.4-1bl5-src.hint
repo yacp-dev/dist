@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C++ logging library (licensing & readmes)"
+ldesc: "RLog is a flexible message logging facility for C++ programs and
+libraries. It is highly optimized for the case where no log messages are
+output, so that it can be left in production code and enabled on-demand."
+skip:
+
+homepage: https://github.com/vgough/rlog
+license: LGPL-2.1-or-later

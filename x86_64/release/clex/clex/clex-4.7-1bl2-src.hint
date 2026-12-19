@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libncurses-devel
+sdesc: "CLEX File Manager"
+ldesc: "CLEX File Manager"
+skip:
+
+homepage: https://github.com/xitop/clex
+license: GPL-2.0-or-later

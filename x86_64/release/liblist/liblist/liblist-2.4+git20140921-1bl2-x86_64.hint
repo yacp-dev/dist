@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Generic C Linked-List Library (licensing & readmes)"
+ldesc: "liblist provides a simple abstraction around doubly-linked lists."
+

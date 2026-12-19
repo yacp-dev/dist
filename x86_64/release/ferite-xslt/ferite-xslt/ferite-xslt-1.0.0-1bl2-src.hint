@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport ferite libferite-devel libpcre-devel libxml2-devel libxslt-devel
+sdesc: "Ferite xslt module"
+ldesc: "It allows you to apply xslt transforms to the trees created using
+the ferite supplied xml module."
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/
+license: BSD-3-Clause

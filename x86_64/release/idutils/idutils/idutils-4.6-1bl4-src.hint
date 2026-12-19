@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport gettext-devel libintl-devel
+sdesc: "Fast, high-capacity, identifier database tool"
+ldesc: "An 'ID database' is a binary file containing a list of file names,
+a list of tokens, and a sparse matrix indicating which tokens appear in which
+files."
+skip:
+
+homepage: https://www.gnu.org/software/idutils/
+license: GPL-3.0-or-later

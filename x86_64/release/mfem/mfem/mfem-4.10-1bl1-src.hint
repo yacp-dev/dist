@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libginkgo-devel libgnutls-devel libklu-devel liblapack-devel libmetis-devel libnetcdf-devel libRAJA-devel libumfpack-devel zlib-devel libhdf5-devel libmpfr-devel
+sdesc: "Lightweight, general, scalable C++ library for finite element methods (licensing & readmes)"
+ldesc: "MFEM is a modular parallel C++ library for finite element methods.
+Its goal is to enable high-performance scalable finite element discretization
+research and application development on a wide variety of platforms, ranging
+from laptops to supercomputers."
+skip:
+
+homepage: https://github.com/mfem/mfem
+license: BSD-3-Clause AND BSD-2-Clause AND MIT AND Zlib

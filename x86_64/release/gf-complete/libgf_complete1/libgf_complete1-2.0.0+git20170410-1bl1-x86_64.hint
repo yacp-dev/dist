@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Comprehensive Library for Galois Field Arithmetic (runtime)"
+ldesc: "Comprehensive Library for Galois Field Arithmetic"
+external-source: gf-complete
+

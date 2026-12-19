@@ -1,0 +1,6 @@
+category: Libs
+requires: libopenobex2 libusb1.0-devel pkg-config
+sdesc: "Free implementation of the Object Exchange protocol (development)"
+ldesc: "Free implementation of the Object Exchange protocol"
+external-source: openobex
+

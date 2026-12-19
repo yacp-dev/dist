@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Structured Query Object Notation (licensing & readmes)"
+ldesc: "The purpose of SQON is simple: to make interaction with SQL
+databases as easy as any JSON API. So many languages interact flawlessly with
+JSON for data transfer as well as (clearly) object notation."
+

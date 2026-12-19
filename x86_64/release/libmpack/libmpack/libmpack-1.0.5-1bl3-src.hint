@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple implementation of msgpack in C (licensing & readmes)"
+ldesc: "libmpack is a small binary serialization/RPC library that implements both the
+msgpack and msgpack-rpc specifications."
+skip:
+
+homepage: https://github.com/libmpack/libmpack
+license: MIT

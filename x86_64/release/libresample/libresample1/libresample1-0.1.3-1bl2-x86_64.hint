@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Real-time library for audio sampling rate conversion (runtime)"
+ldesc: "Real-time library for audio sampling rate conversion"
+external-source: libresample
+

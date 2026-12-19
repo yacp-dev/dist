@@ -1,0 +1,6 @@
+category: Libs
+requires: librtp0 pkg-config
+sdesc: "Library for RTP (Real Time Protocol, RFC 1889) used by gnome-o-phone (development)"
+ldesc: "Library for RTP (Real Time Protocol, RFC 1889) used by gnome-o-phone"
+external-source: librtp
+

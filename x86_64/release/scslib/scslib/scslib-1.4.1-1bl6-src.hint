@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgmp-devel libmpfr-devel
+sdesc: "Software Carry-Save Multiple-Precision Library (utilities)"
+ldesc: "Software Carry-Save (SCS) Library, a fast and lightweight
+multiple-precision library."
+skip:
+
+homepage: https://www.ens-lyon.fr/LIP/Arenaire/Ware/SCSLib/
+license: LGPL-2.1-or-later

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C library that exports various synchronization primitives (licensing & readmes)"
+ldesc: "nsync is a C library that exports various synchronization
+primitives."
+skip:
+
+homepage: https://github.com/google/nsync
+license: Apache-2.0

@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin
+sdesc: "Align an expressed DNA sequence with a genomic sequence, allowing for introns"
+ldesc: "sim4 is a similarity-based tool for aligning an expressed DNA sequence (EST,
+cDNA, mRNA) with a genomic sequence for the gene. It also detects end matches
+when the two input sequences overlap at one end (i.e., the start of one
+sequence overlaps the end of the other)."
+

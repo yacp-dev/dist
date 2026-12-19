@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport python3 zlib-devel
+sdesc: "Quality filtering of long noisy DNA sequencing reads"
+ldesc: "Quality filtering of long noisy DNA sequencing reads"
+skip:
+
+homepage: https://github.com/rrwick/Filtlong
+license: GPL-3.0-or-later AND MIT

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libcairo-devel libedit-devel libglib2.0-devel libX11-devel gnome-common intltool flex check
+sdesc: "PostScript rendering library (utilities)"
+ldesc: "Hieroglyph is a PostScript rendering library with the own
+PostScript interpreter, supporting the pluggable I/O devices and the
+extensions."
+skip:
+
+homepage: https://gitlab.freedesktop.org/archived-projects/hieroglyph
+license: LGPL-2.1-or-later

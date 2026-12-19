@@ -1,0 +1,6 @@
+category: Libs
+requires: bash
+sdesc: "HOME-ETC support programs and scripts (utilities)"
+ldesc: "HOME-ETC is an idea to keep configuration files in a subdirectory specified by
+user, instead of its home directory. This package provides support for it."
+

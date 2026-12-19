@@ -1,0 +1,9 @@
+category: Video
+requires: cygwin libdvdread8
+sdesc: "Tool to copy DVD VOBs to hard disk"
+ldesc: "Copies DVD .vob files to harddisk and merges them into file(s)
+with the name extracted from the DVD. Checks for sufficient free space on the
+destination drive and compares the copied size to the size on DVD in case
+something went wrong. Can also mirror the DVD movie content and copy single
+specified files."
+

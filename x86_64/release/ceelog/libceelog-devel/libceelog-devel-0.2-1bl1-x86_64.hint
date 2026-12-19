@@ -1,0 +1,8 @@
+category: Libs
+requires: libceelog0 libglib2.0-devel libjson-c-devel libpcre-devel pkg-config
+sdesc: "Tool for receiving, filtering and searching CEE/Lumberjack logs (development)"
+ldesc: "The ceelog project provides libceelog, a library for receiving,
+filtering and searching a stream or log of CEE/Lumberjack syslog records, and
+an associated command-line tool, named ceelog."
+external-source: ceelog
+

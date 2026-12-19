@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libavahi-client-devel libusb1.0-devel
+sdesc: "Compliant implementation of the VISA standard (licensing & readmes)"
+ldesc: "LibreVISA aims to be a compliant implementation of the VISA
+standard in a free software library."
+skip:
+
+homepage: https://web.archive.org/web/20210508121637/http://www.librevisa.org/
+license: GPL-3.0-or-later

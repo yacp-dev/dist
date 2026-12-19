@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Collection of C++ and CMake utility libraries (licensing & readmes)"
+ldesc: "Collection of C++ and CMake utility libraries"
+

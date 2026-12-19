@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Regular expressions library forked from Oniguruma (runtime)"
+ldesc: "Onigmo is a regular expressions library forked from Oniguruma."
+external-source: onigmo
+

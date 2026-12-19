@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libconfuse1 libsqlite3_0 libssl1.0 libuuid1
+sdesc: "Library for secure logging (runtime)"
+ldesc: "libsklog is a library for C language which allows to perform secure
+remote logging following the schema defined by B.Schneier and J.Kelsey in
+Secure Audit Logs to Support Computer Forensics."
+external-source: libsklog
+

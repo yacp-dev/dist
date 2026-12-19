@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgcc1 libhdf5_320 libmoab5 libnetcdf22 libstdc++6
+sdesc: "Mesh-Oriented datABase (utilities)"
+ldesc: "The Mesh-Oriented datABase (MOAB) is a component for representing and
+evaluating mesh data."
+

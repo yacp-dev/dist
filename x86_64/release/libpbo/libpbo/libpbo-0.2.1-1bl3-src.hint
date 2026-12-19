@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library to work with Arma PBO files (utilities)"
+ldesc: "Library to work with Arma PBO files"
+skip:
+
+homepage: https://github.com/Learath2/libpbo
+license: BSD-3-Clause

@@ -1,0 +1,9 @@
+category: Utils
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Bitcoin Address Prefix Finder"
+ldesc: "VanitySearch is a bitcoin address prefix finder. If you want to
+generate safe private keys, use the -s option to enter your passphrase which
+will be used for generating a base key as for BIP38 standard (VanitySeacrh.exe
+-s 'My PassPhrase' 1MyPrefix). You can also use VanitySeacrh.exe -ps 'My
+PassPhrase' which will add a crypto secure seed to your passphrase."
+

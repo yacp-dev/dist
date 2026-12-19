@@ -1,0 +1,6 @@
+category: Archive
+requires: cygwin libbz2_1 libdeflate0 libgcc1 libstdc++6 libzopfli1 zlib0
+sdesc: "Collection of recompression utilities"
+ldesc: "AdvanceCOMP is a collection of recompression utilities for your
+.ZIP archives, .PNG snapshots, .MNG video clips and .GZ files."
+

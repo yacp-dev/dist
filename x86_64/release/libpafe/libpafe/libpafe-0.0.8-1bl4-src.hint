@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libusb1.0-devel
+sdesc: "Library to access FeliCa with SONY PaSoRi (utilities)"
+ldesc: "Library to access FeliCa with SONY PaSoRi"
+skip:
+
+homepage: https://web.archive.org/web/20250729082640/http://hito.music.coocan.jp/pasori/libpafe.html
+license: GPL-2.0-or-later

@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport libyajl-devel libyaml-devel
+sdesc: "Convert JSON to YAML"
+ldesc: "Convert JSON to YAML"
+skip:
+
+homepage: https://codeberg.org/sjmulder/json-yaml
+license: BSD-2-Clause

@@ -1,0 +1,5 @@
+category: Archive
+requires: cygwin libarchive13 liblzma5
+sdesc: "Parallel, indexed xz compressor"
+ldesc: "Pixz (pronounced 'pixie') is a parallel, indexing version of XZ"
+

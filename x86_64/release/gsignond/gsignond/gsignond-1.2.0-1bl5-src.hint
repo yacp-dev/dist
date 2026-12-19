@@ -1,0 +1,11 @@
+category: Security
+build-depends: cygport gobject-introspection libglib2.0-devel libsqlite3-devel vala
+sdesc: "SignOn Daemon (GLib) (licensing & readmes)"
+ldesc: "The GSignOn daemon is a D-Bus service which performs user
+authentication on behalf of its clients. There are currently authentication
+plugins for OAuth 1.0 and 2.0, SASL, Digest-MD5, and plain username/password
+combination."
+skip:
+
+homepage: https://gitlab.com/accounts-sso/gsignond
+license: LGPL-2.1-or-later

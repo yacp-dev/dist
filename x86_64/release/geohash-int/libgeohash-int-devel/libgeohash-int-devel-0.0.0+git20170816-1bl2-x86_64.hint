@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeohash-int0 pkg-config
+sdesc: "Fast C99 GeoHash library (development)"
+ldesc: "A fast C99 geohash library which only provide int64 as hash result."
+external-source: geohash-int
+

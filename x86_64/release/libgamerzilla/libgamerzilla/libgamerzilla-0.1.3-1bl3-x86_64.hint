@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgamerzilla0
+sdesc: "Library for updating trophy information in hubzilla (utilities)"
+ldesc: "Library for updating trophy information in hubzilla"
+
