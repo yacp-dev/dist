@@ -41,3 +41,4 @@ prime_server	prime-server
 sdb	sdb-hashtable
 libvips	vips
 libspatialindex	spatialindex
+rnnoise	rnnoise-xiph
