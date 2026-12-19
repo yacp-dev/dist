@@ -10,7 +10,10 @@
 # Usage:
 #   detect_existing_branch.sh --repo yacp-dev/ports --package foo --version 1.2.3
 # Output: prints the branch name if it exists, and if GITHUB_OUTPUT is
-# set, appends `branch=<name>` there; prints nothing (exit 0) if not.
+# set, appends `branch=<name>` there; prints nothing (exit 0) if not. Any
+# other API failure (server error, rate limit, bad token, no access to the
+# repository) exits 1: taking it for "no branch" would bump afresh over one
+# that exists.
 
 set -euo pipefail
 
@@ -33,12 +36,16 @@ done
 
 branch="dorgann/${package}-${version}"
 
-if gh api "repos/$repo/branches/$branch" >/dev/null 2>&1; then
+if error=$(gh api "repos/$repo/branches/$branch" 2>&1 >/dev/null); then
   echo "Found existing branch $branch -- switching to branch-rebuild mode" >&2
   echo "$branch"
   if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
     echo "branch=$branch" >> "$GITHUB_OUTPUT"
   fi
-else
+# A repository the token can't see is a 404 too, but says "Not Found".
+elif [[ "$error" == *"Branch not found (HTTP 404)"* ]]; then
   echo "No existing branch $branch -- proceeding with a fresh bump" >&2
+else
+  echo "::error::Could not check for branch $branch in $repo: $error" >&2
+  exit 1
 fi
