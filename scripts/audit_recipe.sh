@@ -127,6 +127,11 @@
 
 set -uo pipefail # NOT -e: greps finding nothing are the common case here
 
+# CI's Cygwin bash (5.2.21) hangs on a here-string just over 64 KiB, as a
+# check log's body can be; in bash 5.0 mode it goes through a temp file.
+# Exported for the child bash the Check section runs in.
+export BASH_COMPAT=50
+
 dir=""
 cygport_file=""
 check_outcome=""
