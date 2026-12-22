@@ -574,6 +574,13 @@ normally fine as they are):
   `.pc` yacp-dev writes itself" (Step 4), same contents, the file and its
   `SRC_URI` entry dropped, in one commit, `<pkg>-<ver> (write <pkg>.pc
   from CMakeLists.txt)`. A `.pc.in` upstream ships stays as it is.
+- **meson build directory** — `inherit meson` recipes build in
+  `${S}/_build.${CHOST}`, not `${S}/${CHOST}` (older `meson.cygclass`
+  used `${S}/${CHOST}`, so existing `src_test()`/`src_install()` hooks on
+  a rebuild often fail with `No such file or directory`). `recipe_lint.sh`
+  flags `${S}/${CHOST}` in a meson recipe; update it to
+  `${S}/_build.${CHOST}` before dispatching (`<pkg>-<ver> (fix meson
+  build dir in src_test)`).
 - **Recipe lint** — `== Recipe lint ==` runs dorgann's
   `scripts/audit/recipe_lint.sh`, the same checks as Audit recipe's
   `== Recipe ==` section, so each `WARNING:` there would come back after
@@ -905,7 +912,9 @@ Run: <run URL>
 Keep what a diagnostic run confirmed apart from what was only read off
 the log. Don't describe fixes already made on the branch (they belong in
 the commit messages and the PR description), and don't mention upstream
-issues or suggest reporting upstream.
+issues or suggest reporting upstream. Never write `#` before a test number
+(e.g., write `Test 629` or `Tests 630–785`, not `#629` or `#630–#785`),
+because GitHub turns `#N` into a link to an unrelated PR or issue.
 
 ### Empty test suite
 

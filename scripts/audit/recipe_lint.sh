@@ -18,6 +18,8 @@
 #     PYTHON_WHEEL_VERSIONS on the line before the inherit, the
 #     python3-<name> meta package dropped from PKG_NAMES, the Cygwin
 #     README installed in src_install, usr/share/doc/Cygwin in a CONTENTS
+#   - a meson recipe references ${S}/${CHOST} (old meson.cygclass layout)
+#     instead of ${S}/_build.${CHOST}
 #   - src_install runs rm/cp/mv/mkdir/rmdir without `verbose`
 #   - the .src.patch adds a line with the version in it (the bump doesn't
 #     touch it, so it goes stale silently)
@@ -208,6 +210,16 @@ if (defined $inherit_wheel) {
     $w0++;
   }
   ok_("Recipe: python-wheel recipe follows yacp's rules") unless $w0;
+}
+
+# meson build directory.
+if (grep { $lines[$_] =~ /^inherit\b.*\bmeson\b/ } 0 .. $#lines) {
+  my @old_meson = grep { code($lines[$_ - 1]) =~ m{\$\{?S\}?/\$\{?CHOST\}?\b} } 1 .. @lines;
+  if (@old_meson) {
+    warn_("meson: build directory is \${S}/_build.\${CHOST}, not \${S}/\${CHOST} (line " . join(", ", @old_meson) . ")");
+  } else {
+    ok_("Recipe: meson build directory is not \${S}/\${CHOST}");
+  }
 }
 
 # verbose in src_install.
