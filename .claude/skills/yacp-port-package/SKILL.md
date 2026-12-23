@@ -471,12 +471,13 @@ normally fine as they are):
   `*_CONTENTS`/`*_SUMMARY` variables (the ABI bump fix in Step 4). If the
   DLL isn't pinned (`a runtime package's DLL isn't pinned`), pin it to
   `usr/bin/cyg*-N.dll` in its own commit, `<pkg>-<ver> (pin SOVERSION in
-  runtime CONTENTS)`. An override in the recipe or `.src.patch` (e.g.
-  `-DSOVERSION=`) where upstream now sets its own is worth dropping in
-  favor of upstream's. If you can't tell the new number with confidence,
-  leave the name as it is: with the DLL pinned, a wrong guess fails
-  `cygport package` with "Packages are missing files", which says which
-  DLL it built.
+  runtime CONTENTS)`. Follow upstream's SOVERSION: drop an override in
+  the recipe or `.src.patch` (e.g. `-DSOVERSION=`) where upstream sets its
+  own, and rename the runtime package after upstream's number, first
+  checking that nothing in ports or on dist depends on the old name. If
+  you can't tell the new number with confidence, leave the name as it is:
+  with the DLL pinned, a wrong guess fails `cygport package` with
+  "Packages are missing files", which says which DLL it built.
 - **LICENSE** — anything `MISSING`, or a `LICENSE_URI` that isn't in the
   new source → see "Missing LICENSE" below. Each license text listed
   with `LICENSE lacks` (usually a vendored library's, under `3rdparty/`,
@@ -502,7 +503,9 @@ normally fine as they are):
     the old package stays in dist) and pin its CONTENTS to
     `usr/lib/python3.N` (log4cplus in ports), in its own commit,
     `<pkg>-<ver> (switch to python3)`. A build on the old Python goes
-    green, so no run would point it out.
+    green, so no run would point it out. A branch that already existed
+    gets no preflight: compare its `pythonXY-*` entries by hand with what
+    curr's `python3-devel` depends on (the default moves over time).
   - **Pure Python packages (`inherit python-wheel`)** → yacp builds only
     the newest default Python (currently 3.12), with no virtual
     meta-package: follow "In a pure Python package" under "Where things
@@ -669,7 +672,9 @@ Otherwise pass `-f changelog_message="Fix <what>"` on every dispatch,
 since each run writes the README's entry anew. Keep it short, in the
 style of ports' READMEs (`Fix uvwasi.pc`, `Fix *.cmake`). Fixes the
 preflight makes on its own (unused `-D` variables, LICENSE) don't
-change the packages and leave the message alone.
+change the packages and leave the message alone. A version update keeps
+the automatic `Version bump.`: pass no `changelog_message`, even when the
+branch also fixes a `.pc` or `REQUIRES`.
 
 Always pass `--wait` to `dispatch_build.sh` / `rerun_run.sh` and run that
 single command in the background (with `WaitMsBeforeAsync` ~5000 ms,
@@ -1058,8 +1063,12 @@ would go (after `DESCRIPTION`, separated by a blank line) explaining why
 it cannot be expressed in SPDX (and when you determine this, add the
 comment right away — before dispatching if found in preflight, or as
 `<pkg>-<ver> (document missing LICENSE)`), and tell the user what you
-found. When the license is clear but the source lacks a standalone license
-file, use the SPDX website URL above rather than leaving it out or
+found, with a recommendation: see how other distros label it (Debian's
+`copyright`, Gentoo's `LICENSE`, Repology, AUR) and what `LicenseRef-*`
+ports already uses, and propose a `LICENSE`/`LICENSE_SPDX` (a license
+specific to one package: `LicenseRef-<pkg>`). The user decides before it
+is committed. When the license is clear but the source lacks a standalone
+license file, use the SPDX website URL above rather than leaving it out or
 pointing to a code or build file.
 A license that forbids redistributing binaries (non-commercial only, "may
 not be redistributed without approval") also needs `YACP_NO_REDISTRIBUTE=1`
@@ -1179,7 +1188,9 @@ Edit only files under the package directory. Common fixes:
   saying in the report, since publishing it is then the fix.
 - **Runtime dependency / `REQUIRES`** wrong → fix `REQUIRES`.
 - **ABI bump** (`libfoo1.so` → `libfoo2`, file list mismatches) → rename the
-  `PKG_NAMES` entry and its `*_CONTENTS`/`*_SUMMARY` variables.
+  `PKG_NAMES` entry and its `*_CONTENTS`/`*_SUMMARY` variables. A renamed
+  subpackage, for this or any other reason, gets no `OBSOLETES`: the old
+  package stays in dist, and its absence isn't a question for the report.
 - **`cygport package`: "Packages are missing files"** → first check that
   every `*_CONTENTS`/`*_SUMMARY` variable name matches its `PKG_NAMES`
   entry as cygport expands it (`${PV}`, `${PV[1]}`, ... with `-+.` turned
@@ -1417,6 +1428,19 @@ and in a recipe you've just bumped even if a run didn't complain:
   	-DFOO:STRING=bar
   "
   ```
+- `CYGCMAKE_ARGS` goes right after `inherit cmake`. A DLL that upstream
+  installs into `lib/` (`RUNTIME DESTINATION ${CMAKE_INSTALL_LIBDIR}`) is
+  fixed at the `install()` rule (`${CMAKE_INSTALL_BINDIR}`, in the
+  `.src.patch`), not moved in `src_install`.
+- A runtime package's `*_CONTENTS` pins the SOVERSION
+  (`usr/bin/cyg*-N.dll`, N from the DLL name in the README's file list),
+  also where no preflight ran (git snapshots, an existing branch) and the
+  build is green: `<pkg>-<ver> (pin SOVERSION in runtime CONTENTS)`.
+- `SRC_DIR` goes right after `SRC_URI`; `DOCS` right before `PKG_NAMES`,
+  after the `src_*` functions.
+- A `README.md` with real content (not a stub or badges only) is listed in
+  `DOCS`. When `README` is a symlink to it, cygport installs it as
+  `README`: add no entry.
 - In a pure Python package (`inherit python-wheel`):
   - Set `PYTHON_WHEEL_VERSIONS="3.12"` on the line immediately before `inherit python-wheel` (yacp only targets the newest default Python 3.12, no multi-version builds).
   - Drop the virtual meta-package at the end of the recipe:
