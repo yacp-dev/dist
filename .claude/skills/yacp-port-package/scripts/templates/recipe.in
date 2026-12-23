@@ -25,6 +25,6 @@ lib@BASEVAR@_devel_CONTENTS="
 	usr/include
 	usr/lib
 "
-@VAR@_SUMMARY="${SUMMARY} (licensing & readmes)"
+@VAR@_SUMMARY="${SUMMARY} (utilities)"
 lib@BASEVAR@0_SUMMARY="${SUMMARY} (runtime)"
 lib@BASEVAR@_devel_SUMMARY="${SUMMARY} (development)"
