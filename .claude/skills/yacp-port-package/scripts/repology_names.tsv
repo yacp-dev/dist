@@ -44,3 +44,4 @@ libspatialindex	spatialindex
 rnnoise	rnnoise-xiph
 python-pandas	python:pandas
 cdson	libcdson
+fyi	fyi-notify-send
