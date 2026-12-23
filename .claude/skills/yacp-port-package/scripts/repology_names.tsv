@@ -44,3 +44,4 @@ libspatialindex	spatialindex
 rnnoise	rnnoise-xiph
 python-pandas	python:pandas
 cdson	libcdson
+quickjs	quickjs-ng	Repology's quickjs is Bellard's original, a different upstream
