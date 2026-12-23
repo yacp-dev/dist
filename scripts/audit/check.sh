@@ -474,7 +474,7 @@ check_log_body() {
 # check log only has the verdicts): each test whose output says skip,
 # skipped or skipping, with the first two such lines. Shell trace lines
 # (`set -x`'s "+ ...") are left out, since they echo the message before
-# the script prints it, and so are totals of "0 skipped".
+# the script prints it, and so are totals of "0 skipped" or "skipped: 0".
 check_skipped_tests() {
   perl -pe 's/\e\[[0-9;]*m//g' "${checklog_read:-$checklog}" | awk '
     # ctest: " 60/63 Test #60: test_cmd_stdin ......***Not Run (Disabled)   0.00 sec"
@@ -515,8 +515,10 @@ check_skipped_tests() {
       /^<end of output>$/ { out = 0; next }
       out && !/^\++ / && n < 2 {
         l = tolower($0)
-        # Totals saying none did (doctest: "0 failed | 0 skipped").
+        # Totals saying none did (doctest: "0 failed | 0 skipped",
+        # TAU: "Total suites skipped:       0").
         if (l ~ /(^|[^0-9])0 skipped/) next
+        if (l ~ /skipped: *0([^0-9a-z.]|$)/) next
         # An option prompt or usage text ("[select 0 to skip]", "(null to
         # skip)") says nothing about this run.
         if (l ~ /to skip/) next
