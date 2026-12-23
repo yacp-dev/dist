@@ -258,7 +258,10 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    (`scripts/adopt_debian_summary.sh --recipe <cygport>`), giving the
    candidates in step 3's report when it adopts none.
    The template's `lib<name>0` names assume a plain `lib`-prefixed
-   runtime; fix them when upstream says otherwise. Follow ports' style
+   runtime; fix them when upstream says otherwise. Keep the main package
+   when the install has no programs: it takes `usr/share` (not `-devel`),
+   without the `usr/bin/*.exe` line, and its `*_SUMMARY` says
+   `(licensing & readmes)` instead of `(utilities)`. Follow ports' style
    (a similar recipe there is the best reference). Run
    `scripts/audit/recipe_lint.sh --recipe <cygport> --source <src>` and
    `awk -f scripts/audit/recipe_order.awk <cygport>` before committing so

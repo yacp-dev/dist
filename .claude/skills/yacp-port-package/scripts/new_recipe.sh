@@ -7,6 +7,8 @@
 # (HOMEPAGE, SRC_URI, CATEGORY, SUMMARY, DESCRIPTION) filled in, and the
 # rest (LICENSE*, BUILD_REQUIRES, the SOVERSION-dependent runtime names,
 # inherit, the build) left for the draft to be fitted to the source.
+# The main package stays even when nothing installs a program: drop its
+# usr/bin/*.exe line and say (licensing & readmes), not (utilities).
 #
 # Steps:
 #   1. Refuses if the package is already in origin/master, or if
