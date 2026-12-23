@@ -268,6 +268,14 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    new recipes pass the same checks as `preflight_bump.sh` and `Audit
    recipe`. No README:
    `generate_readme.sh` writes it on the first green build.
+   Each DLL with its own SOVERSION gets its own runtime package, and
+   `-devel` is split the same way, even where Debian keeps one `-dev`.
+   Subpackage summaries read `${SUMMARY} (runtime)` / `(development)`, a
+   qualifier after ` / ` (`(runtime / C++)`, not `(C++ runtime)`);
+   `(licensing & readmes)` is only for a package holding nothing but docs.
+   For a daemon or plugin host, read the distros' postinst/install scripts
+   and PKGBUILD `package()`: driver registration or key setup done there
+   leaves a green package that doesn't work without it.
 2. Commit the fitted recipe on that branch, then push it. No PR, no
    dispatch.
 3. Stop and give the user the compare URL
@@ -681,8 +689,9 @@ single command in the background (with `WaitMsBeforeAsync` ~5000 ms,
 `NotificationTimeoutSeconds` ~1800) so the dispatch and `wait_run.sh`
 never split into two separate tool calls where the wait could be
 forgotten. The run id and URL appear in the background task's initial
-log output. Don't use `gh run watch`: its 3-second
-refresh burns through the GitHub API rate limit that concurrent sessions
+log output; write the run URL in the message too, on a line of its own,
+since the user doesn't see tool output. Don't use `gh run watch`: its
+3-second refresh burns through the GitHub API rate limit that concurrent sessions
 share. For a `bump`, `rebuild` or `gcc-rebuild` whose branch already
 existed, if its `PATCH_URI` doesn't have them yet, use the wait to go
 through "Distro patches" below; its result goes onto the branch once
@@ -708,7 +717,7 @@ already has them.
 
     | Section / block | What it means → the fix |
     |---|---|
-    | `== Recipe ==` | A `HOMEPAGE` that redirects → the URL the warning names (a redirect that only changes the GitHub user changes `SRC_URI` too). An invalid `CATEGORY`. A `BUILD_REQUIRES` package that isn't installed → a misspelling or not a Cygwin package: correct or drop it. A `LICENSE` mksetupini rejects → as under LICENSE in Step 1b. Anything else (URLs, recipe order, the recipe lint's) → what the warning names, as under "Recipe lint" in Step 1b. |
+    | `== Recipe ==` | A `HOMEPAGE` that redirects → the URL the warning names (a redirect that only changes the GitHub user changes `SRC_URI` too, and so does a change of letter case alone, which GitHub doesn't redirect: `gh api repos/<owner>/<repo> --jq .full_name`). An invalid `CATEGORY`. A `BUILD_REQUIRES` package that isn't installed → a misspelling or not a Cygwin package: correct or drop it. A `LICENSE` mksetupini rejects → as under LICENSE in Step 1b. Anything else (URLs, recipe order, the recipe lint's) → what the warning names, as under "Recipe lint" in Step 1b. |
     | `== *-config ==`, `== *.pc ==` | Version, prefix or `-l` libraries wrong, or it names the build tree → fix it in `src_install` or a `PATCH_URI` patch. An import library without any `*.pc` → ask the user whether to generate a `.pc` ("A `.pc` yacp-dev writes itself", Step 4). |
     | `== AppStream ==` | A file in `/usr/share/appdata` → move it to `/usr/share/metainfo`. |
     | `== Duplicate files ==` | "Upstream's install duplicates" (Step 4). |
@@ -865,6 +874,22 @@ failed:
 A guess that a re-run doesn't confirm is a wrong guess: revert it on the
 branch rather than leaving it in the recipe alongside the real fix.
 
+When a system library the recipe deliberately swapped in for a bundled
+one behaves differently (e.g. it validates or clamps input the bundled
+copy didn't), explain the difference and offer to update the expected
+values (computed independently, checked to reproduce the old ones against
+the bundled code; no test removed or disabled) rather than reverting.
+
+A test link failing with `cannot find -l<lib>-static`, for a static
+library the recipe turns off → link the shared one: one `.src.patch`
+hunk, `add_library(<lib>-static ALIAS <lib>)` where the build skips the
+static target (no platform guard), with the DLL's directory on `PATH` in
+`src_test`. Don't build the static library just to delete it again.
+
+A `check: passed` whose log shows only progress marks and no totals can
+hide failures: read the test script's exit path, and if it always exits
+0, have `src_test` grep its report for the failure count.
+
 To look into a failing test (gdb, the test again with other arguments
 or seeds, `nm`/`objdump` of what was built), don't push a diagnostic
 `src_test` and rebuild: a run whose check failed keeps its build tree
@@ -937,9 +962,10 @@ depends on upstream, so look at the source before reporting it:
   `test()`, no pytest/unittest files) → nothing to fix; say so in the
   report, with a smoke-test `src_test` as a proposal: it checks the
   programs start, not that they work, so don't add it without the
-  user's OK. Run each program from the build directory
-  (`${S}/_build.${CHOST}` for meson, `${B}` otherwise), every invocation
-  prefixed with `verbose` so the check log shows which binary ran. One
+  user's OK. Run one program, one that loads the package's DLL, not every
+  program there is, from the build directory (`${S}/_build.${CHOST}` for
+  meson, `${B}` otherwise) with the DLL's directory on `PATH`, prefixed
+  with `verbose` so the check log shows which binary ran. One
   `check_summary.sh` lists under `check-smoke-test:` (exits 0 on
   `--version`/`--help`) gets `verbose ./${PN}.exe --version`. One not
   listed often prints its usage and exits non-zero without arguments
@@ -952,6 +978,11 @@ depends on upstream, so look at the source before reporting it:
   re-run, and the result should be `check: passed`. Nothing plain to
   assert (it needs input, a display, a network, or just hangs) → say so
   and leave the suite empty.
+- Upstream has no test target but ships a test program the build doesn't
+  compile (`examples/*_test.c`) → read whether it asserts anything, and
+  propose a test made from it (fixed or given expected values as needed);
+  on the user's OK, add it in the `.src.patch` and build and run it from
+  `src_test`.
 - Upstream has tests the build doesn't reach → fix it on the branch
   (Step 4; counts as an attempt) when the fix is a recipe change: a
   configure option that turns them on (`-DBUILD_TESTING=ON`,
@@ -1186,7 +1217,10 @@ Edit only files under the package directory. Common fixes:
   `available` → add that package; `unavailable` → stop (Step 3);
   `unpublished <dir>` → ports has a recipe nobody published: worth
   saying in the report, since publishing it is then the fix.
-- **Runtime dependency / `REQUIRES`** wrong → fix `REQUIRES`.
+- **Runtime dependency / `REQUIRES`** wrong → fix `REQUIRES`. One used
+  only at run time (a module an installed script loads, not touched by
+  build or tests) goes in `REQUIRES`, not in `BUILD_REQUIRES` for
+  cygport's scan to find.
 - **ABI bump** (`libfoo1.so` → `libfoo2`, file list mismatches) → rename the
   `PKG_NAMES` entry and its `*_CONTENTS`/`*_SUMMARY` variables. A renamed
   subpackage, for this or any other reason, gets no `OBSOLETES`: the old
@@ -1271,8 +1305,10 @@ Edit only files under the package directory. Common fixes:
   `<pkg>-<ver> (exclude <what> from diff)`.
 - **The `.src.patch` hardcodes the package version** (e.g. a hunk setting
   `AC_INIT([foo], [1.6.0])`; the bump doesn't touch it, so it goes stale
-  silently) → drop that hunk and substitute `${PV}` in `origsrc` from a
-  `src_patch_hook` instead, so `cygport diff` doesn't pick it back up
+  silently) → drop that hunk. When the new source already carries the
+  right version, that is all: no hook as a guard. Only when it is still
+  wrong, substitute `${PV}` in `origsrc` from a `src_patch_hook`, so
+  `cygport diff` doesn't pick it back up
   (`movit`, `portage-utils` and `libklvanc` in ports do this):
   `CYGPORT_USE_UNSTABLE_API=1`, then `cd ${origsrcdir}/${SRC_DIR}` and a
   `sed -i` on the file. Check for this on every bump, even a green one.
@@ -1320,6 +1356,12 @@ Edit only files under the package directory. Common fixes:
   by the `.src.patch`, `configure_file()`d by a `CMakeLists.txt` of
   yacp-dev's) gets converted on its next version bump or gcc rebuild:
   see ".pc files" in Step 1b.
+- **A `.pc` the `.src.patch` adds lacks `Requires`/`Requires.private`**
+  for a library the package depends on (check on every bump or rebuild) →
+  propose the line to the user before adding it: `Requires.private` when
+  the public headers don't include that library's and the DLL links it,
+  `Requires` when users need it directly. cygport derives the package
+  dependency from it, so no `<sub>_REQUIRES` is needed.
 - **README's runtime requirements empty** (`Audit recipe` warns, `Update
   README` logs `which: no <dll>`) → `cygport dep` stopped at a
   DLL it couldn't find and printed nothing. Usually that's an import
@@ -1368,6 +1410,13 @@ Edit only files under the package directory. Common fixes:
   command, whether it passed or not, so `cygport diff` doesn't record them
   as binary files in the `.src.patch` (the reverse of the copy: `cygtest ||
   status=$?`, `verbose rm -f ${S}/tests/<data>`, `return ${status}`).
+- **cygport's flags don't reach the compiler** (no `-ggdb -O2` on the
+  compile lines, "No debug files, skipping debuginfo subpackage", no
+  compiler in the README's build requirements): a Makefile doing
+  `CFLAGS := ...`, or `set(CMAKE_CXX_FLAGS "...")` → fix it even on a
+  green build (append instead; a distro patch doing `CFLAGS +=` counts),
+  confirm in the compile log and by the `-debuginfo` package, and check
+  the Audit LICENSE section again.
 - **Only `cygport check` fails** → that step doesn't block the PR; if the
   run failed anyway, look for the real failing step instead. Test suite
   failures on a green run are handled under Step 2.
@@ -1436,6 +1485,15 @@ and in a recipe you've just bumped even if a run didn't complain:
   (`usr/bin/cyg*-N.dll`, N from the DLL name in the README's file list),
   also where no preflight ran (git snapshots, an existing branch) and the
   build is green: `<pkg>-<ver> (pin SOVERSION in runtime CONTENTS)`.
+- No unversioned DLL: when upstream sets no SOVERSION, add one in the
+  `.src.patch`, the next number after the previous DLL in ports (propose it
+  when that isn't obvious), and name the runtime package after it. A number
+  yacp-dev added earlier stays, even across a major version; mention an ABI
+  change and let the user decide.
+- A custom `src_compile` for CMake stays close to the cygclass's default
+  (`: ${CYGCMAKE_GENERATOR=Ninja}`, `cygcmake`, `cygninja`, not
+  `cygmake`). `${srcdir}` is empty while the recipe is read: paths using it
+  go inside functions, not in `CYGCMAKE_ARGS`.
 - `SRC_DIR` goes right after `SRC_URI`; `DOCS` right before `PKG_NAMES`,
   after the `src_*` functions.
 - A `README.md` with real content (not a stub or badges only) is listed in
@@ -1543,6 +1601,10 @@ Then back to Step 2: `run_decision.sh` for `<pkg>-<ver>`, then rerun or dispatch
   a worktree (remove it first, Step 4), or when the local branch has a
   commit newer than GitHub's.
 
+Never stop with a pushed recipe edit that no run has built: the bot
+squashes the branch into one commit only on a run. Dispatch it, or say so
+and ask for the rebuild.
+
 When stopping without success, report in the format of "Final report"
 below (a lean report is fine, but always include the PR/Run links and
 the attempts list): the branch and draft PR URL, the
@@ -1632,4 +1694,5 @@ When the user asks to merge the ready PR (e.g. "マージして", "merge PR", "�
 run `scripts/merge_pr.sh <PR or branch>` (rebase merge on GitHub,
 remote branch deleted, `$PORTS_DIR`'s master fast-forwarded, local branch
 deleted when all its commits were pushed or its files match master), and
-report the result.
+report the result. Actions deploys a merged package to dist by itself:
+don't offer or mention a manual `deploy` run.
