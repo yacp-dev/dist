@@ -23,6 +23,11 @@
 # in its 10 minutes, and `gh run view --log` can't download one that size,
 # which every later reading of the run needs. cygport's own check log,
 # which Audit recipe reads, still gets all of it.
+#
+# compile and install fail when a line of the recipe ran a command that
+# doesn't exist, even if cygport succeeded: a src_* function returns its
+# last command's status, so a misspelled install call followed by a newdoc
+# that works packages the docs alone and stays green.
 
 set -euo pipefail
 
@@ -63,6 +68,18 @@ limit_log() {
 restrict_path_to_cygwin
 if [[ "$step" == check ]]; then
   cygport "$cygport_file" "$step" 2>&1 | limit_log
+elif [[ "$step" == compile || "$step" == install ]]; then
+  log="$(mktemp)"
+  trap 'rm -f "$log"' EXIT
+  cygport "$cygport_file" "$step" 2>&1 | tee "$log"
+  # Only the recipe's own lines: a cygclass's or a configure script's
+  # probing for a tool is not the recipe's mistake.
+  missing="$(grep -aF "$cygport_file: line " "$log" | grep -aE ': command not found\r?$' || true)"
+  if [[ -n "$missing" ]]; then
+    printf '%s\n' "$missing" >&2
+    echo "::error::cygport $step succeeded, but the recipe ran a command that doesn't exist (see above)"
+    exit 1
+  fi
 else
   cygport "$cygport_file" "$step"
 fi

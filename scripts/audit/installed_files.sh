@@ -374,3 +374,37 @@ audit_man3_in_devel() {
     warn "$file"
   done
 }
+
+# Programs and DLLs the previous release shipped in usr/bin or usr/sbin
+# that this build doesn't, by the file lists of the two READMEs: HEAD's
+# (the package directory's on the default branch) and $C/README, which
+# Update README has just written. A build that installed nothing of the
+# program, or lost a part of it, otherwise stays green. A DLL's version
+# and a Python minor version are folded, so an ABI bump isn't a loss.
+audit_lost_programs() {
+  local previous current lost
+  say ""
+  say "== Lost programs =="
+  previous="$(git -C . show HEAD:./README 2>/dev/null || true)"
+  if [[ -z "$previous" || ! -f "$C/README" ]]; then
+    say "no previous README to compare with"
+    return
+  fi
+  current="$(cat "$C/README")"
+  lost="$(awk '
+    { sub(/\r$/, "") }
+    !/^[[:space:]]+\/usr\/s?bin\// { next }
+    {
+      name = $0; sub(/^[[:space:]]+/, "", name); key = name
+      sub(/-[0-9]+\.dll$/, "-N.dll", key)
+      gsub(/python3\.[0-9]+/, "python3.N", key)
+    }
+    NR == FNR { now[key] = 1; next }
+    !(key in now) { print name }
+  ' <(printf '%s\n' "$current") <(printf '%s\n' "$previous"))"
+  if [[ -z "$lost" ]]; then
+    ok "every usr/bin and usr/sbin file of the previous README is still shipped"
+    return
+  fi
+  warn "$(wc -l <<<"$lost" | tr -d ' ') file(s) the previous release shipped are gone: $(head -n 10 <<<"$lost" | paste -sd ' ' -) -- check the install step, or say why they were dropped"
+}
