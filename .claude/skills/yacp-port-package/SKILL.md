@@ -171,6 +171,27 @@ of Step 2 when Step 1b is skipped, so the user can tell which package
 each session is about. Leave the name as is for the rest of the run: no
 per-phase updates, and no clearing at the end.
 
+### Porting notes
+
+`references/porting/` holds Cygwin pitfalls, one `##` heading per symptom;
+`grep` for the error text, or read the file for where you are:
+
+| When | Read |
+|---|---|
+| Drafting a new recipe, or a dependency looks unavailable | `unavailable.md` |
+| Preflight, and drafting a new recipe | `silent-breakage.md` (green builds that are broken: run each "Look for" that applies) |
+| `cygport prep` or configure/CMake/meson fails | `configure.md` |
+| Compile or link fails | `compile-link.md` |
+| Install or package fails, or files are missing | `package.md` |
+| `cygport check` crashes, hangs or doesn't start | `check-startup.md` |
+| `cygport check` gives results unlike Linux | `check-results.md` |
+
+A new pitfall that would help another package goes into one of these files,
+not into session memory: a symptom heading, the cause, the fix, "(as of
+YYYY-MM)" when it depends on a version, "inferred" when it wasn't
+confirmed, and no name of the package that showed it. Show the user the
+entry before committing it.
+
 ## Step 1: Resolve the argument
 
 ```bash
