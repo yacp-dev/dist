@@ -516,8 +516,9 @@ check_skipped_tests() {
       out && !/^\++ / && n < 2 {
         l = tolower($0)
         # Totals saying none did (doctest: "0 failed | 0 skipped",
-        # TAU: "Total suites skipped:       0").
+        # TAU: "Total suites skipped:       0", munit: "0 (0%) test skipped").
         if (l ~ /(^|[^0-9])0 skipped/) next
+        if (l ~ /(^|[^0-9])0 \(0%\) tests? skipped/) next
         if (l ~ /skipped: *0([^0-9a-z.]|$)/) next
         # An option prompt or usage text ("[select 0 to skip]", "(null to
         # skip)") says nothing about this run.
