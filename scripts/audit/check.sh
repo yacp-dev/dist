@@ -4,7 +4,9 @@
 # green, and neither a pass nor a failure says how much of the suite
 # ran. The section starts with one verdict line:
 #
-#   check: FAILED      the step failed (or timed out); then why, below
+#   check: FAILED      the step failed (or timed out); then why, below,
+#                      with a "check-unfinished:" line for each ctest test
+#                      that didn't finish and for those that never ran
 #   check: FAILED (N of M unit tests failed, though cygport check passed)
 #                      a test driver that exits 0 on failures and only
 #                      prints "unit testing failed: N"
@@ -446,6 +448,26 @@ check_gtest_unfinished() {
     }' <<<"$1"
 }
 
+# The ctest tests of a run that stopped partway -- the step timed out on a
+# hung one, say: each that started without reporting a result, then how
+# many never started. A failed test's diagnostic says nothing about these.
+# Each "Test project" line begins a run of its own numbering.
+check_ctest_unfinished() {
+  awk '
+    function flush(   n, hung) {
+      for (n in name) { print name[n] " did not finish"; hung++ }
+      if (total > ran + hung) print total - ran - hung " of " total " test(s) never ran"
+      split("", name); total = ran = 0
+    }
+    /^Test project / { flush() }
+    /^ *Start +[0-9]+: / { n = $2; sub(/:$/, "", n); name[n + 0] = $3 }
+    /^ *[0-9]+\/[0-9]+ +Test +#[0-9]+: / {
+      split($1, of, "/"); total = of[2] + 0
+      n = $0; sub(/^[^#]*#/, "", n); delete name[n + 0]; ran++
+    }
+    END { flush() }' <<<"$1"
+}
+
 # What src_test printed: everything after __log_init's header, whose
 # last variable line is MAKEOPTS, with inform()'s colors stripped.
 check_log_body() {
@@ -726,6 +748,11 @@ audit_check_body() {
     say "check: FAILED"
     say ""
     say_lines "$(check_failure_diagnostic)"
+    unfinished="$(check_ctest_unfinished "$(check_log_body)")"
+    if [[ -n "$unfinished" ]]; then
+      say ""
+      say_lines "$(sed 's/^/check-unfinished: /' <<<"$unfinished")"
+    fi
   else
     body="$(check_log_body)"
     check_empty_reason="$(check_empty_reason_of "$body")"

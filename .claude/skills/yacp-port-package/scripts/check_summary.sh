@@ -5,7 +5,9 @@
 # first failing tests, up to 3 distinct failing tests' log blocks,
 # cygcheck and a direct run of the first failing executable), "check:
 # empty (<reason>)" with the end of the check log, "check: passed" --
-# then "check-skipped: N test(s)" and the skipped tests, if any.
+# then "check-skipped: N test(s)" and the skipped tests, if any. A step
+# that ran out of time adds "check-timeout: ...", read off the run's log:
+# the report only knows that the step failed.
 #
 # cygport check is continue-on-error, so the run and even the step's own
 # conclusion stay green when tests fail; only the report says so.
@@ -72,6 +74,8 @@ fi
 # (run_log.sh also covers a log that leaves Audit recipe out; status 3,
 # nowhere to be found, ends in the "no Check section" verdict below.)
 log="$(bash "$(dirname "${BASH_SOURCE[0]}")/run_log.sh" --run "$run")" || [[ $? == 3 ]]
+timeout="$(grep -m1 -oE "##\[error\]The action 'cygport check' has timed out after [0-9]+ minutes" <<<"$log" |
+  grep -oE '[0-9]+ minutes' || true)"
 if ! awk -F'\t' '$2 == "Audit recipe" { found = 1 } END { exit !found }' <<<"$log"; then
   log="$(awk -F'\t' '$2 == "UNKNOWN STEP"' <<<"$log")"
   audit_filter='any'
@@ -87,3 +91,4 @@ if [[ -z "$section" ]]; then
   exit 0
 fi
 echo "$section"
+[[ -z "$timeout" ]] || echo "check-timeout: cygport check timed out after $timeout"

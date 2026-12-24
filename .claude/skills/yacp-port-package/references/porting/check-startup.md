@@ -150,6 +150,18 @@ The shipped program hangs too.
 
 - Fix: close as soon as a read sees EOF; don't wait for `POLLHUP`.
 
+## A multithreaded `fork()` hangs
+
+A library's `pthread_atfork` prepare handler takes all its locks (Windows
+SRWLOCKs on Cygwin) and `fork()` never returns, while other threads wait on
+those locks. (the mechanism inside Cygwin's fork is inferred; as of
+2026-12)
+
+- Look for: `pthread_atfork` with a prepare handler; a fork test that times
+  out.
+- Fix: under `__CYGWIN__`, register the child handler only, after checking
+  that it works without the prepare handler.
+
 ## Getting a backtrace of a crashing server
 
 Look into a failed run with `dispatch_diagnose.sh` first.

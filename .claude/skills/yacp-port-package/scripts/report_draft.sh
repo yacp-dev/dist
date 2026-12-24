@@ -98,6 +98,7 @@ if [[ -n "$last_id" && "$last_status" == completed ]]; then
   esac
   skipped="$(grep -m1 -oE '^check-skipped: [0-9]+' <<<"$check_out" | grep -oE '[0-9]+' || true)"
   [[ -n "$skipped" && "$skipped" != 0 ]] && check_row+=", $skipped skipped"
+  grep -q '^check-timeout:' <<<"$check_out" && check_row+=", timed out"
 fi
 
 # Merge verdict.
