@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
-# Start a coding agent other than Claude Code with its gh and git acting as
-# yacp-dev[bot].
+# Start a coding agent with its gh and git acting as yacp-dev[bot]. Started any
+# other way, an agent uses the user's own login. The token is renewed about once
+# an hour, which may ask for 1Password approval: don't use it for unattended work.
 #
 # Usage:
 #   run.sh <command> [args...]
 # Examples:
+#   run.sh claude
 #   run.sh opencode
 #   run.sh agy
 # The env of .claude/settings.local.json (YACP_APP_KEY_REF, PORTS_DIR) applies
@@ -32,6 +34,9 @@ fi
 
 # Fail here, where 1Password can be answered, rather than inside the agent.
 "$here/token.sh" >/dev/null
+
+# tells the SessionStart hook of Claude Code to apply too
+export YACP_BOT=1
 
 envf="$(mktemp)"
 CLAUDE_ENV_FILE="$envf" "$here/session_env.sh"

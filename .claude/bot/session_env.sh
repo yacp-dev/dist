@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # SessionStart hook: make the session's gh and git act as yacp-dev[bot], by
-# appending exports to CLAUDE_ENV_FILE. Does nothing when YACP_APP_KEY_REF is
-# unset. run.sh uses it for other agents too. The committer name ends in " agent", which tells an agent's commit
+# appending exports to CLAUDE_ENV_FILE. Opt-in: does nothing unless run.sh
+# set YACP_BOT, or when YACP_APP_KEY_REF is unset. The committer name ends in " agent", which tells an agent's commit
 # from one made by the build workflow (branch_state.sh).
 
 set -euo pipefail
 
-[[ -n "${YACP_APP_KEY_REF:-}" && -n "${CLAUDE_ENV_FILE:-}" ]] || exit 0
+[[ -n "${YACP_BOT:-}" && -n "${YACP_APP_KEY_REF:-}" && -n "${CLAUDE_ENV_FILE:-}" ]] || exit 0
 
 here="$(cd "$(dirname "$0")" && pwd)"
 name="yacp-dev[bot]"
