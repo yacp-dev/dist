@@ -8,6 +8,10 @@
 #                       GIT_REV nor GIT_TAG
 #                       , and SUMMARY over 80 characters with candidates
 #                       for a shorter one (summary_candidates.sh)
+#   == Generated files  a .src.patch on the branch (the bot rewrites it on
+#                       a green build) that records install-sh or stamp-po
+#   == README files     files master's README lists and the branch's no
+#                       longer does (readme_removed.sh)
 #   == Audit            each section of the Audit recipe report with a
 #                       WARNING: line, whole, plus "Dependencies the
 #                       build didn't find" (candidates, not warnings)
@@ -80,11 +84,43 @@ else
   tmp_recipe="$(mktemp -d)/$pkg/$cygport"
   mkdir -p "$(dirname "$tmp_recipe")"
   printf '%s\n' "$recipe" > "$tmp_recipe"
+  # Kept for == Generated files below.
+  patch_name="${cygport%.cygport}.src.patch"
+  gh api "repos/$ports/contents/$pkg/$patch_name?ref=${branch//+/%2B}" -H 'Accept: application/vnd.github.raw' \
+    > "${tmp_recipe%/*}/$patch_name" 2>/dev/null || rm -f "${tmp_recipe%/*}/$patch_name"
+  generated="$(bash "$here/../../../../scripts/audit/recipe_lint.sh" --recipe "$tmp_recipe" |
+    awk -F'\t' '$1 == "warn" && $2 ~ /records generated file/ { print $2 }')"
   summary="$(bash "$here/summary_candidates.sh" --recipe "$tmp_recipe" --package "$pkg" 2>&1)" || summary="couldn't check SUMMARY: $summary"
   rm -rf "$(dirname "$(dirname "$tmp_recipe")")"
   echo "$summary"
   [[ "$summary" == "summary: "*" chars (ok)" ]] || todo=$((todo + 1))
+
+  echo
+  echo "== Generated files"
+  if [[ -n "$generated" ]]; then
+    echo "$generated"; todo=$((todo + 1))
+  else
+    echo "none in the .src.patch"
+  fi
 fi
+
+echo
+echo "== README files"
+tmp_readme="$(mktemp -d)"
+if ! gh api "repos/$ports/contents/$pkg/README?ref=master" -H 'Accept: application/vnd.github.raw' > "$tmp_readme/old" 2>/dev/null; then
+  echo "no README on master (new package)"
+elif ! gh api "repos/$ports/contents/$pkg/README?ref=${branch//+/%2B}" -H 'Accept: application/vnd.github.raw' > "$tmp_readme/new" 2>/dev/null; then
+  echo "no README on $branch"; todo=$((todo + 1))
+else
+  removed="$(bash "$here/readme_removed.sh" "$tmp_readme/old" "$tmp_readme/new")"
+  if [[ -n "$removed" ]]; then
+    echo "listed on master, not on the branch:"
+    echo "$removed"; todo=$((todo + 1))
+  else
+    echo "no file removed"
+  fi
+fi
+rm -rf "$tmp_readme"
 
 # The Audit recipe step's lines: third tab-separated field is
 # "<timestamp> <line>". When GitHub's log loses the step names

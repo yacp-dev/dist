@@ -21,6 +21,13 @@
 #   - a meson recipe references ${S}/${CHOST} (old meson.cygclass layout)
 #     instead of ${S}/_build.${CHOST}
 #   - src_install runs rm/cp/mv/mkdir/rmdir without `verbose`
+#   - BUILD_REQUIRES names gcc-core or gcc-g++ (cygport depends on them), or
+#     cmake or ninja in a recipe that inherits cmake (the cygclass brings
+#     them)
+#   - `verbose` on a command whose stdout is redirected or piped: the
+#     command line it echoes goes there too
+#   - the .src.patch records a generated file (install-sh, po/stamp-po;
+#     a recorded stamp-po keeps the .mo files from being built)
 #   - the .src.patch adds a line with the version in it (the bump doesn't
 #     touch it, so it goes stale silently)
 #   - the .src.patch creates configure.ac and Makefile.am (a build system
@@ -222,6 +229,41 @@ if (grep { $lines[$_] =~ /^inherit\b.*\bmeson\b/ } 0 .. $#lines) {
   }
 }
 
+# BUILD_REQUIRES that something else already brings.
+my %br = map { $_ => 1 } split " ", join(" ", values_of("BUILD_REQUIRES"));
+my @brought = grep { $br{$_} } qw(gcc-core gcc-g++);
+push @brought, grep { $br{$_} } qw(cmake ninja)
+  if grep { code($_) =~ /^inherit\b.*\bcmake\b/ } @lines;
+if (@brought) {
+  warn_("BUILD_REQUIRES lists " . join(", ", @brought) . " -- drop: cygport depends on the compiler, and inherit cmake brings cmake and ninja");
+} else {
+  ok_("Recipe: BUILD_REQUIRES lists no compiler or build system tool already brought in");
+}
+
+# verbose with stdout redirected or piped.
+my (@echoed, $joined, $start);
+for my $i (0 .. $#lines) {
+  $start //= $i + 1;
+  $joined .= $lines[$i];
+  next if $joined =~ s/\\$/ /;
+  # Quoted text may hold > or |; empty it before looking.
+  (my $c = $joined) =~ s/\\.//g;
+  $c =~ s/'[^']*'|"[^"]*"/""/g;
+  $c = code($c);
+  for my $seg (split /&&|\|\||;|\bthen\b|\bdo\b|\{/, $c) {
+    next unless $seg =~ /^\s*(?:(?:if|!)\s+)*verbose\s(.*)$/s;
+    my $rest = $1;
+    $rest =~ s{(?:1|&)?>>?\s*/dev/null\b}{}g;
+    push @echoed, $start if $rest =~ /\||&>|(?<![0-9<>=&-])>(?![&(])|(?<![0-9])1>(?!&)/;
+  }
+  ($joined, $start) = (undef, undef);
+}
+if (@echoed) {
+  warn_("verbose on a command with stdout redirected or piped, on line " . join(", ", @echoed) . " -- the echoed command line goes there too: drop verbose");
+} else {
+  ok_("Recipe: no verbose on redirected or piped output");
+}
+
 # verbose in src_install.
 my ($si) = grep { $lines[$_] =~ /^src_install\s*\(\)/ } 0 .. $#lines;
 if (defined $si) {
@@ -241,7 +283,7 @@ if (defined $si) {
 }
 
 # The .src.patch.
-my (@new_files, @version_hits, @pc_configure, @nested_files);
+my (@new_files, @version_hits, @pc_configure, @nested_files, %generated);
 my ($patch_lines, $patch_files, %patch_dirs) = (0, 0);
 my @patches = glob("$pkgdir/*.src.patch");
 my @versions = grep { defined && $_ ne "" && /\./ } ($pv, $old_pv);
@@ -262,6 +304,7 @@ for my $p (@patches) {
       my $is_new = $old eq "/dev/null" || $stamp =~ /1970-01-01/;
       push @new_files, $file if $is_new;
       $patch_files++;
+      $generated{$1} = 1 if $file =~ m{(?:^|/)(install-sh|po/stamp-po)$};
       # Only a new file: one an adds-only patch misplaced is never in
       # origsrc, while a change to upstream's own src/<dir>/ (a
       # subdirectory named like the source directory) is no nesting.
@@ -287,6 +330,9 @@ if (@patches) {
     warn_("the .src.patch is $patch_lines lines in $patch_files files (most in " . join(", ", map { "$_ ($patch_dirs{$_})" } @top) . ") -- files the build generated or extracted into the source tree: leave them out with DIFF_EXCLUDES and delete the .src.patch (yacp-port-package Step 4, \"A huge .src.patch\")");
   } else {
     ok_("Recipe: the .src.patch is $patch_lines lines in $patch_files files");
+  }
+  if (%generated) {
+    warn_("the .src.patch records generated file(s) " . join(", ", sort keys %generated) . " -- drop their hunks and add the names to DIFF_EXCLUDES (a recorded stamp-po leaves usr/share/locale out of a green build)");
   }
   if (@nested_files) {
     warn_("the .src.patch has " . scalar(@nested_files) . " paths that nest the source directory in itself (e.g. $nested_files[0]) -- a patch that only adds files applies one level deeper on every build, so it grows each run: delete it and leave generated files out with DIFF_EXCLUDES");

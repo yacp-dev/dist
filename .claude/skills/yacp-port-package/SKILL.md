@@ -734,6 +734,14 @@ already has them.
     (`adopt_debian_summary.sh --recipe <cygport>`, else propose the
     candidates; the PR stays ready, so it doesn't hold up the merge
     verdict once the user has seen them).
+  - `== Generated files`: drop those hunks from the `.src.patch` and add
+    the names to `DIFF_EXCLUDES`, `<pkg>-<ver> (drop generated files from
+    .src.patch)`.
+  - `== README files`: files the package no longer ships. Explain every
+    one before calling the PR ready: upstream removed or renamed it (say
+    so in the report), or the build lost it (fix it). A lowercase doc file
+    once installed as `LICENSE` or the like is no longer matched: name it
+    as the source does in `DOCS`.
   - `== Audit` and `== PR body`, by section:
 
     | Section / block | What it means → the fix |
