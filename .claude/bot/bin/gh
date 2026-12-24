@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# gh as yacp-dev[bot]: put an installation token in GH_TOKEN and run the real
+# gh. Fails, rather than fall back to the user's login, if there is no token.
+
+set -euo pipefail
+
+here="$(cd "$(dirname "$0")" && pwd)"
+real=""
+while IFS= read -r candidate; do
+  if [[ ! "$candidate" -ef "$here/gh" ]]; then
+    real="$candidate"
+    break
+  fi
+done < <(type -aP gh)
+[[ -n "$real" ]] || { echo "gh: no gh on PATH besides $here/gh" >&2; exit 127; }
+
+token="$("$here/../token.sh")"
+GH_TOKEN="$token" exec "$real" "$@"

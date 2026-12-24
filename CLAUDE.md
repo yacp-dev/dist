@@ -8,6 +8,16 @@
 - A port in progress doesn't edit dorgann on its own (see
   `yacp-port-package`): propose the change first.
 
+## GitHub identity
+
+Agent sessions act as `yacp-dev[bot]`: `.claude/bot/session_env.sh` (a
+SessionStart hook) puts its `gh` first on `PATH` and sets git's identity and
+credentials. It needs `YACP_APP_KEY_REF` in the `env` of
+`.claude/settings.local.json`.
+
+- If no token can be had (1Password not approved, say), stop and ask. Don't
+  fall back to the user's `gh` login or SSH key.
+
 ## No local paths
 
 Don't write local checkout locations into `SKILL.md`, scripts or comments.

@@ -7,8 +7,9 @@
 # on this machine that has the branch checked out (any session's).
 #
 # A green run is reused only when it built the branch as it stands: the
-# head is the bot's commit (it force-pushes the branch at the end of every
-# run) and not newer than the run's end, and no local-only commits wait.
+# head is the workflow's commit (it force-pushes the branch at the end of every
+# run) and not newer than the run's end, and no local-only commits wait. An
+# agent's commit is by the bot too; its committer name ends in " agent".
 #
 # Usage:
 #   branch_state.sh --package knot --version 3.6.2
@@ -48,8 +49,8 @@ others="$(gh api "repos/$ports/branches?per_page=100" --paginate --jq '.[].name'
   grep -F "dorgann/$pkg-" | grep -vxF "$branch" | tr '\n' ' ' || true)"
 
 head=""
-if head="$(gh api "repos/$ports/commits/$branch" --jq '.commit.committer.date + " " + (.author.login // "?") + " " + .sha' 2>/dev/null)"; then
-  read -r head_date head_login head_sha <<<"$head"
+if head="$(gh api "repos/$ports/commits/$branch" --jq '.commit.committer.date + " " + (.author.login // "?") + " " + .sha + " " + .commit.committer.name' 2>/dev/null)"; then
+  read -r head_date head_login head_sha head_committer <<<"$head"
   echo "branch: $branch (head ${head_sha:0:10} by $head_login at $head_date)"
 else
   head=""   # gh api prints the 404's JSON on stdout
@@ -108,7 +109,7 @@ if (( local_n > 0 )); then
   echo "verdict: push $local_n local-only commit(s) in $wt, then build"; exit 0
 fi
 # ISO 8601 UTC timestamps compare as strings.
-if [[ "$head_login" != *"[bot]" || "$head_date" > "$run_end" ]]; then
+if [[ "$head_login" != *"[bot]" || "$head_committer" == *" agent" || "$head_date" > "$run_end" ]]; then
   echo "verdict: build the head (${head_sha:0:10}, $head_login, $head_date) is newer than run $run_id"; exit 0
 fi
 if [[ "$run_conclusion" == success ]]; then

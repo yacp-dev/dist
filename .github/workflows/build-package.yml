@@ -143,6 +143,9 @@ jobs:
           private-key: ${{ secrets.DORGANN_APP_PRIVATE_KEY }}
           owner: yacp-dev
           repositories: ports
+          # Without these the token gets every permission of the App.
+          permission-contents: write
+          permission-pull-requests: write
 
       # create-pull-request's `author` defaults to github.actor (whoever
       # ran workflow_dispatch), so without overriding it the commits
@@ -713,6 +716,9 @@ jobs:
           private-key: ${{ secrets.DORGANN_APP_PRIVATE_KEY }}
           owner: yacp-dev
           repositories: ports
+          # Without these the token gets every permission of the App.
+          permission-contents: write
+          permission-pull-requests: write
 
       # The PR body is the run summary's report (write_job_summary.sh
       # --pr-body-file), written to a file in the workspace for the two PR
