@@ -132,3 +132,10 @@ On the CI runner's ACLs: "new permissions are r--rw----", exit 1.
 
 - Fix: `chmod a-w` in the `.src.patch`. A multi-target rule may also need
   `MAKEOPTS="-j1"` (a separate race).
+
+## `No rule to make target '.../src/<file>.c', needed by '<pkg>.pot'`
+
+`po/POTFILES.in` lists a source that no longer exists; the build passes and
+`cygport check` fails in `po/`.
+
+- Fix: in the `.src.patch`, list the sources that call `_()`.
