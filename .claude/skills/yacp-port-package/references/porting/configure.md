@@ -139,3 +139,12 @@ On the CI runner's ACLs: "new permissions are r--rw----", exit 1.
 `cygport check` fails in `po/`.
 
 - Fix: in the `.src.patch`, list the sources that call `_()`.
+
+## `You should check to see if MPI is setup properly` (an MPI link probe fails)
+
+`mpicc -showme:link` on Cygwin lists Open MPI's own dependencies too
+(`-lopen-rte -lopen-pal -lhwloc -levent_core -levent_pthreads -lz`), so a
+configure check that links with that output fails without them (as of
+2026-12). Fix: add `libevent-devel`, `libhwloc-devel` and `zlib-devel` to
+`BUILD_REQUIRES`. Audit recipe may call the first two unused; they are
+needed at link time.
