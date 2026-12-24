@@ -6,7 +6,10 @@
 
 set -euo pipefail
 
-[[ -n "${YACP_BOT:-}" && -n "${YACP_APP_KEY_REF:-}" && -n "${CLAUDE_ENV_FILE:-}" ]] || exit 0
+[[ -n "${CLAUDE_ENV_FILE:-}" ]] || exit 0
+# A resumed session applies what the hook wrote last time: drop it first.
+: >"$CLAUDE_ENV_FILE"
+[[ -n "${YACP_BOT:-}" && -n "${YACP_APP_KEY_REF:-}" ]] || exit 0
 
 here="$(cd "$(dirname "$0")" && pwd)"
 name="yacp-dev[bot]"
