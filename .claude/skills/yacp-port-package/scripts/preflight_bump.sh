@@ -819,5 +819,7 @@ if command -v gh >/dev/null 2>&1; then
       fi
     done <<<"$pr_notes"
   fi
-  [[ -z "$found_pr_check" ]] && echo "no recent merged PR check-failure comments"
+  if [[ -z "$found_pr_check" ]]; then
+    echo "no recent merged PR check-failure comments"
+  fi
 fi
