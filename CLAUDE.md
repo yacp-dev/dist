@@ -13,8 +13,10 @@
 Agent sessions act as `yacp-dev[bot]`: `.claude/bot/session_env.sh` (a
 SessionStart hook) puts its `gh` first on `PATH` and sets git's identity and
 credentials. It needs `YACP_APP_KEY_REF` in the `env` of
-`.claude/settings.local.json`.
+`.claude/settings.local.json`. Other agents are started through
+`.claude/bot/run.sh <agent>`, which sets up the same.
 
+- If `gh` or git would act as anyone else, stop and say so.
 - If no token can be had (1Password not approved, say), stop and ask. Don't
   fall back to the user's `gh` login or SSH key.
 
