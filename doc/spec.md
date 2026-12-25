@@ -206,7 +206,7 @@ Note also that PRs created with the default `GITHUB_TOKEN` cannot trigger other 
 
 The **decision** of whether to publish something as a devel package on gh-pages is made by a human, but **once that decision is made, the work (from fetching the artifact through to the force-push) is automated via `workflow_dispatch`**. This is self-contained around `dorgann`'s own Actions artifacts, independent of yacp's PR state (merged or not). Nothing is added on the yacp side.
 
-- The only input parameter is the **artifact ID** (`artifact_id`). Opening the download link for the target dist artifact on `dorgann`'s Actions run page reveals the artifact ID in the URL, which is passed in as-is. The package name and version can be read from the artifact's contents (filenames follow the 3.2 naming convention `<package>-<version>-<release>.tar.xz`), so there's no need to input them separately.
+- The only input parameter is the **artifact ID** (`artifact_id`), optional: left empty, the run only publishes what step 2 finds. Opening the download link for the target dist artifact on `dorgann`'s Actions run page reveals the artifact ID in the URL, which is passed in as-is. The package name and version can be read from the artifact's contents (filenames follow the 3.2 naming convention `<package>-<version>-<release>.tar.xz`), so there's no need to input them separately.
 
 ```yaml
 on:
@@ -214,13 +214,13 @@ on:
     inputs:
       artifact_id:
         description: "ID of the dist artifact to publish to gh-pages"
-        required: true
+        required: false
         type: string
 ```
 
 - What the workflow does:
   1. Uses `artifact_id` to fetch the dist artifact from `dorgann`'s own Actions artifact API (`GET /repos/{owner}/{repo}/actions/artifacts/{artifact_id}/zip`).
-  2. Also scans recently-merged PRs in `yacp-dev/ports` for any `dorgann-meta` artifact IDs whose package/version is not yet present in `gh-pages`'s release area (`scripts/sync_release_artifacts.sh`). This recovers packages from publish runs cancelled by GitHub Actions' concurrency queue limit (queue depth is 1, so multiple PR merges in close succession cancel intermediate waiting runs with `"Canceling since a higher priority waiting request for publish-gh-pages exists"`).
+  2. Also scans the 100 most recently updated merged PRs in `yacp-dev/ports` for `dorgann-meta` artifact IDs not yet in `gh-pages`'s release area (`scripts/sync_release_artifacts.sh`), oldest merge first. A PR is published only if its `.cygport` is still on ports master (so a removed or superseded recipe isn't) and `gh-pages` has nothing as new, by the `-src` tarball's version-release, matching the package directory without regard to case. This recovers packages from publish runs cancelled by GitHub Actions' concurrency queue limit (queue depth is 1, so multiple PR merges in close succession cancel intermediate waiting runs with `"Canceling since a higher priority waiting request for publish-gh-pages exists"`).
   3. Reads the package name and version from the extracted filenames, and replaces the contents of `x86_64/release/<package>/` with the new version's files (per the single-generation rule in 3.3, the existing old version is deleted).
   4. Regenerates `setup.ini` with `mksetupini` (3.2).
   5. Rebuilds the `gh-pages` branch down to a single commit and force-pushes it (3.3).
@@ -399,3 +399,5 @@ Verified end-to-end against a real human-fix-and-rebuild cycle: a package failed
 **License of a header debuginfo doesn't list (2026-12-25)**: Audit warned that no shipped source says a license in `LICENSE`, although its whole text was at the top of a generated header of static tables that a compiled source includes. cygport builds the debuginfo source list from `objdump -d -l`, so a file without code lines never appears in it, and Audit took that list for everything compiled. It now follows the `#include "..."` lines too, only to support `LICENSE`.
 
 **An empty README for a new package's first build (2026-12-25)**: the first build of a new pure Python package failed in `cygport install`, because its recipe installs `${C}/README` (cygport embeds none for per-package docs) and a new package has none. `cygport_prep.sh` now creates an empty one, rather than each draft recipe carrying a hand-written README.
+
+**The publish scan saw too little (2026-12-25)**: a merged package stayed unpublished. Its `publish` run was cancelled by a newer one, and the scan that should have recovered it looked at 10 PRs ordered by creation, which the PR, old and merged late, was not among. Only widening the scan would have republished older releases over newer ones (it asked whether the PR's own version was on `gh-pages`, case-sensitively), and removed packages too, so it now scans by update time and publishes only a recipe still on ports master that is newer than what `gh-pages` has. `artifact_id` became optional, so one run with none recovers everything missed.

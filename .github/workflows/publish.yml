@@ -40,8 +40,8 @@ on:
   workflow_dispatch:
     inputs:
       artifact_id:
-        description: "ID of the dist artifact to publish (from the Actions run's Artifacts section download-link URL)"
-        required: true
+        description: "ID of the dist artifact to publish (from the Actions run's Artifacts section download-link URL); empty: only publish merged PRs' unpublished ones"
+        required: false
         type: string
   repository_dispatch:
     types: [publish]
