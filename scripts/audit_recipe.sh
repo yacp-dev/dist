@@ -61,7 +61,10 @@
 # FetchContent cloned into $B,
 # and a REUSE text when a shipped header names it, or a whole license
 # text in a compiled source's header comment with no SPDX line (unless
-# it sits in an #if branch the build's config.h leaves out). With no binaries
+# it sits in an #if branch the build's config.h leaves out). A header a
+# compiled source #includes but debuginfo doesn't list (only tables or
+# macros, no code lines) is read too, only to support what LICENSE says.
+# With no binaries
 # in $D, $D is all that ships; with binaries but no $D/usr/src/debug --
 # no debuginfo -- what was compiled is unknown, and all of $S counts.
 #
@@ -308,6 +311,47 @@ audit_license_sections() {
   done
 }
 
+# The headers the compiled sources #include "..." (directly or through one
+# another) that $tmp/compiled doesn't list, as paths into $S or $B, one per
+# line. cygport lists a debuginfo source by the line numbers of the code in
+# it, so a header holding only tables or macros isn't there, though it was
+# compiled in. An include is looked up beside its includer, then at the top
+# of $S. #if isn't evaluated: what this finds may only support LICENSE.
+# One awk per level of inclusion, since forks are slow on Cygwin.
+included_headers() {
+  local -A seen=()
+  local -a level=() next=()
+  local rel f inc cand
+  while IFS= read -r rel; do
+    if [[ -f "$S/$rel" ]]; then f="$S/$rel"; else f="$B/$rel"; fi
+    seen["$f"]=1
+    level+=("$f")
+  done < "$tmp/compiled"
+  while (( ${#level[@]} )); do
+    next=()
+    while IFS=$'\t' read -r f inc; do
+      for cand in "${f%/*}/$inc" "$S/$inc"; do
+        [[ -f "$cand" ]] || continue
+        # a/b/../c.h -> a/c.h, so that each file is read once.
+        while [[ "$cand" =~ ^(.*)/([^/]+)/\.\./(.*)$ && "${BASH_REMATCH[2]}" != .. ]]; do
+          cand="${BASH_REMATCH[1]}/${BASH_REMATCH[3]}"
+        done
+        cand="${cand//\/.\//\/}"
+        if [[ -z "${seen[$cand]:-}" ]]; then
+          seen["$cand"]=1
+          next+=("$cand")
+          printf '%s\n' "$cand"
+        fi
+        break
+      done
+    done < <(printf '%s\0' "${level[@]}" | LC_ALL=C xargs -0 -r awk '
+               /^[ \t]*#[ \t]*include[ \t]*"/ {
+                 sub(/^[^"]*"/, ""); sub(/".*/, ""); print FILENAME "\t" $0
+               }' 2>/dev/null)
+    level=("${next[@]}")
+  done
+}
+
 audit_license() {
   say ""
   say "== LICENSE =="
@@ -499,6 +543,7 @@ audit_license() {
   # branch the build's configuration leaves out don't count
   # (audit/active_source.sh).
   if [[ -s "$tmp/compiled" ]]; then
+    local license_words='General Public License|GPL|Permission is hereby granted|Redistribution and use in source|Apache License|Mozilla Public License|Permission to use, copy, modify|provided .as-is.|Boost Software License|unencumbered software|Eclipse Public License|Artistic License|CC0 1\.0|PYTHON SOFTWARE FOUNDATION|CeCILL|under the (terms of the )?MIT [Ll]icen[cs]e|Permission is granted to anyone to use this software'
     declare -A header_text_count=() header_text_example=() notice_count=() notice_example=()
     declare -A name_notice_count=() name_notice_example=()
     while IFS= read -r -d '' f; do
@@ -531,11 +576,38 @@ audit_license() {
                  printf '%s\0' "$B/$rel"
                fi
              done < "$tmp/compiled" \
-             | xargs -0 -r grep -lIE --null -- 'General Public License|GPL|Permission is hereby granted|Redistribution and use in source|Apache License|Mozilla Public License|Permission to use, copy, modify|provided .as-is.|Boost Software License|unencumbered software|Eclipse Public License|Artistic License|CC0 1\.0|PYTHON SOFTWARE FOUNDATION|CeCILL|under the (terms of the )?MIT [Ll]icen[cs]e|Permission is granted to anyone to use this software' 2>/dev/null)
+             | xargs -0 -r grep -lIE --null -- "$license_words" 2>/dev/null)
     for id in "${!header_text_count[@]}"; do
       say "License text in compiled sources' headers: $id: ${header_text_count[$id]} file(s), e.g. ${header_text_example[$id]}"
       text_ids["$(license_base "$id")"]="the header of ${header_text_example[$id]}"
       text_names["$(license_base "$id")"]="$id"
+      found_base["$(license_base "$id")"]=1
+    done
+
+    # The same, and SPDX lines, in the headers debuginfo leaves out. These
+    # only count toward what LICENSE says: nothing says an #if didn't drop
+    # the #include.
+    declare -A included_count=() included_example=()
+    local -a included=()
+    mapfile -t included < <(included_headers)
+    if (( ${#included[@]} )); then
+      while IFS= read -r -d '' f; do
+        rel="${f#"$S"/}"
+        rel="${rel#"$B"/}"
+        active_source "$f" "$tmp/active_source"
+        head -n 80 "$tmp/active_source" > "$tmp/header_text"
+        for id in $( { identify_license_text "$tmp/header_text"
+                       awk -F '\t' -v f="$f" '$1 == f { print $2 }' "$tmp/header_files"
+                     } | sort -u); do
+          included_count["$id"]=$((${included_count[$id]:-0} + 1))
+          [[ -n "${included_example[$id]:-}" ]] || included_example["$id"]="$rel"
+        done
+      done < <(printf '%s\0' "${included[@]}" \
+               | xargs -0 -r grep -lIE --null -- "SPDX-License-Identifier|$license_words" 2>/dev/null)
+    fi
+    for id in "${!included_count[@]}"; do
+      [[ -n "${recipe_base[$(license_base "$id")]:-}" ]] || continue
+      say "License of headers the compiled sources include: $id: ${included_count[$id]} file(s), e.g. ${included_example[$id]}"
       found_base["$(license_base "$id")"]=1
     done
   fi
