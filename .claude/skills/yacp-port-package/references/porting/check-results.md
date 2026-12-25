@@ -69,3 +69,13 @@ yield zero pages.
 
 - Fix: 4096 under `__CYGWIN__` when the value only aligns buffers (not
   `mmap`).
+
+## A child forked from a thread crashes (SIGSEGV) reading the parent's data
+
+Cygwin's `fork()` copies the calling thread's stack, not the other threads'
+stacks. A child forked from a worker thread dies when it reads an object
+that lives on another thread's stack; heap objects are fine, so only some
+tests fail, often as a truncated or empty pipe read in the parent.
+
+- Look for: `fork()` in code run on a `std::thread` or pthread.
+- Fix: copy what the child needs into locals before `fork()`.
