@@ -301,9 +301,9 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    For a daemon or plugin host, read the distros' postinst/install scripts
    and PKGBUILD `package()`: driver registration or key setup done there
    leaves a green package that doesn't work without it.
-   When the install puts generically named files directly in `/usr/bin`,
-   follow "Generic names directly in `/usr/bin`" (Step 4) and give the
-   proposal in step 3's report.
+   When the install puts generically named files directly in `/usr/bin` or
+   `/usr/include`, follow "Generic names directly in `/usr/bin` or
+   `/usr/include`" (Step 4) and give the proposal in step 3's report.
 2. Commit the fitted recipe on that branch, then push it. No PR, no
    dispatch.
 3. Stop and give the user the compare URL
@@ -806,9 +806,9 @@ already has them.
     (`pkg_search_module(... a b)`), and one for an example or another OS;
     say which and why in the report.
   - Distro patches still to be added → commit them now and re-run.
-  - **Generic names in `/usr/bin`** (`Audit recipe` doesn't flag them): read
-    the branch README's file list and, for any, follow "Generic names
-    directly in `/usr/bin`" (Step 4).
+  - **Generic names in `/usr/bin` and `/usr/include`** (`Audit recipe`
+    doesn't flag them): read the branch README's file list and, for any,
+    follow "Generic names directly in `/usr/bin` or `/usr/include`" (Step 4).
   - **Shadowed doc files with extensions** (`README.md` beside a
     `README`, ...): cygport installs the extensionless one and skips the
     other (`- /usr/share/doc/<pkg>/<file>` in `Show diff`). `== Recipe ==`
@@ -1462,26 +1462,34 @@ Edit only files under the package directory. Common fixes:
   after the install call (e.g. `verbose rm -rf ${D}/usr/share/doc/${PN}1`), along with a directory that leaves empty,
   unless the program reads that path at runtime (leave it and say so in
   the report). One commit, `<pkg>-<ver> (drop duplicate <file>)`.
-- **Generic names directly in `/usr/bin`** (a program or script whose name
-  says nothing about its package and another could well use: `test`, `demo`,
-  `bench`, `server`, `convert`, `testXXX`, short abbreviations — typical of
-  installed examples and test drivers; nothing in Audit flags it, so read the
-  `/usr/bin` entries of the README's file list, or before a build the
-  `install()` rules) → check before calling the PR ready, green or not, and
-  tell the user; don't leave it silently. Look up:
+- **Generic names directly in `/usr/bin` or `/usr/include`** (a file whose
+  name says nothing about its package and another could well use. Programs
+  and scripts: `test`, `demo`, `bench`, `server`, `convert`, `testXXX`, short
+  abbreviations, typical of installed examples and test drivers. Headers, or
+  a directory of them: `config.h`, `version.h`, `common.h`, `types.h`,
+  `util.h`, `log.h`, `include/`, `utils/`, typical of an `install()` of a
+  whole source directory. Nothing in Audit flags them, so read the
+  `/usr/bin` and `/usr/include` entries of the README's file list, or before
+  a build the `install()` rules) → check before calling the PR ready, green
+  or not, and tell the user; don't leave it silently. Look up:
   - what other distributions do with these files (AUR `package()`/`prepare()`,
     Debian `rules`/`*.install`, Fedora spec, Gentoo ebuild, Homebrew): not
-    installed, renamed with a prefix, or moved to `/usr/libexec/<pkg>`;
-    say which of them you checked and which don't package it;
+    installed, renamed with a prefix, or moved (a program to
+    `/usr/libexec/<pkg>`, a header to `/usr/include/<pkg>`); say which of
+    them you checked and which don't package it;
   - whether the name already collides, in Cygwin's package search and ports'
     README file lists. No collision found doesn't settle it.
 
-  Then propose a measure, recommending the distros' one where there is one
-  (don't install them, e.g. an upstream `..._examples=OFF` option; prefix the
-  names; move them to `/usr/libexec/<pkg>`), and ask before changing the
-  recipe. A name users know as this program's command (upstream's documented
-  CLI that distros ship as is) stays; say so. On a version update, names
-  already in ports' README count too.
+  Then propose a measure, recommending the distros' one where there is one,
+  and ask before changing the recipe: don't install them (e.g. an upstream
+  `..._examples=OFF` option, or headers that are private to the build);
+  prefix a program's name; move a program to `/usr/libexec/<pkg>`, or the
+  headers to `/usr/include/<pkg>` (`CMAKE_INSTALL_INCLUDEDIR`,
+  `--includedir`), checking that the `.pc` and CMake config files then point
+  there and that the headers still find each other, and saying what it does
+  to users' `#include` lines. A name that is the package's documented
+  interface and distros ship as is (its command, its public header) stays;
+  say so. On a version update, names already in ports' README count too.
 - **man3 belongs in -devel** (`Audit recipe`'s `== man3 ==`: a package
   other than `-devel` ships `usr/share/man/man3/*`) → add
   `usr/share/man/man3` to the `<pkg>_devel_CONTENTS`, and give the package
