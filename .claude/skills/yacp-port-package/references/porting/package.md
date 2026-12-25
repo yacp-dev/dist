@@ -68,3 +68,10 @@ A recipe's own `src_install` replaces the cygclass's, including its `cd`.
 - Fix: in a CMake (Ninja) build, `cd ${B}` and then `ninja_install`; in a
   meson build, `cd ${S}` and then `meson_install`. `cyginstall` is the
   Makefile install.
+
+## A DLL comes out as `cygfoo.dll`, without a number
+
+On Cygwin, CMake numbers a DLL from `SOVERSION` only; `VERSION` alone,
+which versions the `.so` on Linux, leaves the name bare.
+
+- Fix: set `SOVERSION` in the `.src.patch`.

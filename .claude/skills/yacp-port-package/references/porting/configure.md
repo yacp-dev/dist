@@ -158,3 +158,10 @@ and features are dropped without an error.
 - Fix: pass `CFLAGS="${CFLAGS//-Wall/-Wformat}"` to configure. Removing
   `-Wall` outright leaves `-Werror=format-security` without `-Wformat`,
   which is itself an error.
+
+## `Could not find a package configuration file` for an installed library
+
+A library built with autotools ships a `.pc` but no CMake config.
+
+- Fix: fall back to `pkg_check_modules(... IMPORTED_TARGET)` in the
+  `.src.patch`, also in the project's installed `*Config.cmake`.
