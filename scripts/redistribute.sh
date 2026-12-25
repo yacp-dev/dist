@@ -2,9 +2,10 @@
 # Decides whether the build's packages may be handed out as a dist artifact:
 # the recipe's YACP_NO_REDISTRIBUTE, set to 1 for software whose license
 # doesn't permit redistributing binaries (a LicenseRef-* with such a
-# term). The Actions artifacts of a public repository can be downloaded by
-# anyone, so for these packages no artifact is uploaded at all, which also
-# leaves publish.yml with nothing to publish.
+# term), or, when the user chooses it, for packages with a tarball over
+# GitHub's 100 MiB file limit. The Actions artifacts of a public
+# repository can be downloaded by anyone, so for these packages no artifact
+# is uploaded at all, which also leaves publish.yml with nothing to publish.
 #
 # Anything that isn't empty or 0 counts as set: a typo has to fail on the
 # safe side, since an artifact can't be taken back once it's been seen.

@@ -767,6 +767,7 @@ already has them.
     | `== Lost programs ==` | A program or DLL the previous release shipped is gone → find why in the `cygport install` log and fix the recipe, `<pkg>-<ver> (fix install)`. One upstream dropped or renamed on purpose stays: say so in the report. |
     | `== Import libraries ==` | An import library with no code thunks: the DLL was linked with LTO, and its programs fail at startup with `Invalid relocation`. Turn LTO off in the recipe (meson `-Db_lto=false`, `-DCMAKE_INTERPROCEDURAL_OPTIMIZATION=OFF`, or `CFLAGS+=" -fno-lto"`), `<pkg>-<ver> (disable LTO)`. |
     | `== LICENSE ==` | "Missing LICENSE". |
+    | `== Package size ==` | A tarball over GitHub's 100 MiB file limit, which publish can't push → "Files over 100 MiB"; ask the user before the PR is merged. |
     | `== Runtime requirements ==` | The README lists no runtime requirements, or will once an import library's DLL can't be found → "README's runtime requirements empty" (Step 4); a shipped binary imports a DLL that isn't installed → "A shipped binary imports a DLL that isn't installed" (Step 4). |
     | `== CMake config requirements ==` | A package `find_package()` of an installed CMake config needs and its subpackage doesn't require → add it to that `<sub>_REQUIRES`, `<pkg>-<ver> (fix <sub> REQUIRES)`. |
     | `.src.patch lost changes` (PR body, from `Copy build results back`) | The committed recipe no longer reproduces this build → move the named files' changes into a `PATCH_URI` patch ("Source doesn't build on Cygwin", Step 4). |
@@ -895,6 +896,26 @@ version to master's, this was done before; don't repeat it. (Pinned URLs
 already in master's `PATCH_URI` — as a rebuild usually has, from the
 version's original bump — don't count: they're the "already there" case
 above, and the newer revisions may carry more.)
+
+### Files over 100 MiB
+
+`== Package size ==` names each tarball publish can't push to `gh-pages`.
+The run is green, but the PR must not be merged as it is: say so. First
+shrink a source package that holds more than the build uses (a release
+tarball instead of a git clone with every submodule). For what is still
+over, **ask the user which to do**; don't pick one yourself:
+
+- **Split the package** (e.g. the data into a `<pkg>-data` subpackage) so
+  that every tarball fits. Say how you would split it and the sizes you
+  expect. Splitting can't shrink the source package: when that one is
+  over, say that splitting alone won't do.
+- **Set `YACP_NO_REDISTRIBUTE=1`**, with a comment in the recipe giving
+  the size and the limit. Nothing is published to dist, the source package
+  included.
+
+After either one, build again: a PR body written before it still names a
+dist artifact that publish would pick up once the PR is merged. A recipe
+that already sets `YACP_NO_REDISTRIBUTE=1` needs no question.
 
 ### Test suite failures
 
