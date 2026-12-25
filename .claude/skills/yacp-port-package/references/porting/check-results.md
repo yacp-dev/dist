@@ -95,3 +95,26 @@ A test that expects 0 there accepts ENOENT under `__CYGWIN__` (as of 2026-12).
 Without `dllimport`, `&func` in an executable is the import thunk, while
 the DLL sees the function itself. A test comparing them uses
 `extern void *__imp_func;` and compares with `__imp_func`.
+
+## Tests fail on SHA-1 signatures: the system crypto policy
+
+Cygwin's OpenSSL refuses SHA-1 / MD5-SHA1 signatures
+(`invalid digest`, or a library's own "pkey context" error).
+(as of 2026-12, OpenSSL 3.5)
+
+- Fix: `export OPENSSL_ENABLE_SHA1_SIGNATURES=1` in `src_test` only.
+
+## A socketpair whose peer closed or shut down
+
+The first write still succeeds; only the next one fails (`EPIPE`, or
+`ECONNRESET` after `shutdown(SHUT_RD)`). After such a write, data already
+received is lost. (as of 2026-12)
+
+- Look for: tests expecting `EPIPE` at once, or reading after a failed write.
+- Fix: in a test of `EPIPE`, write once more first. Lost data has no fix.
+
+## `kill()` on a child that is exiting fails
+
+It can return `ESRCH` or `EPIPE` before the child is reaped.
+
+- Fix: in the test, accept both under `__CYGWIN__` and let `waitpid` decide.
