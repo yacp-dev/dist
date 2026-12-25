@@ -1279,6 +1279,16 @@ Edit only files under the package directory. Common fixes:
   `available` → add that package; `unavailable` → stop (Step 3);
   `unpublished <dir>` → ports has a recipe nobody published: worth
   saying in the report, since publishing it is then the fix.
+
+  **A curr version that can't be built against** (a `-devel` package that
+  moved to another API series under the same name, so the file the build
+  wants is only in an older version): `package-grep` lists the versions
+  that have the file. After asking the user, pin that one in the recipe,
+  after `BUILD_REQUIRES`, with a comment saying why, whether or not
+  `BUILD_REQUIRES` names the package:
+  `YACP_CYGWIN_PINS="<pkg>=<version>-<release>"` (several separated by
+  spaces). On each version bump and rebuild, check whether it is still
+  needed.
 - **Runtime dependency / `REQUIRES`** wrong → fix `REQUIRES`. One used
   only at run time (a module an installed script loads, not touched by
   build or tests) goes in `REQUIRES`, not in `BUILD_REQUIRES` for

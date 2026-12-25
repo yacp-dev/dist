@@ -21,6 +21,12 @@
 # doing so would pull in xezat's untested-on-Windows gem dependencies for
 # no reason.
 #
+# A recipe may also set YACP_CYGWIN_PINS="pkg=version-release ..." for a
+# package whose current version on the mirror can't be built against: setup
+# takes that form and installs the named version, a direct build dependency
+# or one that setup pulls in for another. The entry replaces the plain name
+# in both outputs, so verify_installed.sh checks the version too.
+#
 # Usage (paths relative to the package directory, e.g. yacp/googletest):
 #   cygport_depends.sh --dir yacp/googletest --file googletest-1.18.0-1bl1.cygport
 #
@@ -87,6 +93,7 @@ cross_host="$(get_var CROSS_HOST)"
 requires="$(get_var REQUIRES)"
 pn="$(get_var PN)"
 pkg_names="$(get_var PKG_NAMES)"
+pins="$(get_var YACP_CYGWIN_PINS)"
 
 declare -A extra=()
 for pkg in $build_requires $depend; do
@@ -159,6 +166,16 @@ if [[ " $inherited " == *" cross "* ]]; then
     done
   fi
 fi
+
+for pin in $pins; do
+  if [[ ! "$pin" =~ ^[A-Za-z0-9._+-]+=[A-Za-z0-9._+~]+-[A-Za-z0-9.]+$ ]]; then
+    echo "::error::YACP_CYGWIN_PINS: '$pin' isn't package=version-release" >&2
+    exit 1
+  fi
+  name="${pin%%=*}"
+  unset 'extra[$name]' 'runtime[$name]'
+  extra["$pin"]=1
+done
 
 required_packages="${!extra[*]}"
 for pkg in "${!runtime[@]}"; do

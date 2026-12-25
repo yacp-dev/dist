@@ -6,7 +6,9 @@
 # come out green with features missing. A name no package list has is
 # only warned about by setup, and ends up here too.
 #
-# Usage: verify_installed.sh PKG...
+# Usage: verify_installed.sh PKG[=VERSION-RELEASE]...
+# With a version (YACP_CYGWIN_PINS, cygport_depends.sh), that version has to
+# be the one installed.
 # Each argument may hold several names, separated by spaces or commas (the
 # workflow's cygwin_packages input). INSTALLED_DB overrides
 # /etc/setup/installed.db, for local runs.
@@ -23,7 +25,16 @@ fi
 
 missing=()
 for pkg in "${wanted[@]}"; do
-  awk -v want="$pkg" 'NF == 3 && $1 == want { found = 1 } END { exit !found }' "$installed_db" \
+  # installed.db: "<name> <tarball> <flag>", the tarball being
+  # <name>-<version-release>[-<arch>].tar.<ext>.
+  awk -v want="$pkg" '
+    BEGIN { name = want; if (i = index(want, "=")) { name = substr(want, 1, i - 1); ver = substr(want, i + 1) } }
+    NF == 3 && $1 == name {
+      if (ver == "") found = 1
+      else if (index($2, name "-" ver) == 1 &&
+               substr($2, length(name "-" ver) + 1) ~ /^(-x86_64|-noarch)?\.tar\./) found = 1
+    }
+    END { exit !found }' "$installed_db" \
     || missing+=("$pkg")
 done
 
