@@ -747,7 +747,7 @@ already has them.
     | Section / block | What it means → the fix |
     |---|---|
     | `== Recipe ==` | A `HOMEPAGE` that redirects → the URL the warning names (a redirect that only changes the GitHub user changes `SRC_URI` too, and so does a change of letter case alone, which GitHub doesn't redirect: `gh api repos/<owner>/<repo> --jq .full_name`). An invalid `CATEGORY`. A `BUILD_REQUIRES` package that isn't installed → a misspelling or not a Cygwin package: correct or drop it. A `LICENSE` mksetupini rejects → as under LICENSE in Step 1b. Anything else (URLs, recipe order, the recipe lint's) → what the warning names, as under "Recipe lint" in Step 1b. |
-    | `== *-config ==`, `== *.pc ==` | Version, prefix or `-l` libraries wrong, or it names the build tree → fix it in `src_install` or a `PATCH_URI` patch. An import library without any `*.pc` → ask the user whether to generate a `.pc` ("A `.pc` yacp-dev writes itself", Step 4). |
+    | `== *-config ==`, `== *.pc ==` | Version, prefix or `-l` libraries wrong, or it names the build tree → fix it in `src_install` or a `PATCH_URI` patch. An import library without any `*.pc` → ask the user whether to generate a `.pc`, recommending it when a small patch does it (one import library, or one `.pc` covers them all): CMake config files can't be used from other build systems. With many `.pc` files needed, the patch may not be worth it ("A `.pc` yacp-dev writes itself", Step 4). |
     | `== AppStream ==` | A file in `/usr/share/appdata` → move it to `/usr/share/metainfo`. |
     | `== Duplicate files ==` | "Upstream's install duplicates" (Step 4). |
     | `== FHS paths ==` | A directory the FHS doesn't have (`usr/etc`, `usr/man`, `usr/lib64`, ...) → install into the one the warning names. |
