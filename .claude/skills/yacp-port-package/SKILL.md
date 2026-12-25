@@ -258,7 +258,8 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    For a rename (the new package continues `OLD`), pass `--replaces OLD`: it
    copies `OLD/README` into the new directory, so the Port Notes carry over
    (`generate_readme.sh` reads the package directory's README), and deletes
-   the `OLD` directory on the same branch.
+   the `OLD` directory on the same branch. dist keeps `OLD` until it is
+   unpublished ("After merging a rename", under "Merging").
    It refuses if the package is already in ports or the branch is on
    origin. `--dry-run` prints the recipe without touching git. Then fit
    the skeleton to the new source, read from the scratchpad: `SRC_DIR`
@@ -1802,3 +1803,12 @@ remote branch deleted, `$PORTS_DIR`'s master fast-forwarded, local branch
 deleted when all its commits were pushed or its files match master), and
 report the result. Actions deploys a merged package to dist by itself:
 don't offer or mention a manual `deploy` run.
+
+**After merging a rename** (a `--replaces OLD` PR, or any that moves a
+recipe to a new ports directory): publishing replaces only the release
+directory of the package's own name, so `OLD` stays on dist. Once the
+new name is listed on dist.yacp.dev, propose unpublishing `OLD` and, on
+the user's OK, run
+`gh workflow run unpublish.yml -R yacp-dev/dist -f package=OLD` and wait
+for it with `wait_run.sh`. It refuses while another package depends on
+`OLD`. Subpackages renamed within the same source package need nothing.
