@@ -72,7 +72,9 @@
 #      whether the source still needs -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 #      (a cmake_minimum_required below 3.5 anywhere in it), and the
 #      other way round, a flag it no longer needs (cmake_min_version.sh).
-#   8. For a version update, the BUILD_REQUIRES packages dist.yacp.dev
+#   8. BUILD_REQUIRES names that neither Cygwin curr nor dist.yacp.dev has,
+#      with the ports directory that may build each.
+#   9. For a version update, the BUILD_REQUIRES packages dist.yacp.dev
 #      provides, with dist's version next to upstream's newest (Repology)
 #      and any dorgann/<dep>-* branch: one upstream has moved past may
 #      have to be ported first.
@@ -732,7 +734,58 @@ if [[ -n "$source_ok" ]]; then
   fi
 fi
 
-# 8. yacp dependencies. A BUILD_REQUIRES package that dist.yacp.dev
+# 8. BUILD_REQUIRES that nothing provides. setup only warns about a name
+# neither the Cygwin mirror nor dist.yacp.dev has, and the run then stops
+# at Verify extra dependencies: a ports recipe nobody published, or a
+# package gone from the mirror, shows here first. [test] versions aren't
+# installed, so they don't count.
+build_requires="$(perl -0ne '
+  while (/^BUILD_REQUIRES\+?=(?:"((?:[^"\\]|\\.)*)"|'\''([^'\'']*)'\''|(\S*))/mg) {
+    print(($1 // $2 // $3), "\n");
+  }' "$cygport" | tr -s ' \t\n' '\n' | grep -v '^\$' | grep -v '^$' | sort -u)" || true
+dist_ini="$(curl -sfL --retry 2 https://dist.yacp.dev/x86_64/setup.ini)" || dist_ini=""
+echo
+echo "== Unavailable BUILD_REQUIRES =="
+# The mirror now and then serves a truncated setup.xz: retry.
+cygwin_ini=""
+for _ in 1 2 3; do
+  cygwin_ini="$(curl -sfL https://ftp.iij.ad.jp/pub/cygwin/x86_64/setup.xz | xz -dc 2>/dev/null)" && [[ -n "$cygwin_ini" ]] && break
+  cygwin_ini=""; sleep 5
+done
+if [[ -z "$build_requires" ]]; then
+  echo "no BUILD_REQUIRES"
+elif [[ -z "$cygwin_ini" || -z "$dist_ini" ]]; then
+  echo "couldn't read the Cygwin mirror's or dist.yacp.dev's package list -- check by hand (dep_available.sh)"
+else
+  # Names of packages with a curr version in either list.
+  available="$(printf '%s\n%s\n' "$cygwin_ini" "$dist_ini" | awk '
+    /^@ / { pkg = $2; curr = 1; next }
+    /^\[/ { curr = 0 }
+    curr && /^version:/ { print pkg }')"
+  ports_dirs="$(git -C "$ports" ls-tree -d --name-only origin/master)"
+  unavailable=""
+  while read -r dep; do
+    if [[ "$dep" == *'$'* ]]; then
+      echo "$dep: has a variable -- check by hand"
+      continue
+    fi
+    grep -qxF -- "$dep" <<<"$available" && continue
+    unavailable=1
+    line="$dep: neither Cygwin curr nor dist.yacp.dev has it"
+    # libfoo++7-devel -> foo: the ports directory that may build it.
+    stem="${dep%-devel}"; stem="$(sed -E 's/[0-9_.]+$//; s/\+\+$//' <<<"$stem")"
+    dir="$(grep -ixF -e "$stem" -e "${stem#lib}" <<<"$ports_dirs" | head -n 1)" || dir=""
+    [[ -n "$dir" ]] && line+="; ports has $dir/ (if it builds this package, it isn't published)"
+    echo "$line"
+  done <<<"$build_requires"
+  if [[ -n "$unavailable" ]]; then
+    echo "  -> don't dispatch: the run would stop at Verify extra dependencies (see Step 1b)"
+  else
+    echo "Cygwin curr or dist.yacp.dev has each BUILD_REQUIRES package"
+  fi
+fi
+
+# 9. yacp dependencies. A BUILD_REQUIRES package that dist.yacp.dev
 # provides was ported by us, so it's only as new as our last port of it.
 # Where upstream has released since, the new version of this package may
 # well need it (a lockstep release, or a raised minimum in the build files),
@@ -742,11 +795,6 @@ fi
 if [[ -z "$rebuild" ]]; then
   echo
   echo "== yacp dependencies =="
-  build_requires="$(perl -0ne '
-    while (/^BUILD_REQUIRES\+?=(?:"((?:[^"\\]|\\.)*)"|'\''([^'\'']*)'\''|(\S*))/mg) {
-      print(($1 // $2 // $3), "\n");
-    }' "$cygport" | tr -s ' \t\n' '\n' | grep -v '^\$' | grep -v '^$' | sort -u)" || true
-  dist_ini="$(curl -sL --retry 2 https://dist.yacp.dev/x86_64/setup.ini)" || dist_ini=""
   if [[ -z "$dist_ini" ]]; then
     echo "couldn't read dist.yacp.dev's setup.ini -- check by hand"
   elif [[ -z "$build_requires" ]]; then
@@ -800,7 +848,7 @@ if [[ -z "$rebuild" ]]; then
   fi
 fi
 
-# 9. Known check issues (recent merged PRs' `cygport check result`
+# 10. Known check issues (recent merged PRs' `cygport check result`
 # comments). Knowing a test already hung on an earlier version saves
 # repeating a `-f check_timeout_minutes=` probe.
 echo

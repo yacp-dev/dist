@@ -14,6 +14,10 @@
 #   version: <ver>           the newest with `_` normalized to `.`, when
 #                            there's exactly one
 #   current: <ver> up to date | bump <ver> -> <newest>   with --current
+#   current: <ver> is newer than <newest> ...   never a bump: Repology
+#   devel: <ver> (<N> repo(s))                  doesn't mark the series ports
+#                            follows newest; `devel:` is the highest version
+#                            it marks devel
 # Exit 3 when Repology has no such project: it prints projects whose
 # name contains the package's, to try (and add to repology_names.tsv)
 # before asking the user.
@@ -65,8 +69,17 @@ awk -F'\t' '{ print "newest: " $1 " (" $2 " repo(s): " $3 ")" }' <<<"$newest"
 ver="$(cut -f1 <<<"$newest" | tr '_' '.')"
 echo "version: $ver"
 if [[ -n "$current" ]]; then
+  # sort -V puts 1.0 before 1.0rc1; with "~" a prerelease sorts first.
+  key() { sed -E 's/(alpha|beta|pre|rc)/~\1/' <<<"$1"; }
   if [[ "$current" == "$ver" ]]; then
     echo "current: $current up to date"
+  elif [[ "$(printf '%s\n%s\n' "$(key "$current")" "$(key "$ver")" | sort -V | tail -n 1)" == "$(key "$current")" ]]; then
+    echo "current: $current is newer than $ver -- not a bump: check upstream's releases by hand"
+    devel="$(jq -r '.[] | select(.status == "devel") | .version' <<<"$entries" | sort -V | tail -n 1)"
+    if [[ -n "$devel" ]]; then
+      n="$(jq -r --arg v "$devel" '[.[] | select(.status == "devel" and .version == $v) | .repo] | unique | length' <<<"$entries")"
+      echo "devel: $devel ($n repo(s))"
+    fi
   else
     echo "current: bump $current -> $ver"
   fi

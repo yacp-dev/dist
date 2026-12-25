@@ -206,7 +206,11 @@ starts with (package names can contain dashes), then splits the rest into
 - **`latest`** (`<pkg>`) → `scripts/repology_newest.sh --package <pkg>
   --current <current_version>`. `current: ... up to date` → tell the
   user and stop; `current: bump` → carry on as `bump` with its
-  `version:`. Its `project:` is the Repology name for
+  `version:`. `current: ... is newer than ...` → Repology doesn't mark
+  the series ports follows newest: never go back to the older version;
+  check upstream's releases by hand (its `devel:` line is a lead), and
+  say which version you took and why, or that ports is up to date.
+  Its `project:` is the Repology name for
   `distro_patches.sh` later. No project (exit 3) → try the candidates it
   lists or a shorter name, and once one fits, add it to
   `scripts/repology_names.tsv` and immediately commit and push any `.tsv`
@@ -408,8 +412,16 @@ source and prints a report. Go through it, fixing on the branch (for a
 rebuild, the source is the current one: the patches and SOVERSION are
 normally fine as they are):
 
-- **yacp dependencies** (version updates only) — go through this
-  first: it can make the rest moot. Each `BUILD_REQUIRES` package that
+- **Unavailable BUILD_REQUIRES** — go through this and the next first:
+  they can make the rest moot. A name neither Cygwin curr nor
+  dist.yacp.dev has stops the run at **Verify extra dependencies**. A
+  misspelling → fix it. Otherwise confirm with `dep_available.sh`, don't
+  push or dispatch, and stop as under "Unavailable dependency" (Step 3).
+  Where ports has a recipe for it, publishing it is the likely fix: check
+  that recipe's own dependencies the same way, list the whole chain in
+  build order, and ask before deploying any of it.
+- **yacp dependencies** (version updates only). Each `BUILD_REQUIRES`
+  package that
   dist.yacp.dev provides is listed by its source package, with dist's
   version, ports master's if it's newer and unpublished, upstream's
   newest from Repology, and any `dorgann/<dep>-*` branch. For one
