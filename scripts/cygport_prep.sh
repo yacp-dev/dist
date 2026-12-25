@@ -6,6 +6,11 @@
 # operate on whatever stale/absent README happens to already be there
 # instead of the current one.
 #
+# A package with no README yet (a new package's first build, doc/spec.md
+# 4.8) gets an empty $C/README, so a recipe that installs ${C}/README
+# itself has a file to install; generate_readme.sh takes an empty one as
+# no README, and embed_readme.sh ships what it writes.
+#
 # This is what `xezat prep` does, written out so this step doesn't go
 # through xezat (its own variable dump, bashvar, can die on cygport's
 # output before the build has even started).
@@ -41,11 +46,14 @@ restrict_path_to_cygwin
 cygport "$cygport_file" fetch
 cygport "$cygport_file" prep
 
-[[ -f README ]] || exit 0
-
 # Same `cygport <file> vars <NAME>` mechanism as embed_readme.sh.
 vars_decl="$(cygport "$cygport_file" vars C)"
 eval "$vars_decl"
 [[ -n "${C:-}" && -d "$C" ]] || { echo "cygport_prep.sh: 'cygport $cygport_file vars C' didn't give an existing \$C" >&2; exit 1; }
-cp README "$C/README"
-echo "Copied README to $C/README"
+if [[ -f README ]]; then
+  cp README "$C/README"
+  echo "Copied README to $C/README"
+else
+  : > "$C/README"
+  echo "No README in the package directory: created an empty $C/README"
+fi

@@ -1614,7 +1614,7 @@ and in a recipe you've just bumped even if a run didn't complain:
   - Add `usr/share/doc/Cygwin` and `usr/bin` (if CLI scripts are installed) to `python312_<pkg>_CONTENTS`.
   - `BUILD_REQUIRES`: `python312-pip`, `python312-wheel` and the build
     backend (`python312-hatchling` with `python312-trove_classifiers`,
-    `python312-flit_core`, `python312-setuptools`, ...).
+    `python312-flit-core`, `python312-setuptools`, ...).
 - In a Rust / Cargo package (`Cargo.toml` in `${S}`, e.g. `bat`, `eza`, `fclock` in ports):
   - `BUILD_REQUIRES`: `cargo` (add `git` only if `Cargo.toml` or `Cargo.lock` has git dependencies).
   - For a single-binary crate, drop the template's `PKG_NAMES` and `lib<name>*` variables.

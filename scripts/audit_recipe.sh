@@ -1400,7 +1400,8 @@ audit_runtime_requires() {
                -exec sed -sne '1{/^#!.*python/F}' '{}' + 2>/dev/null)
   fi
 
-  if [[ ! -f "$C/README" ]]; then
+  # Empty: cygport_prep.sh's stand-in, not yet written by generate_readme.sh.
+  if [[ ! -s "$C/README" ]]; then
     say "no README in \$C to check"
     return
   fi

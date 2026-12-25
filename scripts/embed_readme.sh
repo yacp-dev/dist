@@ -16,10 +16,8 @@
 #
 # None embedded means cygport left it out: RESTRICT=postinst_doc or
 # python-wheel's per-package docs (_CYGPORT_INTERNAL_multi_doc_, where
-# cygport never embeds one), which this doesn't second-guess, or no
-# $C/README at install time -- a new package's first build (doc/spec.md
-# 4.8), whose README only exists once generate_readme.sh has written it.
-# That one is installed here, since generate_readme.sh lists
+# cygport never embeds one), which this doesn't second-guess. Anything
+# else missing is installed here, since generate_readme.sh lists
 # usr/share/doc/Cygwin/$PN.README among the package's files regardless.
 #
 # Usage (paths relative to the package directory, e.g. yacp/googletest):

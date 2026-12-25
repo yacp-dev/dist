@@ -336,7 +336,8 @@ existing_notes() {
 port_notes() {
   local notes versions count
   notes="$(existing_notes)"
-  if [[ -z "$notes" && ! -f "$readme_in" ]]; then
+  # An empty one is cygport_prep.sh's stand-in for a package without one.
+  if [[ -z "$notes" && ! -s "$readme_in" ]]; then
     printf '%s\t%s\n' "$PVR" "$initial_release"
     return
   fi
