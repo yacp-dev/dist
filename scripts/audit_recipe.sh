@@ -747,6 +747,26 @@ implib_dll() {
   fi
 }
 
+# cygport's autotools.cygclass copies gettext's config.rpath next to each
+# configure.ac that mentions AM_GNU_GETTEXT, AM_ICONV or AC_GGZ_INTL, and
+# fails without it. The copy shows in no log, binary or compiler dependency.
+# $1 is the installed config.rpath, $2 the source tree; prints the first
+# such configure script, relative to $2, or returns 1.
+rpath_copied_for() {
+  local copy dir f
+  while IFS= read -r -d '' copy; do
+    cmp -s "$1" "$copy" || continue
+    dir="${copy%/*}"
+    for f in "$dir/configure.ac" "$dir/configure.in"; do
+      if grep -qsE 'AM_GNU_GETTEXT|AM_ICONV|AC_GGZ_INTL' "$f"; then
+        echo "${f#"$2"/}"
+        return 0
+      fi
+    done
+  done < <(find "$2" -type f -name config.rpath -print0 2>/dev/null)
+  return 1
+}
+
 audit_build_requires() {
   say ""
   say "== BUILD_REQUIRES =="
@@ -923,6 +943,12 @@ audit_build_requires() {
     hit="$(comm -12 "$tmp/files" "$tmp/deps")"
     if [[ -n "$hit" ]]; then
       echo "used -- the build reads $(head -1 <<< "$hit")$( (( $(wc -l <<< "$hit") > 1 )) && echo " and $(( $(wc -l <<< "$hit") - 1 )) more file(s)")"
+      return 0
+    fi
+
+    if grep -qxF /usr/share/gettext/config.rpath "$tmp/files" \
+        && hit="$(rpath_copied_for /usr/share/gettext/config.rpath "$S")"; then
+      echo "used -- cygport copied its config.rpath for $hit"
       return 0
     fi
 
