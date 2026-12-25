@@ -318,7 +318,7 @@ else
   else
     source_ok=1
     for entry in "${src_entries[@]}"; do
-      if file="$(fetch "$entry" "$work/dl")"; then
+      if file="$(fetch "$entry" "$work/dl" "$top")"; then
         echo "$entry -> ${file##*/}"
         case "$file" in
           *.asc|*.md5|*.sig|*.sign) ;;

@@ -66,9 +66,16 @@ mirror_url() {
 
 # Downloads one SRC_URI/PATCH_URI entry into a directory, honoring
 # cygport's #/FILENAME fragment, and prints the local path -- or, failing
-# that, why.
+# that, why. An entry that isn't a URL is a file of the package directory,
+# the third argument, and is copied from there.
 fetch() {
-  local entry="$1" dir="$2" url name code
+  local entry="$1" dir="$2" local_dir="${3:-}" url name code
+  if [[ "$entry" != *://* ]]; then
+    [[ -n "$local_dir" && -f "$local_dir/$entry" ]] || { echo "no such file in the package dir"; return 1; }
+    cp "$local_dir/$entry" "$dir/" || { echo "couldn't copy it"; return 1; }
+    echo "$dir/${entry##*/}"
+    return 0
+  fi
   url="${entry%%#/*}"
   if [[ "$entry" == *'#/'* ]]; then name="${entry##*#/}"; else name="${url##*/}"; name="${name%%\?*}"; fi
   url="$(mirror_url "$url")" || { echo "unsupported mirror"; return 1; }
