@@ -148,3 +148,13 @@ configure check that links with that output fails without them (as of
 2026-12). Fix: add `libevent-devel`, `libhwloc-devel` and `zlib-devel` to
 `BUILD_REQUIRES`. Audit recipe may call the first two unused; they are
 needed at link time.
+
+## A hand-written configure finds nothing that is there
+
+It adds `-Werror` to `CFLAGS` for its feature probes, so cygport's `-Wall`
+fails them on unused variables: functions and libraries count as missing,
+and features are dropped without an error.
+
+- Fix: pass `CFLAGS="${CFLAGS//-Wall/-Wformat}"` to configure. Removing
+  `-Wall` outright leaves `-Werror=format-security` without `-Wformat`,
+  which is itself an error.

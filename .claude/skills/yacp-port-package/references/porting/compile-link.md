@@ -104,3 +104,14 @@ Recipes from before dorgann were built locally with tools already installed
   lists and CI no longer installs may come from a `CONFIGURATIONS` /
   `$<CONFIG:...>` install rule. Fix the rule in the `.src.patch` rather than
   forcing `CMAKE_BUILD_TYPE`.
+
+## A loaded module crashes on its first call into the program
+
+The modules link against the program's import library, which names the
+executable as it was linked, not as it is installed, so Windows loads a
+second image with its imports unresolved.
+
+- Look for: `objdump -p <module>.dll | grep 'DLL Name'` naming an `.exe`
+  that isn't installed.
+- Fix: link the program with a `.def` file holding
+  `NAME "<installed>.exe"`.
