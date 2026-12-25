@@ -21,6 +21,9 @@
 #   - a meson recipe references ${S}/${CHOST} (old meson.cygclass layout)
 #     instead of ${S}/_build.${CHOST}
 #   - src_install runs rm/cp/mv/mkdir/rmdir without `verbose`
+#   - a Ninja build's own src_install calls cyginstall (the Makefile
+#     install), or ninja_install/meson_install without a cd first (the
+#     override replaces the cygclass's cd along with the rest)
 #   - BUILD_REQUIRES names gcc-core or gcc-g++ (cygport depends on them), or
 #     cmake or ninja in a recipe that inherits cmake (the cygclass brings
 #     them)
@@ -279,6 +282,30 @@ if (defined $si) {
     warn_("src_install runs rm/cp/mv/mkdir/rmdir without verbose on line " . join(", ", @bare) . " -- prefix them with verbose so cygport logs each");
   } else {
     ok_("Recipe: src_install prefixes file operations with verbose");
+  }
+}
+
+# A Ninja build's own src_install.
+my @code = map { code($_) } @lines;
+my $meson = grep { /^inherit\b.*\bmeson\b/ } @code;
+my $makefiles = grep { /\bcygmake\b|CYGCMAKE_GENERATOR=.*Makefiles/ } @code;
+if (defined $si && !$makefiles && grep { /^inherit\b.*\b(cmake|meson|ninja)\b/ } @code) {
+  my ($cd, @bad) = (0);
+  for (my $i = $si + 1; $i < @lines && $lines[$i] !~ /^\}/; $i++) {
+    for my $seg (split /&&|\|\||;|\bthen\b|\bdo\b/, $code[$i]) {
+      $cd = 1 if $seg =~ /^\s*(?:\(\s*)?(?:cd|pushd)\s/;
+      if ($seg =~ /(?:^|\s)cyginstall\b/) {
+        push @bad, "cyginstall on line " . ($i + 1);
+      } elsif (!$cd && $seg =~ /(?:^|\s)(ninja_install|meson_install|cygninja\b.*\binstall)\b/ && $seg !~ /\s-C\s*"?\$/) {
+        push @bad, "$1 without a cd before it on line " . ($i + 1);
+      }
+    }
+  }
+  if (@bad) {
+    my $fix = $meson ? "cd \${S}, then meson_install" : "cd \${B}, then ninja_install";
+    warn_("src_install of a Ninja build runs " . join(", ", @bad) . " -- write $fix (cyginstall is the Makefile install, and the override drops the cygclass\x27s cd)");
+  } else {
+    ok_("Recipe: src_install of the Ninja build installs as Ninja does");
   }
 }
 
