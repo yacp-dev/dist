@@ -1,7 +1,7 @@
 name: diagnose
 
 # The run list shows this title, so each diagnosis can be told apart.
-run-name: diagnose run ${{ inputs.run_id }}
+run-name: diagnose ${{ inputs.target }} (run ${{ inputs.run_id }})
 
 # Runs a diagnostic script in the build tree a build-package run kept
 # because its cygport check failed (doc/spec.md 4.9): gdb, one test run
@@ -17,6 +17,11 @@ on:
         description: "The build-package run whose build tree to use (one whose cygport check failed, within 3 days)"
         required: true
         type: string
+      target:
+        description: "The target that run built, for this run's title"
+        required: false
+        type: string
+        default: ""
       script:
         description: "Bash script to run with -e in ${B}, with S, B, W (the cygport work directory) and DIAG_OUT (a directory uploaded as an artifact) set"
         required: true

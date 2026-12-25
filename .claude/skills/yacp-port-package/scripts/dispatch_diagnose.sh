@@ -42,7 +42,10 @@ if ! gh api "repos/$repo/actions/runs/$build_run/artifacts" \
   exit 1
 fi
 
-fields=(-f "run_id=$build_run" -F "script=@$script")
+# The build run's title, "build-package <target>", names the package.
+title=$(gh run view "$build_run" -R "$repo" --json displayTitle --jq .displayTitle)
+
+fields=(-f "run_id=$build_run" -f "target=${title#build-package }" -F "script=@$script")
 [[ -n "$packages" ]] && fields+=(-f "cygwin_packages=$packages")
 [[ -n "$timeout" ]] && fields+=(-f "timeout_minutes=$timeout")
 
