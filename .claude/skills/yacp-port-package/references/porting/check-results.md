@@ -79,3 +79,19 @@ tests fail, often as a truncated or empty pipe read in the parent.
 
 - Look for: `fork()` in code run on a `std::thread` or pthread.
 - Fix: copy what the child needs into locals before `fork()`.
+
+## `errno` is ENOENT after a successful `gmtime_r`/`localtime_r`
+
+Cygwin's time zone lookup leaves `errno` set although the call succeeded.
+A test that expects 0 there accepts ENOENT under `__CYGWIN__` (as of 2026-12).
+
+## A wide `printf` reports an encoding error as EOVERFLOW, not EILSEQ
+
+`swprintf()` given an invalid multibyte `%s` argument returns -1 with
+`errno == EOVERFLOW`. Expect that under `__CYGWIN__` (as of 2026-12).
+
+## A function pointer from a DLL differs from `&func` in the program
+
+Without `dllimport`, `&func` in an executable is the import thunk, while
+the DLL sees the function itself. A test comparing them uses
+`extern void *__imp_func;` and compares with `__imp_func`.
