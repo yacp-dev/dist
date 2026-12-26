@@ -1393,7 +1393,7 @@ Edit only files under the package directory. Common fixes:
   `sed -i` on the file. Check for this on every bump, even a green one.
 - **The `.src.patch` adds new `configure.ac` and `Makefile.am`** →
   convert the recipe to CMake instead of maintaining the legacy autotools patch.
-  Switch to `inherit cmake` (and `inherit git` if needed), drop the `.src.patch`,
+  Switch to `inherit cmake` (and `inherit git` on its own line if needed), drop the `.src.patch`,
   provide `CMakeLists.txt` in the package directory, and list it in `SRC_URI`.
   Embed the `.pc` generation directly inside `CMakeLists.txt` with `file(WRITE ...)`
   and install it to `${CMAKE_INSTALL_LIBDIR}/pkgconfig`.
@@ -1588,6 +1588,8 @@ and in a recipe you've just bumped even if a run didn't complain:
   	-DFOO:STRING=bar
   "
   ```
+- When inheriting multiple cygclasses, write each on its own `inherit` line
+  (e.g. `inherit cmake` and `inherit git`, not `inherit cmake git`).
 - `CYGCMAKE_ARGS` goes right after `inherit cmake`. A DLL that upstream
   installs into `lib/` (`RUNTIME DESTINATION ${CMAKE_INSTALL_LIBDIR}`) is
   fixed at the `install()` rule (`${CMAKE_INSTALL_BINDIR}`, in the
