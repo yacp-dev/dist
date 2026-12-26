@@ -57,7 +57,7 @@ The DLL was built with `-march=native` on a runner with AVX-512.
 GCC keeps the Win64 stack only 16-byte aligned (GCC PR 54412) but emits
 aligned vector moves to it; it depends on the runner's CPU.
 
-- Fix: `CFLAGS+=" -Wa,-muse-unaligned-vector-move"`.
+- Fix: `export CFLAGS="${CFLAGS} -Wa,-muse-unaligned-vector-move"`.
 - Check a DLL: disassembly with `vmovdqa*`/`vmovaps` on ymm/zmm at
   `(%rsp)`/`(%rbp)`.
 

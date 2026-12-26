@@ -14,7 +14,7 @@ configure sets `CC="gcc -std=gnu23"`, where `void (*f)()` takes no
 arguments; gcc 14 also rejects implicit int and declarations.
 (as of 2026-12)
 
-- Fix: `CFLAGS+=" -std=gnu89"`. Then `grep` the green log for implicit
+- Fix: `export CFLAGS="${CFLAGS} -std=gnu89"`. Then `grep` the green log for implicit
   declarations of pointer-returning functions.
 - A compiler package records `$CC` in its binary: pass
   `ac_cv_prog_cc_c23=no` in `CYGCONF_ARGS` instead.

@@ -43,7 +43,7 @@ audit_import_thunks() {
       say "== Import libraries =="
       printed=1
     fi
-    warn "$rel exports $exports symbol(s), none of them with a code thunk: every export is DATA, so a program calling one of its functions fails at startup with \"Invalid relocation ... doesn't fit into 32 bits\" -- the DLL was linked with LTO; turn it off in the recipe (meson -Db_lto=false, -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=OFF, or CFLAGS+=\" -fno-lto\"), unless the library exports only variables"
+    warn "$rel exports $exports symbol(s), none of them with a code thunk: every export is DATA, so a program calling one of its functions fails at startup with \"Invalid relocation ... doesn't fit into 32 bits\" -- the DLL was linked with LTO; turn it off in the recipe (meson -Db_lto=false, -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=OFF, or export CFLAGS=\"\${CFLAGS} -fno-lto\"), unless the library exports only variables"
   done < <(find "$D" -path "$D/usr/src" -prune -o -type f -name '*.dll.a' -print0 2>/dev/null | sort -z)
   if (( ! printed && checked > 0 )); then
     ok "Import libraries: each of the $checked import librar(y/ies) has code thunks for its functions"
