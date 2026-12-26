@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Free software file system benchmarking tool"
+ldesc: "Free software file system benchmarking tool"
+skip:
+
+homepage: https://doc.coker.com.au/projects/bonnie/
+license: GPL-2.0-only

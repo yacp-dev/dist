@@ -1,0 +1,9 @@
+category: Net
+requires: bash libdns_sd-devel libgloox18 libgnutls-devel libidn-devel pkg-config zlib-devel
+sdesc: "Portable high-level Jabber/XMPP library for C++ (development)"
+ldesc: "gloox is a rock-solid, full-featured Jabber/XMPP client library,
+written in clean ANSI C++. It makes writing spec-compliant clients easy and
+allows for hassle-free integration of Jabber/XMPP functionality into existing
+applications."
+external-source: gloox
+

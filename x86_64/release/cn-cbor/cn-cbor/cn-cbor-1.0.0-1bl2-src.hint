@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Constrained node implementation of CBOR in C (licensing & readmes)"
+ldesc: "Constrained node implementation of CBOR in C"
+skip:
+
+homepage: https://github.com/jimsch/cn-cbor
+license: MIT

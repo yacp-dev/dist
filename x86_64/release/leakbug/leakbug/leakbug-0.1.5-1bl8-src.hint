@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Memory leak tracing library (licensing & readmes)"
+ldesc: "The leakbug library is a small, simple library intended to show where memory
+leaks are occuring within a program."
+skip:
+
+homepage: https://sourceforge.net/projects/gnupdate/
+license: LGPL-2.1-or-later

@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libatomic1 libgcc1 libgomp1 libstdc++6 libtbb-devel libtbb12 pkg-config
+sdesc: "In-place Parallel Super Scalar Samplesort (IPS⁴o)"
+ldesc: "This is the implementation of the algorithm IPS⁴o presented in the
+paper Engineering In-place (Shared-memory) Sorting Algorithms, which contains an
+in-depth description of its inner workings, as well as an extensive experimental
+performance evaluation."
+

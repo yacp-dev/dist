@@ -1,0 +1,7 @@
+category: Libs
+requires: libpaxos-cpp0 pkg-config
+sdesc: "C++ implementation of the Paxos distributed consensus protocol (development)"
+ldesc: "libpaxos-cpp is a C++ implementation of the Paxos distributed
+consensus protocol."
+external-source: libpaxos-cpp
+

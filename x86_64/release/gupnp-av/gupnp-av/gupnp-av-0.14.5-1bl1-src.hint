@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport girepository-x11 gobject-introspection libglib2.0-devel libxml2-devel vala
+sdesc: "GObject-based AV specific UPnP library (utilities)"
+ldesc: "GUPnP A/V is a small utility library that aims to ease the handling
+and implementation of UPnP A/V profiles."
+skip:
+
+homepage: https://gitlab.gnome.org/GNOME/gupnp-av
+license: LGPL-2.1-or-later

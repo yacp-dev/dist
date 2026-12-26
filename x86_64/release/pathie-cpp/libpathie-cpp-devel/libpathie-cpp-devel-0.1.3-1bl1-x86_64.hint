@@ -1,0 +1,10 @@
+category: Libs
+requires: libpathie-cpp0 pkg-config
+sdesc: "Small C++ library for crossplatform Unicode path management (development)"
+ldesc: "This is the Pathie project. It aims to provide a C++ library that
+covers all needs of pathname manipulation and filename fiddling, without
+having to worry about the underlying platform. That is, it is a glue library
+that allows you to create platform-independent filename handling code with
+special regard to Unicode path names."
+external-source: pathie-cpp
+

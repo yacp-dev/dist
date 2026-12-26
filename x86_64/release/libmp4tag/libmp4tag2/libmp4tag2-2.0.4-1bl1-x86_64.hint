@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "MP4 tagging library (runtime)"
+ldesc: "An MP4 tagging library where all tags can be accessed and modified. Any tags,
+unknown tags or custom tags are never lost when the audio file is updated. A
+list of known tags is only used when new tags are added."
+external-source: libmp4tag
+

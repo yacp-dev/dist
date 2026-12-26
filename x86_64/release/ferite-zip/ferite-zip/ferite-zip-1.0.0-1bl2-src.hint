@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport ferite libferite-devel libpcre-devel libzzip-devel
+sdesc: "Ferite zip module"
+ldesc: "This module provides the posibility for ferite to open and read
+Zip-archives."
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/
+license: BSD-3-Clause

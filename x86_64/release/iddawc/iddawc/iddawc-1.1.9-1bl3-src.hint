@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check gnutls libgnutls-devel libjansson-devel liborcania-devel librhonabwy-devel libsubunit-devel libulfius-devel libyder-devel zlib-devel
+sdesc: "OAuth2 and OIDC client library (utilities)"
+ldesc: "Handles the OAuth2 and OpenID Connect authentication process flow
+from the client side."
+skip:
+
+homepage: https://github.com/babelouest/iddawc
+license: LGPL-2.1-or-later AND MIT

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libiddawc1.1 libjansson4 liborcania2.3 libulfius2.7 libyder1.4 zlib0
+sdesc: "OAuth2 and OIDC client library (utilities)"
+ldesc: "Handles the OAuth2 and OpenID Connect authentication process flow
+from the client side."
+

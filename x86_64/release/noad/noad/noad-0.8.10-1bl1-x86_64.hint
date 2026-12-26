@@ -1,0 +1,7 @@
+category: Video
+requires: cygwin libavcodec63 libavformat63 libavutil61 libgcc1 libmpeg2_0 libstdc++6
+sdesc: "Advertising-detection in VDR video recordings"
+ldesc: "noad is a program for advertising-detection in vdr-recordings. It
+uses the station-logos for the detection and produces cutting-marks for the
+recording. It is developed as an addon for the Video Disk Recorder (VDR)."
+

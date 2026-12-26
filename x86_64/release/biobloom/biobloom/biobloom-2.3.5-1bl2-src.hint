@@ -1,0 +1,13 @@
+category: Science
+build-depends: cygport libboost-devel libsdsl-devel sparsehash zlib-devel
+sdesc: "Create Bloom filters for a given reference and use it to categorize sequences"
+ldesc: "BioBloom Tools (BBT) provides the means to create filters for a
+given reference and then to categorize sequences. This methodology is faster
+than alignment but does not provide mapping locations. BBT was initially
+intended to be used for pre-processing and QC applications like
+contamination detection, but is flexible to accommodate other purposes. This
+tool is intended to be a pipeline component to replace costly alignment steps."
+skip:
+
+homepage: https://github.com/BirolLab/biobloom
+license: GPL-3.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause

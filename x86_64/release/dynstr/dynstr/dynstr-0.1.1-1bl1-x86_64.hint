@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Minimal library that provides dynamic strings (licensing & readmes)"
+ldesc: "Minimal library that provides dynamic strings using plain C99.
+Convenience macros are also provided if GNU C is used."
+

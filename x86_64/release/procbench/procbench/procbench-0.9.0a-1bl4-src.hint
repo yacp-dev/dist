@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Multiplatform information tool and CPU benchmark for x86 processors"
+ldesc: "Procbench is a x86 CPU information tool and CPU benchmark that
+tests math capabilities of your processor. It will measure the performance of
+your CPU, FPU and the Cache/Memory subsystem."
+skip:
+
+homepage: https://sourceforge.net/projects/procbench/
+license: GPL-2.0-or-later

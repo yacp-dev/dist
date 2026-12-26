@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libhiredis-devel libhiredis_ssl-devel libuv-devel
+sdesc: "Redis client written in C++ (licensing & readmes)"
+ldesc: "This is a C++ client library for Redis. It's based on hiredis,
+and is compatible with C++ 17, C++ 14, and C++ 11."
+skip:
+
+homepage: https://github.com/sewenew/redis-plus-plus
+license: Apache-2.0 AND BSD-3-Clause

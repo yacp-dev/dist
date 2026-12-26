@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Utilities to assist running batch processing jobs"
+ldesc: "cronutils is a set of tools to assist the reliable running of
+periodic and batch jobs."
+skip:
+
+homepage: https://github.com/google/cronutils
+license: Apache-2.0

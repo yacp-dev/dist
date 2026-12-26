@@ -1,0 +1,7 @@
+category: Interpreters
+requires: cygwin libffi8
+sdesc: "Statically typed, embeddable functional programming language"
+ldesc: "Never is a simple functional programming language. Technically it
+may be classified as syntactically scoped, strongly typed, call by value,
+functional programming language."
+

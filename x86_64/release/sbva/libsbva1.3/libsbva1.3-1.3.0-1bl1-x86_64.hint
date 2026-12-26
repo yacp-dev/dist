@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Structured BVA CNF rewriter (runtime)"
+ldesc: "SBVA is a tool for reducing SAT formulas using structured bounded
+variable addition. Read the SAT'23 paper: Effective Auxiliary Variables via
+Structured Reencoding (preprint)"
+external-source: sbva
+

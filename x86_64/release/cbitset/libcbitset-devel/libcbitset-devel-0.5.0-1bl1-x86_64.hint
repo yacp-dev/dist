@@ -1,0 +1,6 @@
+category: Libs
+requires: libcbitset0 pkg-config
+sdesc: "Simple bitset library in C (development)"
+ldesc: "Simple bitset library in C"
+external-source: cbitset
+

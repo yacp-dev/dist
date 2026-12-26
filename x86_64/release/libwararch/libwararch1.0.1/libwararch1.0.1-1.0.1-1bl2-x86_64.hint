@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Library to extract files from Blizzard's WAR archive format (runtime)"
+ldesc: "Library to extract files from Blizzard's WAR archive format"
+external-source: libwararch
+

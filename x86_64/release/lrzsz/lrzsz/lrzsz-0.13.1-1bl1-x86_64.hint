@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libintl8
+sdesc: "Tools for zmodem/xmodem/ymodem file transfer"
+ldesc: "lrzsz is a unix communication package providing the XMODEM, YMODEM
+ZMODEM file transfer protocols."
+

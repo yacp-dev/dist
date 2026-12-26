@@ -1,0 +1,13 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Collection of usable peer-reviewed robotics-related libraries (utilities)"
+ldesc: "Gearbox provides a collection of usable peer-reviewed robotics-related
+libraries. Gearbox is not an integration framework. It provides a set of
+implementations, without insisting on a standard API, for use by any number of
+existing frameworks.  Gearbox includes cross-platform libraries to communicate
+over TCP, UDP, and serial, and implements the communication protocols of many
+popular sensors."
+skip:
+
+homepage: https://sourceforge.net/projects/gearbox/
+license: EPL-1.0 AND LGPL-2.0-or-later AND LGPL-3.0-or-later

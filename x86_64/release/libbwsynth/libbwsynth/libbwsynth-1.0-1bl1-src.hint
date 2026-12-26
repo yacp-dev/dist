@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libSDL2-devel lib_Foundation-devel pkg-config
+sdesc: "Music synthesizer with SID-like instruments (licensing & readmes)"
+ldesc: "Music synthesizer with SID-like instruments, written in C. This is
+the audio engine of Bitwise Harmony: voices, voice libraries, patterns, songs,
+the synthesizer, and SDL audio playback."
+skip:
+
+homepage: https://git.skyjake.fi/skyjake/libbwsynth
+license: BSD-2-Clause

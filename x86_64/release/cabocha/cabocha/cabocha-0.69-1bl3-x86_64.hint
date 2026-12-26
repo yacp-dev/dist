@@ -1,0 +1,5 @@
+category: Text
+requires: cygwin libcabocha5
+sdesc: "Yet Another Japanese Dependency Structure Analyzer (utilities)"
+ldesc: "Yet Another Japanese Dependency Structure Analyzer"
+

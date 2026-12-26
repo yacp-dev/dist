@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Simple, portable, and self-contained stacktrace library for C++11 and newer (licensing & readmes)"
+ldesc: "Cpptrace is a simple and portable C++ stacktrace library
+supporting C++11 and greater on Linux, macOS, and Windows including MinGW and
+Cygwin environments."
+

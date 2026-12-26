@@ -1,0 +1,8 @@
+category: Libs
+requires: libRCSSNet1
+sdesc: "Robocup 2D Soccer Simulation Server (development / net)"
+ldesc: "The RoboCup Soccer Simulator Server (rcssserver) is a research and
+educational tool for mutli-agent systems and artificial intelligence. It
+allows 11 simulated autonomous robotic players to play soccer (football)."
+external-source: rcssserver
+

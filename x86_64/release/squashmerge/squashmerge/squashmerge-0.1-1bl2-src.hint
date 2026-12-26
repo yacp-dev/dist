@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport liblz4-devel liblzo2-devel
+sdesc: "Merge the deltas created using squashdelta"
+ldesc: "Merge the deltas created using squashdelta"
+skip:
+
+homepage: https://github.com/projg2/squashmerge
+license: BSD-2-Clause

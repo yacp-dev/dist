@@ -1,0 +1,8 @@
+category: Interpreters
+build-depends: cygport libcairo-devel libcurl-devel libevent-devel libgsl-devel libhwloc-devel libmemcached-devel libmsgpack-c-devel libnfc-devel liboauth-devel libopenmpi-devel libsqlite3-devel libssl-devel
+sdesc: "Statically-typed scripting language for ubiquitous and dependable computing (utilities)"
+ldesc: "Statically-typed scripting language for ubiquitous and dependable computing"
+skip:
+
+homepage: https://code.google.com/archive/p/konoha/
+license: LGPL-3.0-or-later AND BSD-3-Clause

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libssl-devel libzstd-devel zlib-devel
+sdesc: "Millistream Data Feed C/C++ API (licensing & readmes)"
+ldesc: "Millistream Data Feed C/C++ API"
+skip:
+
+homepage: https://millistream.com/
+license: LGPL-3.0-or-later

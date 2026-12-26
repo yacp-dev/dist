@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport cpio libssl-devel rpm
+sdesc: "Open Source C++ Socket Library (licensing & readmes)"
+ldesc: "The RudeSocket Open Source C++ Socket Library provides a simple to
+use interface for creating and using client sockets."
+skip:
+
+homepage: http://rudeserver.com/socket/
+license: GPL-2.0-or-later

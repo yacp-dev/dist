@@ -1,0 +1,6 @@
+category: Libs
+requires: librdns1 pkg-config
+sdesc: "Asynchronous DNS resolver (development)"
+ldesc: "Asynchronous pluggable DNS resolver with many features."
+external-source: librdns
+

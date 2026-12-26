@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport gcc-fortran libboost-devel zlib-devel
+sdesc: "API for the Polarizable Continuum Model (utilities)"
+ldesc: "PCMSolver is an API for solving the Polarizable Continuum Model
+electrostatic problem."
+skip:
+
+homepage: https://github.com/PCMSolver/pcmsolver
+license: LGPL-3.0-or-later AND MIT AND MIT-0 AND MPL-2.0

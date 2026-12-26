@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library for cross-platform C system functions (licensing & readmes)"
+ldesc: "libcsystem is a library for cross-platform C system functions."
+

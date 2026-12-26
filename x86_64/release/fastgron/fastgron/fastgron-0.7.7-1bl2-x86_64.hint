@@ -1,0 +1,5 @@
+category: Text
+requires: cygwin libcurl4 libgcc1 libsimdjson24 libstdc++6
+sdesc: "High-performance JSON to GRON (greppable, flattened JSON) converter"
+ldesc: "High-performance JSON to GRON (greppable, flattened JSON) converter"
+

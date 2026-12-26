@@ -1,0 +1,6 @@
+category: Video
+requires: cygwin
+sdesc: "VVC encoder based on Kvazaar (runtime)"
+ldesc: "VVC encoder based on Kvazaar"
+external-source: uvg266
+

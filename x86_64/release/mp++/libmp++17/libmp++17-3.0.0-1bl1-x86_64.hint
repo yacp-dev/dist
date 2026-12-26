@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libboost_serialization1.66 libgcc1 libgmp10 libmpc3 libmpfr6 libquadmath0 libstdc++6
+sdesc: "Multiprecision for modern C++ (runtime)"
+ldesc: "mp++ is a C++20 library for multiprecision arithmetic, currently
+supporting arbitrary-precision integers, rationals, floats and complex numbers,
+and quadruple-precision floats and complex numbers."
+external-source: mp++
+

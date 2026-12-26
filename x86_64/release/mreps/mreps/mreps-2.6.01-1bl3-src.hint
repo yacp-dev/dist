@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Identifying serial/tandem in DNA sequences"
+ldesc: "Identifying serial/tandem in DNA sequences"
+skip:
+
+homepage: https://github.com/gregorykucherov/mreps
+license: GPL-2.0-or-later

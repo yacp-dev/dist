@@ -1,0 +1,5 @@
+category: Mail
+requires: 
+sdesc: "Simple pop3 mail client library (licensing & readmes)"
+ldesc: "Simple pop3 mail client library"
+

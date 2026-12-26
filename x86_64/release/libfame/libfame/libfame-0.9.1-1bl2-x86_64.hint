@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Fast Assembly Mpeg Encoding library (licensing & readmes)"
+ldesc: "libfame is a video encoding library. It can currently encode MPEG-1
+and MPEG-4 rectangular video, as well as MPEG-4 video with arbitrary shape."
+

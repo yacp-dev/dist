@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libQt5Core-devel libQt5Script-devel libprotobuf-devel
+sdesc: "Hangouts qt library based on Hangish (licensing & readmes)"
+ldesc: "Hangouts qt library based on Hangish"
+skip:
+
+homepage: https://github.com/tiagosh/libhangish
+license: GPL-3.0-or-later AND MIT

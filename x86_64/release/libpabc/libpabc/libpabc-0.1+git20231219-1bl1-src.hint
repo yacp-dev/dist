@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libb64-devel libgmp-devel libjansson-devel librelic-devel
+sdesc: "C implementation of BBS+ blind signatures using BLS12-381 (licensing & readmes)"
+ldesc: "C implementation of BBS+ blind signatures using BLS12-381"
+skip:
+
+homepage: https://github.com/Fraunhofer-AISEC/libpabc
+license: Apache-2.0

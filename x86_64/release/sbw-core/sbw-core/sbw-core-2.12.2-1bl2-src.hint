@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport libxml2-devel
+sdesc: "C++ Broker library (utilities)"
+ldesc: "The Systems Biology Workbench (SBW) is a framework for application
+intercommunications. It uses a broker-based, distributed, message-passing
+architecture, supports many languages including Java, C++, Perl & Python, and
+runs under Linux,OSX & Win32."
+skip:
+
+homepage: https://sourceforge.net/projects/sbw/
+license: BSD-3-Clause

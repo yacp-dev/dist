@@ -1,0 +1,11 @@
+category: Security
+requires: libssl-devel libtpm2tss0 libtss2-esys-devel libtss2-mu-devel libtss2-tctildr-devel pkg-config
+sdesc: "OpenSSL Engine for TPM2 devices (development)"
+ldesc: "The tpm2-tss-engine project implements a cryptographic engine for
+OpenSSL for Trusted Platform Module (TPM 2.0) using the tpm2-tss software
+stack that follows the Trusted Computing Groups (TCG) TPM Software Stack
+(TSS 2.0). It uses the Enhanced System API (ESAPI) interface of the TSS 2.0
+for downwards communication. It supports RSA decryption and signatures as well
+as ECDSA signatures."
+external-source: tpm2-tss-engine
+

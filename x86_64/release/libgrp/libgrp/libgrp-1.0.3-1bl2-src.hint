@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libMagick-devel libSDL-devel libboost-devel
+sdesc: "Library to convert Blizzard GRP images to common image formats (licensing & readmes)"
+ldesc: "Library to convert Blizzard GRP images to common image formats"
+skip:
+
+homepage: https://github.com/Stratagus/libgrp
+license: LGPL-2.0-only

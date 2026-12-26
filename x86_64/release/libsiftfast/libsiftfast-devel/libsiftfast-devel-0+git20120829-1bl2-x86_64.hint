@@ -1,0 +1,7 @@
+category: Libs
+requires: libsiftfast0 pkg-config
+sdesc: "Fork of zerofrog's fast C++ reimplementation of Lowe's SIFT algorithm (developments)"
+ldesc: "Fork of zerofrog's fast SIFT C++ reimplementation of Bill Lowe's
+original smash-hit image-analysis algorithm"
+external-source: libsiftfast
+

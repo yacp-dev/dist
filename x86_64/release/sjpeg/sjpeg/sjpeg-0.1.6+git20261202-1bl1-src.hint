@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libGL-devel libGLU-devel libglut-devel libjpeg-devel libpng-devel
+sdesc: "Simple jpeg encoder (utilities)"
+ldesc: "Simple jpeg encoder"
+skip:
+
+homepage: https://github.com/webmproject/sjpeg
+license: Apache-2.0

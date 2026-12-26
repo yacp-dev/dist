@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Fast secure userspace pseudorandom number generator (runtime)"
+ldesc: "This project is meant to provide a drop-in replacement for the
+horrible random number generator you are using today."
+external-source: libottery
+

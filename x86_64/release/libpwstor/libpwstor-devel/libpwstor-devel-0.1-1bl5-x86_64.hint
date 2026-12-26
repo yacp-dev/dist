@@ -1,0 +1,9 @@
+category: Security
+requires: libpwstor0 pkg-config
+sdesc: "Password storage library for C programmers (development)"
+ldesc: "libpwstor is a library implementing a password storage format for C
+programmers. This format provides a reasonable level of security by utilizing
+SHA-256 in addition to a random salt to mitigate dictionary and rainbow table
+attacks."
+external-source: libpwstor
+

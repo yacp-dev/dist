@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport nasm
+sdesc: "Tool for verifying the correctness of assembly code (licensing & readmes)"
+ldesc: "checkasm is a tool for verifying the correctness of assembly code,
+as well as performance benchmarking."
+skip:
+
+homepage: https://code.videolan.org/videolan/checkasm
+license: BSD-2-Clause

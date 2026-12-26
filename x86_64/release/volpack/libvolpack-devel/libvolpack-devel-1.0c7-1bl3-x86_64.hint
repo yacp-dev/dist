@@ -1,0 +1,7 @@
+category: Libs
+requires: libvolpack1 pkg-config
+sdesc: "Volume rendering library (development)"
+ldesc: "VolPack is a portable library of fast volume rendering
+algorithms that produce high-quality images."
+external-source: volpack
+

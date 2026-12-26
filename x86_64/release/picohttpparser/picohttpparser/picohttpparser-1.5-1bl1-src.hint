@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Tiny HTTP parser (licensing & readmes)"
+ldesc: "PicoHTTPParser is a tiny, primitive, fast HTTP request/response
+parser."
+skip:
+
+homepage: https://github.com/h2o/picohttpparser
+license: MIT OR GPL-1.0-or-later OR Artistic-1.0-Perl

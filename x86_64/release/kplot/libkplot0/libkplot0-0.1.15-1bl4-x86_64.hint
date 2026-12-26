@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcairo2
+sdesc: "Cairo plotting library (runtime)"
+ldesc: "kplot is an open source Cairo plotting library."
+external-source: kplot
+

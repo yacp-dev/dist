@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "OS independent and secure pty/tty and utmp/wtmp/lastlog handling (licensing & readmes)"
+ldesc: "Libptytty is a small library that offers pseudo-tty management in
+an OS-independent way. It was created out of frustration over the many
+differences of pty/tty handling in different operating systems for the use
+inside rxvt-unicode."
+skip:
+
+homepage: https://github.com/yusiwen/libptytty
+license: GPL-2.0-or-later

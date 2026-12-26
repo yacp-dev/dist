@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libjson-c-devel libssl-devel
+sdesc: "Password manager based on AES-128 encryption"
+ldesc: "Password manager based on AES-128 encryption"
+skip:
+
+homepage: https://gitlab.com/artshellorok/xcrypt
+license: GPL-3.0-or-later

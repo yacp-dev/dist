@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libjansson-devel libmariadb-devel libpq-devel libpq5
+sdesc: "Structured Query Object Notation (licensing & readmes)"
+ldesc: "The purpose of SQON is simple: to make interaction with SQL
+databases as easy as any JSON API. So many languages interact flawlessly with
+JSON for data transfer as well as (clearly) object notation."
+skip:
+
+homepage: https://github.com/delwink/libsqon
+license: AGPL-3.0-or-later

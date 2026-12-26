@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport gettext libboost-devel libleatherman-devel
+sdesc: "A C++ port of the Typesafe Config library. (licensing & readmes)"
+ldesc: "This is a port of the TypesafeConfig library to C++. The library
+provides C++ support for the HOCON configuration file format."
+skip:
+
+homepage: https://github.com/puppetlabs/cpp-hocon
+license: Apache-2.0

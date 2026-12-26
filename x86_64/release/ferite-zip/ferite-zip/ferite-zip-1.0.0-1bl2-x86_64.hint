@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libferite1 libzzip0.13
+sdesc: "Ferite zip module"
+ldesc: "This module provides the posibility for ferite to open and read
+Zip-archives."
+

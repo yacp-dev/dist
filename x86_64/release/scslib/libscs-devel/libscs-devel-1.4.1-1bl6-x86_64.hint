@@ -1,0 +1,7 @@
+category: Libs
+requires: libscs0 pkg-config
+sdesc: "Software Carry-Save Multiple-Precision Library (development)"
+ldesc: "Software Carry-Save (SCS) Library, a fast and lightweight
+multiple-precision library."
+external-source: scslib
+

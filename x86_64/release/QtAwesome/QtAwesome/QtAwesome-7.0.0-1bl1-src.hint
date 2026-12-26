@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport gcc-g++ libGL-devel libQt5Core-devel libQt5Gui-devel
+sdesc: "Font Awesome support for Qt applications (utilities)"
+ldesc: "QtAwesome is a simple library that can be used to add Font
+Awesome icons to your Qt application."
+skip:
+
+homepage: https://github.com/gamecreature/QtAwesome
+license: MIT AND OFL-1.1

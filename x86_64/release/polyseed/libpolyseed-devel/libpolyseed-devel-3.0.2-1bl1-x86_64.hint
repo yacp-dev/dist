@@ -1,0 +1,8 @@
+category: Libs
+requires: libpolyseed3 pkg-config
+sdesc: "Mnemonic seed library for Monero and other CryptoNote-based currencies (development)"
+ldesc: "Polyseed is a 16-word mnemonic seed library for Monero and other
+CryptoNote-based currencies. It embeds the wallet birthday, supports passphrase
+encryption, and uses a polynomial Reed-Solomon checksum."
+external-source: polyseed
+

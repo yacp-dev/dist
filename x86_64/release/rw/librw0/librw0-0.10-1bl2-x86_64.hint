@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Compute rank-width decompositions of graphs (runtime)"
+ldesc: "Compute rank-width decompositions of graphs"
+external-source: rw
+

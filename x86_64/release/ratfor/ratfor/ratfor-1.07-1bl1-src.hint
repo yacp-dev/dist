@@ -1,0 +1,8 @@
+category: Math
+build-depends: cygport gcc-fortran
+sdesc: "Rational Fortran"
+ldesc: "Ratfor is short for Rational FORTRAN."
+skip:
+
+homepage: http://www.dgate.org/ratfor/
+license: LicenseRef-Public-Domain

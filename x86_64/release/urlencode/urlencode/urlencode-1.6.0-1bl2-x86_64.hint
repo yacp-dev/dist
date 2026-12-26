@@ -1,0 +1,5 @@
+category: Text
+requires: cygwin
+sdesc: "Base64-like encoder and decoder for URL encoding"
+ldesc: "Base64-like encoder and decoder for URL encoding"
+

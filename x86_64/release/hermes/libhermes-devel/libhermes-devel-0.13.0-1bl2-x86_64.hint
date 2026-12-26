@@ -1,0 +1,8 @@
+category: Interpreters
+requires: libhermes0.13.0
+sdesc: "JavaScript engine optimized for running React Native (development)"
+ldesc: "Hermes is a JavaScript engine optimized for fast start-up of
+React Native apps. It features ahead-of-time static optimization and compact
+bytecode."
+external-source: hermes
+

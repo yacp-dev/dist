@@ -1,0 +1,9 @@
+category: Devel
+build-depends: cygport libwx_baseu3.0-devel libwx_gtk3u3.0-devel
+sdesc: "STX B+ Tree C++ Template Classes"
+ldesc: "The STX B+ Tree package is a set of C++ template classes
+implementing a B+ tree key/data container in main memory."
+skip:
+
+homepage: https://panthema.net/2007/stx-btree/
+license: BSL-1.0 AND GPL-3.0-or-later

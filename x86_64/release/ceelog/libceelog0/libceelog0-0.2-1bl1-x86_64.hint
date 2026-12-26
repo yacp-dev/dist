@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libglib2.0_0 libintl8 libjson-c5 libpcre1
+sdesc: "Tool for receiving, filtering and searching CEE/Lumberjack logs (runtime)"
+ldesc: "The ceelog project provides libceelog, a library for receiving,
+filtering and searching a stream or log of CEE/Lumberjack syslog records, and
+an associated command-line tool, named ceelog."
+external-source: ceelog
+

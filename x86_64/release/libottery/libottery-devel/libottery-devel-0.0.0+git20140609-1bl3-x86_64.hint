@@ -1,0 +1,7 @@
+category: Libs
+requires: libottery0 pkg-config
+sdesc: "Fast secure userspace pseudorandom number generator (development)"
+ldesc: "This project is meant to provide a drop-in replacement for the
+horrible random number generator you are using today."
+external-source: libottery
+

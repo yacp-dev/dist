@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgmp-devel
+sdesc: "Optimized quadratic sieve algorithm (utilities)"
+ldesc: "This is a program that uses an optimized quadratic sieve algorithm
+in order to find rational points on hyperelliptic curves."
+skip:
+
+homepage: https://github.com/MichaelStollBayreuth/ratpoints
+license: LGPL-2.1-or-later

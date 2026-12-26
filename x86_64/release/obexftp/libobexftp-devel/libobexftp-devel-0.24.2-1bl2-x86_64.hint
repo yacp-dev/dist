@@ -1,0 +1,7 @@
+category: Libs
+requires: libbfb-devel libmulticobex-devel libobexftp0 libopenobex-devel pkg-config
+sdesc: "Object Exchange (OBEX) file transfer feature for clients and servers (development / obexftp)"
+ldesc: "ObexFTP implements the Object Exchange (OBEX) file transfer feature for
+clients and servers."
+external-source: obexftp
+

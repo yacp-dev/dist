@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library to handle several CCSDS routines (licensing & readmes)"
+ldesc: "Library to handle several CCSDS routines"
+skip:
+
+homepage: https://github.com/altillimity/libccsds
+license: LGPL-3.0-or-later

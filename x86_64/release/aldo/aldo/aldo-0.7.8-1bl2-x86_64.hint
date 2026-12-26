@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libao4 libgcc1 libstdc++6
+sdesc: "Morse code learning tool"
+ldesc: "Aldo is a morse code learning tool released under GPL."
+

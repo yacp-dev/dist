@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Conflict manager for system resources, including UIO devices (utilities)"
+ldesc: "UIOMux multiplexes access to named resources, including devices
+which are available via UIO."
+skip:
+
+homepage: https://github.com/pedwo/libuiomux
+license: LGPL-2.0-or-later

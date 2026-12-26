@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport docbook-xsl gettext-devel libcurl-devel libexpat-devel libgnutls-devel libiconv-devel libintl-devel libssl-devel libxml2-devel libxslt
+sdesc: "Client library for accessing ISDS Soap services (licensing & readmes)"
+ldesc: "This is library for accessing ISDS (Data Box Information System) SOAP services
+as defined in Czech ISDS Act (300/2008 Coll.)"
+skip:
+
+homepage: http://xpisar.wz.cz:8080/libisds/
+license: LGPL-3.0-or-later

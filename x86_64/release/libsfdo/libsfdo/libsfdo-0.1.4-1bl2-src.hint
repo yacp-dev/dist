@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Libraries implementing some of the freedesktop.org specifications (licensing & readmes)"
+ldesc: "Libraries implementing some of the freedesktop.org specifications"
+skip:
+
+homepage: https://gitlab.freedesktop.org/vyivel/libsfdo
+license: BSD-2-Clause

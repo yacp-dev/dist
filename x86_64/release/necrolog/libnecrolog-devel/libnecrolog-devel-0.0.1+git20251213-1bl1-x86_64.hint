@@ -1,0 +1,6 @@
+category: Libs
+requires: libnecrolog0 pkg-config
+sdesc: "Tiny but powerfull logging for C++ (development)"
+ldesc: "Tiny but powerfull logging for C++"
+external-source: necrolog
+

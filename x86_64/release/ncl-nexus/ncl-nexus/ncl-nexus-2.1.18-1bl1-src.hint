@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C++ library for parsing NEXUS files (utilities)"
+ldesc: "The Nexus Class Library (NCL) is a C++ library for interpreting
+data files created according to the NEXUS file format used in phylogenetic
+systematics and molecular evolution."
+skip:
+
+homepage: https://ncl.sourceforge.net/
+license: BSD-2-Clause OR GPL-2.0-or-later

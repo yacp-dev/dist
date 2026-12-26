@@ -1,0 +1,12 @@
+category: Text
+build-depends: cygport autoconf-archive libedit-devel libevent-devel libkytea-devel liblz4-devel libmecab-devel libmsgpack-c-devel libonigmo-devel libxxhash-devel libzmq-devel libzstd-devel luajit-devel rapidjson-devel ruby ruby-rake zlib-devel
+sdesc: "Open-source fulltext search engine and column store (utilities)"
+ldesc: "Groonga is a fast and accurate full text search engine based on
+inverted index. One of the characteristics of groonga is that a newly
+registered document instantly appears in search results. Also, groonga allows
+updates without read locks. These characteristics result in superior
+performance on real-time applications."
+skip:
+
+homepage: https://groonga.org/
+license: LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND Unicode-3.0

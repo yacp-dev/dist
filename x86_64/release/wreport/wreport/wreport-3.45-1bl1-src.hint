@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport liblua-devel python3-devel
+sdesc: "C++ library and applications to work with weather reports (utilities)"
+ldesc: "wreport is a C++ library for working with weather reports."
+skip:
+
+homepage: https://github.com/ARPA-SIMC/wreport
+license: GPL-2.0-only AND BSD-3-Clause

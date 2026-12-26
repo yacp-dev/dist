@@ -1,0 +1,9 @@
+category: Libs
+requires: 
+sdesc: "GTK+-Widget for fast data display (licensing & readmes)"
+ldesc: "GtkDatabox is a widget for the Gtk+3-library designed to display
+large amounts of numerical data fast and easy. One or more data sets of
+thousands of data points (X and Y coordinate) may be displayed and updated in
+split seconds. The widget is therefore used in many scientific and private
+projects that need to show quickly changing data live."
+

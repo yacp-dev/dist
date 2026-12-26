@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport gcc-fortran liblapack-devel
+sdesc: "Searches maximum, minimum and saddle-point states of finite size dipole arrays"
+ldesc: "Searches maximum, minimum and saddle-point states of finite size dipole arrays"
+skip:
+
+homepage: https://sourceforge.net/projects/loto/
+license: GPL-3.0-or-later

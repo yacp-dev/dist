@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Signal Protocol C Library (licensing & readmes)"
+ldesc: "This is a ratcheting forward secrecy protocol that works in
+synchronous and asynchronous messaging environments."
+

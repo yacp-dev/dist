@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport guile3.0 libguile3.0-devel libmosquitto-devel pkg-config texinfo
+sdesc: "Guile bindings for the libmosquitto MQTT client library"
+ldesc: "Guile MQTT provides GOOPS-based Guile Scheme bindings for the
+libmosquitto MQTT client library, relying on lower-level bindings created by
+NYACC directly from mosquitto.h."
+skip:
+
+homepage: https://github.com/mdjurfeldt/guile-mqtt
+license: LGPL-3.0-or-later

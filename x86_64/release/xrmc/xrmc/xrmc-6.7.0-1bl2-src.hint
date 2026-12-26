@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport libglib2.0-devel libxmimsim-devel libxrl-devel xmimsim
+sdesc: "Monte Carlo simulation of X-ray imaging and spectroscopy experiments (utilities)"
+ldesc: "Monte Carlo simulation of X-ray imaging and spectroscopy experiments"
+skip:
+
+homepage: https://github.com/golosio/xrmc
+license: GPL-3.0-or-later AND BSD-3-Clause

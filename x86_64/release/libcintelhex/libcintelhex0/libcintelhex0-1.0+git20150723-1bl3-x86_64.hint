@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C library for parsing Intel HEX files (runtime)"
+ldesc: "C library for parsing Intel HEX files"
+external-source: libcintelhex
+

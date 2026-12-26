@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin libglib2.0_0
+sdesc: "Source RCON client for command line"
+ldesc: "rcon is a command line application that can be used as a Source
+RCON client.
+It will send commands to the given server, and print the reply to stdout."
+

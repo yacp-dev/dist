@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgconf2_4 libglib2.0_0 libintl8
+sdesc: "Cityinfo library allows to get some informations about cities (runtime)"
+ldesc: "Cityinfo library allows to get some informations about set of
+cities from all over the world."
+external-source: cityinfo
+

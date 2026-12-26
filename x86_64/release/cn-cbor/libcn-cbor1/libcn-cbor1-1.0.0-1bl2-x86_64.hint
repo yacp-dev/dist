@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Constrained node implementation of CBOR in C (runtime)"
+ldesc: "Constrained node implementation of CBOR in C"
+external-source: cn-cbor
+

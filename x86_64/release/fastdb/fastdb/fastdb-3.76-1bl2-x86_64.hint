@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libfastdb2 libgcc1 libstdc++6
+sdesc: "Main Memory Relational Database Management System (utilities)"
+ldesc: "Object-Relational Main-Memory Embedded Database system tightly
+integrated with C++ language. Use OS virtual mapping mechanism to access data.
+Provides subset of SQL language with OO extensions. Support of transactions,
+fault tolerance, replication."
+

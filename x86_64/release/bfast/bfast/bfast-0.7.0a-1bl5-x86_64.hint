@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libbz2_1 perl-XML-Simple perl_base zlib0 perl-XML-Simple
+sdesc: "Blat-like Fast Accurate Search Tool"
+ldesc: "BFAST facilitates the fast and accurate mapping of short reads to
+reference sequences."
+

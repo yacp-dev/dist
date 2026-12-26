@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Filter ansi escape sequences and format text streams"
+ldesc: "Filter ansi escape sequences and format text streams"
+skip:
+
+homepage: https://github.com/octobanana/nansi
+license: MIT

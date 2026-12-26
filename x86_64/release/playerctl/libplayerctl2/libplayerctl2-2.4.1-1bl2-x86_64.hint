@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libglib2.0_0
+sdesc: "Mpris command-line controller and library (runtime)"
+ldesc: "Playerctl is a command-line utility and library for controlling
+media players that implement the MPRIS D-Bus Interface Specification. Playerctl
+makes it easy to bind player actions, such as play and pause, to media keys."
+external-source: playerctl
+

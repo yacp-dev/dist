@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran libxmlf90-devel
+sdesc: "Library to handle pseudopotentials in PSML format (licensing & readmes)"
+ldesc: "The libPSML library for handling PSML pseudopotential files."
+skip:
+
+homepage: https://gitlab.com/siesta-project/libraries/libpsml
+license: BSD-3-Clause

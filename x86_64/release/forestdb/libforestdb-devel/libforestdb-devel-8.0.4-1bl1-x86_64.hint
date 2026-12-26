@@ -1,0 +1,10 @@
+category: Database
+requires: libforestdb0 pkg-config
+sdesc: "Fast Key-Value Storage Engine Based on Hierarchical B+-Tree Trie (development)"
+ldesc: "ForestDB is a key-value storage engine that is developed by
+Couchbase Caching and Storage Team, and its main index structure is built from
+Hierarchical B+-Tree based Trie, called HB+-Trie. HB+-Trie was originally
+presented at ACM SIGMOD 2011 Programming Contest, by Jung-Sang Ahn who works at
+Couchbase Caching and Storage Team."
+external-source: forestdb
+

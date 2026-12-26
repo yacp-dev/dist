@@ -1,0 +1,7 @@
+category: Libs
+requires: libassh1 pkg-config
+sdesc: "Asynchronous SSH library (development)"
+ldesc: "libassh is a free software library written in C that implements the
+Secure Shell protocol version 2."
+external-source: libassh
+

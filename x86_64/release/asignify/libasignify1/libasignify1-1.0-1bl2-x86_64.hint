@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libb2_1 libssl3
+sdesc: "Yet another signify tool (runtime)"
+ldesc: "Yet another signify tool"
+external-source: asignify
+

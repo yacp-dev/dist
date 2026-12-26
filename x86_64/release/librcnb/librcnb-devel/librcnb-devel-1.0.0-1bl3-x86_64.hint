@@ -1,0 +1,8 @@
+category: Libs
+requires: librcnb1 pkg-config
+sdesc: "Everything can be encoded into RCNB (development)"
+ldesc: "librcnb is a library of ANSI C routines for fast encoding/decoding
+data into and from a rcnb-encoded format. C++ wrappers are included, as well as
+the source code for standalone encoding and decoding executables."
+external-source: librcnb
+

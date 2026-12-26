@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libgc-devel
+sdesc: "Safe garbage collected strings for C, inspired by Go (licensing & readmes)"
+ldesc: "Safe garbage collected strings for C, inspired by Go"
+skip:
+
+homepage: https://github.com/xyproto/gcstr
+license: BSD-3-Clause

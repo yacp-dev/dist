@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Simple Super Nintendo ROM image inspection utility"
+ldesc: "superfamicheck is a simple command line utility that shows (and
+optionally fixes) header info for super nintendo / super famicom ROM images."
+skip:
+
+homepage: https://github.com/Optiroc/SuperFamicheck
+license: MIT

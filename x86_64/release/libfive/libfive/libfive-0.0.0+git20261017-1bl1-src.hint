@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport eigen3 libboost-devel libgmp-devel libguile3.0-devel libpng-devel pkg-config python3-devel
+sdesc: "Infrastructure for solid modeling (licensing & readmes)"
+ldesc: "libfive is a framework for solid modeling using functional
+representations."
+skip:
+
+homepage: https://github.com/libfive/libfive
+license: MPL-2.0 AND GPL-2.0-or-later

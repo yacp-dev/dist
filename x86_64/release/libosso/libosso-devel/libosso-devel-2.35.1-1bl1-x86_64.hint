@@ -1,0 +1,6 @@
+category: Libs
+requires: libdbus-glib_1-devel libdbus1-devel libglib2.0-devel libosso1 pkg-config
+sdesc: "OSSO Application Framework for Maemo (development)"
+ldesc: "D-Bus-related functionality for Maemo applications."
+external-source: libosso
+

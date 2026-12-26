@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libkpathsea-devel texlive
+sdesc: "DVI rendering library written in C (utilities)"
+ldesc: "DVI rendering library written in C"
+skip:
+
+homepage: https://github.com/vtorri/libdvi
+license: LGPL-2.1-or-later

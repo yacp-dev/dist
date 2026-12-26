@@ -1,0 +1,6 @@
+category: Libs
+requires: bash
+sdesc: "Zorp low-level library (utilities)"
+ldesc: "This library contains the low level routines that Zorp and related
+software depend on."
+

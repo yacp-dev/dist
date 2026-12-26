@@ -1,0 +1,6 @@
+category: Libs
+requires: libargparse0 pkg-config
+sdesc: "Command-line arguments parsing library (development)"
+ldesc: "Command-line arguments parsing library"
+external-source: argparse
+

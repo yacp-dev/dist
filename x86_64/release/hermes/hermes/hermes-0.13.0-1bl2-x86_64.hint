@@ -1,0 +1,7 @@
+category: Interpreters
+requires: cygwin libgcc1 libhermes0.13.0 libicu76 libreadline8 libstdc++6
+sdesc: "JavaScript engine optimized for running React Native (utilities)"
+ldesc: "Hermes is a JavaScript engine optimized for fast start-up of
+React Native apps. It features ahead-of-time static optimization and compact
+bytecode."
+

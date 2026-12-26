@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "C++ logging library (licensing & readmes)"
+ldesc: "RLog is a flexible message logging facility for C++ programs and
+libraries. It is highly optimized for the case where no log messages are
+output, so that it can be left in production code and enabled on-demand."
+

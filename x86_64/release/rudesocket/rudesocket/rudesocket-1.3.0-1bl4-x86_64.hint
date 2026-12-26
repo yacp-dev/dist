@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Open Source C++ Socket Library (licensing & readmes)"
+ldesc: "The RudeSocket Open Source C++ Socket Library provides a simple to
+use interface for creating and using client sockets."
+

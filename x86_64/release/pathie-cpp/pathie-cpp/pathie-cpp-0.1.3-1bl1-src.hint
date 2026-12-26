@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport libiconv-devel
+sdesc: "Small C++ library for crossplatform Unicode path management (licensing & readmes)"
+ldesc: "This is the Pathie project. It aims to provide a C++ library that
+covers all needs of pathname manipulation and filename fiddling, without
+having to worry about the underlying platform. That is, it is a glue library
+that allows you to create platform-independent filename handling code with
+special regard to Unicode path names."
+skip:
+
+homepage: https://github.com/kroketio/pathie-cpp
+license: BSD-2-Clause

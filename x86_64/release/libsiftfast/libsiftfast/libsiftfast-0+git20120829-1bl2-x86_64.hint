@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgomp1 libstdc++6
+sdesc: "Fork of zerofrog's fast C++ reimplementation of Lowe's SIFT algorithm (utilities)"
+ldesc: "Fork of zerofrog's fast SIFT C++ reimplementation of Bill Lowe's
+original smash-hit image-analysis algorithm"
+

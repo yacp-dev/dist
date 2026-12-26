@@ -1,0 +1,9 @@
+category: Text
+build-depends: cygport 
+sdesc: "HTML to text converter"
+ldesc: "Vilistextum is a html to text / ascii converter specifically
+programmed to get the best out of incorrect html."
+skip:
+
+homepage: https://bhaak.net/vilistextum/
+license: GPL-2.0-only

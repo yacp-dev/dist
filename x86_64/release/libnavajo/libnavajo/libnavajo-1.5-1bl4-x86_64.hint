@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Http server with local dynamic or precompiled repository containers (utilities)"
+ldesc: "Libnavajo makes it easy to run an HTTP server into your own application,
+implement dynamic pages, and include all the web pages you want (local or
+compiled into your project)"
+

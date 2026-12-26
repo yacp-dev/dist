@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libQt5Core-devel libQt5Gui-devel
+sdesc: "Library for bookmarking, saving recent activites, managing settings of CoreApps (licensing & readmes)"
+ldesc: "Library for bookmarking, saving recent activites, managing settings
+for CuboCore Application Suite."
+skip:
+
+homepage: https://gitlab.com/cubocore/libcprime
+license: GPL-3.0-or-later

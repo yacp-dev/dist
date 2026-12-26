@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libsodium-devel
+sdesc: "Memory-hard PoW with fast verification (utilities)"
+ldesc: "Memory-hard PoW with fast verification"
+skip:
+
+homepage: https://github.com/stef/equihash
+license: CC0-1.0

@@ -1,0 +1,9 @@
+category: Libs
+requires: libvbyte0 pkg-config
+sdesc: "Fast implementation for varbyte 32bit/64bit integer compression (development)"
+ldesc: "A C library with a fast implementation for VByte integer
+compression. Uses MaskedVbyte (SSE/AVX) for 32bit integers on supported
+platforms. It works on Linux, Microsoft Windows and most likely all other sane
+systems."
+external-source: libvbyte
+

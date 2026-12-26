@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libHSPlasma0 libssl3 libstdc++6
+sdesc: "Cross-platform Plasma data and network library (runtime / net)"
+ldesc: "libHSPlasma, the universal Plasma Game Engine library!"
+external-source: libhsplasma
+

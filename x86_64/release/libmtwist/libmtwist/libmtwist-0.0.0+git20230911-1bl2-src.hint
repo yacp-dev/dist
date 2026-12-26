@@ -1,0 +1,9 @@
+category: Math
+build-depends: cygport 
+sdesc: "Mersenne Twister Library (licensing & readmes)"
+ldesc: "This library provides a public domain C library that implements the Mersenne
+Twister pseudo random number generator."
+skip:
+
+homepage: https://github.com/dajobe/libmtwist
+license: Unlicense

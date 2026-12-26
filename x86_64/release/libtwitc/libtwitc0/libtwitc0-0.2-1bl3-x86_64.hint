@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcurl4 libjson-c5 liboauth0 libxml2_2
+sdesc: "C Support Library for Twitter (runtime)"
+ldesc: "C Support Library for Twitter"
+external-source: libtwitc
+

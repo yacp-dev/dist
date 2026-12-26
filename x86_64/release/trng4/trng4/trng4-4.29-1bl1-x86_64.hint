@@ -1,0 +1,9 @@
+category: Libs
+requires: 
+sdesc: "Tina's Random Number Generator Library (licensing & readmes)"
+ldesc: "Tina's Random Number Generator Library (TRNG) is a state of the
+art C++ pseudo-random number generator library for sequential and parallel
+Monte Carlo simulations. Its design principles are based on a proposal for an
+extensible random number generator facility, that has become part of the C++11
+standard."
+

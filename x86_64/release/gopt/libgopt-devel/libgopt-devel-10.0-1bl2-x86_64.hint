@@ -1,0 +1,6 @@
+category: Libs
+requires: libgopt0 pkg-config
+sdesc: "Functions for parsing POSIX and GNU style command line arguments (development)"
+ldesc: "Functions for parsing POSIX and GNU style command line arguments"
+external-source: gopt
+

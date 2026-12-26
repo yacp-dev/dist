@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libpulse-simple0 libpulse0 libsoxr0 libstdc++6 libtinyxml2_6 libvorbisfile3
+sdesc: "Open Adaptive Music Library (runtime)"
+ldesc: "OAML is a library the makes it easy to implement adaptive music in games."
+external-source: oaml
+

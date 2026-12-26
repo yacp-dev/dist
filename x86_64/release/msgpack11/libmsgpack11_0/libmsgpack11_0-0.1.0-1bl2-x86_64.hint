@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Tiny MessagePack library for C++11 (runtime)"
+ldesc: "msgpack11 is a tiny MsgPack library for C++11, providing MsgPack
+parsing and serialization."
+external-source: msgpack11
+

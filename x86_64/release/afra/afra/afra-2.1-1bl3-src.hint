@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport 
+sdesc: "Alignment-Free Support Values"
+ldesc: "This program computes support values from distance matrices without the need
+for a multiple sequence-alignment."
+skip:
+
+homepage: https://github.com/EvolBioInf/afra
+license: GPL-3.0-or-later

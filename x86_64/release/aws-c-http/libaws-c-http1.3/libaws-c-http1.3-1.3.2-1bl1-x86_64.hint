@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaws-c-cal1.0 libaws-c-common1.0 libaws-c-compression1.0 libaws-c-io1.1
+sdesc: "C99 implementation of the HTTP/1.1 and HTTP/2 specifications (runtime)"
+ldesc: "C99 implementation of the HTTP/1.1 and HTTP/2 specifications"
+external-source: aws-c-http
+

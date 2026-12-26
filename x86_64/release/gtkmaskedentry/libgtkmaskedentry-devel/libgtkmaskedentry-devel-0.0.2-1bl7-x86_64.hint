@@ -1,0 +1,7 @@
+category: X11
+requires: libgtk2.0-devel libgtkmaskedentry0 pkg-config
+sdesc: "Gtk+'s widget that provides restricted text input (development)"
+ldesc: "GtkMaskedEntry is a Gtk+'s widget that provides restricted text
+input."
+external-source: gtkmaskedentry
+

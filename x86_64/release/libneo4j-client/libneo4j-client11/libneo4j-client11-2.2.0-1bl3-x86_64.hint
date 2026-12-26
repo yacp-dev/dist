@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libssl3
+sdesc: "Neo4j Command Line Interface (runtime)"
+ldesc: "neo4j-client is a command shell (CLI) for Neo4j. It supports secure
+connections to Neo4j server, sending of statements (including multiline
+statements), persistent command history, and rendering of results to tables or
+CSV."
+external-source: libneo4j-client
+

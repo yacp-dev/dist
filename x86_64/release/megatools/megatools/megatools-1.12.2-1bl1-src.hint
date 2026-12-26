@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport asciidoc docbook-xml45 docbook2X libcurl-devel libglib2.0-devel libiconv libssl-devel
+sdesc: "Command line client application for Mega"
+ldesc: "Megatools is a collection of programs for accessing Mega service
+from a command line of your desktop or server."
+skip:
+
+homepage: https://xff.cz/megatools/
+license: GPL-2.0-or-later

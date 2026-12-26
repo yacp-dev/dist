@@ -1,0 +1,6 @@
+category: Libs
+requires: libtwitc0 pkg-config
+sdesc: "C Support Library for Twitter (development)"
+ldesc: "C Support Library for Twitter"
+external-source: libtwitc
+

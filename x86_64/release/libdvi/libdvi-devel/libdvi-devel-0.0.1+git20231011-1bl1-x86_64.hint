@@ -1,0 +1,6 @@
+category: Libs
+requires: libdvi0 pkg-config
+sdesc: "DVI rendering library written in C (development)"
+ldesc: "DVI rendering library written in C"
+external-source: libdvi
+

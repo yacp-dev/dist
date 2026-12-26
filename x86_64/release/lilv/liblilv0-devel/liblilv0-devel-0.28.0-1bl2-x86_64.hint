@@ -1,0 +1,7 @@
+category: Libs
+requires: liblilv0_0 libserd0-devel libsord0-devel libsratom0-devel libzix0-devel lv2-devel pkg-config
+sdesc: "LV2 host library (development)"
+ldesc: "Lilv is a C library to make the use of LV2 plugins as simple as
+possible for applications."
+external-source: lilv
+

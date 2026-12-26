@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libao-devel
+sdesc: "Morse code learning tool"
+ldesc: "Aldo is a morse code learning tool released under GPL."
+skip:
+
+homepage: https://www.nongnu.org/aldo/
+license: GPL-2.0-or-later

@@ -1,0 +1,6 @@
+category: Devel
+requires: cygwin libxml2_2
+sdesc: "Modern Unit Test and Mocking Framework for C and C++ (runtime)"
+ldesc: "Cgreen is a modern unit test and mocking framework for C and C++."
+external-source: cgreen
+

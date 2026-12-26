@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libaws-c-common-devel libaws-c-http-devel libaws-c-io-devel libaws-c-mqtt-devel
+sdesc: "C99 implementation of AWS IoT cloud services integration with devices (licensing & readmes)"
+ldesc: "C99 implementation of AWS IoT cloud services integration with devices"
+skip:
+
+homepage: https://github.com/awslabs/aws-c-iot
+license: Apache-2.0

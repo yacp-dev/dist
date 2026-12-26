@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Simple library to parse OpenStreetMap files (licensing & readmes)"
+ldesc: "ReadOSM is an open source library to extract valid data from within an Open
+Street Map input file."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libglib2.0-devel libjson-glib1.0-devel librhsm0 libssl-devel pkg-config
+sdesc: "Red Hat Subscription Manager library (development)"
+ldesc: "Red Hat Subscription Manager library"
+external-source: librhsm
+

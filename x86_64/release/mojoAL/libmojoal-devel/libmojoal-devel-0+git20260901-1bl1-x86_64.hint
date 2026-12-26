@@ -1,0 +1,6 @@
+category: Libs
+requires: libmojoal0 pkg-config
+sdesc: "SDL3-based implementation of OpenAL (development)"
+ldesc: "SDL3-based implementation of OpenAL"
+external-source: mojoAL
+

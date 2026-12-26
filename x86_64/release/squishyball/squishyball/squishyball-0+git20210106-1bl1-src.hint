@@ -1,0 +1,13 @@
+category: Audio
+build-depends: cygport flac-devel libao-devel libncurses-devel libopusfile-devel libvorbis-devel
+sdesc: "Perform sample comparison testing on the command line"
+ldesc: "squishyball is a simple command-line utility for performing
+double-blind A/B, A/B/X or X/X/Y testing on the command line.  The user
+specifies two input files to be compared and uses the keyboard during playback
+to flip between the randomized samples to perform on-the-fly comparisons.  It
+can also be used to perform casual, non-randomized comparisons of groups of up
+to ten samples."
+skip:
+
+homepage: https://gitlab.xiph.org/xiph/squishyball
+license: GPL-2.0-or-later

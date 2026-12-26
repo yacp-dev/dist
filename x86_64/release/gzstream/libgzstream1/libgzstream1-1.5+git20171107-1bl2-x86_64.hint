@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 zlib0
+sdesc: "Zlib C-library in a C++ iostream (runtime)"
+ldesc: "Gzstream is a small C++ library, basically just a wrapper, that provides the
+functionality of the zlib C-library in a C++ iostream."
+external-source: gzstream
+

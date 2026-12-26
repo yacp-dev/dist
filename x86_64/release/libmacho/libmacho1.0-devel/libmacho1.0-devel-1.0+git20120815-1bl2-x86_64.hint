@@ -1,0 +1,6 @@
+category: Libs
+requires: libchronic1.0-devel libmacho1.0_0 pkg-config
+sdesc: "Small C library capable of parsing and altering Mach-O binaries (development)"
+ldesc: "Small C library capable of parsing and altering Mach-O binaries"
+external-source: libmacho
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport CUnit
+sdesc: "GeoHash C Library (utilities)"
+ldesc: "GeoHash C Library"
+skip:
+
+homepage: https://github.com/lyokato/libgeohash
+license: MIT

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libfreefare0 libnfc5
+sdesc: "Library for high level manipulation of MIFARE tags (utilities)"
+ldesc: "The libfreefare project aims to provide a convenient API for MIFARE
+card manipulations."
+

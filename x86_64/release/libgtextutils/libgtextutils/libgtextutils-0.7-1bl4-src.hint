@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Assaf Gordon text utilities (licensing & readmes)"
+ldesc: "Text utilities library used by the fastx_toolkit, from the Hannon Lab."
+skip:
+
+homepage: https://github.com/agordon/libgtextutils
+license: AGPL-3.0-or-later AND Zlib

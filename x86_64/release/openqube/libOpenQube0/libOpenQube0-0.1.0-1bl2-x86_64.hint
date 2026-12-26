@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libgcc1 libQtCore4 libstdc++6
+sdesc: "Library for reading quantum chemistry data files (runtime)"
+ldesc: "OpenQube is an open-source C++ library for reading quantum chemistry data
+files, and calculating volumetric data such as molecular orbitals and electron
+densities."
+external-source: openqube
+

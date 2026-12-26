@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libdbus1_3
+sdesc: "Client library for non-graphical feedback (runtime)"
+ldesc: "Client library for non-graphical feedback"
+external-source: libngf
+

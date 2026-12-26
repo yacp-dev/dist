@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libusb1.0
+sdesc: "Library to access FeliCa with SONY PaSoRi (runtime)"
+ldesc: "Library to access FeliCa with SONY PaSoRi"
+external-source: libpafe
+

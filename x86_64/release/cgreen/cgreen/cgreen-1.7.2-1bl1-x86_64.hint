@@ -1,0 +1,5 @@
+category: Devel
+requires: bash cygwin libcgreen1
+sdesc: "Modern Unit Test and Mocking Framework for C and C++ (utilities)"
+ldesc: "Cgreen is a modern unit test and mocking framework for C and C++."
+

@@ -1,0 +1,12 @@
+category: Libs
+requires: libatk1.0-devel libcairo-devel libcxx-gtk-utils3_2.2_0 libgdk_pixbuf2.0-devel libglib2.0-devel libgtk3-devel libharfbuzz-devel libpango1.0-devel pkg-config zlib-devel
+sdesc: "Lightweight library for GTK+ programs using C++ in POSIX environments (development)"
+ldesc: "c++-gtk-utils is a lightweight library containing a number of
+classes and functions for programming GTK+ programs using C++ in POSIX
+(unix-like) environments, where the user does not want to use a full-on wrapper
+such as gtkmm or wxWidgets, or is concerned about exception safety or thread
+safety of the wrapper and their documentation. It is parallel installable for
+both GTK+2 and GTK+3. There is also an option to install a subset of the library
+with only glib/gobject/gio support, without GTK+."
+external-source: c++-gtk-utils
+

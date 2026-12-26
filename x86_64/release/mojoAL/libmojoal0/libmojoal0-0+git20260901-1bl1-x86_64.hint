@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libSDL3_0
+sdesc: "SDL3-based implementation of OpenAL (runtime)"
+ldesc: "SDL3-based implementation of OpenAL"
+external-source: mojoAL
+

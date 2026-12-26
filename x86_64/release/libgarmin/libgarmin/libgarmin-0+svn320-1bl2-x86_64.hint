@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgarmin0
+sdesc: "C library to parse and use Garmin image files (utilities)"
+ldesc: "C library to parse and use Garmin image files"
+

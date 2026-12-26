@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libevent-devel libssl1.0-devel
+sdesc: "Socket abstraction library for C programmers (utilities)"
+ldesc: "libmsocket is a socket abstraction library for C programmers."
+skip:
+
+homepage: https://sourceforge.net/projects/kageki/
+license: LicenseRef-libmsocket

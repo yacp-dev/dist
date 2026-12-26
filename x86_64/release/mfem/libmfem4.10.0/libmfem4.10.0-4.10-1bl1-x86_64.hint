@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libginkgo1.11.0 libgnutls30 libgomp1 libklu2 liblapack0 libmetis0 libmpfr6 libnetcdf22 libopenblas libRAJA0 libstdc++6 libumfpack6 zlib0
+sdesc: "Lightweight, general, scalable C++ library for finite element methods (runtime)"
+ldesc: "MFEM is a modular parallel C++ library for finite element methods.
+Its goal is to enable high-performance scalable finite element discretization
+research and application development on a wide variety of platforms, ranging
+from laptops to supercomputers."
+external-source: mfem
+

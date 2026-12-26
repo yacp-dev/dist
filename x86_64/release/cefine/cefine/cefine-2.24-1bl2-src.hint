@@ -1,0 +1,8 @@
+category: Math
+build-depends: cygport gcc-fortran
+sdesc: "Commandline wrapper around the TURBOMOLE define program"
+ldesc: "Commandline wrapper around the TURBOMOLE define program"
+skip:
+
+homepage: https://github.com/grimme-lab/cefine
+license: LGPL-3.0-or-later

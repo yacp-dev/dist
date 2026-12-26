@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "LinuxSampler Control Protocol API (licensing & readmes)"
+ldesc: "liblscp is an implementation of the LinuxSampler control protocol,
+proposed as a C language API."
+

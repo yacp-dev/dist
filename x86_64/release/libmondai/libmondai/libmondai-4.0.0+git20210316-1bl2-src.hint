@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport gettext-devel libglib2.0-devel libiconv-devel libjson-c-devel libxml2-devel
+sdesc: "Common function set for MON-suite (utilities)"
+ldesc: "This library is common function set for MON-suite. MONDAI: MON Data
+Access Interface."
+skip:
+
+homepage: https://github.com/montsuqi/libmondai
+license: LGPL-2.1-or-later

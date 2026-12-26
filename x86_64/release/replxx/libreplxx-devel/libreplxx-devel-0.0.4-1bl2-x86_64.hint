@@ -1,0 +1,8 @@
+category: Libs
+requires: libreplxx0 pkg-config
+sdesc: "Readline and libedit replacement (development)"
+ldesc: "A small, portable GNU readline replacement for Linux, Windows and MacOS which
+is capable of handling UTF-8 characters. Unlike GNU readline, which is GPL,
+this library uses a BSD license and can be used in any kind of program."
+external-source: replxx
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libopenldap2 libstdc++6
+sdesc: "C++ interface to ldap.h (runtime)"
+ldesc: "C++ interface to ldap.h"
+external-source: ldapxx
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaziotsharedutil1
+sdesc: "Azure C SDKs common code (utilities)"
+ldesc: "azure-c-shared-utility is a C library providing common
+functionality for basic tasks (like string, list manipulation, IO, etc.)."
+

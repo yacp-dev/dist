@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Free implementation of Nitroplus/5pb (licensing & readmes)"
+ldesc: "libnpengine is a free implementation of Nitroplus visual novel game
+engine. It can currently run Steins;Gate and few other games."
+

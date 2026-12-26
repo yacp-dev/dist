@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libglib2.0_0 libintl8
+sdesc: "Chinese lunar date library (runtime)"
+ldesc: "LunarDate is a chinese lunar library."
+external-source: lunar-date
+

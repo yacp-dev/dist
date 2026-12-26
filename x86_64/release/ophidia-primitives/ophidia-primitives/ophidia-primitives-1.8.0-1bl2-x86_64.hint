@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin libgsl19 zlib0
+sdesc: "Library for an Ophidia I/O node"
+ldesc: "The Ophidia Primitives is a set of shared libraries for an Ophidia
+I/O node.
+Each function (or primitive) is a low-level operator which works on binary
+arrays. Each library can be plugged-in a MySQL instance as a User-Defined
+Function. The primitive can be exploited within SQL queries like the embedded
+functions."
+

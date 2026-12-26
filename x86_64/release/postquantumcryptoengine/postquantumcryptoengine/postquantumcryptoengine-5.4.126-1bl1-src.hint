@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libbctoolbox-devel liboqs-devel
+sdesc: "Extension to the bctoolbox lib providing Post Quantum Cryptography (utilities)"
+ldesc: "Extension to the bctoolbox lib providing Post Quantum Cryptography"
+skip:
+
+homepage: https://github.com/BelledonneCommunications/postquantumcryptoengine
+license: GPL-3.0-or-later

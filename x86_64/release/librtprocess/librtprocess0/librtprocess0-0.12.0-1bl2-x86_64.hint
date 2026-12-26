@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libgomp1 libstdc++6
+sdesc: "Raw preprocessing and demosaic library (runtime)"
+ldesc: "This is a project that aims to make some of RawTherapee's highly
+optimized raw processing routines readily available for other FOSS photo
+editing software."
+external-source: librtprocess
+

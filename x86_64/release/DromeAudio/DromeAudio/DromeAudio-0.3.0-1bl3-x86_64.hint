@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libDromeAudio0 libgcc1 libstdc++6
+sdesc: "Small audio manipulation and playback library that's written in C++ (utilities)"
+ldesc: "DromeAudio is a small audio manipulation and playback library
+that's written in C++. It features a simple API for loading, generating,
+processing, and playing audio."
+

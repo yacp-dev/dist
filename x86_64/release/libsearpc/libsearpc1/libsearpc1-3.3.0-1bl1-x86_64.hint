@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libglib2.0_0 libjansson4
+sdesc: "Simple and easy-to-use C language RPC framework (runtime)"
+ldesc: "Searpc is a simple C language RPC framework based on GObject
+system. Searpc handles the serialization/deserialization part of RPC, the
+transport part is left to users."
+external-source: libsearpc
+

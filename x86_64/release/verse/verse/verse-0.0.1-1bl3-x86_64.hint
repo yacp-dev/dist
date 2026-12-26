@@ -1,0 +1,5 @@
+category: Net
+requires: cygwin libiniparser4 libssl3 libverse0.0.1 libwslay0
+sdesc: "Network protocol for real-time sharing between graphical applications (utilities)"
+ldesc: "Network protocol for real-time sharing between graphical applications"
+

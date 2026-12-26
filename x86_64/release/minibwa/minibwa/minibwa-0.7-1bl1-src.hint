@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport libmimalloc-devel libsais-devel zlib-devel
+sdesc: "Successor of bwa-mem for short-read alignment"
+ldesc: "Minibwa aligns short reads against a reference genome. It is the
+successor of bwa-mem with a different algorithm, over three times as fast as the
+original bwa-mem and twice as fast as bwa-mem2 at comparable accuracy. It also
+works with accurate long reads."
+skip:
+
+homepage: https://github.com/lh3/minibwa
+license: MIT AND GPL-2.0-or-later AND LicenseRef-QSufSort

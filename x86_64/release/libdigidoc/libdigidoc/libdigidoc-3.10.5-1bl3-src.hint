@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libssl-devel libxml2-devel zlib-devel
+sdesc: "Library for handling digitally signed documents (utilities)"
+ldesc: "libDigiDoc is a library implementing a subset of the XAdES digital
+signature standard on top of Estonian specific .ddoc container format.
+It allows to create, sign, verify, and modify digidoc XML containers."
+skip:
+
+homepage: https://github.com/open-eid/libdigidoc
+license: LGPL-2.1-or-later

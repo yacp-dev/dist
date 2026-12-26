@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for polynomial arithmetic (licensing & readmes)"
+ldesc: "zn_poly is a C library for polynomial arithmetic in Z/nZ[x], where
+n is any modulus that fits into an unsigned long."
+

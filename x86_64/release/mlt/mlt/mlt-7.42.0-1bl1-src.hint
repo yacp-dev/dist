@@ -1,0 +1,10 @@
+category: Video
+build-depends: cygport frei0r libavcodec-devel libavdevice-devel libavfilter-devel libavformat-devel libavutil-devel libcjson-devel libebur128-devel libepoxy-devel libexif-devel libfftw3-devel libfontconfig-devel libgdk_pixbuf2.0-devel libGL-devel libglib2.0-devel libiconv-devel liblilv0-devel libmovit-devel libopencv-devel libpango1.0-devel libpulse-devel librubberband-devel libsamplerate-devel libSDL2-devel libsox-devel libswresample-devel libswscale-devel libvidstab-devel libvorbis-devel libX11-devel libxml2-devel librnnoise-devel libplacebo-devel ladspa-sdk vulkan-headers
+sdesc: "MLT Multimedia Framework (utilities)"
+ldesc: "MLT is a LGPL multimedia framework designed for television
+broadcasting, and melted is a GPL multi-unit video playout server with realtime
+effects."
+skip:
+
+homepage: https://www.mltframework.org/
+license: LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND ISC

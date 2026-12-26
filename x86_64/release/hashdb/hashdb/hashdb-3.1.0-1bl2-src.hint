@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libbfio-devel libbz2-devel libewf-devel liblmdb-devel libssl-devel python3-devel rapidjson-devel swig zlib-devel
+sdesc: "Block hash database tool and API (utilities)"
+ldesc: "hashdb is used for finding blacklist data in raw media by using
+cryptographic hashes calculated from hash blocks."
+skip:
+
+homepage: https://github.com/NPS-DEEP/hashdb
+license: CC0-1.0

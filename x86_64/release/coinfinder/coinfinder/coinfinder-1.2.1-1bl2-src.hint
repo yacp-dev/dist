@@ -1,0 +1,11 @@
+category: Security
+build-depends: cygport libboost-devel python3-devel
+sdesc: "Tool for identifying coincident genes in pangenomes"
+ldesc: "Coinfinder is an algorithm and software tool that detects genes
+which associate and dissociate with other genes more often than expected by
+chance in pangenomes. Coinfinder is written primarily in C++ and is a command
+line tool which generates text, gexf, and pdf outputs for the user."
+skip:
+
+homepage: https://github.com/fwhelan/coinfinder
+license: GPL-3.0-or-later

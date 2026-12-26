@@ -1,0 +1,7 @@
+category: Libs
+requires: libMdHtml++0 pkg-config
+sdesc: "Library for converting markdown to html (development)"
+ldesc: "This library provides the possibility to create the easy-to-use markdown
+documents and convert them to HTML documents."
+external-source: libmdhtml
+

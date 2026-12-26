@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Functions for parsing POSIX and GNU style command line arguments (runtime)"
+ldesc: "Functions for parsing POSIX and GNU style command line arguments"
+external-source: gopt
+

@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libgcc1 libpcre1 libssl3 libstdc++6 libxml2_2
+sdesc: "Simple tool for user agent detection (runtime)"
+ldesc: "uatraits is a simple tool for user agent detection"
+external-source: uatraits
+

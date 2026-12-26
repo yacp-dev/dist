@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Smart pointers for the (GNU) C programming language (runtime)"
+ldesc: "This project is a tentative attempt to bring smart pointer
+constructs to the (GNU) C programming language."
+external-source: libcsptr
+

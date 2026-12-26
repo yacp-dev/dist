@@ -1,0 +1,12 @@
+category: Audio
+build-depends: cygport libao-devel libavcodec-devel libavfilter-devel libavformat-devel libavutil-devel libcurl-devel libgcrypt-devel libjson-c-devel pkg-config
+sdesc: "Console-based client for the personalized online radio Pandora"
+ldesc: "pianobar is a free/open-source, console-based client for the
+personalized online radio Pandora. It supports playing and managing
+stations, rating songs, viewing upcoming songs and song history,
+customizing keybindings and text output, remote control via FIFO and
+eventcmd interface, and proxy support."
+skip:
+
+homepage: https://codeberg.org/purplesym/pianobar
+license: MIT

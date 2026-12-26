@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Musical key detection for digital audio (licensing & readmes)"
+ldesc: "libKeyFinder can be used to estimate the musical key of digital recordings."
+

@@ -1,0 +1,8 @@
+category: Archive
+build-depends: cygport 
+sdesc: "Leaf archive extractor"
+ldesc: "Leaf archive extractor"
+skip:
+
+homepage: http://hoshina.denpa.org/leafpak.html
+license: LicenseRef-leafpak

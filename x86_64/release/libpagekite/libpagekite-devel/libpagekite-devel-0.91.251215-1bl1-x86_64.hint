@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin-devel libpagekite1 libssl-devel pkg-config
+sdesc: "High performance PageKite implementation (development)"
+ldesc: "This is a tight, fast implementation of the PageKite protocol in C,
+suitable for high-performance or embedded applications."
+external-source: libpagekite
+

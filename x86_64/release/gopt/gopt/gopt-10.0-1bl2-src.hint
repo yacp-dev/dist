@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Functions for parsing POSIX and GNU style command line arguments (licensing & readmes)"
+ldesc: "Functions for parsing POSIX and GNU style command line arguments"
+skip:
+
+homepage: https://www.purposeful.co.uk/gopt/

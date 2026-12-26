@@ -1,0 +1,7 @@
+category: Libs
+requires: libcityinfo0_0 libglib2.0-devel pkg-config
+sdesc: "Cityinfo library allows to get some informations about cities (development)"
+ldesc: "Cityinfo library allows to get some informations about set of
+cities from all over the world."
+external-source: cityinfo
+

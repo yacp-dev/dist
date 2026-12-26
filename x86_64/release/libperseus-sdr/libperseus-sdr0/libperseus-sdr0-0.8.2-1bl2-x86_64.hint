@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libusb1.0
+sdesc: "Perseus Software Defined Radio Control Library for Linux (runtime)"
+ldesc: "Perseus Software Defined Radio Control Library for Linux"
+external-source: libperseus-sdr
+

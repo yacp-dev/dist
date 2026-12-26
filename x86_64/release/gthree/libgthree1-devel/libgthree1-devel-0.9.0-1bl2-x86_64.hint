@@ -1,0 +1,6 @@
+category: Libs
+requires: libepoxy-devel libglib2.0-devel libgraphene1.0-devel libgthree1_0 libgtk3-devel libjson-glib1.0-devel pkg-config
+sdesc: "GObject/Gtk+ port of three.js (development)"
+ldesc: "GObject/Gtk+ port of three.js"
+external-source: gthree
+

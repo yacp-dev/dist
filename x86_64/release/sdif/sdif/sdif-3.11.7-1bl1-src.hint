@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Sound Description Interchange Format Library for audio and wave processing (utilities)"
+ldesc: "The Sound Description Interchange Format (SDIF) is an established
+standard for the interchange of sound descriptions and analysis data. This
+project provides libraries, SDIF (in C) and Easdif (in C++), tools, and wrappers
+to read and write SDIF files."
+skip:
+
+homepage: https://sdif.sourceforge.net/
+license: LGPL-2.1-or-later

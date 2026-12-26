@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libnfc5 libssl3
+sdesc: "Library for high level manipulation of MIFARE tags (runtime)"
+ldesc: "The libfreefare project aims to provide a convenient API for MIFARE
+card manipulations."
+external-source: libfreefare
+

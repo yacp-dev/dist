@@ -1,0 +1,5 @@
+category: Interpreters
+requires: bash cygwin libcairo2 libcurl4 libgsl19 libkonoha1.0 libmemcached11 libmsgpack-c2 libnfc5 liboauth0 libopenmpi40 libsqlite3_0 libssl3
+sdesc: "Statically-typed scripting language for ubiquitous and dependable computing (utilities)"
+ldesc: "Statically-typed scripting language for ubiquitous and dependable computing"
+

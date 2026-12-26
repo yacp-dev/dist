@@ -1,0 +1,7 @@
+category: Libs
+requires: libQxOrm1 pkg-config
+sdesc: "C++ Qt ORM and ODM library (development)"
+ldesc: "QxOrm library is an Object Relational Mapping (ORM) and Object
+Document Mapper (ODM) database library for C++ Qt developers."
+external-source: QxOrm
+

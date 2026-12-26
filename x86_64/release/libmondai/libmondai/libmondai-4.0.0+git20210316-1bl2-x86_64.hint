@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libmondai4
+sdesc: "Common function set for MON-suite (utilities)"
+ldesc: "This library is common function set for MON-suite. MONDAI: MON Data
+Access Interface."
+

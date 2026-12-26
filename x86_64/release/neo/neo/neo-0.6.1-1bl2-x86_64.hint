@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libgcc1 libncursesw10 libstdc++6
+sdesc: "Simulates the digital rain from 'The Matrix'"
+ldesc: "neo recreates the digital rain effect from 'The Matrix'. Streams of
+random characters will endlessly scroll down your terminal screen."
+

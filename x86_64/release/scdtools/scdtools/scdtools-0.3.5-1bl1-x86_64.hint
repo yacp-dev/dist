@@ -1,0 +1,8 @@
+category: Utils
+requires: cygwin libassuan9 libgcrypt20 libgpg-error0 gnupg2
+sdesc: "Tools for Scdaemon and OpenPGP smartcards"
+ldesc: "Scdtools is a set of utility tools to work with Scdaemon, the
+smartcard daemon of the GnuPG project, and OpenPGP smartcards. Scdtotp
+generates time-based one-time passwords (TOTP) from a key stored in the private
+data object of an OpenPGP smartcard."
+

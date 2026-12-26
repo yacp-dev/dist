@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libbz2-devel libssl-devel openssl zlib-devel
+sdesc: "Apple's compressed dmg to standard (hfsplus) image disk file convert tool"
+ldesc: "DMG2IMG is an Apple's compressed dmg to standard (hfsplus)
+image disk file convert tool."
+skip:
+
+homepage: https://vu1tur.eu.org/tools/
+license: GPL-2.0-or-later AND MIT

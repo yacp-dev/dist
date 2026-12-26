@@ -1,0 +1,6 @@
+category: Libs
+requires: libCello0 pkg-config
+sdesc: "High Level C (development)"
+ldesc: "Cello is a library that brings higher level programming to C."
+external-source: libCello
+

@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Multi-word Bitmask Library (licensing & readmes)"
+ldesc: "This Bitmask library supports multi-word bitmask operations for
+applications programmed in 'C'. It works in conjunction with recent Linux kernel
+support for processor and memory placement on multiprocessor SMP and NUMA
+systems. The cpuset library, being developed in parallel, depends on this
+bitmask library."
+skip:
+
+homepage: https://web.archive.org/web/20171010104526/http://oss.sgi.com/projects/cpusets/
+license: LGPL-2.1-or-later

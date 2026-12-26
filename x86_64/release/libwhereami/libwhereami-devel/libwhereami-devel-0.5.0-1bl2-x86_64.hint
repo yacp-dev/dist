@@ -1,0 +1,6 @@
+category: Libs
+requires: libwhereami0 pkg-config
+sdesc: "Library to report hypervisor information from inside a VM (development)"
+ldesc: "Library to report hypervisor information from inside a VM"
+external-source: libwhereami
+

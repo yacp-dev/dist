@@ -1,0 +1,8 @@
+category: Libs
+requires: libserd0-devel libsord0-devel libsratom0_0 lv2-devel pkg-config
+sdesc: "Library for serialising LV2 atoms (development)"
+ldesc: "Sratom is a small library for serializing LV2 atoms. Sratom reads/writes atoms
+from/to RDF, allowing them to be converted between binary and text or stored
+in a model."
+external-source: sratom
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport python3
+sdesc: "Low Complexity Communication Codec (LC3) (utilities)"
+ldesc: "The Low Complexity Communication Codec (LC3) is used by Bluetooth as the codec
+for LE Audio. It enables high quality audio over the low bandwidth connections
+provided by Bluetooth LE."
+skip:
+
+homepage: https://github.com/google/liblc3
+license: Apache-2.0

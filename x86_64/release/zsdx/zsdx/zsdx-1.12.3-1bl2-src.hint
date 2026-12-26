@@ -1,0 +1,8 @@
+category: Games
+build-depends: cygport zip
+sdesc: "Zelda Mystery of Solarus DX"
+ldesc: "Zelda Mystery of Solarus DX"
+skip:
+
+homepage: https://www.solarus-games.org/games/the-legend-of-zelda-mystery-of-solarus-dx/
+license: GPL-3.0-only AND GPL-2.0-only WITH Font-exception-2.0 AND CC-BY-SA-4.0 AND LicenseRef-zsdx

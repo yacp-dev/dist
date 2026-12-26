@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Proof-of-concept seq-to-graph mapper and graph generator"
+ldesc: "Proof-of-concept seq-to-graph mapper and graph generator"
+skip:
+
+homepage: https://github.com/lh3/minigraph
+license: MIT

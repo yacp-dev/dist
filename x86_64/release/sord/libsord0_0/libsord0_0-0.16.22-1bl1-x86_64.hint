@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libserd0_0 libzix0_0
+sdesc: "Lightweight C library for storing RDF statements in memory (runtime)"
+ldesc: "Sord is a lightweight C library for storing RDF statements in memory."
+external-source: sord
+

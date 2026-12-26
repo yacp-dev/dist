@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libdvi0
+sdesc: "DVI rendering library written in C (utilities)"
+ldesc: "DVI rendering library written in C"
+

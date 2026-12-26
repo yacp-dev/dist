@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libcjson-devel libcjson_utils-devel liblinenoise-devel librandomx-devel libsecp256k1-devel libssl-devel
+sdesc: "Novel DAG based cryptocurrency"
+ldesc: "Novel DAG based cryptocurrency"
+skip:
+
+homepage: https://github.com/XDagger/xdag
+license: MIT

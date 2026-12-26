@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport asciidoc
+sdesc: "Tool for creating Commodore Floppy disk images in D64, G64, D71 or D81 format"
+ldesc: "This is cc1541, a tool for creating Commodore 1541 Floppy disk
+images in D64, D71 or D81 format with custom sector interleaving etc. Also
+supports extended tracks 35-40 using either SPEED DOS or DOLPHIN DOS
+BAM-formatting."
+skip:
+
+homepage: https://acoustic-velocity.com/cc1541/
+license: MIT

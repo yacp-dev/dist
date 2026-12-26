@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Minimal mDNS resolver library (runtime)"
+ldesc: "Minimal mDNS resolver (and announcer) library."
+external-source: libmicrodns
+

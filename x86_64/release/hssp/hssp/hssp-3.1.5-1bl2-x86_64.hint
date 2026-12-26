@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libboost_filesystem1.66 libboost_iostreams1.66 libboost_program_options1.66 libboost_regex1.66 libboost_system1.66 libboost_thread1.66 libboost_timer1.66 libgcc1 libstdc++6
+sdesc: "Create DSSP and HSSP files"
+ldesc: "The source code for building the mkhssp and hsspconv programs is
+bundled in the hssp project. The mkhssp executable creates stockholm files with
+hssp annotations in them. The hsspconv executable converts stockholm to the
+original hssp format."
+

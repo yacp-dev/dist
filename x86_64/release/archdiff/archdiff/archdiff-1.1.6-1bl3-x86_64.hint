@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libarchive13 librremove0
+sdesc: "Utility to view the differences between two source code archives"
+ldesc: "Utility to view the differences between two source code archives"
+

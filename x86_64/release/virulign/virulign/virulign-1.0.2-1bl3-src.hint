@@ -1,0 +1,10 @@
+category: Science
+build-depends: cygport 
+sdesc: "Fast codon-correct alignment and annotation of viral genomes"
+ldesc: "VIRULIGN is a tool for codon-correct pairwise alignments, with an
+augmented functionality to annotate the alignment according the positions of
+the proteins."
+skip:
+
+homepage: https://github.com/rega-cev/virulign
+license: GPL-2.0-or-later AND LGPL-2.0-or-later

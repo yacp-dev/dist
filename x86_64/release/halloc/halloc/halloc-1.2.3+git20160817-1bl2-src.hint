@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Hierarchical Allocator for C (licensing & readmes)"
+ldesc: "Hierarchical memory allocation interface - an extension to standard
+malloc/free interface that simplifies tasks  of memory disposal in cases
+whenallocated structures exhibit hierarchical properties."
+skip:
+
+homepage: https://github.com/apankrat/halloc
+license: BSD-2-Clause

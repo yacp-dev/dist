@@ -1,0 +1,7 @@
+category: Libs
+requires: libkafka0 pkg-config
+sdesc: "C++ client library for Apache Kafka v0.8+ (development)"
+ldesc: "A C++ client library for Apache Kafka v0.8+. Also includes C API. With a
+full unit test suite."
+external-source: libkafka
+

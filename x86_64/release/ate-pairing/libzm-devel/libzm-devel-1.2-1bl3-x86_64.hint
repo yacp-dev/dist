@@ -1,0 +1,7 @@
+category: Math
+requires: libzm0 pkg-config
+sdesc: "Optimal ate pairing over Barreto-Naehrig curves (development)"
+ldesc: "High-Speed Software Implementation of the Optimal Ate Pairing over
+Barreto-Naehrig Curves"
+external-source: ate-pairing
+

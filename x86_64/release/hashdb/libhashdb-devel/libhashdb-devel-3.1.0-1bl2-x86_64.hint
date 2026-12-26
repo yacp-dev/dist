@@ -1,0 +1,7 @@
+category: Libs
+requires: libewf-devel libhashdb0 liblmdb-devel pkg-config zlib-devel
+sdesc: "Block hash database tool and API (development)"
+ldesc: "hashdb is used for finding blacklist data in raw media by using
+cryptographic hashes calculated from hash blocks."
+external-source: hashdb
+

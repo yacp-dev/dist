@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libiconv2 libssl3
+sdesc: "Collection of command-line utilities to work with SGF files"
+ldesc: "Collection of command-line utilities to work with SGF files"
+

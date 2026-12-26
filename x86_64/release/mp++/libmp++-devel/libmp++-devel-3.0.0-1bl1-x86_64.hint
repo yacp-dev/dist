@@ -1,0 +1,8 @@
+category: Libs
+requires: libgmp-devel libmp++17 libmpc-devel libmpfr-devel pkg-config libboost-devel
+sdesc: "Multiprecision for modern C++ (development)"
+ldesc: "mp++ is a C++20 library for multiprecision arithmetic, currently
+supporting arbitrary-precision integers, rationals, floats and complex numbers,
+and quadruple-precision floats and complex numbers."
+external-source: mp++
+

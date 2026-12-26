@@ -1,0 +1,7 @@
+category: Publishing
+requires: cygwin libcairo2 libfontconfig1 libfreetype6 libglib2.0_0 libintl8 libpango1.0_0 perl_base
+sdesc: "PDF and PostScript font samples generator"
+ldesc: "fntsample is a tool that can be used to make font samples that show
+coverage of the font and are similar in appearance to Unicode Charts. It was
+developed for use with DejaVu Fonts project."
+

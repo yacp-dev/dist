@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libaws-c-cal-devel libaws-c-common-devel libaws-c-compression-devel libaws-c-io-devel libs2n-devel
+sdesc: "C99 implementation of the HTTP/1.1 and HTTP/2 specifications (utilities)"
+ldesc: "C99 implementation of the HTTP/1.1 and HTTP/2 specifications"
+skip:
+
+homepage: https://github.com/awslabs/aws-c-http
+license: Apache-2.0

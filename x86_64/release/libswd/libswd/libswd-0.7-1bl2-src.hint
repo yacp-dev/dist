@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "CeDeROM's Serial Wire Debug Open Library (licensing & readmes)"
+ldesc: "CeDeROM's Serial Wire Debug Open Library"
+skip:
+
+homepage: https://github.com/cederom/libswd
+license: BSD-3-Clause

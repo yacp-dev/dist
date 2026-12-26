@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Fetch and convert new messages of a logfile"
+ldesc: "The fetchlog utility displays the last new messages of a logfile
+(syslog). fetchlog is similar like tail but offers some extra functionality
+like pattern matching with regular expressions, output formatting for email,
+SMS, pager or SNMP tools, etc."
+skip:
+
+homepage: https://sourceforge.net/projects/fetchlog/
+license: GPL-2.0-or-later

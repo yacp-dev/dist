@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libaxl0 libvalvula0 python3
+sdesc: "High performance policy daemon for Postfix (utilities)"
+ldesc: "High performance policy daemon for Postfix"
+

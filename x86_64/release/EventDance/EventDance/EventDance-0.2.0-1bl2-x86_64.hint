@@ -1,0 +1,5 @@
+category: Net
+requires: 
+sdesc: "Peer-to-peer inter-process communication library (licensing & readmes)"
+ldesc: "Peer-to-peer inter-process communication library"
+

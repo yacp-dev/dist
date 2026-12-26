@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Command-line code browsing tools"
+ldesc: "Command-line code browsing tools"
+skip:
+
+homepage: https://uzix.org/cgvg.html
+license: GPL-2.0-or-later

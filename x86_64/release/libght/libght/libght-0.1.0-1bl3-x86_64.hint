@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for storing and accessing multi-dimensional point clouds (licensing & readmes)"
+ldesc: "A file format and library for storing and rapidly accessing point cloud data,
+in particular LIDAR data."
+

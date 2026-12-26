@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libhts-devel
+sdesc: "C++ wrapper to tabix indexer (utilities)"
+ldesc: "This is a C++ wrapper around tabix project which abstracts some of
+the details of opening and jumping in tabix-indexed files."
+skip:
+
+homepage: https://github.com/vcflib/tabixpp
+license: MIT

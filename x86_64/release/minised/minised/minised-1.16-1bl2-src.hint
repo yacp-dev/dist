@@ -1,0 +1,10 @@
+category: Text
+build-depends: cygport 
+sdesc: "Smaller, cheaper, faster SED implementation"
+ldesc: "This is a smaller, cheaper, faster SED implementation. Minix uses
+it. GNU used to use it, until they built their own sed around an extended
+(some would say over-extended) regexp package."
+skip:
+
+homepage: https://exactcode.com/opensource/minised/
+license: BSD-3-Clause

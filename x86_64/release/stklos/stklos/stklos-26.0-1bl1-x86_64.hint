@@ -1,0 +1,8 @@
+category: Scheme
+requires: bash cygwin libffi8 libgc1 libgcc1 libgmp10 libpcre2-posix3 libreadline8
+sdesc: "Fast and light R7RS Scheme system with CLOS object system"
+ldesc: "STklos is a free Scheme system mostly compliant with the language
+features defined in R7RS small. It aims to be fast and light, based on an
+ad-hoc Virtual Machine with a CLOS-based object system, a full numerical tower,
+FFI, PCRE2 regular expressions, Unicode support, and Posix threads."
+

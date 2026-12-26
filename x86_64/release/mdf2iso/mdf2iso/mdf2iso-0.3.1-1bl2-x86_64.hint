@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin
+sdesc: "Tool to convert MDF (Alcohol 120% images) images to ISO images"
+ldesc: "Tool to convert MDF (Alcohol 120% images) images to ISO images"
+

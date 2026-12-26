@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "IEC 60870-5-101/104 master/slave library (licensing & readmes)"
+ldesc: "lib60870 is a C implementation of the IEC 60870-5-101 and IEC
+60870-5-104 protocols for master/client and slave/server applications."
+skip:
+
+homepage: https://www.mz-automation.de/iec60870-5-101-iec-104-c-code-library/
+license: GPL-3.0-or-later

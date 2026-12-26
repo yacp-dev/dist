@@ -1,0 +1,7 @@
+category: Audio
+requires: cygwin libavcodec63 libavfilter12 libavformat63 libavutil61 libcdio21 libcdio_cdda2 libcdio_paranoia2 libcurl4 libmusicbrainz5_1 libswresample7
+sdesc: "Bule-ish CD ripper"
+ldesc: "Fully featured CD ripping program able to take out most of the
+tedium. Fully accurate, has advanced features most rippers don't, yet has no
+bloat and is cross-platform."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libQt5Core5 libQt5Gui5 libQtAwesome1 libstdc++6
+sdesc: "Font Awesome support for Qt applications (utilities)"
+ldesc: "QtAwesome is a simple library that can be used to add Font
+Awesome icons to your Qt application."
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport cutter libcutter-devel libnfc-devel libssl-devel
+sdesc: "Library for high level manipulation of MIFARE tags (utilities)"
+ldesc: "The libfreefare project aims to provide a convenient API for MIFARE
+card manipulations."
+skip:
+
+homepage: https://github.com/nfc-tools/libfreefare
+license: LGPL-3.0-or-later

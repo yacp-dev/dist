@@ -1,0 +1,6 @@
+category: Libs
+requires: libGBTO3 pkg-config
+sdesc: "High-performance library for evaluation of molecular integrals (development)"
+ldesc: "High-performance library for evaluation of molecular integrals"
+external-source: GBTOLib
+

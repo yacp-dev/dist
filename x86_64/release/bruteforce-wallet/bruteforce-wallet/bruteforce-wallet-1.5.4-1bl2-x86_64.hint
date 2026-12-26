@@ -1,0 +1,7 @@
+category: Security
+requires: cygwin libdb18.1 libssl3
+sdesc: "Try to find the password of an encrypted wallet file"
+ldesc: "The purpose of this program is to try to find the password of an
+encrypted Peercoin (or Bitcoin, Litecoin, etc...) wallet file (i.e.
+wallet.dat)."
+

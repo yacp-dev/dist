@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Simple and lightweight web framework (licensing & readmes)"
+ldesc: "libweb is a simple and lightweight implementation of a web server,
+written in C99 plus POSIX.1-2008 extensions, that can be integrated into
+applications."
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libcairo-devel libGL-devel libGLEW-devel libglib2.0-devel libgstinterfaces1.0-devel libgstreamer1.0-devel libjpeg-devel libnpa-devel libpango1.0-devel libpng-devel libSDL2-devel bison flex
+sdesc: "Free implementation of Nitroplus/5pb (licensing & readmes)"
+ldesc: "libnpengine is a free implementation of Nitroplus visual novel game
+engine. It can currently run Steins;Gate and few other games."
+skip:
+
+homepage: https://github.com/FGRE/libnpengine
+license: LGPL-3.0-or-later

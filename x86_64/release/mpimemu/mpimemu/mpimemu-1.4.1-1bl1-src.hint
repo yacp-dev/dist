@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport libevent-devel libhwloc-devel libopenmpi-devel openmpi zlib-devel
+sdesc: "Simple MPI application that approximates memory usage of MPI libraries"
+ldesc: "This distribution contains the source code for mpimemu, a simple tool that
+helps approximate MPI library memory usage as a function of scale."
+skip:
+
+homepage: https://hpc.github.io/mpimemu/
+license: BSD-3-Clause

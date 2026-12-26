@@ -1,0 +1,8 @@
+category: Science
+requires: libadmesh1 pkg-config
+sdesc: "Diagnose and/or repair problems with STereo Lithography files (development)"
+ldesc: "ADMesh is a program for processing triangulated solid meshes. Currently,
+ADMesh only reads the STL file format that is used for rapid prototyping
+applications, although it can write STL, VRML, OFF, and DXF files."
+external-source: admesh
+

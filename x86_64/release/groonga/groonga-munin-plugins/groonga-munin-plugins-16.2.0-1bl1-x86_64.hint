@@ -1,0 +1,10 @@
+category: Text
+requires: bash ruby rubygems
+sdesc: "Open-source fulltext search engine and column store (munin plugins)"
+ldesc: "Groonga is a fast and accurate full text search engine based on
+inverted index. One of the characteristics of groonga is that a newly
+registered document instantly appears in search results. Also, groonga allows
+updates without read locks. These characteristics result in superior
+performance on real-time applications."
+external-source: groonga
+

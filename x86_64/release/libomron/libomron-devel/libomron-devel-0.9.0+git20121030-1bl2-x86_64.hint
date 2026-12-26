@@ -1,0 +1,6 @@
+category: Libs
+requires: libomron0.9.0 libusb1.0-devel pkg-config
+sdesc: "Libraries for accessing data from Omron medical devices (development)"
+ldesc: "Libraries for accessing data from Omron medical devices"
+external-source: libomron
+

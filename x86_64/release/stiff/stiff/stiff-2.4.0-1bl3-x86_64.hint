@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libtiff7
+sdesc: "Convert scientific FITS images to the TIFF format"
+ldesc: "STIFF is a program that converts scientific FITS images to the more popular
+TIFF format for illustration purposes."
+

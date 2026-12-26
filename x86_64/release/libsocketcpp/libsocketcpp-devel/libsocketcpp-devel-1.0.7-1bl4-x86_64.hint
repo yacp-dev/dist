@@ -1,0 +1,7 @@
+category: Net
+requires: libsocketcpp0 pkg-config
+sdesc: "C++ class library for easily creating TCP/UDP client/server applications (development)"
+ldesc: "Libsocketcpp provides a easy-to-use C++ class. With this class, TCP
+and UDP functionality can be added to any program quickly and easily."
+external-source: libsocketcpp
+

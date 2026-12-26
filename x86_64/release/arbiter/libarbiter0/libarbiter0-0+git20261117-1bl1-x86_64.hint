@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libcurl4 libgcc1 libssl3 libstdc++6
+sdesc: "Uniform access to the filesystem (runtime)"
+ldesc: "Arbiter provides simple/fast/thread-safe C++ access to filesystem,
+HTTP, S3, and Dropbox resources in a uniform way. It is designed to be
+extendible, so other resource types may also be abstracted."
+external-source: arbiter
+

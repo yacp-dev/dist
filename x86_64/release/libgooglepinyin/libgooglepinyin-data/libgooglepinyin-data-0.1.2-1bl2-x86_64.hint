@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Fork from google pinyin on android (data)"
+ldesc: "Fork from google pinyin on android"
+external-source: libgooglepinyin
+

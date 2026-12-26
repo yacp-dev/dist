@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Ligntweight C++ library for parsing GFF/GTF files (licensing & readmes)"
+ldesc: "This is an attempt to perform a simple libraryfication of the GFF/GTF parsing
+code that is used in GFFRead codebase."
+skip:
+
+homepage: https://github.com/COMBINE-lab/libgff
+license: BSL-1.0

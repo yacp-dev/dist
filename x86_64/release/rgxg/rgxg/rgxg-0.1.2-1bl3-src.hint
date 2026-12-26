@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check
+sdesc: "ReGular eXpression Generator (utilities)"
+ldesc: "rgxg (ReGular eXpression Generator) is a C library and a
+command-line tool to generate (extended) regular expressions."
+skip:
+
+homepage: https://github.com/rgxg/rgxg
+license: Zlib

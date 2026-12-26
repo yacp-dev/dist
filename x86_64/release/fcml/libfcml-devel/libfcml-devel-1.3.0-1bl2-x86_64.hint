@@ -1,0 +1,9 @@
+category: Libs
+requires: libfcml0 pkg-config
+sdesc: "Free Code Manipulation Library (development)"
+ldesc: "This is a general purpose machine code manipulation library for
+IA-32 and Intel 64 architectures. The library supports UNIX-like systems as
+well as Windows and is highly portable. The FCML library is free for commercial
+and non-commercial use as long as the terms of the LGPL license are met."
+external-source: fcml
+

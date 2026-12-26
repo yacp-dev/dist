@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Coronavirus disease caused by SARS-CoV-2"
+ldesc: "Coronavirus disease caused by SARS-CoV-2"
+skip:
+
+homepage: https://github.com/DragonFlyBSD/DragonFlyBSD/tree/master/usr.bin/covid
+license: BSD-2-Clause

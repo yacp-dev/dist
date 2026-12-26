@@ -1,0 +1,9 @@
+category: Devel
+requires: cygwin libargp libgdk_pixbuf2.0_0 libglib2.0_0 libgtk2.0_0 libreadline8 zlib0
+sdesc: "8051 emulator"
+ldesc: "This is a simulator of the 8051/8052 microcontrollers. For sake of
+simplicity, I'm only referring to 8051, although the emulator can emulate either
+one. For more information about the 8-bit chip(s), please check out
+www.8052.com or look up the data sheets. Intel, being the originator of the
+architecture, naturally has information as well."
+

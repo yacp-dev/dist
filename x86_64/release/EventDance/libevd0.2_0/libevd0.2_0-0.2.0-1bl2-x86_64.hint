@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libglib2.0_0 libgnutls30 libjson-glib1.0_0 libsoup2.4_1 libuuid1
+sdesc: "Peer-to-peer inter-process communication library (runtime)"
+ldesc: "Peer-to-peer inter-process communication library"
+external-source: EventDance
+

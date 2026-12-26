@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Memory leak tracing library (runtime)"
+ldesc: "The leakbug library is a small, simple library intended to show where memory
+leaks are occuring within a program."
+external-source: leakbug
+

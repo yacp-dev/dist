@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple command to convert calendar dates to julian dates (utilities)"
+ldesc: "A simple command to convert calendar dates to julian dates. Quite useful
+intiming situations where you need elapsed time between dates.Also useful for
+astronomy applications."
+skip:
+
+homepage: https://sourceforge.net/projects/jday/
+license: BSD-3-Clause

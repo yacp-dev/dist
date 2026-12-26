@@ -1,0 +1,6 @@
+category: Libs
+requires: libtweetnacl0 pkg-config
+sdesc: "The world's first auditable high-security cryptographic library (development)"
+ldesc: "The world's first auditable high-security cryptographic library"
+external-source: tweetnacl
+

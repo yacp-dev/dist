@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport ferite libaspell-devel libferite-devel libpcre-devel
+sdesc: "Ferite aspell module"
+ldesc: "This package wraps the aspell library providing a mechanism for
+spell checking within ferite."
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/
+license: BSD-3-Clause

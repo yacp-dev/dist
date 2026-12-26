@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport liblz4-devel liblzo2-devel
+sdesc: "Create efficient deltas (patches) between two SquashFS images"
+ldesc: "Create efficient deltas (patches) between two SquashFS images"
+skip:
+
+homepage: https://github.com/projg2/squashdelta
+license: BSD-2-Clause

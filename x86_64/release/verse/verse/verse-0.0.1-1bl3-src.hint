@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport check libiniparser-devel libssl-devel libwslay-devel python3-devel
+sdesc: "Network protocol for real-time sharing between graphical applications (utilities)"
+ldesc: "Network protocol for real-time sharing between graphical applications"
+skip:
+
+homepage: https://github.com/verse/verse
+license: BSD-2-Clause AND GPL-2.0-or-later

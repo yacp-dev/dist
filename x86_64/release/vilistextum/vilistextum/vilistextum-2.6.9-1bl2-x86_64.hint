@@ -1,0 +1,6 @@
+category: Text
+requires: cygwin libiconv2
+sdesc: "HTML to text converter"
+ldesc: "Vilistextum is a html to text / ascii converter specifically
+programmed to get the best out of incorrect html."
+

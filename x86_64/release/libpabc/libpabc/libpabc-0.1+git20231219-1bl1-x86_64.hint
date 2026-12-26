@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libpabc0
+sdesc: "C implementation of BBS+ blind signatures using BLS12-381 (licensing & readmes)"
+ldesc: "C implementation of BBS+ blind signatures using BLS12-381"
+

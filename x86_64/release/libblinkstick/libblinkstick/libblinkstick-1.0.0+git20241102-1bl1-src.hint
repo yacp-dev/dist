@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libhidapi-devel
+sdesc: "A library for the BlinkStick LED controller (utilities)"
+ldesc: "libblinkstick is a simple library written in portable C for talking
+to BlinkStick USB LED devices through hidapi. It can turn the LEDs on and off
+and set their colors and modes on multiple devices, and comes with a command
+line tool."
+skip:
+
+homepage: https://github.com/ebenoist/libblinkstick
+license: MIT

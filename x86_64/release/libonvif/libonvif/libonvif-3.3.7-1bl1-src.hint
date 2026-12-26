@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libxml2-devel
+sdesc: "Client side implementation of the ONVIF specification (utilities)"
+ldesc: "Client side implementation of the ONVIF specification"
+skip:
+
+homepage: https://github.com/sr99622/libonvif
+license: LGPL-2.1-or-later AND GPL-2.0-or-later

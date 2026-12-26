@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport gcc-fortran
+sdesc: "Implementation of the FDF specifications for use in client codes (licensing & readmes)"
+ldesc: "FDF stands for Flexible Data Format, designed within the Siesta
+project to simplify the handling of input options. It is based on
+a keyword/value paradigm (including physical units when relevant),
+supplemented by blocks for arbitrarily complex blobs of data and lists."
+skip:
+
+homepage: https://gitlab.com/siesta-project/libraries/libfdf
+license: BSD-3-Clause

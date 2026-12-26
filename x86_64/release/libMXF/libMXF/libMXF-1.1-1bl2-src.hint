@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libuuid-devel
+sdesc: "MXF I/O library written in C (utilities)"
+ldesc: "MXF I/O library written in C"
+skip:
+
+homepage: https://github.com/BBC-archive/libMXF
+license: BSD-3-Clause AND MIT

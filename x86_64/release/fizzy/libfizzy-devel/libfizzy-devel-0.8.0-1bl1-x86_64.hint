@@ -1,0 +1,7 @@
+category: Libs
+requires: libfizzy0 pkg-config
+sdesc: "Fast, deterministic, and pedantic WebAssembly interpreter written in C++ (development)"
+ldesc: "Fizzy aims to be a fast, deterministic, and pedantic WebAssembly
+interpreter written in C++."
+external-source: fizzy
+

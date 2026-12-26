@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "The C API for memcached(8) (runtime)"
+ldesc: "The C API for memcached(8)"
+external-source: libmemcache
+

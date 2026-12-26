@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Library to provide Python-like interfaces for C++11 (runtime)"
+ldesc: "Proton is a library to provide Python-like interfaces for C++11,
+which try to make porting from Python to C++11 easier, and make programming in
+C++11 more convenient :)"
+external-source: libproton
+

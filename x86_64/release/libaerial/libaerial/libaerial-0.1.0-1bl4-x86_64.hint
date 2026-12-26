@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libaerial0 libglib2.0_0
+sdesc: "Client library for AirPlay v2 audio (utilities)"
+ldesc: "libaerial is a library for sending audio data over Apple AirPlay
+protocol, to be played on a remote device. It solves a longstanding problem of
+there being no good, UDP, audio AirPlay client code suitable for use in
+languages commonly used for audio manipulation (such as C)."
+

@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport 
+sdesc: "Boring HTML page generator"
+ldesc: "Meaning of saai (dutch): boring. Pronunciation: site"
+skip:
+
+homepage: https://codemadness.org/saait.html
+license: ISC

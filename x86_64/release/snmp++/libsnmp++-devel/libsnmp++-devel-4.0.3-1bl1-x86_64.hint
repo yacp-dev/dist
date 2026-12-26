@@ -1,0 +1,6 @@
+category: Libs
+requires: libsnmp++40 pkg-config
+sdesc: "SNMP++ API (development)"
+ldesc: "SNMP++ API"
+external-source: snmp++
+

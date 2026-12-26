@@ -1,0 +1,6 @@
+category: Interpreters
+requires: cygwin libqjs0
+sdesc: "QuickJS, the Next Generation: a mighty JavaScript engine (utilities)"
+ldesc: "QuickJS is a small and embeddable JavaScript engine. It aims to
+support the latest ECMAScript specification."
+

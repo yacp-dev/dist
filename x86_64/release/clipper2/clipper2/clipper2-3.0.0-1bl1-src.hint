@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport gmock-devel gtest-devel
+sdesc: "Polygon clipping and offsetting library (licensing & readmes)"
+ldesc: "The Clipper2 library performs intersection, union, difference and
+XOR boolean operations on both simple and complex polygons. It also performs
+polygon offsetting."
+skip:
+
+homepage: https://github.com/PolyClipping/Clipper2
+license: BSL-1.0

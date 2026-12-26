@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport autoconf-archive gobject-introspection gtk-doc intltool iso-codes-devel libenchant-devel libgirepository1.0-devel libglib2.0-devel libgtk3-devel vala
+sdesc: "Custom Gtk3 widgets (licensing & readmes)"
+ldesc: "This is a continuation of the libsexy library. Currently only
+spell-entry has been ported, most of the other widgets are no longer
+needed/used. More may be added in the future."
+skip:
+
+homepage: https://blog.tingping.se/libsexy3/
+license: LGPL-2.0-or-later AND GPL-2.0-or-later

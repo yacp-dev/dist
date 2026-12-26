@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libSDL2-devel libSDL2_image-devel libSDL2_mixer-devel libSDL2_ttf-devel
+sdesc: "C++11 bindings/wrapper for SDL2 (licensing & readmes)"
+ldesc: "This library provides C++11 bindings/wrapper for SDL2 and satellite
+libraries."
+skip:
+
+homepage: https://github.com/libSDL2pp/libSDL2pp
+license: Zlib

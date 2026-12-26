@@ -1,0 +1,8 @@
+category: Archive
+build-depends: cygport zlib-devel
+sdesc: "Unpacks BioZip archives"
+ldesc: "Unpacks BioZip archives"
+skip:
+
+homepage: https://sourceforge.net/projects/biounzip/
+license: GPL-2.0-or-later

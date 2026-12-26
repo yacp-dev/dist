@@ -1,0 +1,8 @@
+category: Video
+requires: cygwin libgcc1 libmlt7_7 libstdc++6
+sdesc: "MLT Multimedia Framework (runtime / c++)"
+ldesc: "MLT is a LGPL multimedia framework designed for television
+broadcasting, and melted is a GPL multi-unit video playout server with realtime
+effects."
+external-source: mlt
+

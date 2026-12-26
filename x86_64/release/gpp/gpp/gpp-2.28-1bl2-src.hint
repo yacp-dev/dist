@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "General-purpose preprocessor with customizable syntax"
+ldesc: "GPP is a general-purpose preprocessor with customizable syntax,
+suitable for a wide range of preprocessing tasks."
+skip:
+
+homepage: https://github.com/logological/gpp
+license: LGPL-3.0-or-later

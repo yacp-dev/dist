@@ -1,0 +1,9 @@
+category: Libs
+requires: libclastfm0 libcurl-devel pkg-config
+sdesc: "Unofficial C-API for the Last.fm web service (development)"
+ldesc: "libclastfm is an unofficial C-API for the Last.fm web service
+written with libcurl. This library was written because the official CBS
+Interactive Last.fm library requires Nokia QT, which is usually not desired when
+using Gnome based distros such as RedHat/Fedora or Ubuntu."
+external-source: libclastfm
+

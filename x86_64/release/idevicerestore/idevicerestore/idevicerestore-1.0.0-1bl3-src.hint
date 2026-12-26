@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libcurl-devel libimobiledevice1.0-devel libirecovery1.0-devel libjsmn-devel libplist2.0-devel libssl-devel libzip-devel zlib-devel
+sdesc: "Restore/upgrade firmware of iOS devices"
+ldesc: "A command-line application to restore firmware files to iOS
+devices."
+skip:
+
+homepage: https://github.com/libimobiledevice/idevicerestore
+license: LGPL-3.0-or-later

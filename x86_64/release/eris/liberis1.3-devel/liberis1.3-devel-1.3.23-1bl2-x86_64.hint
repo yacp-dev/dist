@@ -1,0 +1,12 @@
+category: Games
+requires: libAtlas0.6-devel liberis1.3_21 libmercator0.3-devel libsigc2.0-devel libskstream0.3-devel libwfmath1.0-devel pkg-config
+sdesc: "WorldForge client entity library (development)"
+ldesc: "Eris is a client library for the Worldforge system. It's meant to
+be used by any client which wishes to easily interact with a Worldforge server.
+
+It handles the client-side implementation of the meta-server protocol, and
+querying game servers; out-of-game (OOG) operations (via the Lobby and Rooms),
+and most importantly, in-game (IG) operations such as entity creation,
+movement and attribute updates."
+external-source: eris
+

@@ -1,0 +1,6 @@
+category: Audio
+requires: cygwin libfaac2 libfdk-aac2 libFLAC14 libgcc1 libmp3lame0 libogg0 libopus0 libpulse-simple0 libpulse0 libsamplerate0 libstdc++6 libtwolame0 libvorbis0 libvorbisenc2
+sdesc: "Live audio streamer"
+ldesc: "DarkIce is a live audio streamer. It records audio from an audio
+interface (e.g. sound card), encodes it and sends it to a streaming server."
+

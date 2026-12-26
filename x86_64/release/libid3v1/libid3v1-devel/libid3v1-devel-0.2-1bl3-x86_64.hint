@@ -1,0 +1,6 @@
+category: Libs
+requires: libid3v1_0 pkg-config
+sdesc: "Library for parsing ID3v1 and ID3v1.1 tags (development)"
+ldesc: "libid3v1 is the C library for parsing ID3v1 and ID3v1.1 tags."
+external-source: libid3v1
+

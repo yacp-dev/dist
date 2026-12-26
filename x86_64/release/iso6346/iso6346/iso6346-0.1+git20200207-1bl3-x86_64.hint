@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libiso6346_0
+sdesc: "Validate a ISO6346 compliant container number against the supplied check digit (utilities)"
+ldesc: "Validate a ISO6346 compliant container number against the supplied check digit"
+

@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libstdc++6 perl perl_base zlib0
+sdesc: "Mapping and Assembly with Qualities, mapping NGS reads to reference genomes"
+ldesc: "Maq stands for Mapping and Assembly with Quality It builds assembly by mapping
+short reads to reference sequences."
+

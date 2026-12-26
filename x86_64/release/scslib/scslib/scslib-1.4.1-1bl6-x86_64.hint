@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgmp10 libmpfr6 libscs0
+sdesc: "Software Carry-Save Multiple-Precision Library (utilities)"
+ldesc: "Software Carry-Save (SCS) Library, a fast and lightweight
+multiple-precision library."
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libdrawtext0 pkg-config
+sdesc: "OpenGL text rendering library (development)"
+ldesc: "libdrawtext is a simple library for fast anti-aliased text
+rendering in OpenGL."
+external-source: libdrawtext
+

@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport gettext-devel libgdk_pixbuf2.0-devel libglib2.0-devel libgtk3-devel libgtksourceview3.0-devel libintl-devel libpango1.0-devel
+sdesc: "Graphical Intel 8085 simulator, assembler and debugger"
+ldesc: "GNUSim8085 is a graphical simulator, assembler and debugger
+for the Intel 8085 microprocessor in Linux and Windows."
+skip:
+
+homepage: https://gnusim8085.srid.ca/
+license: GPL-2.0-or-later AND BSD-3-Clause

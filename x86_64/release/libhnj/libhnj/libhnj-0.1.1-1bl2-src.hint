@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Libhnj Library (licensing & readmes)"
+ldesc: "Libhnj is a library for high quality hyphenation and justification."
+skip:
+
+homepage: https://www.hashcollision.org/hkn/pyHnj/
+license: (LGPL-2.0-or-later OR MPL-1.0) AND Afmparse

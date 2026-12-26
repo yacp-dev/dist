@@ -1,0 +1,9 @@
+category: Audio
+requires: cygwin libao4 libavcodec63 libavfilter12 libavformat63 libavutil61 libcurl4 libgcrypt20 libpiano0
+sdesc: "Console-based client for the personalized online radio Pandora"
+ldesc: "pianobar is a free/open-source, console-based client for the
+personalized online radio Pandora. It supports playing and managing
+stations, rating songs, viewing upcoming songs and song history,
+customizing keybindings and text output, remote control via FIFO and
+eventcmd interface, and proxy support."
+

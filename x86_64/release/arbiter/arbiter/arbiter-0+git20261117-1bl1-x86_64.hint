@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Uniform access to the filesystem (licensing & readmes)"
+ldesc: "Arbiter provides simple/fast/thread-safe C++ access to filesystem,
+HTTP, S3, and Dropbox resources in a uniform way. It is designed to be
+extendible, so other resource types may also be abstracted."
+

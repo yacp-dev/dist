@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C99 library implementation of AWS client-side authentication (licensing & readmes)"
+ldesc: "C99 library implementation of AWS client-side authentication"
+

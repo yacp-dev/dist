@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "GObject/Gtk+ port of three.js (licensing & readmes)"
+ldesc: "GObject/Gtk+ port of three.js"
+

@@ -1,0 +1,6 @@
+category: Net
+requires: libpcre-devel libuatraits0 libxml2-devel pkg-config
+sdesc: "Simple tool for user agent detection (development)"
+ldesc: "uatraits is a simple tool for user agent detection"
+external-source: uatraits
+

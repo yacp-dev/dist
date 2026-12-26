@@ -1,0 +1,9 @@
+category: Libs
+requires: libptytty0 pkg-config
+sdesc: "OS independent and secure pty/tty and utmp/wtmp/lastlog handling (development)"
+ldesc: "Libptytty is a small library that offers pseudo-tty management in
+an OS-independent way. It was created out of frustration over the many
+differences of pty/tty handling in different operating systems for the use
+inside rxvt-unicode."
+external-source: libptytty
+

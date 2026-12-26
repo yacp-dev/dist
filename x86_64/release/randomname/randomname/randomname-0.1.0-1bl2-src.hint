@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Random name generator (utilities)"
+ldesc: "randomname is a program (and library) that generates random names."
+skip:
+
+homepage: https://github.com/gapan/randomname
+license: GPL-3.0-or-later

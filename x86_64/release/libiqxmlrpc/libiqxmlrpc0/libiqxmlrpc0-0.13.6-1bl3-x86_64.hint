@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libboost_system1.66 libboost_thread1.66 libgcc1 libssl3 libstdc++6 libxml2_2
+sdesc: "Implementation of the XML-RPC standard in C++ (runtime)"
+ldesc: "Libiqxmlrpc - an object-oriented XML-RPC library written in C++.
+It provides client/server API, supports HTTP and HTTPS transports, both
+single-threaded and multi-threaded computation models on a server side,
+method interceptors, and other features."
+external-source: libiqxmlrpc
+

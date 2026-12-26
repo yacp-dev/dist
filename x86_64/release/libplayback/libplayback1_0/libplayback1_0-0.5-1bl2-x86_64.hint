@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libdbus1_3
+sdesc: "Playback management client API (runtime)"
+ldesc: "libplayback is a client API that allows an application to declare
+its playback state."
+external-source: libplayback
+

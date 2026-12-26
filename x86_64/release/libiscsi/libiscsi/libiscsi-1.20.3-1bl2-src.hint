@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport CUnit libgcrypt-devel
+sdesc: "iscsi client library and utilities (utilities)"
+ldesc: "Libiscsi is a client-side library to implement the iSCSI protocol that can be
+used to access the resources of an iSCSI target."
+skip:
+
+homepage: https://github.com/sahlberg/libiscsi
+license: GPL-2.0-or-later AND LGPL-2.1-or-later

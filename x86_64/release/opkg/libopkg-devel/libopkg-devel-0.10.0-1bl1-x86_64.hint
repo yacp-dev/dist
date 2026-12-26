@@ -1,0 +1,8 @@
+category: System
+requires: libopkg1 pkg-config
+sdesc: "Open PacKaGe Management (development)"
+ldesc: "Opkg is a lightweight package management system. It is written in C
+and resembles apt/dpkg in operation. It is intended for use on embedded Linux
+devices and is used in this capacity in the OpenEmbedded and OpenWrt projects."
+external-source: opkg
+

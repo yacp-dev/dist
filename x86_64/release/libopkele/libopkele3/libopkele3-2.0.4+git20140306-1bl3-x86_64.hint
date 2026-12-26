@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libcurl4 libexpat1 libgcc1 libkonforka0 libssl3 libstdc++6 libtidy59
+sdesc: "C++ implementation of an OpenID decentralized identity system (runtime)"
+ldesc: "libopkele is a c++ implementation of an OpenID decentralized
+identity system.
+It provides OpenID protocol handling, leaving authentication and user
+interaction to the implementor."
+external-source: libopkele
+

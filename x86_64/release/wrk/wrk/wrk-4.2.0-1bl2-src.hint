@@ -1,0 +1,11 @@
+category: Net
+build-depends: cygport libssl-devel luajit-devel
+sdesc: "Modern HTTP benchmarking tool"
+ldesc: "wrk is a modern HTTP benchmarking tool capable of generating
+significant load when run on a single multi-core CPU. It combines a
+multithreaded design with scalable event notification systems such as epoll
+and kqueue."
+skip:
+
+homepage: https://github.com/wg/wrk/
+license: LicenseRef-Modified-Apache-2.0 AND BSD-3-Clause AND MIT

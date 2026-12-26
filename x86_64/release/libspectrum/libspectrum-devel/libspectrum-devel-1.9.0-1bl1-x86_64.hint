@@ -1,0 +1,7 @@
+category: Libs
+requires: libbz2-devel libgcrypt-devel libglib2.0-devel libspectrum21 pkg-config zlib-devel
+sdesc: "ZX Spectrum emulator support library (development)"
+ldesc: "libspectrum is a library designed to make the input and output of
+some ZX Spectrum emulator files slightly easier."
+external-source: libspectrum
+

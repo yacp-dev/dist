@@ -1,0 +1,6 @@
+category: Libs
+requires: libparasail8 pkg-config
+sdesc: "Pairwise Sequence Alignment Library (development)"
+ldesc: "Pairwise Sequence Alignment Library"
+external-source: parasail
+

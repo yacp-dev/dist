@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libserd0_0 libsord0_0
+sdesc: "Library for serialising LV2 atoms (runtime)"
+ldesc: "Sratom is a small library for serializing LV2 atoms. Sratom reads/writes atoms
+from/to RDF, allowing them to be converted between binary and text or stored
+in a model."
+external-source: sratom
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport zlib-devel
+sdesc: "Lightweight PNG C library (licensing & readmes)"
+ldesc: "Lightweight PNG C library"
+skip:
+
+homepage: https://sourceforge.net/projects/pnglite/
+license: Zlib

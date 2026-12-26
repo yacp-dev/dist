@@ -1,0 +1,8 @@
+category: Libs
+requires: libcpptrace1 pkg-config libdwarf-devel
+sdesc: "Simple, portable, and self-contained stacktrace library for C++11 and newer (development)"
+ldesc: "Cpptrace is a simple and portable C++ stacktrace library
+supporting C++11 and greater on Linux, macOS, and Windows including MinGW and
+Cygwin environments."
+external-source: cpptrace
+

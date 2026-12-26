@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "A C++ port of the Typesafe Config library. (licensing & readmes)"
+ldesc: "This is a port of the TypesafeConfig library to C++. The library
+provides C++ support for the HOCON configuration file format."
+

@@ -1,0 +1,8 @@
+category: Video
+requires: libmlt7_7 pkg-config libmlt++7-devel
+sdesc: "MLT Multimedia Framework (development)"
+ldesc: "MLT is a LGPL multimedia framework designed for television
+broadcasting, and melted is a GPL multi-unit video playout server with realtime
+effects."
+external-source: mlt
+

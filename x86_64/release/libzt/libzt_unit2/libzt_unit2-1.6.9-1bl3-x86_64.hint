@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libzt3
+sdesc: "Library of Useful C Utilities (runtime / unit)"
+ldesc: "LibZT is a collection of tools or utilities that I have built or
+pickedup over the years. It is primarily focused on systems development but
+does include useful utilities for unix(command line) application development."
+external-source: libzt
+

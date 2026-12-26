@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "CCP4 ccif lib (runtime)"
+ldesc: "mmCIF toolbox for CCP4."
+external-source: ccif
+

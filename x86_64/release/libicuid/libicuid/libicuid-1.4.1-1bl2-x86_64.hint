@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libicuid1
+sdesc: "Modern library that provides a C interface for the CPUID opcode (utilities)"
+ldesc: "Modern library that provides a C interface for the CPUID opcode"
+

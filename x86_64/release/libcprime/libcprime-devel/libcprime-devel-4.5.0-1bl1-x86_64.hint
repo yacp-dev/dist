@@ -1,0 +1,7 @@
+category: Libs
+requires: libcprime-core4 libcprime-gui4 libcprime-widgets4 libQt5Core-devel libQt5Gui-devel pkg-config
+sdesc: "Library for bookmarking, saving recent activites, managing settings of CoreApps (development)"
+ldesc: "Library for bookmarking, saving recent activites, managing settings
+for CuboCore Application Suite."
+external-source: libcprime
+

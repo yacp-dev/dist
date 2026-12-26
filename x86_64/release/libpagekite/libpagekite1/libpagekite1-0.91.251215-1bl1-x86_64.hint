@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libev4 libgcc1 libssl3
+sdesc: "High performance PageKite implementation (runtime)"
+ldesc: "This is a tight, fast implementation of the PageKite protocol in C,
+suitable for high-performance or embedded applications."
+external-source: libpagekite
+

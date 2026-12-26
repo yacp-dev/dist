@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libssl3 libsxg0
+sdesc: "Signed HTTP Exchange library (utilities)"
+ldesc: "Signed HTTP Exchange(SXG) is file format which contains an HTTP
+exchange (request and response) signed by a publisher's origin."
+

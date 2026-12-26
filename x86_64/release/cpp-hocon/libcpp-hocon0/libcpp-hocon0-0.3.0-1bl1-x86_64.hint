@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libboost_locale1.66 libboost_regex1.66 libboost_system1.66 libboost_thread1.66 libgcc1 libleatherman1 libstdc++6
+sdesc: "A C++ port of the Typesafe Config library. (runtime)"
+ldesc: "This is a port of the TypesafeConfig library to C++. The library
+provides C++ support for the HOCON configuration file format."
+external-source: cpp-hocon
+

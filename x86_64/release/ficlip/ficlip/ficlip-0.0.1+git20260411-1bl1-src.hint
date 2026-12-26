@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport CUnit libargp-devel
+sdesc: "C form clipping library (licensing & readmes)"
+ldesc: "C form clipping library"
+skip:
+
+homepage: https://github.com/kakwa/ficlip
+license: MIT

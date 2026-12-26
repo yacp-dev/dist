@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1 libssl3 libstdc++6 libxxhash0
+sdesc: "Citrix XenServer .xva disk extraction tool"
+ldesc: "Citrix XenServer .xva disk extraction tool"
+

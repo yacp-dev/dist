@@ -1,0 +1,11 @@
+category: Security
+build-depends: cygport libboost-devel libhidapi-devel libsqlite3-devel libssl-devel
+sdesc: "Private, decentralized cryptocurrency"
+ldesc: "Bytecoin is a private, decentralized cryptocurrency with an open
+source code that allows everyone to take part in the network development of
+Bytecoin. Privacy and security are naturally proponents of Bytecoin and it’s
+best solution for those who want to keep their finances private."
+skip:
+
+homepage: https://github.com/bcndev/bytecoin
+license: LGPL-3.0-or-later AND BSD-2-Clause AND BSD-3-Clause

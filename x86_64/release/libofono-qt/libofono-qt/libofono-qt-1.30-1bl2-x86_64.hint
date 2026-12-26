@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Qt bindings for Ofono (licensing & readmes)"
+ldesc: "Qt bindings for Ofono"
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libmp4tag2
+sdesc: "MP4 tagging library (utilities)"
+ldesc: "An MP4 tagging library where all tags can be accessed and modified. Any tags,
+unknown tags or custom tags are never lost when the audio file is updated. A
+list of known tags is only used when new tags are added."
+

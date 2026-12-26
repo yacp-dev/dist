@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Yet another *nix distro fetching program, but less complex"
+ldesc: "Yet another *nix distro fetching program, but less complex"
+skip:
+
+homepage: https://github.com/q60/disfetch
+license: MIT

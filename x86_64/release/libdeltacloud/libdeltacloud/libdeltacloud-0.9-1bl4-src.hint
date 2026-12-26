@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libcurl-devel libxml2-devel
+sdesc: "Library for accessing deltacloud (licensing & readmes)"
+ldesc: "Libdeltacloud is a library for accessing deltacloud via a
+convenient C API."
+skip:
+
+homepage: https://deltacloud.apache.org/libdeltacloud/
+license: LGPL-2.1-or-later

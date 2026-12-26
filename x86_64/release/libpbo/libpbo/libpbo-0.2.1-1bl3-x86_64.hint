@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libpbo0
+sdesc: "Library to work with Arma PBO files (utilities)"
+ldesc: "Library to work with Arma PBO files"
+

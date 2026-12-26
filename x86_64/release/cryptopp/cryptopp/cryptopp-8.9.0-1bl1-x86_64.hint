@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcryptopp8.9 libgcc1 libstdc++6
+sdesc: "Free C++ class library of cryptographic schemes (utilities)"
+ldesc: "Crypto++ Library is a free C++ class library of cryptographic
+schemes."
+

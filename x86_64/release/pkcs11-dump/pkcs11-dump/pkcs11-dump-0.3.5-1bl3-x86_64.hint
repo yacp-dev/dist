@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libgcc1 libssl3 libstdc++6
+sdesc: "PKCS11 token dump"
+ldesc: "A small utility to dump PKCS#11 token contents."
+

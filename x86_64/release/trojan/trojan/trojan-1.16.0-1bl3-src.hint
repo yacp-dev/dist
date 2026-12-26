@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libboost-devel libmariadb-devel libssl-devel netcat openssl python3
+sdesc: "Unidentifiable mechanism that helps you bypass GFW"
+ldesc: "Unidentifiable mechanism that helps you bypass GFW"
+skip:
+
+homepage: https://github.com/trojan-gfw/trojan
+license: GPL-3.0-or-later

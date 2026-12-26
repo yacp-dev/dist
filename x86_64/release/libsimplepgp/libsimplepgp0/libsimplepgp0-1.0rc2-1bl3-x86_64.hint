@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcrypt20 zlib0
+sdesc: "C library for loading PGP keys and decrypting PGP messages (runtime)"
+ldesc: "libsimplepgp is a library for loading PGP keys and decrypting PGP
+messages."
+external-source: libsimplepgp
+

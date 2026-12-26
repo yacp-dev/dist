@@ -1,0 +1,11 @@
+category: Audio
+build-depends: cygport libfftw3-devel
+sdesc: "Analyze a sound file into a spectrogram"
+ldesc: "The Analysis & Resynthesis Sound Spectrograph (formerly known as
+the Analysis & Reconstruction Sound Engine), or ARSS, is a program that
+analyses a sound file into a spectrogram and is able to synthesise this
+spectrogram, or any other user-created image, back into a sound."
+skip:
+
+homepage: https://sourceforge.net/projects/arss/
+license: GPL-2.0-or-later

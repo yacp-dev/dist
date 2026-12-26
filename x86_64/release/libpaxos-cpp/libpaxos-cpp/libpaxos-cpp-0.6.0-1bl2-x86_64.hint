@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libboost_system1.66 libgcc1 liblog4cxx15 libpaxos-cpp0 libstdc++6
+sdesc: "C++ implementation of the Paxos distributed consensus protocol (utilities)"
+ldesc: "libpaxos-cpp is a C++ implementation of the Paxos distributed
+consensus protocol."
+

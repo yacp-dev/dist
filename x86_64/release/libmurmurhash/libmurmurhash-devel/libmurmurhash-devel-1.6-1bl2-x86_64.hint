@@ -1,0 +1,8 @@
+category: Libs
+requires: libmurmurhash2 pkg-config
+sdesc: "Portable MurmurHash Implementation (development)"
+ldesc: "MurmurHash is one of the most commonly used non-cryptographic hash functions.
+This project bundles it into a shared library to avoid code duplication.
+Further it provides compatibility even for big-endian systems."
+external-source: libmurmurhash
+

@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport libdbus1-devel scdoc
+sdesc: "Command line utility and notify-send alternative to send desktop notifications"
+ldesc: "FYI (for your information) is a command line utility to send
+desktop notifications to the user via a notification daemon implementing XDG
+desktop notifications."
+skip:
+
+homepage: https://codeberg.org/dnkl/fyi
+license: MIT

@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libMagickC++7_5 libsndfile1 libsstv0 libstdc++6
+sdesc: "SSTV encoder/decoder C library (utilities)"
+ldesc: "SSTV encoder/decoder C library"
+

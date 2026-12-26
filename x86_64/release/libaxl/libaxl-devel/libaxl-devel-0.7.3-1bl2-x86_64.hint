@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin-devel libaxl0 pkg-config
+sdesc: "Implementation of the XML 1.0 standard specification (development)"
+ldesc: "Implementation of the XML 1.0 standard specification"
+external-source: libaxl
+

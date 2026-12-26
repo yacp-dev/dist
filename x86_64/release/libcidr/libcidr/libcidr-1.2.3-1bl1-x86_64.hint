@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libcidr0
+sdesc: "Library to handle manipulating CIDR netblocks in IPv4 and IPv6 (utilities & documentation)"
+ldesc: "libcidr is a library to handle manipulating CIDR netblocks in IPv4
+and IPv6 in a host of ways. It is useful for parsing textual representations of
+addresses and blocks, comparing blocks in various ways, and outputting them in
+different formats."
+

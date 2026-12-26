@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Fast C/C++ HTML 5 Parser (runtime)"
+ldesc: "Fast C/C++ HTML 5 Parser"
+external-source: myhtml
+

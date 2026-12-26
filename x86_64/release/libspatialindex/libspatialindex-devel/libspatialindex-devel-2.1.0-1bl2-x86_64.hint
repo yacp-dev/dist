@@ -1,0 +1,6 @@
+category: Libs
+requires: libspatialindex8 pkg-config
+sdesc: "C++ implementation of R*-tree, an MVR-tree and a TPR-tree with C API (development)"
+ldesc: "C++ implementation of R*-tree, an MVR-tree and a TPR-tree with C API"
+external-source: libspatialindex
+

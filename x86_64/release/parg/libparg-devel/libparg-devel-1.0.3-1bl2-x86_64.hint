@@ -1,0 +1,6 @@
+category: Libs
+requires: libparg1 pkg-config
+sdesc: "Parser for argv that works similarly to getopt (development)"
+ldesc: "Parser for argv that works similarly to getopt"
+external-source: parg
+

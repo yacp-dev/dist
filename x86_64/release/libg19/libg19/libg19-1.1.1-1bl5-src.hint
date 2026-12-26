@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libusb1.0-devel
+sdesc: "Library that handles the USB interfacing with the G19 (licensing & readmes)"
+ldesc: "Library that handles the USB interfacing with the G19"
+skip:
+
+homepage: https://sourceforge.net/projects/g19linux/
+license: GPL-3.0-or-later

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library which implements robust statistical estimates (licensing & readmes)"
+ldesc: "Library which implements robust statistical estimates"
+

@@ -1,0 +1,10 @@
+category: Video
+build-depends: cygport libavcodec-devel libavformat-devel libavutil-devel libmpeg2-devel pkg-config
+sdesc: "Advertising-detection in VDR video recordings"
+ldesc: "noad is a program for advertising-detection in vdr-recordings. It
+uses the station-logos for the detection and produces cutting-marks for the
+recording. It is developed as an addon for the Video Disk Recorder (VDR)."
+skip:
+
+homepage: https://github.com/madmartin/noad
+license: GPL-2.0-or-later

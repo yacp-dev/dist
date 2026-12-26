@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcurl4 libxml2_2
+sdesc: "Library for accessing deltacloud (runtime)"
+ldesc: "Libdeltacloud is a library for accessing deltacloud via a
+convenient C API."
+external-source: libdeltacloud
+

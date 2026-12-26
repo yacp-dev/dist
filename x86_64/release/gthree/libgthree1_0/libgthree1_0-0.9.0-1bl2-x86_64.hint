@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcairo2 libepoxy0 libgdk_pixbuf2.0_0 libglib2.0_0 libgraphene1.0_0 libgtk3_0 libjson-glib1.0_0
+sdesc: "GObject/Gtk+ port of three.js (runtime)"
+ldesc: "GObject/Gtk+ port of three.js"
+external-source: gthree
+

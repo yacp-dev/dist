@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libb2-devel libbsd-devel libssl-devel
+sdesc: "Yet another signify tool (utilities)"
+ldesc: "Yet another signify tool"
+skip:
+
+homepage: https://github.com/vstakhov/asignify
+license: BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT

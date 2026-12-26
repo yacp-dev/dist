@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport gettext-devel libglib2.0-devel libjson-c-devel libpcre-devel
+sdesc: "Tool for receiving, filtering and searching CEE/Lumberjack logs (utilities)"
+ldesc: "The ceelog project provides libceelog, a library for receiving,
+filtering and searching a stream or log of CEE/Lumberjack syslog records, and
+an associated command-line tool, named ceelog."
+skip:
+
+homepage: https://web.archive.org/web/20161110043212/https://fedorahosted.org/ceelog/
+license: GPL-2.0-only

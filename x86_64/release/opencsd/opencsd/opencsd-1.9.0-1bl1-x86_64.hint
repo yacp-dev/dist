@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libopencsd1 libstdc++6
+sdesc: "CoreSight trace stream decoder developed openly (utilities)"
+ldesc: "CoreSight trace stream decoder developed openly"
+

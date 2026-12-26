@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libigraph4 librw0
+sdesc: "Compute rank-width decompositions of graphs (utilities)"
+ldesc: "Compute rank-width decompositions of graphs"
+

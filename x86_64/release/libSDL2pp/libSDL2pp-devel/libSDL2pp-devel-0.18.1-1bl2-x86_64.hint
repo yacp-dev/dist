@@ -1,0 +1,7 @@
+category: Libs
+requires: libSDL2-devel libSDL2pp8 libSDL2_image-devel libSDL2_mixer-devel libSDL2_ttf-devel pkg-config
+sdesc: "C++11 bindings/wrapper for SDL2 (development)"
+ldesc: "This library provides C++11 bindings/wrapper for SDL2 and satellite
+libraries."
+external-source: libSDL2pp
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 liblua5.3 libstdc++6
+sdesc: "C++ library and applications to work with weather reports (runtime)"
+ldesc: "wreport is a C++ library for working with weather reports."
+external-source: wreport
+

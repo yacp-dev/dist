@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Playback management client API (licensing & readmes)"
+ldesc: "libplayback is a client API that allows an application to declare
+its playback state."
+

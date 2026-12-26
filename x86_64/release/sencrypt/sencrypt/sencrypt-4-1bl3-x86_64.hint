@@ -1,0 +1,8 @@
+category: Security
+requires: cygwin libssl3
+sdesc: "Utilities for encrypting and decrypting data with AES, DES, 3DES, and RC4"
+ldesc: "sencrypt and sdecrypt are utilities for encrypting and decrypting
+data with the AES, DES, 3DES, and RC4 algorithms. It can read keys from files or
+ask for a passphrase and use that together with a salt to derive a key using the
+PBKDF2 key derivation function."
+

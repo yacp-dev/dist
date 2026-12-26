@@ -1,0 +1,7 @@
+category: Science
+requires: libpanito1 pkg-config
+sdesc: "Calculate genome wide average nucleotide identity (gwANI) (development)"
+ldesc: "Calculate genome wide average nucleotide identity (gwANI) for a multiFASTA
+alignment"
+external-source: panito
+

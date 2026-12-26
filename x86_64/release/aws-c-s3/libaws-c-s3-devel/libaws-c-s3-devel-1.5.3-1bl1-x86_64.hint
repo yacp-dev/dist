@@ -1,0 +1,6 @@
+category: Libs
+requires: libaws-c-s3_1.5 pkg-config libaws-c-auth-devel libaws-c-http-devel libaws-checksums-devel
+sdesc: "C99 library implementation for communicating with the S3 service (development)"
+ldesc: "C99 library implementation for communicating with the S3 service"
+external-source: aws-c-s3
+

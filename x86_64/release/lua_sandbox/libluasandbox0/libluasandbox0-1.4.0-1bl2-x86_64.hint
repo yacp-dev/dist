@@ -1,0 +1,11 @@
+category: Libs
+requires: cygwin
+sdesc: "Generic Lua sandbox for dynamic data analysis (runtime)"
+ldesc: "Sandboxes provide a dynamic and isolated execution environment for data
+parsing, transformation, and analysis. They allow access to data without
+jeopardizing the integrity or performance of the processing infrastructure.
+This broadens the audience that the data can be exposed to and facilitates new
+uses of the data (i.e. debugging, monitoring, dynamic provisioning, SLA
+analysis, intrusion detection, ad-hoc reporting, etc.)"
+external-source: lua_sandbox
+

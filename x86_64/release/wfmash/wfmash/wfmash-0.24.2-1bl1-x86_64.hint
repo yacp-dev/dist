@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libgcc1 libgsl19 libhts3 libintl8 liblodepng0 libstdc++6 libwfa2cpp0 zlib0
+sdesc: "Base-accurate DNA sequence alignments using WFA and mashmap3"
+ldesc: "wfmash is an aligner for pangenomes that combines efficient
+homology mapping with base-level alignment. It uses MashMap 3.5 to find
+approximate mappings between sequences, then applies WFA (Wave Front Alignment)
+to obtain base-level alignments."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Fast secure userspace pseudorandom number generator (licensing & readmes)"
+ldesc: "This project is meant to provide a drop-in replacement for the
+horrible random number generator you are using today."
+

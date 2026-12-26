@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libconfuse-devel libsqlite3-devel libssl1.0-devel libuuid-devel sqlite3
+sdesc: "Library for secure logging (utilities)"
+ldesc: "libsklog is a library for C language which allows to perform secure
+remote logging following the schema defined by B.Schneier and J.Kelsey in
+Secure Audit Logs to Support Computer Forensics."
+skip:
+
+homepage: https://github.com/psmiraglia/libsklog
+license: GPL-2.0-or-later

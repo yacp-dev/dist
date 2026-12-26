@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for fast text representation and classification (utilities)"
+ldesc: "fastText is a library for efficient learning of word
+representations and sentence classification."
+skip:
+
+homepage: https://github.com/facebookresearch/fastText
+license: MIT

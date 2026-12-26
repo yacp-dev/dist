@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport dejagnu
+sdesc: "Library for handling various encoding, used in PHP's mbstring extension (licensing & readmes)"
+ldesc: "This is Libmbfl, a streamable multibyte character code filter and converter
+library."
+skip:
+
+homepage: https://github.com/moriyoshi/libmbfl
+license: LGPL-2.1-or-later

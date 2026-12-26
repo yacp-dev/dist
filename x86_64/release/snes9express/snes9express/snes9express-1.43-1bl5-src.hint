@@ -1,0 +1,9 @@
+category: Games
+build-depends: cygport libgdk_pixbuf2.0-devel libglib2.0-devel libgtk2.0-devel libpango1.0-devel zlib-devel
+sdesc: "Graphical interface for the X11 versions of snes9x"
+ldesc: "Snes9express is a graphical interface for the X11 versions of
+snes9x, featuring an organized layout of common snes9x options."
+skip:
+
+homepage: https://snes9express.app/
+license: GPL-2.0-or-later

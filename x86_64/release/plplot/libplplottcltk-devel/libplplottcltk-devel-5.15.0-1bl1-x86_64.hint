@@ -1,0 +1,9 @@
+category: Libs
+requires: libplplot-devel libplplottcltk14 libtclmatrix-devel pkg-config tcl-devel tcl-tk-devel libplplot-devel libtclmatrix-devel plplot-driver-tk python312-plplot tcl-tk-devel
+sdesc: "Scientific plotting library (development / Tcl/Tk)"
+ldesc: "PLplot is a cross-platform library for creating scientific plots:
+x-y plots, semi-log and log-log plots, contour plots, 3D surface and mesh plots,
+bar charts and pie charts. It writes to many file formats and interactive
+devices, and has bindings for C, C++, Fortran, Lua, Python and Tcl/Tk."
+external-source: plplot
+

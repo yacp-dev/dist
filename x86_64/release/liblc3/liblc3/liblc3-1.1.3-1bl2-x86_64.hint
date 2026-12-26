@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin liblc3_1
+sdesc: "Low Complexity Communication Codec (LC3) (utilities)"
+ldesc: "The Low Complexity Communication Codec (LC3) is used by Bluetooth as the codec
+for LE Audio. It enables high quality audio over the low bandwidth connections
+provided by Bluetooth LE."
+

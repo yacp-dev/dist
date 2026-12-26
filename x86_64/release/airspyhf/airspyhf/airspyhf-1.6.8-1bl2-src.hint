@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libusb1.0-devel
+sdesc: "High performance software defined radio for the HF and VHF bands (utilities)"
+ldesc: "High performance software defined radio for the HF and VHF bands"
+skip:
+
+homepage: https://github.com/airspy/airspyhf
+license: BSD-3-Clause

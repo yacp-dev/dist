@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libcurl-devel libgdk_pixbuf2.0-devel libglib2.0-devel libgtk2.0-devel libgvc-devel libjansson-devel libreadline-devel libssl-devel libxml2-devel
+sdesc: "Advanced bash-like interpreter"
+ldesc: "The Ophidia Terminal is an advanced bash-like interpreter through
+which it is possible to submit arbitrary requests to an Ophidia Server."
+skip:
+
+homepage: https://github.com/OphidiaBigData/ophidia-terminal
+license: GPL-3.0-or-later

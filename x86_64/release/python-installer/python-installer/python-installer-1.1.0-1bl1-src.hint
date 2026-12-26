@@ -1,0 +1,11 @@
+category: Python
+build-depends: cygport python312-flit-core python312-pip python312-pytest python312-wheel
+sdesc: "Library for installing Python wheels"
+ldesc: "installer is a low-level library for installing a Python package
+from a wheel distribution. It provides the logic for unpacking a wheel,
+extensible implementations of the parts of that process, and a command line
+interface (python -m installer). It does not resolve dependencies."
+skip:
+
+homepage: https://pypi.org/project/installer
+license: MIT

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libQt5Core5 libstdc++6
+sdesc: "Multicast DNS library for Qt applications (runtime)"
+ldesc: "This library provides an implementation of multicast DNS as per
+RFC 6762."
+external-source: qmdnsengine
+

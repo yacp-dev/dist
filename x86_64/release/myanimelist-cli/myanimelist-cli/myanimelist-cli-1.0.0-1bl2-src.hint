@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport libargp-devel libbsd-devel libcurl-devel libjson-c-devel
+sdesc: "Minimalistic CLI for fetching user anime data from MyAnimeList"
+ldesc: "Minimalistic CLI for fetching user anime data from MyAnimeList"
+skip:
+
+homepage: https://github.com/jmakhack/myanimelist-cli
+license: MIT

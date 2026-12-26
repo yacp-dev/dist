@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libCatch2-devel libdate-tz-devel libmcfp-devel
+sdesc: "C++ XML library with validating parser, DOM tree, XPath and serialization (licensing & readmes)"
+ldesc: "A C++ library offering a full XML implementation with a validating
+parser, a DOM tree, XPath and serialization."
+skip:
+
+homepage: https://codeberg.org/mlhekkelman/zeem
+license: BSD-2-Clause AND CC0-1.0

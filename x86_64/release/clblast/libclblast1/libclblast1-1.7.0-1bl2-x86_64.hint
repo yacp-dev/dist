@@ -1,0 +1,12 @@
+category: Libs
+requires: cygwin libgcc1 libOpenCL1 libstdc++6
+sdesc: "Tuned OpenCL BLAS (runtime)"
+ldesc: "CLBlast is a modern, lightweight, performant and tunable OpenCL
+BLAS library written in C++11. It is designed to leverage the full performance
+potential of a wide variety of OpenCL devices from different vendors, including
+desktop and laptop GPUs, embedded GPUs, and other accelerators. CLBlast
+implements BLAS routines: basic linear algebra subprograms operating on vectors
+and matrices. See the CLBlast website for performance reports on various devices
+as well as the latest CLBlast news."
+external-source: clblast
+

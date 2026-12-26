@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Library to read and write H.264 video bitstreams (runtime)"
+ldesc: "A library to read and write H.264 video bitstreams, in particular to
+examine or modify headers."
+external-source: h264bitstream
+

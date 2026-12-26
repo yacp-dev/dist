@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgmp10 libssl3
+sdesc: "Bitcoin library in C, SPV wallet & more (runtime)"
+ldesc: "Tiny bitcoin library, with lightweight client and utils."
+external-source: picocoin
+

@@ -1,0 +1,6 @@
+category: Net
+requires: 
+sdesc: "GObject-based AV specific UPnP library (utilities)"
+ldesc: "GUPnP A/V is a small utility library that aims to ease the handling
+and implementation of UPnP A/V profiles."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: liboaml1 libogg-devel libpulse-devel libsoxr-devel libvorbis-devel pkg-config
+sdesc: "Open Adaptive Music Library (development)"
+ldesc: "OAML is a library the makes it easy to implement adaptive music in games."
+external-source: oaml
+

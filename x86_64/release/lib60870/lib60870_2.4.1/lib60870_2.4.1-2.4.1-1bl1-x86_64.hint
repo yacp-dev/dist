@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "IEC 60870-5-101/104 master/slave library (runtime)"
+ldesc: "lib60870 is a C implementation of the IEC 60870-5-101 and IEC
+60870-5-104 protocols for master/client and slave/server applications."
+external-source: lib60870
+

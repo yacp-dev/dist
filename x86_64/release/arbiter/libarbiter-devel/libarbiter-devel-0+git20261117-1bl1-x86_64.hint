@@ -1,0 +1,8 @@
+category: Libs
+requires: libarbiter0 pkg-config
+sdesc: "Uniform access to the filesystem (development)"
+ldesc: "Arbiter provides simple/fast/thread-safe C++ access to filesystem,
+HTTP, S3, and Dropbox resources in a uniform way. It is designed to be
+extendible, so other resource types may also be abstracted."
+external-source: arbiter
+

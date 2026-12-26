@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libSDL2_2.0_0 libSDL2_image2.0_0 libSDL2_mixer2.0_0 libSDL2_ttf2.0_0 libstdc++6
+sdesc: "C++11 bindings/wrapper for SDL2 (runtime)"
+ldesc: "This library provides C++11 bindings/wrapper for SDL2 and satellite
+libraries."
+external-source: libSDL2pp
+

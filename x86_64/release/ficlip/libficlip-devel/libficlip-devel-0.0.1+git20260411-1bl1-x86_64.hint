@@ -1,0 +1,6 @@
+category: Libs
+requires: libficlip0 pkg-config
+sdesc: "C form clipping library (development)"
+ldesc: "C form clipping library"
+external-source: ficlip
+

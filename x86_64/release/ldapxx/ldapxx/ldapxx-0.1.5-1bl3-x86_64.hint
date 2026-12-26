@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C++ interface to ldap.h (licensing & readmes)"
+ldesc: "C++ interface to ldap.h"
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Compiled C library of useful CIDR tools plus hostcheck application (utilities)"
+ldesc: "Cidrtools is a C library with a collection of tools that examine
+and manipulate network CIDR blocks, together with the hostcheck application for
+reverse DNS lookup."
+skip:
+
+homepage: https://github.com/gene-git/cidrtools
+license: GPL-2.0-or-later

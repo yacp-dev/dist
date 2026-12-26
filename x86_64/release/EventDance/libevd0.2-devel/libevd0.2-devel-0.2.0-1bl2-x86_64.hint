@@ -1,0 +1,6 @@
+category: Net
+requires: libevd0.2_0 libglib2.0-devel libgnutls-devel libjson-glib1.0-devel libsoup2.4-devel libuuid-devel pkg-config
+sdesc: "Peer-to-peer inter-process communication library (development)"
+ldesc: "Peer-to-peer inter-process communication library"
+external-source: EventDance
+

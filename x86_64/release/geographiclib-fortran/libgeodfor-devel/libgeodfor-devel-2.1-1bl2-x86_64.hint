@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeodfor2 pkg-config
+sdesc: "Fortran implementation of geodesic routines (development)"
+ldesc: "Fortran implementation of the geodesic routines in GeographicLib"
+external-source: geographiclib-fortran
+

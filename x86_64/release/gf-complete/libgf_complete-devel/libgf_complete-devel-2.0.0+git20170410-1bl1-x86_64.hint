@@ -1,0 +1,6 @@
+category: Libs
+requires: libgf_complete1 pkg-config
+sdesc: "Comprehensive Library for Galois Field Arithmetic (development)"
+ldesc: "Comprehensive Library for Galois Field Arithmetic"
+external-source: gf-complete
+

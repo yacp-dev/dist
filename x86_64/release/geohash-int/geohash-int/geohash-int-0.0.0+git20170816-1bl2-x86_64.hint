@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Fast C99 GeoHash library (licensing & readmes)"
+ldesc: "A fast C99 geohash library which only provide int64 as hash result."
+

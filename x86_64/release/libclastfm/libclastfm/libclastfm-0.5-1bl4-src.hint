@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libcurl-devel
+sdesc: "Unofficial C-API for the Last.fm web service (licensing & readmes)"
+ldesc: "libclastfm is an unofficial C-API for the Last.fm web service
+written with libcurl. This library was written because the official CBS
+Interactive Last.fm library requires Nokia QT, which is usually not desired when
+using Gnome based distros such as RedHat/Fedora or Ubuntu."
+skip:
+
+homepage: https://sourceforge.net/projects/liblastfm/
+license: GPL-3.0-or-later

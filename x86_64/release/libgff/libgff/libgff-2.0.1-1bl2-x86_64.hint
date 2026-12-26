@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Ligntweight C++ library for parsing GFF/GTF files (licensing & readmes)"
+ldesc: "This is an attempt to perform a simple libraryfication of the GFF/GTF parsing
+code that is used in GFFRead codebase."
+

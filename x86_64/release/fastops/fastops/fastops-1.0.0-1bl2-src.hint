@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Vector operations library (utilities)"
+ldesc: "Vector operations library (utilities)"
+skip:
+
+homepage: https://github.com/yandex/fastops
+license: MIT

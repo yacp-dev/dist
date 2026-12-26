@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Safe and simple append only database written in C (licensing & readmes)"
+ldesc: "Logdb is a simple and save append only key/value database.
+Ideal for crypto key storages and similar applications."
+

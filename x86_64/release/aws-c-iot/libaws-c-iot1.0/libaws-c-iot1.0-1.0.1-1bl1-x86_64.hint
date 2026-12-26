@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaws-c-common1.0 libaws-c-http1.3 libaws-c-io1.1 libaws-c-mqtt1.1
+sdesc: "C99 implementation of AWS IoT cloud services integration with devices (runtime)"
+ldesc: "C99 implementation of AWS IoT cloud services integration with devices"
+external-source: aws-c-iot
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libevent-devel libnettle-devel libssl1.0-devel libwslay-devel
+sdesc: "WebSockets server library in C using libevent and wslay (licensing & readmes)"
+ldesc: "This is a C library for handling WebSocket and Websocket Secure
+connections. The library itself is pretty small and it mainly serves to glue
+together a number of well-written C libraries to provide this functionality."
+skip:
+
+homepage: https://github.com/crunchyfrog/libevws
+license: MIT

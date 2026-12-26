@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport python3
+sdesc: "CoreSight trace stream decoder developed openly (utilities)"
+ldesc: "CoreSight trace stream decoder developed openly"
+skip:
+
+homepage: https://github.com/Linaro/OpenCSD
+license: BSD-3-Clause

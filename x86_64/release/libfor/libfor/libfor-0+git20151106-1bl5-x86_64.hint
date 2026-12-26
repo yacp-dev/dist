@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Very fast scalar implementation for Frame Of Reference integer compression (licensing & readmes)"
+ldesc: "An ANSI C library with a fast scalar (non-SIMD) implementation for
+Frame of Reference (FOR) integer compression. It works on Linux, Microsoft
+Windows and most likely all other sane systems."
+

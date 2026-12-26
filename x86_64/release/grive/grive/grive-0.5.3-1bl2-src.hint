@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport cppunit libboost-devel libcurl-devel libexpat-devel libgcrypt-devel libyajl-devel
+sdesc: "Open source Linux client for Google Drive (utilities)"
+ldesc: "Grive can be considered still beta quality. It simply downloads all
+the files in your Google Drive into the current directory."
+skip:
+
+homepage: https://github.com/vitalif/grive2
+license: GPL-2.0-or-later

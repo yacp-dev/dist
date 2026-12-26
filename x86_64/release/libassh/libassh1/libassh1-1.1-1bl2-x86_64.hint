@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcrypt2 libgcc1 libgcrypt20 libsodium26 libssl3 zlib0
+sdesc: "Asynchronous SSH library (runtime)"
+ldesc: "libassh is a free software library written in C that implements the
+Secure Shell protocol version 2."
+external-source: libassh
+

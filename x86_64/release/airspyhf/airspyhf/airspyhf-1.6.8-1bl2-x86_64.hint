@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libairspyhf0
+sdesc: "High performance software defined radio for the HF and VHF bands (utilities)"
+ldesc: "High performance software defined radio for the HF and VHF bands"
+

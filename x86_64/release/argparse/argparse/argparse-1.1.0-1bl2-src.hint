@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Command-line arguments parsing library (licensing & readmes)"
+ldesc: "Command-line arguments parsing library"
+skip:
+
+homepage: https://github.com/cofyc/argparse
+license: MIT

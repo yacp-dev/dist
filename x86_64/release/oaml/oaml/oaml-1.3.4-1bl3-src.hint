@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libpulse-devel libsoxr-devel libtinyxml2-devel libvorbis-devel
+sdesc: "Open Adaptive Music Library (licensing & readmes)"
+ldesc: "OAML is a library the makes it easy to implement adaptive music in games."
+skip:
+
+homepage: https://github.com/oamldev/oaml
+license: MIT AND Zlib AND Apache-2.0

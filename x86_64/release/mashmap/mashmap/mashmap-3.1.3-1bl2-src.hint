@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport libgsl-devel libhts-devel zlib-devel
+sdesc: "Fast approximate aligner for long DNA sequences"
+ldesc: "Fast approximate aligner for long DNA sequences"
+skip:
+
+homepage: https://github.com/marbl/MashMap
+license: LicenseRef-Public-Domain AND GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause AND BSL-1.0 AND MIT

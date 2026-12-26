@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin liboggplay2
+sdesc: "Library for drop-in playback of Xiph.Org media (utilities)"
+ldesc: "liboggplay is designed to allow drop-in playback of Xiph.Org media
+in an application. It handles demuxing and decoding, generates timestamps for
+raw data, maintains synchronisation across multiple streams, and provides a
+lock-free buffer implementation for easy multithreading."
+

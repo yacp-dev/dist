@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libcgraph8 libcurl4 libgdk_pixbuf2.0_0 libglib2.0_0 libgtk2.0_0 libgvc7 libjansson4 libreadline8 libssl3 libxml2_2
+sdesc: "Advanced bash-like interpreter"
+ldesc: "The Ophidia Terminal is an advanced bash-like interpreter through
+which it is possible to submit arbitrary requests to an Ophidia Server."
+

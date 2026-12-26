@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeohash-nmmmnu0 pkg-config
+sdesc: "Geohash implementation in C++ (development)"
+ldesc: "Geohash implementation in C++"
+external-source: geohash-nmmmnu
+

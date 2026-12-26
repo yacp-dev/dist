@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libgfortran5 liblapack0 libquadmath0
+sdesc: "Fortran Standard Library (runtime)"
+ldesc: "The Fortran Standard Library (stdlib) is a community-driven project to
+provide a comprehensive collection of general-purpose procedures and data
+structures for Fortran, covering areas such as mathematical algorithms,
+string manipulation, and input/output."
+external-source: fortran-stdlib
+

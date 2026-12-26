@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libaws-c-auth1.2 libaws-c-cal1.0 libaws-c-common1.0 libaws-c-compression1.0 libaws-c-http1.3 libaws-c-io1.1 libaws-checksums1.0
+sdesc: "Foreign function interface (FFI) for the AWS Common Runtime (CRT) libraries (runtime)"
+ldesc: "Foreign function interface (FFI) for the AWS Common Runtime (CRT)
+libraries."
+external-source: aws-crt-ffi
+

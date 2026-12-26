@@ -1,0 +1,6 @@
+category: Libs
+requires: libccsds1 pkg-config
+sdesc: "Library to handle several CCSDS routines (development)"
+ldesc: "Library to handle several CCSDS routines"
+external-source: libccsds
+

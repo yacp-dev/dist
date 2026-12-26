@@ -1,0 +1,13 @@
+category: Interpreters
+build-depends: cygport libgdbm-devel libX11-devel libXaw-devel libXm-devel libXt-devel libelf-devel
+sdesc: "Implementation of the Scheme programming language (utilities)"
+ldesc: "Elk is an implementation of the Scheme programming language. In
+contrast to existing, stand-alone Scheme systems Elk has been designed
+specifically as an embeddable, reusable extension language subsystem for
+applications written in C or C++. Elk is free software, and can be used,
+modified and distributed in almost any way. See the licence file for the exact
+conditions."
+skip:
+
+homepage: https://sam.zoy.org/elk/
+license: LicenseRef-elk

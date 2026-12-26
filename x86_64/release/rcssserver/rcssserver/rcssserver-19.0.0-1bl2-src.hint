@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport bison flex libboost-devel zlib-devel
+sdesc: "Robocup 2D Soccer Simulation Server (utilities)"
+ldesc: "The RoboCup Soccer Simulator Server (rcssserver) is a research and
+educational tool for mutli-agent systems and artificial intelligence. It
+allows 11 simulated autonomous robotic players to play soccer (football)."
+skip:
+
+homepage: https://github.com/rcsoccersim/rcssserver
+license: LGPL-3.0-or-later

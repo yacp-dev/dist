@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Simple thread safe annotation based C++ profiler (licensing & readmes)"
+ldesc: "Simple thread safe annotation based C++ profiler"
+

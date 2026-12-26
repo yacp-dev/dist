@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcidrtools0
+sdesc: "Compiled C library of useful CIDR tools plus hostcheck application (utilities)"
+ldesc: "Cidrtools is a C library with a collection of tools that examine
+and manipulate network CIDR blocks, together with the hostcheck application for
+reverse DNS lookup."
+

@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libgfortran5 liblapack0 libopenmpi40 libopenmpifh40 libscalapack2.2
+sdesc: "Eigenvalue SoLvers for Petaflop-Applications (runtime)"
+ldesc: "ELPA (Eigenvalue SoLvers for Petaflop-Applications) is a
+Fortran-based high-performance computational library for the massively parallel
+solution of symmetric or Hermitian, standard or generalized eigenvalue
+problems."
+external-source: elpa
+

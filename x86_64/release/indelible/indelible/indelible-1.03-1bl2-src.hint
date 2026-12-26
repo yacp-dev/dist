@@ -1,0 +1,12 @@
+category: Science
+build-depends: cygport 
+sdesc: "Flexible Simulator of Biological Sequence Evolution"
+ldesc: "INDELible is a new, portable, and flexible application for biological sequence
+simulation that combines many features in the same place for the first time.
+Using a length-dependent model of indel formation it can simulate evolution of
+multi-partitioned nucleotide, amino-acid, or codon data sets through the
+processes of insertion, deletion, and substitution in continuous time."
+skip:
+
+homepage: https://github.com/evolbioinfo/indelible
+license: GPL-3.0-or-later AND BSD-3-Clause

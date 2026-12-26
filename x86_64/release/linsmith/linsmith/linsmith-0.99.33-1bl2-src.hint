@@ -1,0 +1,10 @@
+category: Math
+build-depends: cygport gettext libatk1.0-devel libcairo-devel libgdk_pixbuf2.0-devel libglib2.0-devel libgnome2-devel libgnomecanvas2-devel libgnomeui2-devel libgtk2.0-devel libintl-devel libpango1.0-devel libxml2-devel
+sdesc: "Smith charting program"
+ldesc: "LinSmith is a Smith Charting program, mainly designed for
+educational use. As such, there is an emphasis on capabilities that improve the
+'showing the effect of'-style of operation."
+skip:
+
+homepage: https://sourceforge.net/projects/linsmith/
+license: GPL-2.0-only

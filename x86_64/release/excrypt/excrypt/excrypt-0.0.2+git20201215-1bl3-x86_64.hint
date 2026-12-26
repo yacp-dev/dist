@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libjson-c5 libssl3
+sdesc: "Password manager based on AES-128 encryption"
+ldesc: "Password manager based on AES-128 encryption"
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C library for RSS/ATOM (licensing & readmes)"
+ldesc: "mRss is a C library for parsing, writing and creating RSS/ATOM files or
+streams."
+

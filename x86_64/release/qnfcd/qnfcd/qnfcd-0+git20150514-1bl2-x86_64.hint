@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1 libnfc5 libQt5Core5 libstdc++6
+sdesc: "C++/Qt daemon that exposes NFC devices through D-Bus"
+ldesc: "QNFCd is a C++/Qt daemon that exposes NFC devices through D-Bus."
+

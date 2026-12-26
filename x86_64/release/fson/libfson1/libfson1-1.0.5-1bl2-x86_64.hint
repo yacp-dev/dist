@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libgfortran5
+sdesc: "Fortran 95 JSON Parser (runtime)"
+ldesc: "Fortran 95 JSON Parser"
+external-source: fson
+

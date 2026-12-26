@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Realtime safe OSC Messaging (runtime)"
+ldesc: "A realtime safe library for handling OSC messages."
+external-source: rtosc
+

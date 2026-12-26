@@ -1,0 +1,5 @@
+category: Games
+requires: cygwin libiconv2 libncursesw10
+sdesc: "RogueClone UTF-8"
+ldesc: "RogueClone UTF-8"
+

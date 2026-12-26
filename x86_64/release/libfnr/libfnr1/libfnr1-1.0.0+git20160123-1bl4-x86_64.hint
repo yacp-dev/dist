@@ -1,0 +1,7 @@
+category: Security
+requires: cygwin libssl3
+sdesc: "Small domain block cipher to encrypt small objects ( < 128 bits ) (runtime)"
+ldesc: "libFNR - A reference implementation library for FNR encryption
+scheme."
+external-source: libfnr
+

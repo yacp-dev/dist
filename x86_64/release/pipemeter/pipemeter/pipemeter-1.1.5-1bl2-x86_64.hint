@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin
+sdesc: "Shows speed of data moving from input to output"
+ldesc: "Shows percentage complete if regular file specified.
+Allows tuning of block size and display interval.
+Support for dd style block size specification."
+

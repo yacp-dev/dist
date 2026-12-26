@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libblitz-devel
+sdesc: "C++ wavelet mini-library (licensing & readmes)"
+ldesc: "C++ wavelet mini-library"
+skip:
+
+homepage: https://github.com/oschulz/blitzwave
+license: GPL-2.0-or-later

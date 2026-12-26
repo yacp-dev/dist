@@ -1,0 +1,7 @@
+category: Libs
+requires: libaws-crt-cpp0 pkg-config libaws-c-event-stream-devel libaws-c-mqtt-devel libaws-c-s3-devel
+sdesc: "C++ wrapper around the aws-c-* libraries (development)"
+ldesc: "C++ wrapper around the aws-c-* libraries. Provides Cross-Platform
+Transport Protocols and SSL/TLS implementations for C++."
+external-source: aws-crt-cpp
+

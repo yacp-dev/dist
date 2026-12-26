@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "CeDeROM's Serial Wire Debug Open Library (runtime)"
+ldesc: "CeDeROM's Serial Wire Debug Open Library"
+external-source: libswd
+

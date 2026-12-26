@@ -1,0 +1,6 @@
+category: Security
+requires: libmsocket0 pkg-config
+sdesc: "Socket abstraction library for C programmers (development)"
+ldesc: "libmsocket is a socket abstraction library for C programmers."
+external-source: libmsocket
+

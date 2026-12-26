@@ -1,0 +1,9 @@
+category: Devel
+requires: cygwin libstdc++6
+sdesc: "High level imperative/OO programming language (runtime)"
+ldesc: "Squirrel is a high level imperative, object-oriented programming
+language, designed to be a light-weight scripting language that fits in the
+size, memory bandwidth, and real-time requirements of applications like video
+games."
+external-source: squirrel
+

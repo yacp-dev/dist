@@ -1,0 +1,9 @@
+category: Libs
+requires: libetsf_io0
+sdesc: "Library implementing the Nanoquanta / ETSF file format specifications (development)"
+ldesc: "ETSF_IO enables an architecture-independent exchange of crystallographic data,
+electronic wavefunctions, densities and potentials, as well as spectroscopic
+data. It is meant to be used by quantum-physical and quantum-chemical
+applications relying upon the Density Functional Theory (DFT) framework."
+external-source: etsf_io
+

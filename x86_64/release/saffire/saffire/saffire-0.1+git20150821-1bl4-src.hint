@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport CUnit bison flex libbz2-devel libcpuid-devel libedit-devel libfcgi-devel libicu-devel libpcre-devel libxml2-devel python3
+sdesc: "New, scripting language, based primarily on Python, PHP, and Ruby"
+ldesc: "New, scripting language, based primarily on Python, PHP, and Ruby"
+skip:
+
+homepage: https://github.com/saffire/saffire
+license: BSD-3-Clause AND Zlib

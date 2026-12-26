@@ -1,0 +1,7 @@
+category: Libs
+requires: libnifalcon1.1 libusb1.0-devel pkg-config
+sdesc: "Open source drivers for the Novint Falcon haptic controller (development)"
+ldesc: "libnifalcon is a development library for the NovInt Falcon, and is an open
+source, crossplatform alternative to NovInt’s SDK."
+external-source: libnifalcon
+

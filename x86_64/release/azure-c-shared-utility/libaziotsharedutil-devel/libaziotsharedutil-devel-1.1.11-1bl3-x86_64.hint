@@ -1,0 +1,7 @@
+category: Libs
+requires: libaziotsharedutil1 pkg-config libssl-devel
+sdesc: "Azure C SDKs common code (development)"
+ldesc: "azure-c-shared-utility is a C library providing common
+functionality for basic tasks (like string, list manipulation, IO, etc.)."
+external-source: azure-c-shared-utility
+

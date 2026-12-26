@@ -1,0 +1,8 @@
+category: Devel
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Compiler infrastructure and toolchain library for WebAssembly (runtime)"
+ldesc: "Binaryen is a compiler and toolchain infrastructure library for WebAssembly,
+written in C++. It aims to make compiling to WebAssembly easy, fast, and
+effective."
+external-source: binaryen
+

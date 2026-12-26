@@ -1,0 +1,7 @@
+category: Science
+requires: libatompaw0 libxc-devel pkg-config
+sdesc: "PAW dataset generator for 1st-principle simulations (development)"
+ldesc: "A Projector Augmented Wave (PAW) code for generating atom-centered
+functions."
+external-source: atompaw
+

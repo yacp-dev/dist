@@ -1,0 +1,8 @@
+category: Libs
+requires: libponder3 pkg-config
+sdesc: "C++ reflection library (development)"
+ldesc: "Ponder is a C++ multi-purpose reflection library. It provides an
+abstraction for most of the high-level concepts of C++: classes, enumerations,
+functions, properties."
+external-source: ponder
+

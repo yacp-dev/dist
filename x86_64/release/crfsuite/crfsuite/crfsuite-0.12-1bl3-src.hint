@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport liblbfgs-devel
+sdesc: "Fast implementation of Conditional Random Fields (utilities)"
+ldesc: "CRFSuite is an implementation of Conditional Random Fields (CRFs)
+for labeling sequential data."
+skip:
+
+homepage: https://www.chokkan.org/software/crfsuite/
+license: BSD-3-Clause AND LicenseRef-rumavl

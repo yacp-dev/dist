@@ -1,0 +1,8 @@
+category: Utils
+requires: cygwin libksi13 libparamset2
+sdesc: "KSI Command-line Tool"
+ldesc: "KSI command-line tool enables the access to the KSI blockchain and
+its functions from the shell. It can be used for signing data in files or other
+sources, extending existing KSI signatures and verifying them using different
+trust anchors."
+

@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin
+sdesc: "Portable filesystem benchmark"
+ldesc: "Blogbench is a portable filesystem benchmark that tries to
+reproduce the load of a real-world busy file server."
+

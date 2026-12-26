@@ -1,0 +1,8 @@
+category: Libs
+requires: libsbva1.3 pkg-config sbva
+sdesc: "Structured BVA CNF rewriter (development)"
+ldesc: "SBVA is a tool for reducing SAT formulas using structured bounded
+variable addition. Read the SAT'23 paper: Effective Auxiliary Variables via
+Structured Reencoding (preprint)"
+external-source: sbva
+

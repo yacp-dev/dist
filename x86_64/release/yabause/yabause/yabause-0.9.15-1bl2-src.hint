@@ -1,0 +1,8 @@
+category: Games
+build-depends: cygport libGL-devel libGLEW-devel libSDL2-devel libglut-devel libgtk2.0-devel libgtkglext1.0-devel libmini18n-devel libopenal-devel zlib-devel
+sdesc: "Portable Sega Saturn emulator"
+ldesc: "Yabause is a portable Sega Saturn emulator."
+skip:
+
+homepage: https://yabause.org/
+license: GPL-2.0-or-later AND BSD-3-Clause AND MIT

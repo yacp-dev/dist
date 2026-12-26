@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libaws-c-auth1.2 libaws-c-cal1.0 libaws-c-common1.0 libaws-c-event-stream1.0 libaws-c-http1.3 libaws-c-io1.1 libaws-c-mqtt1.1 libaws-c-s3_1.5 libaws-c-sdkutils1.0 libaws-checksums1.0 libgcc1 libstdc++6
+sdesc: "C++ wrapper around the aws-c-* libraries (runtime)"
+ldesc: "C++ wrapper around the aws-c-* libraries. Provides Cross-Platform
+Transport Protocols and SSL/TLS implementations for C++."
+external-source: aws-crt-cpp
+

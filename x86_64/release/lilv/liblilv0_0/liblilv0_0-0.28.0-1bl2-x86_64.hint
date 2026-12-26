@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libserd0_0 libsord0_0 libsratom0_0 libzix0_0
+sdesc: "LV2 host library (runtime)"
+ldesc: "Lilv is a C library to make the use of LV2 plugins as simple as
+possible for applications."
+external-source: lilv
+

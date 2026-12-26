@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport libssl-devel
+sdesc: "Discover and fingerprint IKE hosts"
+ldesc: "Discover and fingerprint IKE hosts"
+skip:
+
+homepage: https://github.com/royhills/ike-scan
+license: GPL-3.0-or-later AND BSD-3-Clause

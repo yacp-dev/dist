@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libgdk_pixbuf2.0_0 libglib2.0_0 libgtk3_0 libgtksourceview3.0_1 libintl8 libpango1.0_0
+sdesc: "Graphical Intel 8085 simulator, assembler and debugger"
+ldesc: "GNUSim8085 is a graphical simulator, assembler and debugger
+for the Intel 8085 microprocessor in Linux and Windows."
+

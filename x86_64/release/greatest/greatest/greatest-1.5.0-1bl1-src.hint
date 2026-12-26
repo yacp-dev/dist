@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport 
+sdesc: "C testing library in 1 file"
+ldesc: "C testing library in 1 file"
+skip:
+
+homepage: https://github.com/silentbicycle/greatest
+license: ISC

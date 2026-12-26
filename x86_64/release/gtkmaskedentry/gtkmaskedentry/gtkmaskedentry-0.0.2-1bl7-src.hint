@@ -1,0 +1,9 @@
+category: X11
+build-depends: cygport gtk-doc libglib2.0-devel libgtk2.0-devel
+sdesc: "Gtk+'s widget that provides restricted text input (licensing & readmes)"
+ldesc: "GtkMaskedEntry is a Gtk+'s widget that provides restricted text
+input."
+skip:
+
+homepage: https://sourceforge.net/projects/gtkmaskedentry/
+license: LGPL-2.0-or-later

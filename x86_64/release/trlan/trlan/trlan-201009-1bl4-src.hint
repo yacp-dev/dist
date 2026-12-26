@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran liblapack-devel
+sdesc: "Thick-restart Lanczos method for eigenproblems (licensing & readmes)"
+ldesc: "This software package implements the thick-restart Lanczos method."
+skip:
+
+homepage: https://sdm.lbl.gov/~kewu/trlan.html
+license: LicenseRef-trlan

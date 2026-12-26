@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Basic Spectator library for instrumenting C++ applications (licensing & readmes)"
+ldesc: "Simple library for instructing code to record dimensional
+time series."
+

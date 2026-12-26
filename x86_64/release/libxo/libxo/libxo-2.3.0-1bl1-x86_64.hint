@@ -1,0 +1,7 @@
+category: Libs
+requires: bash cygwin libxo0 perl_base
+sdesc: "Library for Generating Text, XML, JSON, and HTML Output (utilities)"
+ldesc: "The libxo library allows an application to generate text,
+XML, JSON, and HTML output using a common set of function calls. The application
+decides at run time which output style should be produced."
+

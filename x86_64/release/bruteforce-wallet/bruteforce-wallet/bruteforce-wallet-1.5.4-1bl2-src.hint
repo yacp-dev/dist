@@ -1,0 +1,10 @@
+category: Security
+build-depends: cygport libdb-devel libssl-devel
+sdesc: "Try to find the password of an encrypted wallet file"
+ldesc: "The purpose of this program is to try to find the password of an
+encrypted Peercoin (or Bitcoin, Litecoin, etc...) wallet file (i.e.
+wallet.dat)."
+skip:
+
+homepage: https://github.com/glv2/bruteforce-wallet
+license: GPL-3.0-or-later

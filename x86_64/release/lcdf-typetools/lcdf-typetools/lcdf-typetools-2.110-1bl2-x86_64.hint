@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libgcc1 libkpathsea6 libstdc++6
+sdesc: "Tools for OpenType, multiple-master, and Type 1 fonts"
+ldesc: "LCDF Typetools comprises several programs for manipulating
+PostScript Type 1, Type 1 Multiple Master, OpenType, and TrueType fonts."
+

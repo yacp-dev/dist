@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Extension library for tox (licensing & readmes)"
+ldesc: "Extension library for tox"
+

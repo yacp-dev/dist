@@ -1,0 +1,10 @@
+category: Audio
+build-depends: cygport libavcodec-devel libavfilter-devel libavformat-devel libavutil-devel libcdio-devel libcdio_paranoia-devel libcurl-devel libmusicbrainz5-devel libswresample-devel
+sdesc: "Bule-ish CD ripper"
+ldesc: "Fully featured CD ripping program able to take out most of the
+tedium. Fully accurate, has advanced features most rippers don't, yet has no
+bloat and is cross-platform."
+skip:
+
+homepage: https://github.com/cyanreg/cyanrip
+license: LGPL-2.1-or-later

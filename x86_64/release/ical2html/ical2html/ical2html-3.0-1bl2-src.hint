@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libical-devel
+sdesc: "iCalendar file to HTML file converter"
+ldesc: "iCalendar file to HTML file converter"
+skip:
+
+homepage: https://www.w3.org/Tools/Ical2html/
+license: W3C

@@ -1,0 +1,6 @@
+category: Video
+requires: libuvg266_0 pkg-config
+sdesc: "VVC encoder based on Kvazaar (development)"
+ldesc: "VVC encoder based on Kvazaar"
+external-source: uvg266
+

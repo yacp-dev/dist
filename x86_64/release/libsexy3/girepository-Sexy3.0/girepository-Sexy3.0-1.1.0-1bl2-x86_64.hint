@@ -1,0 +1,8 @@
+category: Libs
+requires: girepository-Gtk3.0 libsexy3_1
+sdesc: "Custom Gtk3 widgets (GObject Introspection data)"
+ldesc: "This is a continuation of the libsexy library. Currently only
+spell-entry has been ported, most of the other widgets are no longer
+needed/used. More may be added in the future."
+external-source: libsexy3
+

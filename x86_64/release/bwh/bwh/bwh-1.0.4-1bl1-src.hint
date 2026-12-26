@@ -1,0 +1,9 @@
+category: Audio
+build-depends: cygport lib_Foundation-devel libSDL2-devel
+sdesc: "Simple synth tracker"
+ldesc: "Music tracker with SID-like synthetic software instruments and a
+limited number of tracks, written in C11."
+skip:
+
+homepage: https://git.skyjake.fi/skyjake/bwh
+license: BSD-2-Clause

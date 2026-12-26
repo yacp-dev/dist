@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libarchive13 libgee0.8_2 libglib2.0_0 libjson-glib1.0_0 libsoup2.4_1
+sdesc: "Leverage the power of HTTPS Everywhere (runtime)"
+ldesc: "This library enables you to leverage the power of
+[HTTPSEverywhere](https://www.eff.org/https-everywhere) to any
+desktop-application you want"
+external-source: libhttpseverywhere
+

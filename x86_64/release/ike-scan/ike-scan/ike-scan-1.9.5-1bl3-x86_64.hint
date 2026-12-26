@@ -1,0 +1,5 @@
+category: Net
+requires: cygwin libssl3
+sdesc: "Discover and fingerprint IKE hosts"
+ldesc: "Discover and fingerprint IKE hosts"
+

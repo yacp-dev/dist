@@ -1,0 +1,8 @@
+category: Libs
+requires: 
+sdesc: "Access to products stored in Copernicus Data Hub (licensing & readmes)"
+ldesc: "Library provides access to products stored in Copernicus Data Hub.
+It creates virtual filesystem containing product archives and also content of
+those archives. Information retrieved from data hub is cached in local
+database."
+

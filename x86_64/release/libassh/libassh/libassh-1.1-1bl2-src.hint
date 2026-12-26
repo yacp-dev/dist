@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libcrypt-devel libgcrypt-devel libsodium-devel libssl-devel zlib-devel
+sdesc: "Asynchronous SSH library (licensing & readmes)"
+ldesc: "libassh is a free software library written in C that implements the
+Secure Shell protocol version 2."
+skip:
+
+homepage: https://www.nongnu.org/libassh/
+license: LGPL-2.1-or-later AND ISC

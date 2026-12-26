@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin-devel libglib2.0-devel libjson-c-devel libmondai4 libxml2-devel pkg-config
+sdesc: "Common function set for MON-suite (development)"
+ldesc: "This library is common function set for MON-suite. MONDAI: MON Data
+Access Interface."
+external-source: libmondai
+

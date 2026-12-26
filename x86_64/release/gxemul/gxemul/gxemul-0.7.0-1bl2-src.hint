@@ -1,0 +1,11 @@
+category: System
+build-depends: cygport libX11-devel
+sdesc: "Gavare's eXperimental Emulator"
+ldesc: "GXemul is a framework for full-system computer architecture
+emulation. Several processor architectures and machine types have been
+implemented. It is working well enough to allow unmodified guest operating
+systems to run inside the emulator, as if they were running on real hardware."
+skip:
+
+homepage: https://gavare.se/gxemul/
+license: BSD-3-Clause AND BSD-4-Clause

@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libgtest-devel
+sdesc: "Modern C++ framework for critical systems (licensing & readmes)"
+ldesc: "libSolace is a C++17 library of building blocks for efficient,
+reliable, mission-critical applications. It provides explicit memory
+management primitives and never spawns threads or allocates memory after
+initialization."
+skip:
+
+homepage: https://github.com/abbyssoul/libsolace
+license: Apache-2.0

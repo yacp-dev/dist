@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport 
+sdesc: "High-performance implementation of a colorful cat"
+ldesc: "lolcat is a colorful version of 'cat'. It is faster than
+python-lolcat and much faster than ruby-lolcat. It works well with
+'non-binary' characters, but who would want to display binary data!"
+skip:
+
+homepage: https://github.com/jaseg/lolcat
+license: WTFPL

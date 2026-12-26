@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport libGL-devel libQt5Core-devel libQt5Gui-devel libQt5Sql-devel libssl1.0-devel
+sdesc: "Nico Nama Comment Viewer"
+ldesc: "Viqo is a cross-platform Nico Nama comment viewer."
+skip:
+
+homepage: https://github.com/diginatu/Viqo
+license: MIT

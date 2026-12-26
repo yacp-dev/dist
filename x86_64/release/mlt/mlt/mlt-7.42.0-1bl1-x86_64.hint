@@ -1,0 +1,7 @@
+category: Video
+requires: cygwin libavcodec63 libavdevice63 libavfilter12 libavformat63 libavutil61 libcjson1 libebur128_1 libepoxy0 libexif12 libfftw3_3 libfontconfig1 libgcc1 libgdk_pixbuf2.0_0 libGL1 libglib2.0_0 libgomp1 libiconv2 liblilv0_0 libmlt++7_7 libmlt7_7 libmovit8 libopencv3.4 libpango1.0_0 libplacebo387 libpulse-simple0 libpulse0 librnnoise0 librubberband3 libsamplerate0 libSDL2_2.0_0 libsox3 libstdc++6 libswresample7 libswscale10 libvidstab1.2 libvorbisfile3 libX11_6 libxml2_2
+sdesc: "MLT Multimedia Framework (utilities)"
+ldesc: "MLT is a LGPL multimedia framework designed for television
+broadcasting, and melted is a GPL multi-unit video playout server with realtime
+effects."
+

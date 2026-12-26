@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Tiny HTTP parser (runtime)"
+ldesc: "PicoHTTPParser is a tiny, primitive, fast HTTP request/response
+parser."
+external-source: picohttpparser
+

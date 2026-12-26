@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1
+sdesc: "Tool for verifying the correctness of assembly code (runtime)"
+ldesc: "checkasm is a tool for verifying the correctness of assembly code,
+as well as performance benchmarking."
+external-source: checkasm
+

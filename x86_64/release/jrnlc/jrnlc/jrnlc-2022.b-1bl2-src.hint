@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport libjson-c-devel libsodium-devel
+sdesc: "Opinionated command line based Journal"
+ldesc: "jrnlc is a opinionated command line application to take notes likes
+a journal similar to jrnl. You can take notes by entering them on the command
+line or providing them from a file to jrnlc's standard input. It supports full
+encryption of the journal, so that your notes remain secret."
+skip:
+
+homepage: https://github.com/thexhr/jrnlc
+license: ISC

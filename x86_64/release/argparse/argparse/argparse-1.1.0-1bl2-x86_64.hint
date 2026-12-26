@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Command-line arguments parsing library (licensing & readmes)"
+ldesc: "Command-line arguments parsing library"
+

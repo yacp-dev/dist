@@ -1,0 +1,10 @@
+category: Database
+build-depends: cygport gettext-devel libiconv-devel
+sdesc: "Converter of XBase/FoxPro tables to PostgreSQL"
+ldesc: "PgDBF is a program for converting XBase databases - particularly
+FoxPro tables with memo files - into a format that PostgreSQL can directly
+import."
+skip:
+
+homepage: https://github.com/kstrauser/pgdbf
+license: GPL-3.0-or-later

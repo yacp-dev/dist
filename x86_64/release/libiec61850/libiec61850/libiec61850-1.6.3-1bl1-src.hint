@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport mbedtls-devel
+sdesc: "Open-source library for the IEC 61850 protocols (licensing & readmes)"
+ldesc: "libIEC61850 is an open-source implementation of an IEC 61850
+client and server library implementing the protocols MMS, GOOSE, SV, and
+R-Session."
+skip:
+
+homepage: https://www.mz-automation.de/iec-61850-protocol-library/
+license: GPL-3.0-only

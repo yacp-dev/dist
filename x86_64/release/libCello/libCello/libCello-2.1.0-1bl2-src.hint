@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "High Level C (licensing & readmes)"
+ldesc: "Cello is a library that brings higher level programming to C."
+skip:
+
+homepage: https://libcello.org/
+license: BSD-2-Clause

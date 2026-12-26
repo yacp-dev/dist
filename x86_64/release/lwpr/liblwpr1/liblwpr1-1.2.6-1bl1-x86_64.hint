@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libexpat1
+sdesc: "Locally Weighted Projection Regression Library (runtime)"
+ldesc: "Locally Weighted Projection Regression Library"
+external-source: lwpr
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libsiplog0 pkg-config
+sdesc: "Multi-threaded library for low-latency/high-volume SIP logging (development)"
+ldesc: "Multi-threaded library for low-latency/high-volume SIP logging"
+external-source: siplog
+

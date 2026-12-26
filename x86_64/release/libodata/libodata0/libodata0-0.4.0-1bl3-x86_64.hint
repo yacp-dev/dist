@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libboost_filesystem1.66 libboost_program_options1.66 libboost_serialization1.66 libboost_system1.66 libboost_thread1.66 libcurl4 libdb18.1 libgcc1 libglog2 libstdc++6 libtinyxml2_6
+sdesc: "Access to products stored in Copernicus Data Hub (runtime)"
+ldesc: "Library provides access to products stored in Copernicus Data Hub.
+It creates virtual filesystem containing product archives and also content of
+those archives. Information retrieved from data hub is cached in local
+database."
+external-source: libodata
+

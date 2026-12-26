@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Protocol Buffers C RPC implementation (licensing & readmes)"
+ldesc: "This is protobuf-c-rpc, a library for performing RPC with
+protobuf-c. It was formerly integrated into the main protobuf-c distribution but
+has now been split out."
+

@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin
+sdesc: "Detect tRNA and tmRNA genes in contigs"
+ldesc: "Detect tRNA and tmRNA genes in contigs"
+

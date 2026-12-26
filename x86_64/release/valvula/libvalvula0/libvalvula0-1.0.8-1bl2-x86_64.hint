@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libaxl0 libmariadb3 libsqlite3_0
+sdesc: "High performance policy daemon for Postfix (runtime)"
+ldesc: "High performance policy daemon for Postfix"
+external-source: valvula
+

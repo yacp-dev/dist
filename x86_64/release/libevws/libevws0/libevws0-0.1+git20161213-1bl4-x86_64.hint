@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libevent2.1_7 libnettle9 libssl1.0 libwslay0
+sdesc: "WebSockets server library in C using libevent and wslay (runtime)"
+ldesc: "This is a C library for handling WebSocket and Websocket Secure
+connections. The library itself is pretty small and it mainly serves to glue
+together a number of well-written C libraries to provide this functionality."
+external-source: libevws
+

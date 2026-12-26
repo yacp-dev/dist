@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libsnmp++40 libstdc++6
+sdesc: "SNMP++ API (utilities)"
+ldesc: "SNMP++ API"
+

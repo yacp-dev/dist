@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libgsl-devel liblapack-devel perl
+sdesc: "Compute self-absorption coefficients (utilities)"
+ldesc: "Compute self-absorption coefficients"
+skip:
+
+homepage: https://jugit.fz-juelich.de/mlz/lib/absco
+license: GPL-3.0-only

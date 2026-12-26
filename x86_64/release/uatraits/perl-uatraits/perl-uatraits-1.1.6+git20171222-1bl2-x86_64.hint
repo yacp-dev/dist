@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin perl5_044 perl_base
+sdesc: "Simple tool for user agent detection (perl bindings)"
+ldesc: "uatraits is a simple tool for user agent detection"
+external-source: uatraits
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libqdldl0 pkg-config
+sdesc: "Free LDL factorisation routine (development)"
+ldesc: "A free LDL factorisation routine for quasi-definite linear
+systems: Ax=b"
+external-source: qdldl
+

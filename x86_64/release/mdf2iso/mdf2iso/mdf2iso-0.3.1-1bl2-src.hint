@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Tool to convert MDF (Alcohol 120% images) images to ISO images"
+ldesc: "Tool to convert MDF (Alcohol 120% images) images to ISO images"
+skip:
+
+homepage: https://packages.debian.org/sid/mdf2iso
+license: GPL-2.0-or-later

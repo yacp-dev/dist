@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libgomp1 liblapack0 libstdc++6
+sdesc: "C++ API for the Basic Linear Algebra Subroutines (runtime)"
+ldesc: "C++ API for the Basic Linear Algebra Subroutines"
+external-source: blaspp
+

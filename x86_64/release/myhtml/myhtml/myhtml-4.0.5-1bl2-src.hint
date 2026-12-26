@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fast C/C++ HTML 5 Parser (licensing & readmes)"
+ldesc: "Fast C/C++ HTML 5 Parser"
+skip:
+
+homepage: https://github.com/lexborisov/myhtml
+license: LGPL-2.1-or-later

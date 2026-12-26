@@ -1,0 +1,7 @@
+category: Games
+requires: cygwin libncursesw10
+sdesc: "Windows XP blue screen of death simulator"
+ldesc: "bsod simulates the Windows XP blue screen of death in a terminal.
+It shows a random STOP error code, driver file name and memory addresses, and
+exits when a key is pressed."
+

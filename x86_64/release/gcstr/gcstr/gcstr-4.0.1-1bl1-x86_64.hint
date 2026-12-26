@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Safe garbage collected strings for C, inspired by Go (licensing & readmes)"
+ldesc: "Safe garbage collected strings for C, inspired by Go"
+

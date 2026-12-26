@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Small, easy-to-use, hard-to-misuse cryptographic library (licensing & readmes)"
+ldesc: "The Hydrogen library is a small, easy-to-use, hard-to-misuse cryptographic
+library."
+skip:
+
+homepage: https://github.com/jedisct1/libhydrogen
+license: ISC

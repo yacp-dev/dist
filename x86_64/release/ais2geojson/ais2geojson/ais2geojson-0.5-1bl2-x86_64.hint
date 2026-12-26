@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin
+sdesc: "Convert raw AIS messages to geojson"
+ldesc: "A really fast and simple tool to parse AIS raw data into geojson.
+It processes AIS position message classes 1, 2, 3, 4, 9, 18, 19 line-by-line
+and output GeoJson"
+

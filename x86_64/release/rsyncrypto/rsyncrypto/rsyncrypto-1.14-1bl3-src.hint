@@ -1,0 +1,11 @@
+category: Security
+build-depends: cygport libargtable2-devel libssl-devel
+sdesc: "Rsync Friendly File Encryption"
+ldesc: "A slightly reduced strength bulk encryption. In exchange for the
+reduced strength, you get the ability to rsync the encrypted files, so that
+local changes in the plaintext file will result in (relatively) local changes
+to the cyphertext file."
+skip:
+
+homepage: https://rsyncrypto.lingnu.com/index.php?title=Main_Page
+license: GPL-2.0-or-later

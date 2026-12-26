@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport dejavu-fonts
+sdesc: "Simple import of taviso's ttf2eot tool"
+ldesc: "Simple import of taviso's ttf2eot tool"
+skip:
+
+homepage: https://github.com/wget/ttf2eot
+license: BSD-2-Clause AND LGPL-2.0-or-later

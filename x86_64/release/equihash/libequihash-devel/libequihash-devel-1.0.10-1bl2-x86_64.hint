@@ -1,0 +1,6 @@
+category: Libs
+requires: libequihash0 pkg-config
+sdesc: "Memory-hard PoW with fast verification (development)"
+ldesc: "Memory-hard PoW with fast verification"
+external-source: equihash
+

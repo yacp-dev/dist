@@ -1,0 +1,6 @@
+category: Libs
+requires: libaws-c-event-stream1.0 pkg-config libaws-c-io-devel libaws-checksums-devel
+sdesc: "C99 implementation of the vnd.amazon.eventstream content-type (development)"
+ldesc: "C99 implementation of the vnd.amazon.eventstream content-type"
+external-source: aws-c-event-stream
+

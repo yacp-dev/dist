@@ -1,0 +1,6 @@
+category: Mail
+requires: cygwin libssl3
+sdesc: "Simple pop3 mail client library (runtime)"
+ldesc: "Simple pop3 mail client library"
+external-source: libspopc
+

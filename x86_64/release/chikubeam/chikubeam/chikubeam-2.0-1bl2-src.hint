@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libncurses-devel
+sdesc: "Chikubeam is laser beam emitted from nipples"
+ldesc: "Chikubeam is laser beam emitted from nipples"
+skip:
+
+homepage: https://github.com/masawada/chikubeam
+license: MIT

@@ -1,0 +1,11 @@
+category: Libs
+requires: cygwin libboost_program_options1.66 libclBLAS2 libgcc1 libgtest0 liblapack0 libOpenCL1 libstdc++6
+sdesc: "Software library containing BLAS functions written in OpenCL (utilities)"
+ldesc: "This repository houses the code for the OpenCL(TM) BLAS portion
+of clMath. The complete set of BLAS level 1, 2 & 3 routines is implemented.
+Please see Netlib BLAS for the list of supported routines. In addition to GPU
+devices, the library also supports running on CPU devices to facilitate
+debugging and multicore programming. APPML 1.12 is the most current generally
+available pre-packaged binary version of the library available for download for
+both Linux and Windows platforms."
+

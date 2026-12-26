@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gperf libxml2-devel libxslt
+sdesc: "Market Data Definition Language, C library based on libxml2 (utilities)"
+ldesc: "Market Data Definition Language, C library based on libxml2"
+skip:
+
+homepage: https://github.com/hroptatyr/libmddl
+license: BSD-3-Clause

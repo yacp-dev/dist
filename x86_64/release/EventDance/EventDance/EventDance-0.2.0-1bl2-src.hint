@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport dbus gobject-introspection gtk-doc libglib2.0-devel libgnutls-devel libjson-glib1.0-devel libsoup2.4-devel libuuid-devel
+sdesc: "Peer-to-peer inter-process communication library (licensing & readmes)"
+ldesc: "Peer-to-peer inter-process communication library"
+skip:
+
+homepage: https://github.com/elima/EventDance
+license: LGPL-3.0-or-later

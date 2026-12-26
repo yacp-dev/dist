@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaws-c-auth1.2 libaws-c-cal1.0 libaws-c-common1.0 libaws-c-http1.3 libaws-c-io1.1 libaws-checksums1.0
+sdesc: "C99 library implementation for communicating with the S3 service (runtime)"
+ldesc: "C99 library implementation for communicating with the S3 service"
+external-source: aws-c-s3
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport check python3
+sdesc: "Header Compression for HTTP/2.0 protocol specification (licensing & readmes)"
+ldesc: "libhpack implements HPACK Header Compression for HTTP/2.0, a format adapted to
+efficiently represent HTTP header fields in the context of the upcoming
+HTTP/2.0 protocol."
+skip:
+
+homepage: https://github.com/alobbs/libhpack
+license: BSD-2-Clause AND BSD-3-Clause

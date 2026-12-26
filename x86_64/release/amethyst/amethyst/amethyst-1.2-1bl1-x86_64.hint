@@ -1,0 +1,7 @@
+category: Text
+requires: cygwin libgcc1 libQt5Core5 libstdc++6
+sdesc: "Macro-based text document processor"
+ldesc: "Amethyst is a macro-based text document processor that allows you
+to write documents using a simple, generic syntax and convert them to plain
+text, HTML, rich text, Unix manual page, or Mediawiki source format."
+

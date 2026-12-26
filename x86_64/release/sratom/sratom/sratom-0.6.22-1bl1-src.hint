@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libserd0-devel libsord0-devel lv2-devel
+sdesc: "Library for serialising LV2 atoms (licensing & readmes)"
+ldesc: "Sratom is a small library for serializing LV2 atoms. Sratom reads/writes atoms
+from/to RDF, allowing them to be converted between binary and text or stored
+in a model."
+skip:
+
+homepage: https://github.com/lv2/sratom
+license: ISC

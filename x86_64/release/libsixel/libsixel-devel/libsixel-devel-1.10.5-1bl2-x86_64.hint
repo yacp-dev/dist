@@ -1,0 +1,7 @@
+category: Libs
+requires: bash libcurl-devel libgdk_pixbuf2.0-devel libjpeg-devel libpng-devel libsixel1 pkg-config
+sdesc: "Lightweight, fast implementation of DEC SIXEL graphics codec (development)"
+ldesc: "This package provides encoder/decoder implementation for DEC SIXEL
+graphics, and some converter programs."
+external-source: libsixel
+

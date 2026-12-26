@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libhashdb0 libstdc++6
+sdesc: "Block hash database tool and API (utilities)"
+ldesc: "hashdb is used for finding blacklist data in raw media by using
+cryptographic hashes calculated from hash blocks."
+

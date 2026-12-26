@@ -1,0 +1,5 @@
+category: Utils
+requires: perl_base
+sdesc: "Command-line code browsing tools"
+ldesc: "Command-line code browsing tools"
+

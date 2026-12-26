@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Runtime library for reading and writing BAM (genome alignment) files (licensing & readmes)"
+ldesc: "Runtime library for reading and writing BAM (genome alignment) files"
+

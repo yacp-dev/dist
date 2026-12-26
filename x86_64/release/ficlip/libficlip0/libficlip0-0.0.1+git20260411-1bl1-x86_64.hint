@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C form clipping library (runtime)"
+ldesc: "C form clipping library"
+external-source: ficlip
+

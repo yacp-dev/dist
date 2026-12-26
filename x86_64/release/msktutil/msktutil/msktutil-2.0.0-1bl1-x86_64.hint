@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin libcom_err2 libgcc1 libk5crypto3 libkrb5_3 libopenldap2 libstdc++6 libudns0
+sdesc: "Active Directory Keytab Management"
+ldesc: "Msktutil creates user or computer accounts in Active Directory,
+creates Kerberos keytabs on Unix/Linux systems, adds and removes principals to
+and from keytabs and changes the user or computer account's password."
+

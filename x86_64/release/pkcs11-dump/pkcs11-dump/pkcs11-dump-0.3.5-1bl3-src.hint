@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libssl-devel
+sdesc: "PKCS11 token dump"
+ldesc: "A small utility to dump PKCS#11 token contents."
+skip:
+
+homepage: https://github.com/alonbl/pkcs11-dump
+license: GPL-2.0-or-later

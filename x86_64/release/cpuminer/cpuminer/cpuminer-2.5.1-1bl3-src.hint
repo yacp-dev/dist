@@ -1,0 +1,9 @@
+category: Security
+build-depends: cygport libcurl-devel libjansson-devel
+sdesc: "CPU miner for Litecoin and Bitcoin"
+ldesc: "This is a multi-threaded CPU miner for Litecoin and Bitcoin,
+fork of Jeff Garzik's reference cpuminer."
+skip:
+
+homepage: https://github.com/pooler/cpuminer
+license: GPL-2.0-or-later AND BSD-2-Clause

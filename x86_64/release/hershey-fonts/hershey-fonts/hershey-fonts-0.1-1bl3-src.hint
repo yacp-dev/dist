@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Hershey vector fonts library, tools, and glyphs (utilities)"
+ldesc: "Hershey vector fonts library, tools, and glyphs"
+skip:
+
+homepage: http://www.whence.com/hershey-fonts/
+license: GPL-2.0-or-later

@@ -1,0 +1,9 @@
+category: Utils
+requires: cygwin libQt5Core5 libstdc++6
+sdesc: "SignOn Daemon (Qt) (runtime)"
+ldesc: "The SignOn daemon is a D-Bus service which performs user
+authentication on behalf of its clients. There are currently authentication
+plugins for OAuth 1.0 and 2.0, SASL, Digest-MD5, and plain username/password
+combination."
+external-source: signond
+

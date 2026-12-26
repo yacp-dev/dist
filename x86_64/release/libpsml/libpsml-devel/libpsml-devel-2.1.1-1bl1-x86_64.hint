@@ -1,0 +1,6 @@
+category: Libs
+requires: libpsml0 pkg-config
+sdesc: "Library to handle pseudopotentials in PSML format (development)"
+ldesc: "The libPSML library for handling PSML pseudopotential files."
+external-source: libpsml
+

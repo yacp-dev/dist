@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libusb1.0
+sdesc: "High performance software defined radio for the HF and VHF bands (runtime)"
+ldesc: "High performance software defined radio for the HF and VHF bands"
+external-source: airspyhf
+

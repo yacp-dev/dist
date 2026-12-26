@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libgfortran5 libmmdb2_0
+sdesc: "Collaborative Computational Project No. 4 (runtime)"
+ldesc: "Collaborative Computational Project No. 4"
+external-source: libccp4
+

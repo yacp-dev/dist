@@ -1,0 +1,6 @@
+category: Libs
+requires: libabsco1 pkg-config libgsl-devel
+sdesc: "Compute self-absorption coefficients (development)"
+ldesc: "Compute self-absorption coefficients"
+external-source: absco
+

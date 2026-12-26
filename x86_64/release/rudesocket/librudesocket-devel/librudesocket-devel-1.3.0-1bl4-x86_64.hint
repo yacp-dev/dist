@@ -1,0 +1,7 @@
+category: Libs
+requires: librudesocket1 pkg-config
+sdesc: "Open Source C++ Socket Library (development)"
+ldesc: "The RudeSocket Open Source C++ Socket Library provides a simple to
+use interface for creating and using client sockets."
+external-source: rudesocket
+

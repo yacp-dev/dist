@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport graphviz
+sdesc: "Creates a graph of dependencies from GNU-Make"
+ldesc: "Creates a graph of dependencies from GNU-Make. Output is a
+graphviz-dot file, a Gexf-XML file or a list of the deepest independent targets
+that should be make."
+skip:
+
+homepage: https://github.com/lindenb/makefile2graph
+license: MIT

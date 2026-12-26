@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "UTF-8 rope library for C (runtime)"
+ldesc: "This is a little C library for heavyweight utf-8 strings (rope).
+Unlike regular C strings, ropes can do substring insertion and deletion in
+O(log n) time."
+external-source: librope
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1
+sdesc: "Library for generating assembly code on run time (runtime)"
+ldesc: "GNU lightning is a library to aid in making portable programs
+that compiles assembly code at run time."
+external-source: lightning
+

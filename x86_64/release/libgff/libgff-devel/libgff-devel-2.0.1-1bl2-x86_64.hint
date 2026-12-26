@@ -1,0 +1,7 @@
+category: Libs
+requires: libgff2 pkg-config
+sdesc: "Ligntweight C++ library for parsing GFF/GTF files (development)"
+ldesc: "This is an attempt to perform a simple libraryfication of the GFF/GTF parsing
+code that is used in GFFRead codebase."
+external-source: libgff
+

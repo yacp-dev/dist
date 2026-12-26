@@ -1,0 +1,8 @@
+category: Libs
+requires: libdtcmp0 pkg-config
+sdesc: "Library for sorting and ranking distributed data using MPI (development)"
+ldesc: "The Datatype Comparison (DTCMP) Library provides pre-defined and
+user-defined comparison operations to compare the values of two
+items which can be arbitrary MPI datatypes."
+external-source: dtcmp
+

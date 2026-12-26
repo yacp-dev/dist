@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libfasttext0 libgcc1 libstdc++6
+sdesc: "Library for fast text representation and classification (utilities)"
+ldesc: "fastText is a library for efficient learning of word
+representations and sentence classification."
+

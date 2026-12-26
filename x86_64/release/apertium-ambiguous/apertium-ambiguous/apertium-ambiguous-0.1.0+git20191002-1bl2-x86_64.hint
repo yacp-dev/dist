@@ -1,0 +1,5 @@
+category: Text
+requires: cygwin libgcc1 libicu76 libpugixml1 libstdc++6
+sdesc: "Allow old apertium transfer rules to be ambiguous"
+ldesc: "Allow old apertium transfer rules to be ambiguous"
+

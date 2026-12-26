@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgsl19
+sdesc: "Compute self-absorption coefficients (runtime)"
+ldesc: "Compute self-absorption coefficients"
+external-source: absco
+

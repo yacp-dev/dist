@@ -1,0 +1,9 @@
+category: Doc
+requires: bash cygwin libxml2_2
+sdesc: "Organizes documents from XML descriptions"
+ldesc: "GNU OrgaDoc has been designed to easily copy and maintain a pool
+of documents between computers. You can synchronize your document(s) pool with
+rsync or unison. You don’t need to install a database server (like MySql or
+PostgreSql), a HTTP server, a script language (like php, perl, ...). You only
+need OrgaDoc to generate pages."
+

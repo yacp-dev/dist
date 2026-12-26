@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple library of tools for developing multithreaded software (licensing & readmes)"
+ldesc: "Libcfu is a library of tools that I have found useful,
+particularly when developing multithreaded software. It currently includes a
+hash table, a linked list, self-extending strings, a configuration file
+parser, a simple timer, and a thread queue."
+skip:
+
+homepage: https://sourceforge.net/projects/libcfu/
+license: BSD-3-Clause

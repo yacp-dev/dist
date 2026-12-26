@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libgcc1 libreadline8 libssl3 libstdc++6 libX11_6 libXmu6
+sdesc: "Generate passwords and manage encrypted password databases"
+ldesc: "Commandline tool compatible with Counterpane's Passwordsafe"
+

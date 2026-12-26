@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libsodium-devel libssl-devel
+sdesc: "Fast encryption command line tool"
+ldesc: "High performance command line tool for stream encryption"
+skip:
+
+homepage: https://github.com/vstakhov/hpenc
+license: BSD-3-Clause AND BSD-2-Clause AND Zlib

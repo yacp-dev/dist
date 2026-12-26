@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Generate random genomic data in FASTA/FASTQ, SAM, or VCF format"
+ldesc: "Generate random genomic data in FASTA/FASTQ, SAM, or VCF format"
+skip:
+
+homepage: https://github.com/auerlab/generand
+license: BSD-2-Clause

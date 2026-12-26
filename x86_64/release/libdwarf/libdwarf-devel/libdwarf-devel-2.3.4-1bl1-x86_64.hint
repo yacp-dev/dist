@@ -1,0 +1,8 @@
+category: Libs
+requires: libdwarf2 pkg-config libzstd-devel zlib-devel
+sdesc: "Library to access DWARF debugging information (development)"
+ldesc: "libdwarf is a library for reading DWARF2 and later DWARF debugging
+information, and includes dwarfdump for printing DWARF information in readable
+format."
+external-source: libdwarf
+

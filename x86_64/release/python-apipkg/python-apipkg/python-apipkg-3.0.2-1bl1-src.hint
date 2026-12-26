@@ -1,0 +1,12 @@
+category: Python
+build-depends: cygport python312-hatch-vcs python312-hatchling python312-pip python312-setuptools_scm python312-trove_classifiers python312-wheel
+sdesc: "Namespace control and lazy-import mechanism"
+ldesc: "With apipkg you can control the exported namespace of a Python
+package and greatly reduce the number of imports for your users. It is a small
+pure Python module that works on CPython 2.7 and 3.4+, Jython and PyPy. It
+cooperates well with Python’s help() system, custom importers (PEP302) and
+common command-line completion tools."
+skip:
+
+homepage: https://pypi.org/project/apipkg
+license: MIT

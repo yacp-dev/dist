@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Asynchronous SSH library (licensing & readmes)"
+ldesc: "libassh is a free software library written in C that implements the
+Secure Shell protocol version 2."
+

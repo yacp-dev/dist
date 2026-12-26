@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Inflection aware translation library (licensing & readmes)"
+ldesc: "Inflection aware translation library"
+skip:
+
+homepage: https://github.com/Chocimier/libgawron
+license: GPL-3.0-or-later AND MIT

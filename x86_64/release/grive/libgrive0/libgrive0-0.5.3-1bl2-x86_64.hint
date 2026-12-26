@@ -1,0 +1,7 @@
+category: Net
+requires: cygwin libboost_filesystem1.66 libboost_program_options1.66 libboost_regex1.66 libboost_system1.66 libcurl4 libexpat1 libgcc1 libgcrypt20 libstdc++6 libyajl2
+sdesc: "Open source Linux client for Google Drive (runtime)"
+ldesc: "Grive can be considered still beta quality. It simply downloads all
+the files in your Google Drive into the current directory."
+external-source: grive
+

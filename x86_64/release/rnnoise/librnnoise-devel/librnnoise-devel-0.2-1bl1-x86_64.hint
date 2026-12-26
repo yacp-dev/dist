@@ -1,0 +1,7 @@
+category: Libs
+requires: librnnoise0 pkg-config
+sdesc: "Recurrent neural network for audio noise reduction (development)"
+ldesc: "RNNoise is a noise suppression library based on a recurrent neural
+network."
+external-source: rnnoise
+

@@ -1,0 +1,6 @@
+category: Devel
+requires: cygwin libgcc1 libstdc++6 libwx_baseu3.0_0 libwx_gtk3u3.0_0
+sdesc: "STX B+ Tree C++ Template Classes"
+ldesc: "The STX B+ Tree package is a set of C++ template classes
+implementing a B+ tree key/data container in main memory."
+

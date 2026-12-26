@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin-devel libresample1 pkg-config
+sdesc: "Real-time library for audio sampling rate conversion (development)"
+ldesc: "Real-time library for audio sampling rate conversion"
+external-source: libresample
+

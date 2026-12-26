@@ -1,0 +1,8 @@
+category: Libs
+requires: 
+sdesc: "OS independent and secure pty/tty and utmp/wtmp/lastlog handling (licensing & readmes)"
+ldesc: "Libptytty is a small library that offers pseudo-tty management in
+an OS-independent way. It was created out of frustration over the many
+differences of pty/tty handling in different operating systems for the use
+inside rxvt-unicode."
+

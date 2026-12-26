@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Free C++ class library of cryptographic schemes (utilities)"
+ldesc: "Crypto++ Library is a free C++ class library of cryptographic
+schemes."
+skip:
+
+homepage: https://github.com/weidai11/cryptopp
+license: BSL-1.0 AND BSD-3-Clause

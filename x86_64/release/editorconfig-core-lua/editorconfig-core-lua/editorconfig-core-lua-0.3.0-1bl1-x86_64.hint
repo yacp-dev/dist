@@ -1,0 +1,8 @@
+category: Lua
+requires: cygwin libeditorconfig0 liblua5.3
+sdesc: "EditorConfig Core bindings for Lua"
+ldesc: "EditorConfig Lua Core provides the same functionality as the
+EditorConfig C Core library. EditorConfig makes it easy to maintain the correct
+coding style when switching between different text editors and between different
+projects."
+

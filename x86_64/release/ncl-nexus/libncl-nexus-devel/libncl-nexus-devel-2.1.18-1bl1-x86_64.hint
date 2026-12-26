@@ -1,0 +1,8 @@
+category: Libs
+requires: libncl-nexus2.1.18 pkg-config
+sdesc: "C++ library for parsing NEXUS files (development)"
+ldesc: "The Nexus Class Library (NCL) is a C++ library for interpreting
+data files created according to the NEXUS file format used in phylogenetic
+systematics and molecular evolution."
+external-source: ncl-nexus
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libCatch2-devel libfftw3-devel
+sdesc: "Musical key detection for digital audio (licensing & readmes)"
+ldesc: "libKeyFinder can be used to estimate the musical key of digital recordings."
+skip:
+
+homepage: https://github.com/mixxxdj/libkeyfinder
+license: GPL-3.0-or-later

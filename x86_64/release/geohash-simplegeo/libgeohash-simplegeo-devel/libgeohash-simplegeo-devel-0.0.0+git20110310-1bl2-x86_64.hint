@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeohash-simplegeo0 pkg-config
+sdesc: "Pure C implementation of the Geohash algorithm (development)"
+ldesc: "Pure C implementation of the Geohash algorithm"
+external-source: geohash-simplegeo
+

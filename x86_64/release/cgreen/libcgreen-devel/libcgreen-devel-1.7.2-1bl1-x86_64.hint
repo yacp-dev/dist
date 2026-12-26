@@ -1,0 +1,6 @@
+category: Devel
+requires: libcgreen1 libxml2-devel pkg-config
+sdesc: "Modern Unit Test and Mocking Framework for C and C++ (development)"
+ldesc: "Cgreen is a modern unit test and mocking framework for C and C++."
+external-source: cgreen
+

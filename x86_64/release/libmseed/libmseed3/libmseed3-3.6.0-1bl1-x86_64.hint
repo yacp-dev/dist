@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libcurl4 libgcc1
+sdesc: "The miniSEED data format library (runtime)"
+ldesc: "libmseed is a C library for reading and writing miniSEED data
+records, the format used for seismological time series. It supports miniSEED
+versions 2 and 3, including packing and unpacking of records and managing data
+as continuous traces."
+external-source: libmseed
+

@@ -1,0 +1,5 @@
+category: Graphics
+requires: cygwin libncursesw10
+sdesc: "Terminal pixel art creator"
+ldesc: "A pixel art editor for the terminal written in C."
+

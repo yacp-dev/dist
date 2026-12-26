@@ -1,0 +1,5 @@
+category: Devel
+requires: cygwin libbz2_1 libedit0 libfcgi0 libicu76 libpcre1 libxml2_2
+sdesc: "New, scripting language, based primarily on Python, PHP, and Ruby"
+ldesc: "New, scripting language, based primarily on Python, PHP, and Ruby"
+

@@ -1,0 +1,17 @@
+category: Science
+requires: cygwin libboost_program_options1.66 libcurl4 libgcc1 libpts2grd1 libstdc++6
+sdesc: "Generate digital elevation models from 3D point clouds (utilities)"
+ldesc: "points2grid generates Digital Elevation Models (DEM) using a local gridding
+method. The local gridding algorithm computes grid cell elevation using a
+circular neighbourhood defined around each grid cell based on a radius
+provided by the user. This neighbourhood is referred to as a bin, while the
+grid cell is referred to as a DEM node. Several values, including minimum,
+maximum, mean, and inverse distance weighted (IDW) mean, are computed for
+points that fall within the bin. These values are then assigned to the
+corresponding DEM node and used to represent the elevation variation over the
+neighbourhood represented by the bin. If no points are found within a given
+bin, the DEM node receives a value of null. points2grid also provides a null
+filling option, which applies an inverse distance weighted focal mean via a
+square moving window of 3, 5, or 7 pixels to fill cells in the DEM that have
+null values."
+

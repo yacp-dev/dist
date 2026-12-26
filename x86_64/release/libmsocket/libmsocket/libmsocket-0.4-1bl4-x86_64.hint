@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libmsocket0
+sdesc: "Socket abstraction library for C programmers (utilities)"
+ldesc: "libmsocket is a socket abstraction library for C programmers."
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran
+sdesc: "Fortran implementation of geodesic routines (licensing & readmes)"
+ldesc: "Fortran implementation of the geodesic routines in GeographicLib"
+skip:
+
+homepage: https://github.com/geographiclib/geographiclib-fortran
+license: MIT

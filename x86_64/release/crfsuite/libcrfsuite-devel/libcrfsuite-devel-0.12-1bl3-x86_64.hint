@@ -1,0 +1,7 @@
+category: Science
+requires: libcrfsuite0.12 liblbfgs-devel pkg-config
+sdesc: "Fast implementation of Conditional Random Fields (development)"
+ldesc: "CRFSuite is an implementation of Conditional Random Fields (CRFs)
+for labeling sequential data."
+external-source: crfsuite
+

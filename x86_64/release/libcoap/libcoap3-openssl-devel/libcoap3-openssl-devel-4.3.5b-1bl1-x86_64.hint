@@ -1,0 +1,9 @@
+category: Libs
+requires: libcoap3-openssl3 pkg-config
+sdesc: "C-Implementation of CoAP (development)"
+ldesc: "libcoap implements a lightweight application-protocol for devices
+that are constrained their resources such as computing power, RF range,
+memory, bandwith, or network packet sizes. This protocol, CoAP was
+standardized in the IETF as RFC 7252."
+external-source: libcoap
+

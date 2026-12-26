@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport autoconf-archive libboost-devel libpcre-devel libssl-devel libxml2-devel perl
+sdesc: "Simple tool for user agent detection (utilities)"
+ldesc: "uatraits is a simple tool for user agent detection"
+skip:
+
+homepage: https://github.com/highpower/uatraits
+license: LGPL-2.1-or-later

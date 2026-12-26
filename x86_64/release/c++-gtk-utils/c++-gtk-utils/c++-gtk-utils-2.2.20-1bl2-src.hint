@@ -1,0 +1,14 @@
+category: Libs
+build-depends: cygport gettext-devel libglib2.0-devel libgtk3-devel
+sdesc: "Lightweight library for GTK+ programs using C++ in POSIX environments (licensing & readmes)"
+ldesc: "c++-gtk-utils is a lightweight library containing a number of
+classes and functions for programming GTK+ programs using C++ in POSIX
+(unix-like) environments, where the user does not want to use a full-on wrapper
+such as gtkmm or wxWidgets, or is concerned about exception safety or thread
+safety of the wrapper and their documentation. It is parallel installable for
+both GTK+2 and GTK+3. There is also an option to install a subset of the library
+with only glib/gobject/gio support, without GTK+."
+skip:
+
+homepage: https://cxx-gtk-utils.sourceforge.net/
+license: LGPL-2.1-or-later

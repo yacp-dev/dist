@@ -1,0 +1,6 @@
+category: Libs
+requires: libcairo-devel libkplot0 pkg-config
+sdesc: "Cairo plotting library (development)"
+ldesc: "kplot is an open source Cairo plotting library."
+external-source: kplot
+

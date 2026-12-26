@@ -1,0 +1,7 @@
+category: Libs
+requires: libfreefare0 libnfc-devel pkg-config
+sdesc: "Library for high level manipulation of MIFARE tags (development)"
+ldesc: "The libfreefare project aims to provide a convenient API for MIFARE
+card manipulations."
+external-source: libfreefare
+

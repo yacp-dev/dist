@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport doctest
+sdesc: "Tiny but powerfull logging for C++ (licensing & readmes)"
+ldesc: "Tiny but powerfull logging for C++"
+skip:
+
+homepage: https://github.com/fvacek/necrolog
+license: MIT

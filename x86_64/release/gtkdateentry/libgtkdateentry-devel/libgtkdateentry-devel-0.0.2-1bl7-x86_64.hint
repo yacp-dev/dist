@@ -1,0 +1,6 @@
+category: X11
+requires: libgtk2.0-devel libgtkdateentry0 libgtkmaskedentry-devel pkg-config
+sdesc: "Gtk+'s widget that simplifies date entry (development)"
+ldesc: "Gtk+ widget that simplifies date input."
+external-source: gtkdateentry
+

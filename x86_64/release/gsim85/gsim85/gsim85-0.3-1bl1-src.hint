@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport intltool libglade2.0-devel libglib2.0-devel libgtk2.0-devel
+sdesc: "8085 microprocessor simulator"
+ldesc: "GSim85 is an 8085 microprocessor simulator with a graphical user
+interface. It can be used to test 8085 programs before actually implementing
+them on a target board."
+skip:
+
+homepage: https://gsim85.sourceforge.net/
+license: GPL-2.0-or-later

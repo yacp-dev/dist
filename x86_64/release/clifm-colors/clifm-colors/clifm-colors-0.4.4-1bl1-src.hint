@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Some color schemes for the CliFM file manager"
+ldesc: "Some color schemes for the CliFM file manager"
+skip:
+
+homepage: https://github.com/leo-arch/clifm-colors
+license: GPL-2.0-or-later
