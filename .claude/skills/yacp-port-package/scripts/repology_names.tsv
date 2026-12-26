@@ -44,5 +44,6 @@ libspatialindex	spatialindex
 rnnoise	rnnoise-xiph
 python-pandas	python:pandas
 cdson	libcdson
+elk	elk-scheme
 fyi	fyi-notify-send
 hermes	hermes-javascript-engine
