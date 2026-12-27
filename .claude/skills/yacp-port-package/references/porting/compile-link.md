@@ -55,6 +55,18 @@ Cygwin has no `RTLD_NEXT` under any feature macro.
 - Fix: none; don't try `_GNU_SOURCE`. Report the interposer code or tests as
   a Cygwin limitation.
 
+## `'strdup' has not been declared` / implicit declaration under `-std=c++*` or `-std=c*`
+
+Strict standard modes (`-std=c++17`, `-std=c11`, etc.) define
+`__STRICT_ANSI__`, so newlib hides POSIX/GNU extensions such as `strdup`
+unless a feature macro is active before the first standard header is
+included (an in-source `#define _POSIX_C_SOURCE ...` placed after earlier
+headers is too late).
+
+- First check whether `_GNU_SOURCE` is defined; if not, try
+  `CXXFLAGS="${CXXFLAGS} -D_GNU_SOURCE"` (or `CFLAGS`) before patching
+  the source.
+
 ## ncurses: `invalid use of undefined type 'struct term'`
 
 With `NCURSES_INTERNALS`, `term.h` leaves `struct term` opaque.
