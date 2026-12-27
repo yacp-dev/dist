@@ -263,8 +263,11 @@ detect_tools() {
   tree_has() { [[ -d "$B" ]] && [[ -n "$(find "$B" -maxdepth "$1" "${@:2}" -print -quit 2>/dev/null)" ]]; }
 
   # A recipe that calls lndirs has symlinks to the source's makefiles in $B.
+  # Recipes that pass a custom makefile (cygmake -f ...) have neither a
+  # standard Makefile nor Entering/Leaving lines in the compile log.
   if tree_has 4 \( -name Makefile -o -name GNUmakefile -o -name makefile \) \( -type f -o -type l \) \
-     || log_has '^make(\[[0-9]+\])?: (Entering|Leaving) directory'; then echo make; fi
+     || log_has '^make(\[[0-9]+\])?: (Entering|Leaving) directory' \
+     || { [[ -f "$cygport_file" ]] && grep -qE '^[^#]*(^|[^[:alnum:]_])cygmake([^[:alnum:]_]|$)' "$cygport_file"; }; then echo make; fi
   # meson builds in ${S}/_build.${CHOST}, which isn't $B, so its tree
   # can't be found from there: the compile log says it ran instead.
   if tree_has 3 -name build.ninja -type f || log_has '^ninja: Entering directory'; then echo ninja; fi
