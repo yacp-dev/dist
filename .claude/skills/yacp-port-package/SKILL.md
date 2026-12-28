@@ -271,9 +271,16 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    as "Git HEAD" under Step 1b says), the runtime package named after upstream's
    SOVERSION with its DLL pinned (`usr/bin/cyg*-N.dll`), only
    `*_CONTENTS` the install will actually produce, `BUILD_REQUIRES` for
-   what the build files need (each available, as in "Checking a
-   dependency is unavailable"), and `LICENSE` as in "Missing LICENSE", with the text of every license it
-   names in `DOCS`. The manual pages of C functions (`usr/share/man/man3`)
+   the `*-devel` libraries and non-default tools the build files need
+   (each available, as in "Checking a dependency is unavailable"; omit
+   tools `cygport` and `autotools` already bring in such as `gcc-core`,
+   `gcc-g++`, `make`, `autoconf`, `automake`, `libtool`, and
+   `pkg-config`), and `LICENSE` as in "Missing LICENSE", with the text
+   of every license it names in `DOCS` only when `cygport` does not
+   install it by default (`cygport` postinst already installs `AUTHORS`,
+   `BUGS`, `ChangeLog`, `COPYING`, `COPYRIGHT`, `HACKING`, `INSTALL`,
+   `LICENSE`, `NEWS`, `README`, `THANKS`, `TODO`, so omit those from
+   `DOCS`). The manual pages of C functions (`usr/share/man/man3`)
    go in the `-devel` package, as in other distributions; the main
    package then lists `usr/share/doc` and the other man directories
    (`usr/share/man/man1`), not `usr/share`. A `CMakeLists.txt` you
@@ -1612,6 +1619,13 @@ and in a recipe you've just bumped even if a run didn't complain:
   go inside functions, not in `CYGCMAKE_ARGS`.
 - `SRC_DIR` goes right after `SRC_URI`; `DOCS` right before `PKG_NAMES`,
   after the `src_*` functions.
+- `BUILD_REQUIRES` omits compiler and standard `autotools` / `cygport`
+  tools (`gcc-core`, `gcc-g++`, `make`, `autoconf`, `automake`,
+  `libtool`, `pkg-config`), listing only the `*-devel` libraries and
+  non-default tools the build needs.
+- `DOCS` omits files `cygport` postinst already installs by default
+  (`AUTHORS`, `BUGS`, `ChangeLog`, `COPYING`, `COPYRIGHT`, `HACKING`,
+  `INSTALL`, `LICENSE`, `NEWS`, `README`, `THANKS`, `TODO`).
 - A `README.md` with real content (not a stub or badges only) is listed in
   `DOCS`. When `README` is a symlink to it, cygport installs it as
   `README`: add no entry.
