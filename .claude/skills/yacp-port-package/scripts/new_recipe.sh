@@ -91,10 +91,10 @@ if (( dry_run )); then
 fi
 
 ports="$("$(dirname "$0")/ports_dir.sh")"
+release="1bl1"
 branch="dorgann/$package-$version"
 worktrees="$("$(dirname "$0")/worktree_root.sh")"
 wt="$worktrees/$package-$version"
-file="$package/$package-$version-1bl1.cygport"
 
 [[ -d "$ports" ]] || { echo "No ports clone at $ports (gh repo clone yacp-dev/ports $ports)" >&2; exit 1; }
 git -C "$ports" fetch -q --no-write-fetch-head origin
@@ -125,9 +125,20 @@ if [[ -n "$replaces" ]]; then
     git -C "$ports" show "origin/master:$replaces/README" > "$wt/$package/README"
     git -C "$wt" add "$package/README"
   fi
+  # When continuing OLD at the same version, bump its release so shared
+  # subpackage names do not collide with OLD's existing release.
+  old_cygport="$(git -C "$ports" ls-tree --name-only "origin/master:$replaces" | grep -E '\.cygport$' | head -n 1 || true)"
+  if [[ "$old_cygport" == "$replaces-$version-"* ]]; then
+    old_rel="${old_cygport#"$replaces-$version-"}"
+    old_rel="${old_rel%.cygport}"
+    if [[ "$old_rel" =~ ^([0-9]+bl)([0-9]+)$ ]]; then
+      release="${BASH_REMATCH[1]}$((BASH_REMATCH[2] + 1))"
+    fi
+  fi
 else
   mkdir -p "$wt/$package"
 fi
+file="$package/$package-$version-$release.cygport"
 printf '%s\n' "$content" > "$wt/$file"
 bash "$(dirname "$0")/format_build_requires.sh" --dir "$wt/$package" --file "$(basename "$file")" >/dev/null 2>&1 || true
 git -C "$wt" add "$file"

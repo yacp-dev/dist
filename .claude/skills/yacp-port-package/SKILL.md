@@ -258,7 +258,10 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    For a rename (the new package continues `OLD`), pass `--replaces OLD`: it
    copies `OLD/README` into the new directory, so the Port Notes carry over
    (`generate_readme.sh` reads the package directory's README), and deletes
-   the `OLD` directory on the same branch. dist keeps `OLD` until it is
+   the `OLD` directory on the same branch. When `<ver>` matches `OLD`'s
+   current version in ports, bump the release number (`1bl1` → `1bl2`;
+   `new_recipe.sh` does this automatically) so subpackage releases do not
+   collide with `OLD`'s. dist keeps `OLD` until it is
    unpublished ("After merging a rename", under "Merging").
    It refuses if the package is already in ports or the branch is on
    origin. `--dry-run` prints the recipe without touching git. Then fit
