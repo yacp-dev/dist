@@ -1038,25 +1038,37 @@ depends on upstream, so look at the source before reporting it:
 
 - Upstream has no tests (no `test`/`tests`/`t` directory, no
   `check`/`test` target, no `enable_testing()`/`add_test`, no meson
-  `test()`, no pytest/unittest files) → nothing to fix; say so in the
-  report, with a smoke-test `src_test` as a proposal: it checks the
-  programs start, not that they work, so don't add it without the
-  user's OK. Run one program, one that loads the package's DLL, not every
-  program there is, from the build directory (`${S}/_build.${CHOST}` for
-  meson, `${B}` otherwise) with the DLL's directory on `PATH`, prefixed
-  with `verbose` so the check log shows which binary ran. One
-  `check_summary.sh` lists under `check-smoke-test:` (exits 0 on
-  `--version`/`--help`) gets `verbose ./${PN}.exe --version`. One not
-  listed often prints its usage and exits non-zero without arguments
-  (e.g. usage on stderr, exit 1): read its `main()` and usage
-  path (or the build files for a script), and where the startup
-  behavior is plain, expect exactly that exit code and a line of its
-  usage text (e.g. `verbose ./${PN}.exe -v`), saying in the proposal
-  what it asserts and that it's read off the source, not run. Once the
-  user OKs it, add it in one commit, `<pkg>-<ver> (add smoke test)`,
-  re-run, and the result should be `check: passed`. Nothing plain to
-  assert (it needs input, a display, a network, or just hangs) → say so
-  and leave the suite empty.
+  `test()`, no pytest/unittest files) → add a smoke-test `src_test`
+  without asking (the user removes it if unwanted): one commit,
+  `<pkg>-<ver> (add smoke test)`, re-run, and the result should be
+  `check: passed`. Start `src_test`'s body with the comment
+  `# smoke test` (with what it asserts), so `check_summary.sh` reports
+  `check-tests: smoke test`, and say in the report that it was added: it
+  checks that things start, not that they work. Run from the build
+  directory (`${S}/_build.${CHOST}` for meson, `${B}` otherwise) with the
+  DLL's directory on `PATH`, prefixed with `verbose` so the check log
+  shows what ran, and check both the exit status and a message.
+  - The package has a program (exe or script) that can run → run one,
+    one that loads the package's DLL, not every program there is. One
+    `check_summary.sh` lists under `check-smoke-test:` (exits 0 on
+    `--version`/`--help`) gets `verbose ./${PN}.exe --version`. One not
+    listed often prints its usage and exits non-zero without arguments
+    (e.g. usage on stderr, exit 1): read its `main()` and usage path (or
+    the build files for a script), and expect exactly that exit code and
+    a line of its usage text (e.g. `verbose ./${PN}.exe -v`).
+  - No such program, but an import library (`.dll.a`) → write a small C
+    (or C++, to match the API) program that calls a function or two
+    needing no input, display or network (a version string, create and
+    destroy a context), checks what they return and prints a message.
+    Write it in `src_test` with `cat > smoke.c <<-'EOF'`, tab-indented
+    so no `}` lands in column 0 (a longer one can be a new source file in
+    the `.src.patch`), then compile, link and run it: `verbose ${CC}
+    ${CFLAGS} -I<headers> smoke.c -o smoke.exe <path to .dll.a>
+    ${LDFLAGS} || error "cannot link smoke.c"`. `src_test` runs before
+    `cygport install`, so take headers and libraries from `${S}`/`${B}`,
+    not `${D}`.
+  - Neither, or nothing plain to assert (it needs input, a display, a
+    network, or just hangs) → say so and leave the suite empty.
 - Upstream has no test target but ships a test program the build doesn't
   compile (`examples/*_test.c`) → read whether it asserts anything, and
   propose a test made from it (fixed or given expected values as needed);

@@ -671,11 +671,10 @@ check_upstream_tests_hint() {
 # For a check that ran no tests and where upstream has none either: the
 # executables in $D/usr/bin that start and answer `--version` or `--help`
 # with exit status 0 and some output, one "<exe> <flag>" per line (at
-# most 5). A smoke test src_test could run, proposed to a human, never
-# added on its own: an exe that happens to ignore its arguments and run
-# for real is cut off by the timeout and left out. Each runs in a scratch
-# directory: one that ignores the flag may write files where it runs, and
-# the package directory's get committed.
+# most 5): candidates for a smoke-test src_test. An exe that happens to
+# ignore its arguments and run for real is cut off by the timeout and left
+# out. Each runs in a scratch directory: one that ignores the flag may
+# write files where it runs, and the package directory's get committed.
 check_smoke_candidates() {
   local f flag found=0 out scratch
   [[ -d "${D:-}/usr/bin" ]] || return 0
@@ -695,11 +694,12 @@ check_smoke_candidates() {
   return 0
 }
 
-# Whether the recipe's src_test is only a smoke test: its commands are
-# all `verbose ./<exe> ...` (or `verbose ${B}/...`) runs of a built
-# program with a version or help flag (not a test program), plus `cd`, `export` and comments -- no test runner (cygtest,
-# make check, ctest, meson test, a test script). Succeeds only when
-# there is at least one such run. Reads the recipe in $cygport_file.
+# Whether the recipe's src_test is only a smoke test: it says so with a
+# `# smoke test` comment (e.g. one that builds its own program), or its
+# commands are all `verbose ./<exe> ...` (or `verbose ${B}/...`) runs of
+# a built program with a version or help flag (not a test program), at
+# least one, plus `cd`, `export` and comments -- no test runner (cygtest,
+# make check, ctest, meson test, a test script). Reads the recipe in $cygport_file.
 check_is_smoke_test() {
   [[ -f "${cygport_file:-}" ]] || return 1
   awk '
@@ -708,12 +708,13 @@ check_is_smoke_test() {
     on {
       line = $0
       sub(/^[[:space:]]+/, "", line); sub(/[[:space:]]+$/, "", line)
+      if (line ~ /^# smoke test/) { marked = 1; next }
       if (line == "" || line == "{" || line ~ /^#/) next
       if (line ~ /^(cd|export)[[:space:]]/) next
       if (line ~ /^verbose[[:space:]]+(\.\/|\$\{?B\}?\/|\$\{?S\}?\/)[^[:space:]|;&]*[[:space:]]+(-V|-v|-h|--version|--help|-\?)$/ && line !~ /[;&|]/ && tolower(line) !~ /(test|check)[^[:space:]\/]*[[:space:]]/) { runs++; next }
       bad = 1
     }
-    END { exit !(runs > 0 && !bad) }
+    END { exit !(marked || (runs > 0 && !bad)) }
   ' "$cygport_file"
 }
 
