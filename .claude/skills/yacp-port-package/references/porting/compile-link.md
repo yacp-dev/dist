@@ -34,6 +34,21 @@ Dropped in apertium 3.9. (as of 2026-12)
 - Fix: move to `icu::UnicodeString` (`-licuuc`); libapertium may then be
   unneeded. `grep` for those headers when rebuilding old consumers.
 
+## `redeclaration of enumerator`, or another name clash with a `w32api` header
+
+A library header (`libusb.h`, ...) includes `windows.h` on Cygwin, which
+pulls in `winscard.h`, `winioctl.h`, ..., and their names collide with the
+source's.
+
+- Fix in the recipe, not in the source:
+  `export CFLAGS="${CFLAGS} -DWIN32_LEAN_AND_MEAN"` (and `CXXFLAGS`).
+- Patch the source instead when:
+  - an installed header includes that library header (users hit the clash,
+    and the recipe's flag doesn't reach them);
+  - part of the build needs a header the macro leaves out of `windows.h`;
+  - the source has an unguarded `#define WIN32_LEAN_AND_MEAN` (redefinition,
+    fatal with `-Werror`; `-DWIN32_LEAN_AND_MEAN=` matches an empty one).
+
 ## `expected unqualified-id before numeric constant` for `_X`, `_N`, ...
 
 `<ctype.h>` defines the macros `_U _L _N _S _P _C _X _B`.
