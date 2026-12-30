@@ -587,7 +587,10 @@ normally fine as they are):
   picks one, commit it as `<pkg>-<ver> (shorten SUMMARY)`. Always
   capitalize the first letter of `SUMMARY` (unless it starts with a
   lowercase proper name or command name). Other `*_SUMMARY` variables
-  that only append to `${SUMMARY}` follow it.
+  that only append to `${SUMMARY}` follow it. When `DESCRIPTION` reuses
+  `${SUMMARY}` (e.g. `DESCRIPTION="${SUMMARY}"`), keep the original
+  longer text in `DESCRIPTION` instead of letting it shrink with
+  `SUMMARY` (folded at 80 columns if needed).
 - **gettext** —
   - **autotools**: `configure.ac` (as patched) mentions `AM_GNU_GETTEXT`,
     `AM_ICONV` or `AC_GGZ_INTL` (cygport greps the text, so a comment or an
