@@ -225,7 +225,10 @@ starts with (package names can contain dashes), then splits the rest into
   release, e.g. `1bl1` → `1bl2`. `generate_readme.sh` writes `Rebuild with
   gcc-<ver>` if the gcc differs from the one in the README's build
   requirements, `Repackage` if those name no compiler (nothing compiled:
-  a script, header-only or data package), else `Rebuild`. A rebuild for a fix the packages
+  a script, header-only or data package), else `Rebuild`. For a package
+  that ships only Perl scripts (nothing compiled, `perl_base` in runtime
+  requirements), pass `-f changelog_message="Repackage with perl-${perl_ver}"`
+  (the upstream version of `perl_base`, e.g. `5.44.0`). A rebuild for a fix the packages
   ship (a `.pc`, `REQUIRES`, a missing file) says what it fixes
   instead, unless gcc changed: see `changelog_message` in Step 2.
 - **`gcc-rebuild`** (`<pkg>-<ver>-<rel>`, same version, `<rel>` is ports'
@@ -722,7 +725,11 @@ changelog message is decided again from the files on each run. For
 A rebuild done to fix what the packages ship, not for a new gcc
 (a broken `.pc`, a missing dependency of the `-devel` package), gets a changelog line saying so rather than
 `Rebuild` (or `Repackage`, which `changelog_message.sh` writes instead of
-`Rebuild` for a package with nothing compiled). When gcc changed too (a `gcc-rebuild`, or `gcc_changed.sh`
+`Rebuild` for a package with nothing compiled). For a package that ships
+only Perl scripts (nothing compiled), pass
+`-f changelog_message="Repackage with perl-${perl_ver}"` (using the
+installed `perl_base` upstream version, e.g. `5.44.0`), even if an older
+README listed `gcc-core` under `Build requirements`. When gcc changed too (a `gcc-rebuild`, or `gcc_changed.sh`
 says `changed`), `Rebuild with gcc-<ver>` wins: pass no
 `changelog_message`, whatever else the branch fixes (a `.pc`
 rewrite or a smoke test goes in under `Rebuild with gcc-<ver>` too).
