@@ -12,6 +12,7 @@
 #   - the first SRC_URI entry has a #/<name> rename, which cygport copies
 #     into the README as is
 #   - a DESCRIPTION line is wider than 80 columns
+#   - DESCRIPTION does not end with punctuation (expected to be a sentence)
 #   - SUMMARY starts with a lowercase letter (fine for a proper or
 #     command name, so only a warning)
 #   - a python-wheel recipe misses one of yacp's rules: one Python in
@@ -186,6 +187,14 @@ for my $a (grep { $_->{name} eq "DESCRIPTION" } @assign) {
     warn_("DESCRIPTION is wider than 80 columns on line " . join(", ", @wide) . " -- fold it at spaces, continuation lines unindented");
   } else {
     ok_("Recipe: DESCRIPTION fits in 80 columns");
+  }
+  (my $desc = $a->{value}) =~ s/^\s+|\s+$//g;
+  if ($desc ne "" && $desc !~ /\$\{?SUMMARY\}?/) {
+    if ($desc =~ /(?:[.!?]["'\)]?|https?:\/\/\S+)$/) {
+      ok_("Recipe: DESCRIPTION ends with punctuation");
+    } else {
+      warn_("DESCRIPTION does not end with a period -- write it as a full sentence");
+    }
   }
 }
 
