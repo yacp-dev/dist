@@ -148,7 +148,8 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
   delete remote branch, pull master in `$PORTS_DIR`, and delete the local
   branch unless it holds unpushed work ("Merging").
 - `scripts/format_build_requires.sh --dir DIR --file FILE` — rewrites
-  `BUILD_REQUIRES`, `PATCH_URI`, and `DOCS` into one entry per tab-indented line.
+  `BUILD_REQUIRES`, `PATCH_URI`, `CYGCMAKE_ARGS`, and `DOCS` into one entry
+  per tab-indented line.
 - `scripts/add_build_requires.sh --file F PKG ...` — adds packages to
   `BUILD_REQUIRES` in that form (sorted place in a sorted list, else the
   end; a new one after the LICENSE block). Use it for every addition
@@ -625,7 +626,9 @@ normally fine as they are):
   `CMAKE_Fortran_*`/`CMAKE_LEGACY_CYGWIN_WIN32` there aren't the
   recipe's). The same section says whether the source needs
   `-DCMAKE_POLICY_VERSION_MINIMUM:STRING=3.5` (a `cmake_minimum_required`
-  below 3.5) or the recipe's flag is no longer needed: add or drop it.
+  below 3.5) or the recipe's flag is no longer needed: add or drop it
+  (formatting `CYGCMAKE_ARGS` as a multiline, tab-indented list, as in
+  "Where things go in a recipe").
 - **configure options** (`== Recipe lint ==` flags
   `--enable-maintainer-mode`; look at the rest of `CYGCONF_ARGS`
   yourself) — drop `--enable-maintainer-mode`: it dates from packaging

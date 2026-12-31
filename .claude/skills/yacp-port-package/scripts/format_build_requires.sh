@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Rewrites a cygport file's BUILD_REQUIRES, PATCH_URI, and DOCS into yacp's
-# one-entry-per-line form, in place:
+# Rewrites a cygport file's BUILD_REQUIRES, PATCH_URI, CYGCMAKE_ARGS, and DOCS
+# into yacp's one-entry-per-line form, in place:
 #
 #   BUILD_REQUIRES="
 #   	pkg-a
@@ -9,6 +9,9 @@
 #   PATCH_URI="
 #   	https://example.org/a.patch
 #   	https://example.org/b.patch
+#   "
+#   CYGCMAKE_ARGS="
+#   	-DFOO:BOOL=ON
 #   "
 #   DOCS="
 #   	README.md
@@ -24,7 +27,7 @@
 # A general-purpose shell formatter (shfmt etc.) can't do this: the value
 # is a quoted string literal, whose contents a formatter never touches.
 #
-# Only a plain `NAME="..."` (NAME one of those three) starting at column 0 is rewritten.
+# Only a plain `NAME="..."` (NAME one of those four) starting at column 0 is rewritten.
 # A value with anything this script can't safely re-split -- a comment,
 # a backslash, another quote, a command substitution, or text after the
 # closing quote -- is left untouched (with a warning) rather than
@@ -59,7 +62,7 @@ trap 'rm -f "$tmp"' EXIT
 
 # Plain POSIX awk (no gawk extensions), so this also runs against a local
 # checkout on macOS for debugging.
-awk -v sq="'" -v names="BUILD_REQUIRES PATCH_URI DOCS" '
+awk -v sq="'" -v names="BUILD_REQUIRES PATCH_URI CYGCMAKE_ARGS DOCS" '
   function flush_raw(   i) {
     for (i = 1; i <= n; i++) print raw[i]
   }
@@ -114,8 +117,8 @@ awk -v sq="'" -v names="BUILD_REQUIRES PATCH_URI DOCS" '
 ' "$path" >"$tmp"
 
 if cmp -s "$path" "$tmp"; then
-  echo "BUILD_REQUIRES, PATCH_URI and DOCS in $cygport_file already one per line"
+  echo "BUILD_REQUIRES, PATCH_URI, CYGCMAKE_ARGS and DOCS in $cygport_file already one per line"
 else
   cat "$tmp" >"$path"
-  echo "Reformatted BUILD_REQUIRES, PATCH_URI and DOCS in $cygport_file to one per line"
+  echo "Reformatted BUILD_REQUIRES, PATCH_URI, CYGCMAKE_ARGS and DOCS in $cygport_file to one per line"
 fi
