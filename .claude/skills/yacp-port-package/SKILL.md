@@ -119,6 +119,9 @@ Helpers bundled with this skill (paths relative to this SKILL.md):
 - `scripts/adopt_debian_summary.sh --recipe F [--package P] [--dry-run]` —
   the same, adopting Debian's whole-package description when one fits
   (Step 1b, "SUMMARY").
+- `scripts/check_submodule_pins.sh --recipe F [--repo URL] [--ref TAG]` —
+  the submodule commits in `SRC_URI` against the ones the tag records
+  (Step 1b, "Submodules").
 - `scripts/unused_cmake_args.sh --recipe F --source DIR [--old-source DIR]`,
   `scripts/cmake_min_version.sh --recipe F --source DIR` — run by the
   preflight; usable on their own.
@@ -272,7 +275,8 @@ review on GitHub before anything is built (doc/spec.md 4.8):
    the skeleton to the new source, read from the scratchpad: `SRC_DIR`
    if the tarball's top directory isn't `${P}`, the build system's
    cygclass, `inherit` (with a literal `GIT_REV` when it inherits git,
-   as "Git HEAD" under Step 1b says), the runtime package named after upstream's
+   as "Git HEAD" under Step 1b says), git submodules as under "Where
+   things go in a recipe" (Step 4), the runtime package named after upstream's
    SOVERSION with its DLL pinned (`usr/bin/cyg*-N.dll`), only
    `*_CONTENTS` the install will actually produce, `BUILD_REQUIRES` for
    the `*-devel` libraries and non-default tools the build files need
@@ -468,6 +472,16 @@ normally fine as they are):
   fix for the new version (a renamed tag or tarball layout): fix
   `SRC_URI`/`GIT_TAG`/`SRC_DIR`, then go on with the rest by hand
   against that source.
+- **Submodules** — `== Submodules ==` compares each submodule archive in
+  `SRC_URI` with the commit the new tag records (a bump leaves the old
+  ones, which often still build). `STALE:` → put the recorded commit in
+  the recipe, in one commit, `<pkg>-<ver> (update submodule commits)`.
+  `not taken:` → nothing to do for one the build doesn't use (a system
+  library, an option that's off); one the new version added and the build
+  uses goes into `SRC_URI`. `check by hand:` → not a submodule: take the
+  commit or version from the build file that names it. A branch that
+  already existed gets no preflight: run
+  `scripts/check_submodule_pins.sh --recipe <cygport>`.
 - **Git HEAD** — a recipe that `inherit git`s with neither `GIT_REV` nor
   `GIT_TAG` builds whatever the branch's HEAD is whenever it is built,
   so its version names no particular source (when the pin below fails,
@@ -1577,6 +1591,23 @@ and in a recipe you've just bumped even if a run didn't complain:
   the URL as is (`.../archive/refs/tags/v${PV}.tar.gz`); the tarball name
   doesn't matter, since `SRC_DIR` is the extracted directory. Renames are
   for additional entries only (e.g. FetchContent sources above).
+- A source with git submodules (`.gitmodules`) the build needs, which
+  the tag's tarball leaves empty:
+  - By default, take the tag's tarball and add an archive of each needed
+    submodule to `SRC_URI`, at the commit the tag records, as a `*_REV`
+    variable with `#/<name>-<rev>.tar.gz`, and move it into place in
+    `src_unpack_hook` (libjxl in ports is a model). Leave out those the
+    build doesn't use. A nested submodule gets an entry of its own.
+    `scripts/check_submodule_pins.sh --recipe <cygport>` checks the
+    commits.
+  - Use `inherit git` instead when there are many submodules, or many of
+    them move with every release. cygport fetches only the direct ones
+    (`git submodule update` without `--recursive`), so it doesn't help
+    with nested ones. Don't set `GIT_BRANCH` beside `GIT_TAG` or
+    `GIT_REV`: cygport checks out the tag first, then the branch, and
+    only then `GIT_REV`, so `GIT_REV` would be ignored.
+  - Don't rewrite an existing recipe from one way to the other just for
+    uniformity.
 - Source and patch information at the top: `PATCH_URI` on the line right
   after `SRC_URI`, no blank line between them, then the blank line before
   `CATEGORY`. A cygclass that sets `SRC_URI` itself (`inherit git` and the

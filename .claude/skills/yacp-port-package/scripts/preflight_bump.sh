@@ -37,6 +37,9 @@
 #   2. The new version's source, from the bumped recipe's SRC_URI (or
 #      GIT_URI + GIT_TAG), unpacked into <work>/origsrc/ like cygport's
 #      prep does.
+#   2b. For a recipe that takes more archives than the first in SRC_URI,
+#      the submodule commits among them against the ones the new tag
+#      records (check_submodule_pins.sh): old ones often still build.
 #   3. The patches applied the way cygport's cygpatch does (-N, -p0..5,
 #      GNU patch): PATCH_URI in order in origsrc/<SRC_DIR>, then the tree
 #      copied to src/ and the .src.patch applied there. Each one is
@@ -343,6 +346,23 @@ if [[ -n "$source_ok" && ! -d "$work/origsrc/$SRC_DIR" ]]; then
   source_ok=""
 fi
 [[ -n "$source_ok" ]] && echo "S = origsrc/$SRC_DIR"
+
+# 2b. Submodule archives in SRC_URI, against the tag being built.
+set -f
+read -r -a uri_entries <<<"$SRC_URI"
+set +f
+if [[ " $inherits " != *" git "* && ${#uri_entries[@]} -gt 1 ]]; then
+  echo
+  echo "== Submodules =="
+  pins_rc=0
+  pins_out="$(bash "$here/check_submodule_pins.sh" --recipe "$cygport" 2>&1)" || pins_rc=$?
+  printf '%s\n' "${pins_out:-no submodules at the new tag}"
+  case "$pins_rc" in
+    0) ;;
+    1) echo "WARNING: a submodule commit is stale (above) -- update it in the recipe" ;;
+    *) echo "WARNING: couldn't check every submodule (above) -- check by hand" ;;
+  esac
+fi
 
 # The current version's source too, for the license texts the new one
 # adds, changes or drops (5.). Only the primary source; a --source URL
