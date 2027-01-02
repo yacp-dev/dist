@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport dbus gettext-devel libglib2.0-devel
+sdesc: "Frontend and Backend Libraries for the common printing dialog (utilities)"
+ldesc: "Frontend and backend libraries for the Common Print Dialog
+Backends (CPDB) project. They allow CPDB frontends (the print dialogs) and
+backends (the modules communicating with the different printing systems) to
+communicate with each other via D-Bus."
+skip:
+
+homepage: https://github.com/OpenPrinting/cpdb-libs
+license: MIT

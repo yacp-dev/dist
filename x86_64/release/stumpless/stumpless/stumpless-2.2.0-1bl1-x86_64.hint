@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C logging library built for high performance and a rich feature set (licensing & readmes)"
+ldesc: "C logging library built for high performance and a rich feature set"
+

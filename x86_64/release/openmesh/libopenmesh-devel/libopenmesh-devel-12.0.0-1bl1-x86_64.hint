@@ -1,0 +1,7 @@
+category: Libs
+requires: libopenmesh12 pkg-config
+sdesc: "A generic and efficient polygon mesh data structure (development)"
+ldesc: "OpenMesh is a generic and efficient data structure for representing
+and manipulating polygonal meshes."
+external-source: openmesh
+

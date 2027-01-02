@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "A C++ scheduling library using cron formatting. (licensing & readmes)"
+ldesc: "libcron is a C++ scheduling library using cron formatting."
+

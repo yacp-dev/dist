@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcurl4 libglib2.0_0 libsqlite3_0
+sdesc: "Music related metadata searchengine, both with commandline interface and C API (runtime)"
+ldesc: "Music related metadata searchengine, both with commandline interface and C API"
+external-source: glyr
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 librudeconfig3 librudesocket1 libstdc++6
+sdesc: "C++ interface for various shipping services like UPS (runtime)"
+ldesc: "C++ interface for various shipping services like UPS"
+external-source: rudeshipping
+

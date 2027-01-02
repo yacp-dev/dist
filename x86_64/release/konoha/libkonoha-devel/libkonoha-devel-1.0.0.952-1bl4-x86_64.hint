@@ -1,0 +1,6 @@
+category: Interpreters
+requires: libkonoha1.0 pkg-config
+sdesc: "Statically-typed scripting language for ubiquitous and dependable computing (development)"
+ldesc: "Statically-typed scripting language for ubiquitous and dependable computing"
+external-source: konoha
+

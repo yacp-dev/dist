@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Simple, lightweight C library for writing XMPP clients (licensing & readmes)"
+ldesc: "libstrophe is a lightweight XMPP client library written in C. It
+has minimal dependencies and is configurable for various environments."
+

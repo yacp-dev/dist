@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin librandomname0
+sdesc: "Random name generator (utilities)"
+ldesc: "randomname is a program (and library) that generates random names."
+

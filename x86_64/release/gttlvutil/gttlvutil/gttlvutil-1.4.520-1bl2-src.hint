@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport libssl-devel
+sdesc: "Utils for working with KSI type-length-value (TLV) encoded binary data"
+ldesc: "The gttlvutil is a collection of utils for working with the KSI
+type-length-value (TLV) encoded binary data. This encoding is used throughout
+the KSI infrastructure: for KSI signature, publications file and network
+communication."
+skip:
+
+homepage: https://github.com/guardtime/gttlvutil
+license: Apache-2.0

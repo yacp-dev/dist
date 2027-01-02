@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Relaxed Streaming JSON Parser C Library (licensing & readmes)"
+ldesc: "Relaxed Streaming JSON Parser C Library"
+skip:
+
+homepage: https://github.com/andrewrk/liblaxjson
+license: MIT

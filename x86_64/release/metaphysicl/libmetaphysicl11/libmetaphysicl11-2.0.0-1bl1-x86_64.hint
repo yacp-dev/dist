@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libstdc++6
+sdesc: "Metaprogramming and operator-overloaded classes for numerical simulations (runtime)"
+ldesc: "MetaPhysicL provides C++ template metaprogramming and
+operator-overloaded classes for numerical simulations, including automatic
+differentiation."
+external-source: metaphysicl
+

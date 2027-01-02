@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Simple metrics library for C++ programs (runtime)"
+ldesc: "Simple metrics library for C++ programs"
+external-source: medida
+

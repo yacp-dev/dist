@@ -1,0 +1,12 @@
+category: Devel
+build-depends: cygport clang libkokkos-devel libllvm-devel libpolly-devel python3 python312-tomli rapidjson-devel zlib-devel
+sdesc: "Modern interactive LLVM-based Fortran compiler"
+ldesc: "LFortran is a modern open-source interactive Fortran compiler
+built on top of LLVM. It can execute user's code interactively to allow
+exploratory work (much like Python, MATLAB or Julia) as well as compile to
+binaries with the goal to run user's code on modern architectures such as
+multi-core CPUs and GPUs."
+skip:
+
+homepage: https://lfortran.org/
+license: BSD-3-Clause AND Apache-2.0 WITH LLVM-exception AND MIT

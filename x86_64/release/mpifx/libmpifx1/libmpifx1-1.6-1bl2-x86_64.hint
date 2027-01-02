@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgfortran5 libopenmpifh40 libopenmpiusef08_40
+sdesc: "Modern Fortran wrappers around MPI routines (runtime)"
+ldesc: "The open source library MpiFx provides modern Fortran (Fortran 2003) wrappers
+around routines of the MPI library to make their use as simple as possible.
+Currently several data distribution routines are covered."
+external-source: mpifx
+

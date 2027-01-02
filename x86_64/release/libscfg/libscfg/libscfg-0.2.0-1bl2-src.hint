@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C library for a simple configuration file format (licensing & readmes)"
+ldesc: "C library for a simple configuration file format"
+skip:
+
+homepage: https://codeberg.org/emersion/libscfg
+license: MIT

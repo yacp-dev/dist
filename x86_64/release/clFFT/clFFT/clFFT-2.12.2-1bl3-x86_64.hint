@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libboost_program_options1.66 libclFFT2 libfftw3_3 libgcc1 libOpenCL1 libstdc++6
+sdesc: "Software library containing FFT functions written in OpenCL (licensing & readmes)"
+ldesc: "clFFT is a software library containing FFT functions written in
+OpenCL. In addition to GPU devices, the library also supports running on CPU
+devices to facilitate debugging and heterogeneous programming."
+

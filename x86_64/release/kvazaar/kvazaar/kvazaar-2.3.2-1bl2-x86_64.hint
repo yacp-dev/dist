@@ -1,0 +1,5 @@
+category: Video
+requires: cygwin libkvazaar7
+sdesc: "Open-source HEVC encoder (utilities)"
+ldesc: "Open-source HEVC encoder"
+

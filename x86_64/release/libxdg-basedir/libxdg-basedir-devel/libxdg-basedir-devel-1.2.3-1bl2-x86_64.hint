@@ -1,0 +1,6 @@
+category: Libs
+requires: libxdg-basedir1 pkg-config
+sdesc: "Implementation of the XDG Base Directory specifications (development)"
+ldesc: "Implementation of the XDG Base Directory specifications"
+external-source: libxdg-basedir
+

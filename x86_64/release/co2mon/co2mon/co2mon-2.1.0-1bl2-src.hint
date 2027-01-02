@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libhidapi-devel
+sdesc: "CLI for MasterKit CO2 Monitor (licensing & readmes)"
+ldesc: "CLI for MasterKit CO2 Monitor"
+skip:
+
+homepage: https://github.com/dmage/co2mon
+license: GPL-3.0-or-later

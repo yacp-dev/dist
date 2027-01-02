@@ -1,0 +1,5 @@
+category: Video
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Reference encoder and decoder for SMPTE ST 2042-1 VC-2 Video Compression"
+ldesc: "Reference encoder and decoder for SMPTE ST 2042-1 VC-2 Video Compression"
+

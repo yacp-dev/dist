@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libhidapi0 libmcrypt4
+sdesc: "C library for accessing the emotiv epoc headset (runtime)"
+ldesc: "C library for accessing the emotiv epoc headset"
+external-source: emokit-c
+

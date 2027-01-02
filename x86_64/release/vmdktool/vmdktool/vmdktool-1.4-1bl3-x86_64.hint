@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin zlib0
+sdesc: "Convert VMDK files to/from raw disk images"
+ldesc: "vmdktool converts raw filesystems to VMDK files and vice versa."
+

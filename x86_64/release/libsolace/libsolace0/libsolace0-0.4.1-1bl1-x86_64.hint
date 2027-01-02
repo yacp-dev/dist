@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Modern C++ framework for critical systems (runtime)"
+ldesc: "libSolace is a C++17 library of building blocks for efficient,
+reliable, mission-critical applications. It provides explicit memory
+management primitives and never spawns threads or allocates memory after
+initialization."
+external-source: libsolace
+

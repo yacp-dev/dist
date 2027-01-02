@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Lossless True Audio codec C++ library (licensing & readmes)"
+ldesc: "Lossless True Audio codec C++ library"
+

@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport libbsd-devel
+sdesc: "DocBook to mdoc converter"
+ldesc: "DocBook to mdoc converter"
+skip:
+
+homepage: https://mandoc.bsd.lv/docbook2mdoc/
+license: ISC

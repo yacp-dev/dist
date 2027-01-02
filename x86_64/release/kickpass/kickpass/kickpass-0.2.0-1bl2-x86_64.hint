@@ -1,0 +1,7 @@
+category: Security
+requires: cygwin libbsd0 libevent2.1_7 libkickpass0 libsodium26 libX11_6
+sdesc: "Stupid simple password safe (utilities)"
+ldesc: "Kickpass is a stupid simple password safe. It keep each password in
+a specific safe, protected with modern cryptography. Its main user interface is
+command line."
+

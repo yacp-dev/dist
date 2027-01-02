@@ -1,0 +1,6 @@
+category: Security
+requires: libtspi1 pkg-config
+sdesc: "TCG Software Stack implementation (development)"
+ldesc: "TCG Software Stack implementation"
+external-source: trousers
+

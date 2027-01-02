@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libboost_regex1.66 libgcc1 libstdc++6
+sdesc: "XML Schema Datatypes (XSD) library for C++14 (runtime)"
+ldesc: "libxsd++ is an XML Schema Datatypes (XSD) library for C++14."
+external-source: libxsd++
+

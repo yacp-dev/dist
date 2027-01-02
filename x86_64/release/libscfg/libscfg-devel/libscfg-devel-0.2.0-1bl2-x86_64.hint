@@ -1,0 +1,6 @@
+category: Libs
+requires: libscfg2 pkg-config
+sdesc: "C library for a simple configuration file format (development)"
+ldesc: "C library for a simple configuration file format"
+external-source: libscfg
+

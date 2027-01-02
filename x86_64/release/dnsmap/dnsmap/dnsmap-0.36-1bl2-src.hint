@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport 
+sdesc: "Scan for subdomains using bruteforcing techniques"
+ldesc: "Scan for subdomains using bruteforcing techniques"
+skip:
+
+homepage: https://github.com/resurrecting-open-source-projects/dnsmap
+license: GPL-2.0-or-later

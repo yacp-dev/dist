@@ -1,0 +1,12 @@
+category: Science
+requires: cygwin libapophenia2 libgsl19
+sdesc: "C library for statistical and scientific computing (utilities)"
+ldesc: "Apophenia is an open statistical library for working with data sets
+and statistical or simulation models. It provides functions on the same level
+as those of the typical stats package (such as OLS, probit, or singular value
+decomposition) but gives the user more flexibility to be creative in
+model-building. Being in C, it is often an order of magnitude faster when
+searching for optima or running MCMC chains. The core functions are written
+in C, but experience has shown them to be easy to bind to
+Python/Julia/Perl/Ruby/&c."
+

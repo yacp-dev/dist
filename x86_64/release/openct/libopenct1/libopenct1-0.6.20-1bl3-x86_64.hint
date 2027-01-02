@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Drivers for several smart card readers (runtime)"
+ldesc: "Drivers for several smart card readers"
+external-source: openct
+

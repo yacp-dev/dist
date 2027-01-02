@@ -1,0 +1,8 @@
+category: Libs
+requires: libX11-devel libXcm0 pkg-config xorgproto
+sdesc: "Reference implementation of the X Color Management specification (development)"
+ldesc: "The libXcm library contains the a reference implementation of the X
+Color Management specification. The X Color Management specification allows to
+attach colour regions to X windows to communicate with colour servers."
+external-source: libxcm
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gettext-devel libiconv-devel
+sdesc: "Html and css APIs for C++ (utilities)"
+ldesc: "htmlcxx is a simple non-validating css1 and html parser for C++."
+skip:
+
+homepage: https://sourceforge.net/projects/htmlcxx/
+license: LGPL-2.0-only AND GPL-2.0-only AND Apache-2.0

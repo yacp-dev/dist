@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin libsqlite3_0
+sdesc: "Open source, cross platform transliterator for Indian languages (runtime)"
+ldesc: "libvarnam is a cross platform, self learning, open source library
+which support transliteration and reverse transliteration for Indian
+languages. At the core is a C shared library providing algorithms and patterns
+for transliteration. libvarnam has a simple learning module built-in which can
+learn words to improve the transliteration experience."
+external-source: libvarnam
+

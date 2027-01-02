@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libottery0 libtweetnacl0
+sdesc: "Asynchronous DNS resolver (runtime)"
+ldesc: "Asynchronous pluggable DNS resolver with many features."
+external-source: librdns
+

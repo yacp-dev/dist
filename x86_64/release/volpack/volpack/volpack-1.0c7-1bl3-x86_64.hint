@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libvolpack1
+sdesc: "Volume rendering library (utilities)"
+ldesc: "VolPack is a portable library of fast volume rendering
+algorithms that produce high-quality images."
+

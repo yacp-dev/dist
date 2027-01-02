@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Check trees for compatibility with defined Clans"
+ldesc: "Check trees for compatibility with defined Clans"
+skip:
+
+homepage: https://github.com/ChrisCreevey/clan_check
+license: GPL-3.0-or-later

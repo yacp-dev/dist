@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Satellite orbit prediction library (runtime)"
+ldesc: "Satellite orbit prediction library"
+external-source: libpredict
+

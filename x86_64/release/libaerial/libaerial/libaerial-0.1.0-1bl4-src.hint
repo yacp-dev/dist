@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport gnome-common gobject-introspection libalac-devel libglib2.0-devel libgstinterfaces1.0-devel libgstreamer1.0-devel libnettle-devel vala
+sdesc: "Client library for AirPlay v2 audio (utilities)"
+ldesc: "libaerial is a library for sending audio data over Apple AirPlay
+protocol, to be played on a remote device. It solves a longstanding problem of
+there being no good, UDP, audio AirPlay client code suitable for use in
+languages commonly used for audio manipulation (such as C)."
+skip:
+
+homepage: https://github.com/agrif/libaerial
+license: LGPL-2.0-or-later AND Apache-2.0

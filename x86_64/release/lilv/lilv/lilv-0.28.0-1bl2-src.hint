@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libserd0-devel libsndfile-devel libsord0-devel libsratom0-devel libzix0-devel lv2-devel python3-devel
+sdesc: "LV2 host library (licensing & readmes)"
+ldesc: "Lilv is a C library to make the use of LV2 plugins as simple as
+possible for applications."
+skip:
+
+homepage: https://github.com/lv2/lilv
+license: ISC

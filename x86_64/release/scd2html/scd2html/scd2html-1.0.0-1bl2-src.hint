@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport re2c scdoc
+sdesc: "Convert scdoc files to HTML5"
+ldesc: "Convert scdoc files to HTML5"
+skip:
+
+homepage: https://git.sr.ht/~bitfehler/scd2html
+license: MIT

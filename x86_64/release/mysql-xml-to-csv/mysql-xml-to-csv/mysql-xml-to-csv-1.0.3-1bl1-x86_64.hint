@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libexpat1
+sdesc: "Convert MySQL XML output to CSV"
+ldesc: "mysql-xml-to-csv converts MySQL XML query results (i.e., produced
+using the mysql(1) command when given the --xml flag) into a CSV file."
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libglib2.0-devel libssl-devel
+sdesc: "Library for the Yahoo! Messenger Protocol (licensing & readmes)"
+ldesc: "libyahoo2 is a C library interface to the new Yahoo! Messenger
+protocol. It supports major features of the protocol."
+skip:
+
+homepage: https://sourceforge.net/projects/libyahoo2/
+license: GPL-2.0-or-later AND BSD-2-Clause AND Zlib

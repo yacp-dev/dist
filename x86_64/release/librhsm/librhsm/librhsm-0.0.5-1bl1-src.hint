@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libglib2.0-devel libjson-glib1.0-devel libssl-devel
+sdesc: "Red Hat Subscription Manager library (licensing & readmes)"
+ldesc: "Red Hat Subscription Manager library"
+skip:
+
+homepage: https://github.com/rpm-software-management/librhsm
+license: LGPL-2.1-or-later

@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "Library Transceiver (runtime)"
+ldesc: "This library provide an application-independent API to get/set
+information from/to a transceiver compliant with the SFF Committee
+specifications."
+external-source: libtcv
+

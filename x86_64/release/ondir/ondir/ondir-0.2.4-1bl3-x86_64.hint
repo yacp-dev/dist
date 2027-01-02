@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin
+sdesc: "Automatic script execution"
+ldesc: "On Dir is a program that automatically executes scripts as you
+traverse directories at a terminal."
+

@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Completely new interface to TinyXML (runtime)"
+ldesc: "TiCPP is short for the official name TinyXML++. It is a completely
+new interface to TinyXML that uses MANY of the C++ strengths. Templates,
+exceptions, and much better error handling."
+external-source: ticpp
+

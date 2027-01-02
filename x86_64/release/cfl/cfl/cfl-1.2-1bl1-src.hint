@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libgdsl-devel
+sdesc: "Configuration File Library (licensing & readmes)"
+ldesc: "The Configuration File Library (CFL) is a collection of routines
+for manipulating configuration files. It is a portable library fully written
+from scratch in pure ANSI C. It is designed to offer for C programmers common
+routines for manipulating configuration text files."
+skip:
+
+homepage: https://github.com/ndarnis/cfl
+license: GPL-2.0-or-later

@@ -1,0 +1,7 @@
+category: Utils
+requires: libcurl-devel libgpgme-devel libslapt0 libssl-devel pkg-config zlib-devel
+sdesc: "APT like system for Slackware package management (development)"
+ldesc: "slapt-get tries to emulate Debian's apt-get as closely as
+possible."
+external-source: slapt-get
+

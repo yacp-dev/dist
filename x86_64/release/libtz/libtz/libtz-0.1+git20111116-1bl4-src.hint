@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check gettext-devel
+sdesc: "Timezone handling for C (licensing & readmes)"
+ldesc: "Library for handling time in different timezones. Based on Arthur
+David Olson tzcode."
+skip:
+
+homepage: https://github.com/nullie/libtz
+license: LicenseRef-Public-Domain

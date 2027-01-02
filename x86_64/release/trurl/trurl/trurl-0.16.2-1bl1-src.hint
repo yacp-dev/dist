@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport libcurl-devel
+sdesc: "Command line tool for URL parsing and manipulation"
+ldesc: "Command line tool for URL parsing and manipulation"
+skip:
+
+homepage: https://github.com/curl/trurl
+license: curl

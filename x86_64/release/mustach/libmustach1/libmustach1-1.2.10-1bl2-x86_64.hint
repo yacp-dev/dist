@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcjson1 libjansson4 libjson-c5
+sdesc: "C implementation of mustache templating (runtime)"
+ldesc: "C implementation of mustache templating"
+external-source: mustach
+

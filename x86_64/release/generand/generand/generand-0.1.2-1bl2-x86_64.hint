@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin
+sdesc: "Generate random genomic data in FASTA/FASTQ, SAM, or VCF format"
+ldesc: "Generate random genomic data in FASTA/FASTQ, SAM, or VCF format"
+

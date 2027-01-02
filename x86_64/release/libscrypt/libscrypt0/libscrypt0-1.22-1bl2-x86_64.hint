@@ -1,0 +1,6 @@
+category: Security
+requires: cygwin
+sdesc: "Replacement for bcrypt (runtime)"
+ldesc: "Linux scrypt shared library"
+external-source: libscrypt
+

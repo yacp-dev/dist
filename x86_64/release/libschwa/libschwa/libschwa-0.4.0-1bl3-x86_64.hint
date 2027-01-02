@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libschwa4 libstdc++6 libtcmalloc4
+sdesc: "Schwa Lab core C++ library and tools (utilities)"
+ldesc: "Schwa Lab core NLP tools, including the C++ implementation of
+docrep and the docrep command-line tools."
+

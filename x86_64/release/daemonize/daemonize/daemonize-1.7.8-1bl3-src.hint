@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Command line utility to run a program as a Unix daemon"
+ldesc: "Command line utility to run a program as a Unix daemon"
+skip:
+
+homepage: https://software.clapper.org/daemonize/
+license: BSD-3-Clause

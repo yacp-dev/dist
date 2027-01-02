@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libboost_signals1.66 libgcc1 libstdc++6 libtpproto2 libtprl1
+sdesc: "Administration client for servers supporting the configuration protocol"
+ldesc: "Administration client for servers supporting the configuration protocol"
+

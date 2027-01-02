@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libcircle-devel openmpi
+sdesc: "Distributed and decentralized filesystem treewalk function (licensing & readmes)"
+ldesc: "A distributed and decentralized filesystem treewalk function,
+similiar to the interface of linux's ftw(3). libdftw automatically and
+dynamically balances the treewalk workload across many nodes in a large
+distributed system."
+skip:
+
+homepage: https://github.com/hpc/libdftw
+license: BSD-3-Clause

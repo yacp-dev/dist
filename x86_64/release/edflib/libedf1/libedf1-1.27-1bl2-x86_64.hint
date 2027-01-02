@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Programming library for C/C++ to read/write EDF+/BDF+ files (runtime)"
+ldesc: "EDFlib is a programming library for C/C++ to read/write EDF+/BDF+
+files. (It also reads old-type EDF/BDF files.)"
+external-source: edflib
+

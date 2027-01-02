@@ -1,0 +1,8 @@
+category: Python
+build-depends: cygport python312-pip python312-setuptools python312-wheel
+sdesc: "ROS package library"
+ldesc: "Library for retrieving information about ROS packages and stacks."
+skip:
+
+homepage: https://pypi.org/project/rospkg
+license: BSD-3-Clause

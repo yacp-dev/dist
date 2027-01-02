@@ -1,0 +1,6 @@
+category: Libs
+requires: libgawron0 pkg-config
+sdesc: "Inflection aware translation library (development)"
+ldesc: "Inflection aware translation library"
+external-source: libgawron
+

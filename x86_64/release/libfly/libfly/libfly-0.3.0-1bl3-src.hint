@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple parallel for and parallel tasks execution library (licensing & readmes)"
+ldesc: "libfly is a C library which strive to be simple way of doing
+parallel tasks."
+skip:
+
+homepage: https://github.com/KostadinAtanasov/libfly
+license: LGPL-2.1-or-later

@@ -1,0 +1,8 @@
+category: Archive
+build-depends: cygport 
+sdesc: "Crack legacy zip encryption with Biham and Kocher's known plaintext attack"
+ldesc: "Crack legacy zip encryption with Biham and Kocher's known plaintext attack"
+skip:
+
+homepage: https://github.com/kimci86/bkcrack
+license: Zlib

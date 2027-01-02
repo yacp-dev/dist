@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libMeshb8
+sdesc: "Library to handle the *.meshb file format (utilities)"
+ldesc: "The Gamma Mesh Format (GMF) and the associated library libMeshb provide
+programers of simulation and meshing software with an easy way to store their
+meshes and physical solutions."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libicuid1 pkg-config
+sdesc: "Modern library that provides a C interface for the CPUID opcode (development)"
+ldesc: "Modern library that provides a C interface for the CPUID opcode"
+external-source: libicuid
+

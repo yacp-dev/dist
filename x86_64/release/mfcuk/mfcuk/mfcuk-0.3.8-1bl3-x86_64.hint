@@ -1,0 +1,5 @@
+category: Net
+requires: cygwin libnfc5
+sdesc: "MiFare Classic Universal toolKit"
+ldesc: "MiFare Classic Universal toolKit"
+

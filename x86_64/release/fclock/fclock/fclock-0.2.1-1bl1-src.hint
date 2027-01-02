@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport cargo
+sdesc: "Rude Pebble-style word clock TUI"
+ldesc: "fclock is a rude Pebble-style word clock TUI written in Rust."
+skip:
+
+homepage: https://github.com/cesarferreira/fclock
+license: MIT

@@ -1,0 +1,6 @@
+category: Libs
+requires: libcongen0 pkg-config
+sdesc: "Constants generator for tidal constituents (development)"
+ldesc: "Constants generator for tidal constituents"
+external-source: congen
+

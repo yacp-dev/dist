@@ -1,0 +1,6 @@
+category: Libs
+requires: libgpmf-parser2 pkg-config
+sdesc: "Parser for GPMF™ formatted telemetry data used within GoPro® cameras (development)"
+ldesc: "Parser for GPMF™ formatted telemetry data used within GoPro® cameras"
+external-source: gpmf-parser
+

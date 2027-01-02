@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libboost_program_options1.66 libboost_system1.66 libgcc1 libmariadb3 libssl3 libstdc++6
+sdesc: "Unidentifiable mechanism that helps you bypass GFW"
+ldesc: "Unidentifiable mechanism that helps you bypass GFW"
+

@@ -1,0 +1,13 @@
+category: Audio
+build-depends: cygport libogg-devel pkg-config
+sdesc: "Library for reading and writing Ogg skeleton data (licensing & readmes)"
+ldesc: "Ogg Skeleton provides structuring information for multitrack Ogg
+files. It is compatible with Ogg Theora and provides extra clues for
+synchronization and content negotiation such as language selection. Skeleton
+bitstream version 3.2 or above specifies an indexing method for Ogg segments.
+The index headers of the skeleton bitstream provide an index of periodic
+keyframes for every content stream in an Ogg segment."
+skip:
+
+homepage: https://gitlab.xiph.org/xiph/libskeleton
+license: BSD-3-Clause

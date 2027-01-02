@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcjson-devel libjansson-devel libjson-c-devel
+sdesc: "C implementation of mustache templating (utilities)"
+ldesc: "C implementation of mustache templating"
+skip:
+
+homepage: https://gitlab.com/jobol/mustach
+license: 0BSD

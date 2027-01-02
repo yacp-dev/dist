@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport cppunit libgnutls-devel libgsasl-devel libicu-devel
+sdesc: "MIME and Mail Library for C++ (licensing & readmes)"
+ldesc: "VMime is a powerful C++ class library for working with RFC-822 and
+MIME messages and Internet messaging services like IMAP, POP or SMTP."
+skip:
+
+homepage: https://www.vmime.org/
+license: GPL-3.0-or-later

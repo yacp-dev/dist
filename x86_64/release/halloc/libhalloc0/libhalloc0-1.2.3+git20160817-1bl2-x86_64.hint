@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "Hierarchical Allocator for C (runtime)"
+ldesc: "Hierarchical memory allocation interface - an extension to standard
+malloc/free interface that simplifies tasks  of memory disposal in cases
+whenallocated structures exhibit hierarchical properties."
+external-source: halloc
+

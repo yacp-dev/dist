@@ -1,0 +1,9 @@
+category: Libs
+requires: libfdzipstream2 pkg-config zlib-devel
+sdesc: "Create ZIP archives in streaming fashion with simple, embeddable C code (development)"
+ldesc: "Create ZIP archives in streaming fashion, writing to a file
+descriptor. The output stream (file descriptor) does not need to be seekable
+and can be a pipe or a network socket. The entire archive contents does not
+need to be in memory at once."
+external-source: fdzipstream
+

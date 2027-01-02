@@ -1,0 +1,7 @@
+category: Audio
+requires: cygwin
+sdesc: "Small library for manipulating Ogg streams in memory (runtime)"
+ldesc: "Rogg is a small library I wrote for manipulating Ogg
+streams in memory."
+external-source: rogg
+

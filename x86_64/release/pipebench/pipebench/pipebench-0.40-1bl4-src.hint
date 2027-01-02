@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Measures the speed of STDIN/STDOUT communication"
+ldesc: "Measures the speed of a pipe, by sitting in the middle passing the
+data along to the next process."
+skip:
+
+homepage: https://www.habets.pp.se/synscan/programs_pipebench.html
+license: GPL-2.0-or-later

@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libbambamc0 zlib0
+sdesc: "Aligns DNA sequencing reads with a reference genome"
+ldesc: "Aligns DNA sequencing reads with a reference genome"
+

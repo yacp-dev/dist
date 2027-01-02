@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libglib2.0_0 libncursesw10
+sdesc: "Terminal emulator library (runtime)"
+ldesc: "Based on ROTE, libvterm is a terminal emulator library which
+attempts to mimic both VT100 and rxvt capabilities. Although the natural
+display apparatus is curses, the API is simple enough to grow and adopt other
+mechanisms."
+external-source: libvterm-tragicwarrior
+

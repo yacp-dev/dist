@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Free LDL factorisation routine (licensing & readmes)"
+ldesc: "A free LDL factorisation routine for quasi-definite linear
+systems: Ax=b"
+

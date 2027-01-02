@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1
+sdesc: "Rude Pebble-style word clock TUI"
+ldesc: "fclock is a rude Pebble-style word clock TUI written in Rust."
+

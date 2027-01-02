@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libpng16 zlib0
+sdesc: "PDF library extracted from TeX's dvipdfmx (runtime)"
+ldesc: "PDF library extracted from TeX's dvipdfmx"
+external-source: libtexpdf
+

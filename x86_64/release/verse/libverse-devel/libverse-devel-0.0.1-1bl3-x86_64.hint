@@ -1,0 +1,6 @@
+category: Net
+requires: libverse0.0.1 pkg-config
+sdesc: "Network protocol for real-time sharing between graphical applications (development)"
+ldesc: "Network protocol for real-time sharing between graphical applications"
+external-source: verse
+

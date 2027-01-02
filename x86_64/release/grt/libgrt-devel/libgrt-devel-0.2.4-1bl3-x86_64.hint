@@ -1,0 +1,8 @@
+category: Libs
+requires: libgrt0 pkg-config
+sdesc: "Gesture Recognition Toolkit for real-time machine learning (development)"
+ldesc: "The Gesture Recognition Toolkit (GRT) is a cross-platform,
+open-source, C++ machine learning library designed for real-time gesture
+recognition."
+external-source: grt
+

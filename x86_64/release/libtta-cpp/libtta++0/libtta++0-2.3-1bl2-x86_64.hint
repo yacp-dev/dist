@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libstdc++6
+sdesc: "Lossless True Audio codec C++ library (runtime)"
+ldesc: "Lossless True Audio codec C++ library"
+external-source: libtta-cpp
+

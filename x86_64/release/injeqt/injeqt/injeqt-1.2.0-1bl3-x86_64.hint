@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Dependency injection framework for Qt5 (licensing & readmes)"
+ldesc: "Dependency injection is an implementation of inverse of control
+and can be used to increase program modularity and extendability. In general it
+also results in more testable source code."
+

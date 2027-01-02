@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++ library that is used to generate coherent noise (licensing & readmes)"
+ldesc: "2D adaption and extension of libnoise by Jason Bevins, a C++ library that is
+used to generate coherent noise."
+

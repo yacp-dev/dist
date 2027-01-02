@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgcc1 libgomp1 libMUSCLE3.7_1 libstdc++6
+sdesc: "Multiple alignment program of protein sequences (utilities)"
+ldesc: "Refactorization of the popular MUSCLE v3.6 alignment software into a
+development library"
+

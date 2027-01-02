@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Implementation of the Kanade-Lucas-Tomasi feature tracker (licensing & readmes)"
+ldesc: "KLT is an implementation, in the C programming language, of a
+feature tracker for the computer vision community. The source code is in the
+public domain, available for both commercial and non-commercial use."
+

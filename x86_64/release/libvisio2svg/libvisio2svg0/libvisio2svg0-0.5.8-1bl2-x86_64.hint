@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libemf2svg1 libgcc1 librevenge0.0_0 libstdc++6 libvisio0.1_1 libwmf027 libxml2_2
+sdesc: "Library/Tools to convert Microsoft (MS) Visio documents (VSS and VSD) to SVG (runtime)"
+ldesc: "Library/Utilities to convert Microsoft (MS) Visio Documents and
+Stencils (VSS and VSD) to SVG."
+external-source: libvisio2svg
+

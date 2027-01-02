@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libboost-devel libiconv-devel
+sdesc: "Library for Shogi playing programs (licensing & readmes)"
+ldesc: "OpenShogiLib (OSL) provides following features of Shogi playing programs,
+especially for Shogi programming study."
+skip:
+
+homepage: https://gps.tanaka.ecc.u-tokyo.ac.jp/gpsshogi/
+license: BSD-2-Clause

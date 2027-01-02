@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gtk-doc libcairo-devel libcroco0.6-devel libglib2.0-devel libgtk2.0-devel librsvg2-devel libsoup2.4-devel
+sdesc: "CSS library with optional cairo and gtk support (utilities)"
+ldesc: "CSS library with optional cairo and gtk support"
+skip:
+
+homepage: https://gitlab.freedesktop.org/archived-projects/ccss
+license: LGPL-2.1-or-later

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport bison cppunit flex libcurl-devel libtirpc-devel libuuid-devel libxml2-devel
+sdesc: "Implementation of DAP 2.0 and DAP4.0 (utilities)"
+ldesc: "A C++ SDK which contains an implementation of DAP 2.0 and DAP4.0."
+skip:
+
+homepage: https://www.opendap.org/software/
+license: LGPL-2.1-or-later

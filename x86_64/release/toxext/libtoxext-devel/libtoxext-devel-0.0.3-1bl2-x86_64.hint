@@ -1,0 +1,6 @@
+category: Libs
+requires: libtoxcore-devel libtoxext0 pkg-config
+sdesc: "Extension library for tox (development)"
+ldesc: "Extension library for tox"
+external-source: toxext
+

@@ -1,0 +1,5 @@
+category: Games
+requires: cygwin libgdk_pixbuf2.0_0 libGL1 libGLEW2.1 libglib2.0_0 libglut3 libgtk2.0_0 libgtkglext1.0_0 libmini18n1 libopenal1 libSDL2_2.0_0 zlib0
+sdesc: "Portable Sega Saturn emulator"
+ldesc: "Yabause is a portable Sega Saturn emulator."
+

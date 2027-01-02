@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for Tinkerforge's C/C++ bindings (licensing & readmes)"
+ldesc: "This project offers a shared library for Tinkerforge's C/C++
+bindings"
+skip:
+
+homepage: https://github.com/bbilger/libtinkerforge
+license: LGPL-2.1-or-later

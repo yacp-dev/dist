@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Tiny HTTP parser (licensing & readmes)"
+ldesc: "PicoHTTPParser is a tiny, primitive, fast HTTP request/response
+parser."
+

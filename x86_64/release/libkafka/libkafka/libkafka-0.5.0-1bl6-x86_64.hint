@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++ client library for Apache Kafka v0.8+ (licensing & readmes)"
+ldesc: "A C++ client library for Apache Kafka v0.8+. Also includes C API. With a
+full unit test suite."
+

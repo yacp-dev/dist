@@ -1,0 +1,8 @@
+category: Interpreters
+build-depends: cygport libgc-devel libpcre-devel
+sdesc: "Simple ECMAScript Engine (utilities)"
+ldesc: "A full JavaScript interpreter and runtime library in C."
+skip:
+
+homepage: https://adaptive-enterprises.com/~d/software/see/
+license: BSD-3-Clause

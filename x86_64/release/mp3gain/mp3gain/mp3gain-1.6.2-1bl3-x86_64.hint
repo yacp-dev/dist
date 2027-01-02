@@ -1,0 +1,6 @@
+category: Audio
+requires: cygwin libmpg123_0
+sdesc: "Analyzes and adjusts mp3 files so that they have the same volume"
+ldesc: "Tired of reaching for your volume knob every time your mp3 player
+changes to a new song?"
+

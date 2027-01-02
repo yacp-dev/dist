@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check libcurve25519-donna-devel libprotobuf-c-devel libssl-devel
+sdesc: "Signal Protocol C Library (licensing & readmes)"
+ldesc: "This is a ratcheting forward secrecy protocol that works in
+synchronous and asynchronous messaging environments."
+skip:
+
+homepage: https://github.com/signalapp/libsignal-protocol-c
+license: GPL-3.0-or-later AND ISC

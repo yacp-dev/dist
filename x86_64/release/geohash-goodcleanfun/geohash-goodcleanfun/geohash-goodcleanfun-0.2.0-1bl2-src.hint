@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport greatest
+sdesc: "Geohash implementation in C with neighors and tile bounds (licensing & readmes)"
+ldesc: "Geohash implementation in C with neighors and tile bounds"
+skip:
+
+homepage: https://github.com/goodcleanfun/geohash
+license: MIT

@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libintl8
+sdesc: "Generate rotational obfuscations"
+ldesc: "Generate rotational obfuscations"
+

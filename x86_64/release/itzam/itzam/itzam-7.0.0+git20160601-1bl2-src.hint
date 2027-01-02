@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Deliberately Portable Embedded Database Engine (utilities)"
+ldesc: "Itzam/C is a deliberately portable and concise C library for creating and
+manipulating keyed-access database files containing variable-length, random
+access records. Information is referenced by a user-defined key value; indexes
+may be combined with or remain separate from data."
+skip:
+
+homepage: https://github.com/scottrobertladd/itzam
+license: BSD-2-Clause

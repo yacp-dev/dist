@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Credid client API implementation (licensing & readmes)"
+ldesc: "Credid client API implementation"
+

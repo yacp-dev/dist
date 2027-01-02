@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libpcre-devel
+sdesc: "C++ wrapper-class for the great library PCRE (licensing & readmes)"
+ldesc: "PCRE++ is a C++ wrapper-class for the great library PCRE."
+skip:
+
+homepage: https://www.daemon.de/projects/archive/
+license: LGPL-2.1-or-later

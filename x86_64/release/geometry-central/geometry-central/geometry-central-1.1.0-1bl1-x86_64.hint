@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Applied 3D geometry in C++, with a focus on surface meshes (licensing & readmes)"
+ldesc: "Geometry-central is a modern C++ library of data structures and algorithms for
+geometry processing, with a particular focus on surface meshes."
+

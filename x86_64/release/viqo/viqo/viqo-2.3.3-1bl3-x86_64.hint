@@ -1,0 +1,5 @@
+category: Net
+requires: cygwin libgcc1 libQt5Core5 libQt5Gui5 libQt5Sql5 libssl1.0 libstdc++6
+sdesc: "Nico Nama Comment Viewer"
+ldesc: "Viqo is a cross-platform Nico Nama comment viewer."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libsequence20 pkg-config
+sdesc: "C++ class library for evolutionary genetic analysis (development)"
+ldesc: "C++ class library for evolutionary genetic analysis"
+external-source: libsequence
+

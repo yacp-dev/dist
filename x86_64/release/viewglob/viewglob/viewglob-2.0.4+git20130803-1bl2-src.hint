@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libgdk_pixbuf2.0-devel libglib2.0-devel libgtk2.0-devel libpango1.0-devel libX11-devel
+sdesc: "Filesystem visualization add-on for Bash and Zsh"
+ldesc: "It's a filesystem visualization add-on for Bash and Zsh... sort-of.
+The idea is simple but hard to describe simply."
+skip:
+
+homepage: https://github.com/sjbach/viewglob
+license: GPL-2.0-or-later AND BSD-3-Clause AND MIT

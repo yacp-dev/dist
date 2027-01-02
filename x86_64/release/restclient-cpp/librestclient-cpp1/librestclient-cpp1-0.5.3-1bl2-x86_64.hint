@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcurl4 libgcc1 libstdc++6
+sdesc: "C++ client for making HTTP/REST requests (runtime)"
+ldesc: "This is a simple REST client for C++. It wraps libcurl for HTTP
+requests."
+external-source: restclient-cpp
+

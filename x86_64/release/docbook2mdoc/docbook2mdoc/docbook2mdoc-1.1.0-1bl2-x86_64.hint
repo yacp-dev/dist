@@ -1,0 +1,5 @@
+category: Text
+requires: cygwin libbsd0
+sdesc: "DocBook to mdoc converter"
+ldesc: "DocBook to mdoc converter"
+

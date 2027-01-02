@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel libcurl-devel
+sdesc: "C++ library for communicating with Apache CouchDB (licensing & readmes)"
+ldesc: "C++ library for communicating with Apache CouchDB"
+skip:
+
+homepage: https://code.google.com/archive/p/couchdbpp/
+license: Apache-2.0

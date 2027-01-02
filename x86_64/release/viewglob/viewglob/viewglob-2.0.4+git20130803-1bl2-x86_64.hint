@@ -1,0 +1,6 @@
+category: Utils
+requires: bash cygwin libgdk_pixbuf2.0_0 libglib2.0_0 libgtk2.0_0 libpango1.0_0 libX11_6
+sdesc: "Filesystem visualization add-on for Bash and Zsh"
+ldesc: "It's a filesystem visualization add-on for Bash and Zsh... sort-of.
+The idea is simple but hard to describe simply."
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libargp-devel libemf2svg-devel librevenge0.0-devel libvisio0.1-devel libwmf-devel libxml2-devel
+sdesc: "Library/Tools to convert Microsoft (MS) Visio documents (VSS and VSD) to SVG (utilities)"
+ldesc: "Library/Utilities to convert Microsoft (MS) Visio Documents and
+Stencils (VSS and VSD) to SVG."
+skip:
+
+homepage: https://github.com/kakwa/libvisio2svg
+license: GPL-2.0-or-later

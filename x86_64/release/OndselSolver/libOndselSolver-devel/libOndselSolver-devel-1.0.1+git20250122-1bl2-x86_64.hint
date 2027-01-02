@@ -1,0 +1,6 @@
+category: Libs
+requires: libOndselSolver1 pkg-config
+sdesc: "Assembly Constraints and Multibody Dynamics code (development)"
+ldesc: "Assembly Constraints and Multibody Dynamics code"
+external-source: OndselSolver
+

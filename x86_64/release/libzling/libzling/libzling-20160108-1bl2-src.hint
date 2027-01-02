@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fast and niubility compression library (utilities)"
+ldesc: "Fast and niubility compression library"
+skip:
+
+homepage: https://github.com/richox/libzling
+license: BSD-3-Clause

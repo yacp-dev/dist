@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport libbtllib-devel libCatch2-devel cmake cpptoml
+sdesc: "Identifying repeats in high-throughput sequencing data"
+ldesc: "ntHits is a tool for efficiently counting and filtering k-mers
+based on their frequencies."
+skip:
+
+homepage: https://github.com/BirolLab/ntHits
+license: MIT

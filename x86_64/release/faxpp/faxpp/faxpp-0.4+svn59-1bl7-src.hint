@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fast XML Pull Parser (licensing & readmes)"
+ldesc: "Faxpp is a small, fast and conformant XML pull parser written in C
+with an API that can return strings in any encoding including UTF-8 and UTF-16."
+skip:
+
+homepage: https://sourceforge.net/projects/faxpp/
+license: Apache-2.0

@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libfastops1 libgcc1 libstdc++6
+sdesc: "Vector operations library (utilities)"
+ldesc: "Vector operations library (utilities)"
+

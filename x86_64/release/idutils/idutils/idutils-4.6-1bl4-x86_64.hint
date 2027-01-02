@@ -1,0 +1,7 @@
+category: Utils
+requires: bash cygwin libintl8
+sdesc: "Fast, high-capacity, identifier database tool"
+ldesc: "An 'ID database' is a binary file containing a list of file names,
+a list of tokens, and a sparse matrix indicating which tokens appear in which
+files."
+

@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libpcre2-devel libsodium-devel
+sdesc: "Vanity address generator for tor onion v3 (ed25519) hidden services"
+ldesc: "Vanity address generator for tor onion v3 (ed25519) hidden services"
+skip:
+
+homepage: https://github.com/cathugger/mkp224o
+license: CC0-1.0

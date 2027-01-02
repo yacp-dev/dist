@@ -1,0 +1,7 @@
+category: Devel
+requires: cygwin libffi8 libgcc1 libgomp1 libncursesw10 libsqlite3_0 libstdc++6 python3 zlib0
+sdesc: "Translator of Horn clauses into parallel C++"
+ldesc: "Soufflé is a translator of Horn clauses into parallel C++.
+Soufflé language has similarities to Datalog, and is used as a
+domain-specific language for analysis problems."
+

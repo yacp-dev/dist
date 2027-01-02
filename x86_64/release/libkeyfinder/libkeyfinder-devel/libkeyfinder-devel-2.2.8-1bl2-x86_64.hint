@@ -1,0 +1,6 @@
+category: Libs
+requires: libfftw3-devel libkeyfinder2 pkg-config
+sdesc: "Musical key detection for digital audio (development)"
+ldesc: "libKeyFinder can be used to estimate the musical key of digital recordings."
+external-source: libkeyfinder
+

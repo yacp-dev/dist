@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport libboost-devel
+sdesc: "Colorizes Android Debug Bridge (adb)'s logcat output"
+ldesc: "Colorizes Android Debug Bridge (adb)'s logcat output"
+skip:
+
+homepage: https://github.com/carlonluca/logcat-colorize
+license: Apache-2.0

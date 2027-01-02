@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libssl-devel
+sdesc: "Lightweight C++ library for Countly (licensing & readmes)"
+ldesc: "countly-cpp is a lightweight C++ library for Countly."
+skip:
+
+homepage: https://github.com/ryuichis/countly-cpp
+license: Apache-2.0

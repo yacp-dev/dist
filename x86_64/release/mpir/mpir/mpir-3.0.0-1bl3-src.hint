@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport yasm
+sdesc: "Multiple Precision Integers and Rationals (licensing & readmes)"
+ldesc: "MPIR is an open source multiprecision integer (bignum) library
+forked from the GMP (GNU Multi Precision) project. It consists of much code
+from past GMP releases, in combination with much original contributed code."
+skip:
+
+homepage: https://github.com/wbhart/mpir
+license: LGPL-3.0-or-later AND BSD-2-Clause

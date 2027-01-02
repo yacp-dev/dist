@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport autoconf-archive libssl-devel
+sdesc: "Scrypt key derivation function (utilities)"
+ldesc: "The scrypt key derivation function was originally developed for
+use in the Tarsnap online backup system and is designed to be far more secure
+against hardware brute-force attacks than alternative functions such as
+PBKDF2 or bcrypt."
+skip:
+
+homepage: https://github.com/Tarsnap/scrypt
+license: BSD-2-Clause

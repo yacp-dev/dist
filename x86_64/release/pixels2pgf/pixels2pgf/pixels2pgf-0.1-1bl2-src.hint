@@ -1,0 +1,8 @@
+category: Graphics
+build-depends: cygport libSDL-devel libSDL_image-devel
+sdesc: "Convert pixel images (e.g. QRCode) to PGF/Tikz rectangles"
+ldesc: "Convert pixel images (e.g. QRCode) to PGF/Tikz rectangles"
+skip:
+
+homepage: https://github.com/projg2/pixels2pgf
+license: BSD-2-Clause

@@ -1,0 +1,7 @@
+category: Libs
+requires: libcini2 pkg-config
+sdesc: "Simple and easy-to-use C initiation library (development)"
+ldesc: "libcini is a simple and easy-to-use library for learning the C
+language."
+external-source: libcini
+

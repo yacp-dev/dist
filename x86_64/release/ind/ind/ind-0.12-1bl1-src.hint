@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport dejagnu
+sdesc: "Indent output from subprocess"
+ldesc: "When you prefix a command with 'ind', every line that the program
+outputs can be prefixed and postfixed by a short string. Ind works best with
+normal line-based programs."
+skip:
+
+homepage: https://www.habets.pp.se/synscan/programs_ind.html
+license: BSD-3-Clause

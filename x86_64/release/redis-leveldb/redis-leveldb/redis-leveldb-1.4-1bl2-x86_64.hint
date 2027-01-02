@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libev4 libgcc1 libgmp10 libleveldb1 libstdc++6
+sdesc: "Redis-protocol compatible frontend to google's leveldb"
+ldesc: "Redis-protocol compatible frontend to google's leveldb"
+

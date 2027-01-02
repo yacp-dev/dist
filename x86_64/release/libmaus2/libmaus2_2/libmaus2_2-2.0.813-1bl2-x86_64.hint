@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcurl4 libdeflate0 libgcc1 libgmp10 libgomp1 libsnappy1 libstdc++6 zlib0
+sdesc: "Collection of data structures and algorithms (runtime)"
+ldesc: "libmaus2 is a collection of data structures and algorithms."
+external-source: libmaus2
+

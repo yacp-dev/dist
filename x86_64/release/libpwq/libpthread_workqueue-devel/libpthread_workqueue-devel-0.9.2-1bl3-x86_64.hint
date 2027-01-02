@@ -1,0 +1,6 @@
+category: Libs
+requires: libpthread_workqueue0 pkg-config
+sdesc: "POSIX threads workqueue library (development)"
+ldesc: "libpthread_workqueue - a POSIX threads workqueue library"
+external-source: libpwq
+

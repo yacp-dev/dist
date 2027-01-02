@@ -1,0 +1,11 @@
+category: Libs
+requires: 
+sdesc: "Fibonaccian search in C (licensing & readmes)"
+ldesc: "Fibonaccian search, also referred to as Fibonacci search, is a
+divide-and-conquer algorithm for searching a sorted array by narrowing
+possible locations to progressively smaller intervals. These intervals are
+determined with the aid of the Fibonacci numbers. Note, however, that the term
+Fibonacci search is also used to describe a technique that locates the minimum
+of a unimodal function in a given interval (see this, for example); this page
+is not concerned with that problem."
+

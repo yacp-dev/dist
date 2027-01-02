@@ -1,0 +1,7 @@
+category: Libs
+requires: libiddawc1.1 liborcania-devel librhonabwy-devel libulfius-devel libyder-devel pkg-config
+sdesc: "OAuth2 and OIDC client library (development)"
+ldesc: "Handles the OAuth2 and OpenID Connect authentication process flow
+from the client side."
+external-source: iddawc
+

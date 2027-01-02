@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libuiomux-devel
+sdesc: "Library to control the Renesas 2DDMAC via UIO (licensing & readmes)"
+ldesc: "This library is for controlling the Renesas 2DDMAC via UIO"
+skip:
+
+homepage: https://github.com/dhobsong/libtddmac
+license: GPL-3.0-or-later

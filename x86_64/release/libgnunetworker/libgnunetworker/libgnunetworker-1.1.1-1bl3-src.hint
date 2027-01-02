@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gettext-devel libgnunet-devel libintl-devel
+sdesc: "Multithreading with GNUnet (licensing & readmes)"
+ldesc: "Multithreading with GNUnet"
+skip:
+
+homepage: https://github.com/madmurphy/libgnunetworker
+license: AGPL-3.0-or-later

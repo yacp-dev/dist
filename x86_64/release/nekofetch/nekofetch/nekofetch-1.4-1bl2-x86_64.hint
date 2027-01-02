@@ -1,0 +1,5 @@
+category: Utils
+requires: bash curl jp2a jq neofetch
+sdesc: "Neofetch but with nekos"
+ldesc: "Neofetch but with nekos"
+

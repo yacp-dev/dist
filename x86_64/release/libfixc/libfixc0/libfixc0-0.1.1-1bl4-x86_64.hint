@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libexpat1 zlib0
+sdesc: "Simple fix<->fixml<->memory converter (runtime)"
+ldesc: "Simple fix<->fixml<->memory converter"
+external-source: libfixc
+

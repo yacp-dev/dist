@@ -1,0 +1,9 @@
+category: Audio
+build-depends: cygport liburiparser-devel
+sdesc: "Fast Audio Playlist Generator"
+ldesc: "It is a tool to generate list of audio files (Wav, MP3, Ogg, etc)
+in various formats (M3U, PLS, HTML, etc)."
+skip:
+
+homepage: https://royale.zerezo.com/fapg/
+license: GPL-2.0-or-later

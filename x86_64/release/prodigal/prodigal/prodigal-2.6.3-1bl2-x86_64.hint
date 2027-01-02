@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin
+sdesc: "Microbial gene prediction"
+ldesc: "Fast, reliable protein-coding gene prediction for prokaryotic genomes."
+

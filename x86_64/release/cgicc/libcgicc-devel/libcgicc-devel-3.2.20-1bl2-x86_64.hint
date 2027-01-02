@@ -1,0 +1,6 @@
+category: Libs
+requires: bash libcgicc3 pkg-config
+sdesc: "C++ class library for writing CGI applications (development)"
+ldesc: "C++ class library for writing CGI applications"
+external-source: cgicc
+

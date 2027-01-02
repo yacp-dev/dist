@@ -1,0 +1,7 @@
+category: Utils
+requires: bash cygwin libncursesw10 libpredict2 python3
+sdesc: "Satellite tracking program"
+ldesc: "Flyby is a console based satellite tracking program that can track
+a satellite across the sky with an antenna and adjust your radio with uplink and
+downlink frequency doppler shift."
+

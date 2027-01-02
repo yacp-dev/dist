@@ -1,0 +1,6 @@
+category: Libs
+requires: libtheo0 pkg-config
+sdesc: "Theo everywhere (development)"
+ldesc: "Theo everywhere"
+external-source: libtheo
+

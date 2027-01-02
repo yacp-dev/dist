@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libssl3
+sdesc: "Network protocol for real-time sharing between graphical applications (runtime)"
+ldesc: "Network protocol for real-time sharing between graphical applications"
+external-source: verse
+

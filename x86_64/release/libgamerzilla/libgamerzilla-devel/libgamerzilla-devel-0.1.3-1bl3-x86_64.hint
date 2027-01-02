@@ -1,0 +1,6 @@
+category: Libs
+requires: libgamerzilla0 pkg-config
+sdesc: "Library for updating trophy information in hubzilla (development)"
+ldesc: "Library for updating trophy information in hubzilla"
+external-source: libgamerzilla
+

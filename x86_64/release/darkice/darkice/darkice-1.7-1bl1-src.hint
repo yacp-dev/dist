@@ -1,0 +1,9 @@
+category: Audio
+build-depends: cygport flac-devel libfaac-devel libfdk-aac-devel libmp3lame-devel libogg-devel libopus-devel libpulse-devel libsamplerate-devel libtwolame-devel libvorbis-devel
+sdesc: "Live audio streamer"
+ldesc: "DarkIce is a live audio streamer. It records audio from an audio
+interface (e.g. sound card), encodes it and sends it to a streaming server."
+skip:
+
+homepage: https://github.com/rafael2k/darkice
+license: GPL-3.0-or-later

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libexpat-devel libssl-devel zlib-devel
+sdesc: "Simple, lightweight C library for writing XMPP clients (licensing & readmes)"
+ldesc: "libstrophe is a lightweight XMPP client library written in C. It
+has minimal dependencies and is configurable for various environments."
+skip:
+
+homepage: https://github.com/strophe/libstrophe
+license: MIT OR GPL-3.0-only

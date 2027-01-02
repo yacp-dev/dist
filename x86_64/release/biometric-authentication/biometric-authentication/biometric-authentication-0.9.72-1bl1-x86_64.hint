@@ -1,0 +1,7 @@
+category: Security
+requires: bash cygwin libbiometric0 libfprint2_2 libglib2.0_0 libintl8 libpolkit-gobject1_0 libusb1.0
+sdesc: "Biometric authentication framework (daemon and utilities)"
+ldesc: "A biometric identification framework. It provides a unified D-Bus
+interface for applications, used for various kinds of biometric identification
+and authentication."
+

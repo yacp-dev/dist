@@ -1,0 +1,8 @@
+category: Games
+build-depends: cygport libiconv-devel libncurses-devel
+sdesc: "RogueClone UTF-8"
+ldesc: "RogueClone UTF-8"
+skip:
+
+homepage: https://github.com/naota/rogueclone2s-utf8
+license: LicenseRef-rogueclone2s

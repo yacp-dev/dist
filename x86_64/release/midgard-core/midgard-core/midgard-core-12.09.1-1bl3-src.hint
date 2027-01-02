@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport girepository-Gda5.0 girepository-x11 gobject-introspection libdbus-glib_1-devel libgda5.0-devel libgirepository1.0-devel libglib2.0-devel libintl-devel libxml2-devel
+sdesc: "Base library of the Midgard Content Repository (utilities)"
+ldesc: "Midgard2 is an Open Source Content Repository. It provides an
+object-oriented and replicated environment for building data-intensive
+applications for both web and the desktop."
+skip:
+
+homepage: https://github.com/midgardproject/midgard-core
+license: LGPL-2.0-or-later

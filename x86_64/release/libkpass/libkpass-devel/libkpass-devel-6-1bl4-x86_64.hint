@@ -1,0 +1,7 @@
+category: Libs
+requires: libkpass1 pkg-config
+sdesc: "C implementation of reading and writing KeePass 1.x format password databases (development)"
+ldesc: "Libkpass is a from-scratch C implementation of reading and writing KeePass 1.x
+format password databases."
+external-source: libkpass
+

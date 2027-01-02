@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "UNIX day utility"
+ldesc: "UNIX day utility"
+skip:
+
+homepage: https://github.com/xyproto/ud
+license: BSD-3-Clause

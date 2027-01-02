@@ -1,0 +1,6 @@
+category: Audio
+requires: bash cygwin libdiscid0 libFLAC++11 libFLAC14 libgcc1 libiconv2 libjpeg8 libmusicbrainz5_1 libslang2 libstdc++6 libunac1
+sdesc: "Tagger for whole-album FLAC files using data from MusicBrainz"
+ldesc: "Utility for tagging single album FLAC files with embedded CUE
+sheets using data from the MusicBrainz service."
+

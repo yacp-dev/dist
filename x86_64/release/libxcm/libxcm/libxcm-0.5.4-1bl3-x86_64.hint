@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Reference implementation of the X Color Management specification (licensing & readmes)"
+ldesc: "The libXcm library contains the a reference implementation of the X
+Color Management specification. The X Color Management specification allows to
+attach colour regions to X windows to communicate with colour servers."
+

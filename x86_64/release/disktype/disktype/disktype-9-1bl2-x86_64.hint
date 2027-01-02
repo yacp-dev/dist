@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin
+sdesc: "Detect content format of a disk or disk image"
+ldesc: "The purpose of disktype is to detect the content format of a disk
+or disk image. It knows about common file systems, partition tables, and boot
+codes."
+

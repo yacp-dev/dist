@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcsv-devel libjsmn-devel libwandio-devel
+sdesc: "IP metadata lookup library (utilities)"
+ldesc: "IP metadata lookup library"
+skip:
+
+homepage: https://github.com/CAIDA/libipmeta
+license: BSD-2-Clause AND MIT

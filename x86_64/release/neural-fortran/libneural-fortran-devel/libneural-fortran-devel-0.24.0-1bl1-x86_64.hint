@@ -1,0 +1,6 @@
+category: Libs
+requires: libneural-fortran0 pkg-config
+sdesc: "Parallel framework for deep learning (development)"
+ldesc: "Parallel framework for deep learning"
+external-source: neural-fortran
+

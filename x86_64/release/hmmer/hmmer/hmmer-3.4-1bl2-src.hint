@@ -1,0 +1,10 @@
+category: Science
+build-depends: cygport 
+sdesc: "Biosequence analysis using profile hidden Markov models"
+ldesc: "HMMER is used for searching sequence databases for sequence homologs, and for
+making sequence alignments. It implements methods using probabilistic models
+called profile hidden Markov models (profile HMMs)."
+skip:
+
+homepage: http://hmmer.org/
+license: BSD-3-Clause AND BSD-2-Clause AND MIT

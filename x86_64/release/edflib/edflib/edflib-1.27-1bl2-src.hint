@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Programming library for C/C++ to read/write EDF+/BDF+ files (licensing & readme)"
+ldesc: "EDFlib is a programming library for C/C++ to read/write EDF+/BDF+
+files. (It also reads old-type EDF/BDF files.)"
+skip:
+
+homepage: https://www.teuniz.net/edflib/
+license: BSD-3-Clause

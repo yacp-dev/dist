@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libGL-devel libGLU-devel libSDL-devel libSDL_image-devel libxml2-devel
+sdesc: "Collection of libraries for loading 3d model file formats (licensing & readmes)"
+ldesc: "libmodelfile is a collection of small clean C libraries for loading
+3D models of various file formats. So far the range of model formats is
+limited. If you know of any useful formats with good free documentation, let
+me know. If you would like to contribute a loader, get in touch."
+skip:
+
+homepage: https://github.com/alriddoch/libmodelfile
+license: Zlib

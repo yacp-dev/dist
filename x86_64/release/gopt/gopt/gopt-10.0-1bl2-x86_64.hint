@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Functions for parsing POSIX and GNU style command line arguments (licensing & readmes)"
+ldesc: "Functions for parsing POSIX and GNU style command line arguments"
+

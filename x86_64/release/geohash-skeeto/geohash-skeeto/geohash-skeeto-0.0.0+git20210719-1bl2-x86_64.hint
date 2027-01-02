@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgeohash-skeeto0
+sdesc: "Fast, lean, efficient geohash C library (utilities)"
+ldesc: "Fast, lean, efficient geohash C library"
+

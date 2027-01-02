@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Fast compression / decompression library (licensing & readmes)"
+ldesc: "pithys roots can be traced back to Googles snappy compression
+library, but has diverged quite a bit."
+

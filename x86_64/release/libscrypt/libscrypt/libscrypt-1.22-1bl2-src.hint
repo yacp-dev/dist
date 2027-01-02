@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport 
+sdesc: "Replacement for bcrypt (licensing & readmes)"
+ldesc: "Linux scrypt shared library"
+skip:
+
+homepage: https://github.com/technion/libscrypt/
+license: BSD-2-Clause AND ISC AND LicenseRef-scancode-ibm-dhcp

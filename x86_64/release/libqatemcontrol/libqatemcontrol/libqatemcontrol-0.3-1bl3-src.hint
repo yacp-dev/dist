@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libGL-devel libQt5Core-devel libQt5Gui-devel
+sdesc: "Implements the Protocol used to connect to BlackMagic ATEM switches (licensing & readmes)"
+ldesc: "libqatemcontrol implements the protocol used to connect to
+BlackMagic ATEM switches."
+skip:
+
+homepage: https://github.com/petersimonsson/libqatemcontrol
+license: LGPL-2.1-or-later

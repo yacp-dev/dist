@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Library for reading and writing E57 (ASTM E2807) 3D imaging data (runtime / LAS)"
+ldesc: "openE57 is a fork of the libE57 reference implementation of the
+ASTM E2807 standard specification for 3D imaging data exchange (the E57
+format), refined in modern C++ with the Boost dependency removed."
+external-source: openE57
+

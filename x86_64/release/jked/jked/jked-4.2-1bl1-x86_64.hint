@@ -1,0 +1,7 @@
+category: Editors
+requires: cygwin libgcc1 libintl8 libncursesw10 libstdc++6
+sdesc: "Minimal yet full-featured text editor"
+ldesc: "Minimal yet full-featured text editor written in C++ with syntax
+highlighting, symbol locator, split views, session restore, and background
+build support."
+

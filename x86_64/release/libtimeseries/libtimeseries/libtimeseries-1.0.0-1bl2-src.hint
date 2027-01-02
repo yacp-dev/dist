@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcsv-devel libjsmn-devel librdkafka-devel libwandio-devel libyaml-devel
+sdesc: "Time-series abstraction library (utilities)"
+ldesc: "Time-series abstraction library"
+skip:
+
+homepage: https://github.com/CAIDA/libtimeseries
+license: BSD-2-Clause AND BSD-4-Clause AND MIT

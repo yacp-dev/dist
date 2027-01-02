@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libxml2_2
+sdesc: "Makes XML and HTML more amenable to classic UNIX text tools"
+ldesc: "Makes XML and HTML more amenable to classic UNIX text tools"
+

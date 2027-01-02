@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Geohash C implementation (utilities)"
+ldesc: "Geohash C implementation"
+skip:
+
+homepage: https://github.com/zhicheng/geohash
+license: Public-Domain

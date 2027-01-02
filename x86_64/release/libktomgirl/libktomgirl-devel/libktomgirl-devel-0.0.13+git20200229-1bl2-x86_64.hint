@@ -1,0 +1,6 @@
+category: Libs
+requires: libktomgirl0 pkg-config
+sdesc: "Library the provides Tomboy like capabilities into an application (development)"
+ldesc: "Library the provides Tomboy like capabilities into an application"
+external-source: libktomgirl
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C library to parse and use Garmin image files (runtime)"
+ldesc: "C library to parse and use Garmin image files"
+external-source: libgarmin
+

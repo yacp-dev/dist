@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "ISDN utilities (runtime)"
+ldesc: "ISDN utilities"
+external-source: libcapi20
+

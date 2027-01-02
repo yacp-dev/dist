@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library to convert Blizzard GRP images to common image formats (licensing & readmes)"
+ldesc: "Library to convert Blizzard GRP images to common image formats"
+

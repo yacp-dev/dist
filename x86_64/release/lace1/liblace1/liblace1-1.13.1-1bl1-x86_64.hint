@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1
+sdesc: "Implementation of work-stealing in C (1.x) (runtime)"
+ldesc: "Lace is a C framework for fine-grained fork-join parallelism on
+multi-core computers."
+external-source: lace1
+

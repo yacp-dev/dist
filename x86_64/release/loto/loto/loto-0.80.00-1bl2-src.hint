@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport gcc-fortran libfftw3-devel liblapack-devel
+sdesc: "Analyzes dipole-dipole interactions in periodic boundary condition systems"
+ldesc: "Analyzes dipole-dipole interactions in periodic boundary condition systems"
+skip:
+
+homepage: https://sourceforge.net/projects/loto/
+license: GPL-3.0-or-later

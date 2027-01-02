@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libbctoolbox1 libiconv2
+sdesc: "Matroska library for mediastreamer2 (runtime)"
+ldesc: "Matroska library for mediastreamer2"
+external-source: bcmatroska2
+

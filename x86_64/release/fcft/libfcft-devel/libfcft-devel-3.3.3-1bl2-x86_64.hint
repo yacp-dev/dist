@@ -1,0 +1,7 @@
+category: Libs
+requires: libfcft4 libfontconfig-devel libfreetype-devel libharfbuzz-devel libpixman1-devel libutf8proc-devel pkg-config tllist
+sdesc: "Simple library for font loading and glyph rasterization (development)"
+ldesc: "fcft is a small font loading and glyph rasterization library built on-top of
+FontConfig, FreeType2 and pixman."
+external-source: fcft
+

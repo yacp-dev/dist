@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Simple metrics library for C++ programs (licensing & readmes)"
+ldesc: "Simple metrics library for C++ programs"
+

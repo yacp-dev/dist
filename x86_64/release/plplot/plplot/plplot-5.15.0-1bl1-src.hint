@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport gcc-fortran libcairo-devel libhpdf-devel libLASi-devel liblua-devel libpango1.0-devel libqhull-devel libQt5Core-devel libQt5Gui-devel libQt5Svg-devel libshp-devel libtool libwx_baseu3.1-devel libwx_gtk3u3.1-devel libX11-devel lua python3-devel python312-numpy python312-setuptools qhull swig tcl-devel tcl-tk-devel
+sdesc: "Scientific plotting library (utilities, licensing & readmes)"
+ldesc: "PLplot is a cross-platform library for creating scientific plots:
+x-y plots, semi-log and log-log plots, contour plots, 3D surface and mesh plots,
+bar charts and pie charts. It writes to many file formats and interactive
+devices, and has bindings for C, C++, Fortran, Lua, Python and Tcl/Tk."
+skip:
+
+homepage: https://plplot.sourceforge.net/
+license: LGPL-2.0-or-later AND GPL-2.0-or-later AND BSD-3-Clause AND BSD-Source-Code AND HPND AND HPND-DEC AND CC-BY-SA-3.0 AND OGL-UK-3.0 AND Qhull

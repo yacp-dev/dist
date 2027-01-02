@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Strings manipulations (utilities)"
+ldesc: "Textual data processing solution for system administrators and Web
+programmers. The C library allows to manipulate string lists, CGI forms, MIME
+data, configuration files, logs parsing, regular expressions, date/time
+parsing, templates rewriting etc."
+skip:
+
+homepage: https://sourceforge.net/projects/libstrfunc/
+license: BSD-2-Clause AND BSD-4-Clause AND ISC

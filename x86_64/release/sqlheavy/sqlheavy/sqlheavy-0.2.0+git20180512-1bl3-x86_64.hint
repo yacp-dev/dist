@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Wrapper on top of SQLite with a GObject-based interface (licensing & readmes)"
+ldesc: "SQLHeavy is a wrapper on top of SQLite with a GObject-based
+interface, providing very nice APIs for C and Vala, GObject Introspection
+support, and additional functionality not present in SQLite."
+

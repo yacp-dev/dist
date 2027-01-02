@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libmhash2
+sdesc: "Generate or check digests or MACs of files"
+ldesc: "Generate or check digests or MACs of files"
+

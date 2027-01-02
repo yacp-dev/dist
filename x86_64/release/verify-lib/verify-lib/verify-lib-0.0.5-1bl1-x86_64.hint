@@ -1,0 +1,8 @@
+category: Utils
+requires: cygwin
+sdesc: "Validates shell library files before sourcing"
+ldesc: "Validates shell library files before sourcing. Compiled binary
+that breaks the bootstrap problem of verifying a shell library from shell by
+checking symlink resolution, path prefixes, ownership, permissions, and
+directory chain integrity."
+

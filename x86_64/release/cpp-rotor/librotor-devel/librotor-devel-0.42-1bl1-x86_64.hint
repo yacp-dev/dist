@@ -1,0 +1,6 @@
+category: Libs
+requires: librotor0 pkg-config libboost-devel libev-devel librotor_asio-devel librotor_ev-devel librotor_thread-devel librotor_wx-devel
+sdesc: "Event loop friendly C++ actor micro framework (development)"
+ldesc: "Event loop friendly C++ actor micro-framework, supervisable"
+external-source: cpp-rotor
+

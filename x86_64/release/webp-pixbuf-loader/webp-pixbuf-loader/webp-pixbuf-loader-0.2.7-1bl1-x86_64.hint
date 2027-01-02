@@ -1,0 +1,5 @@
+category: Graphics
+requires: cygwin libgdk_pixbuf2.0_0 libglib2.0_0 libwebp7 libwebpdemux2 libwebpmux3
+sdesc: "WebP Image format GdkPixbuf loader"
+ldesc: "WebP Image format GdkPixbuf loader"
+

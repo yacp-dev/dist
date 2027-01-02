@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "RFC8032 compatible Ed25519 implementation (licensing & readmes)"
+ldesc: "Ed25519 digital signature algorithm is described in RFC8032. This
+repository aims to provide modularized implementation of this algorithm."
+

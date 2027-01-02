@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libarchive-devel librremove-devel
+sdesc: "Utility to view the differences between two source code archives"
+ldesc: "Utility to view the differences between two source code archives"
+skip:
+
+homepage: https://web.archive.org/web/20120511012558/http://frigidcode.com/code/archdiff/
+license: GPL-3.0-or-later

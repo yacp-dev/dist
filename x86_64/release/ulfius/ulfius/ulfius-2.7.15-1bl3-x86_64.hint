@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin liborcania2.3 libulfius2.7 libyder1.4
+sdesc: "HTTP Framework for REST Applications in C (utilities)"
+ldesc: "HTTP Framework for REST API in C, using JSON or not, with websockets or not,
+with streaming data or not."
+

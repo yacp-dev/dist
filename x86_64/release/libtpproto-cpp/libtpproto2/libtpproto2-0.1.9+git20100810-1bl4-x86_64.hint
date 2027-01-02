@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libboost_signals1.66 libgcc1 libgnutls30 libstdc++6
+sdesc: "Client-side protocol and game library in C++ (runtime)"
+ldesc: "This is a client side protocol library for Thousand
+Parsec written in C++."
+external-source: libtpproto-cpp
+

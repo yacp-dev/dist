@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "Arc/Info (binary) Vector Coverage <-> E00 Library (runtime)"
+ldesc: "AVCE00 is an Open Source (i.e. Free!) ANSI-C library that makes
+Arc/Info (binary) Vector Coverages appear as E00! It allows you to read
+and write binary coverages just as if they were E00 files."
+external-source: avce00
+

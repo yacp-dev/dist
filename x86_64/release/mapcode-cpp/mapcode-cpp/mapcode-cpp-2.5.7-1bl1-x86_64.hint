@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libmapcodelib2
+sdesc: "Mapcode Library for C/C++ (utilities)"
+ldesc: "Mapcode Library for C/C++"
+

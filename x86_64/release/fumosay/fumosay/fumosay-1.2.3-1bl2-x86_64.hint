@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libunistring5
+sdesc: "Cowsay with fumos"
+ldesc: "Like the classic cowsay, but featuring Touhou fumos, written in C."
+

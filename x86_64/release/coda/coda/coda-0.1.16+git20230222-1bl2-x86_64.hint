@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libcoda1 libgcc1 libstdc++6
+sdesc: "Aux library used in bachan projects (utilities)"
+ldesc: "Aux library used in bachan projects"
+

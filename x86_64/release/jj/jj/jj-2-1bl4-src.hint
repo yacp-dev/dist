@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport libglib2.0-devel libloudmouth1-devel
+sdesc: "Simple FIFO and filesystem based Jabber/XMPP client"
+ldesc: "jj is a simple FIFO and filesystem based Jabber/XMPP client. jj is
+inspired by ii IRC client."
+skip:
+
+homepage: https://23.fi/jj/
+license: GPL-3.0-or-later

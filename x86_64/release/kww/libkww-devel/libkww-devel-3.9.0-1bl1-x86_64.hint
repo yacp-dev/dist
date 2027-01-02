@@ -1,0 +1,6 @@
+category: Libs
+requires: libkww3 pkg-config
+sdesc: "C library implementing the Kohlrausch-Williams-Watts function (development)"
+ldesc: "C library implementing the Kohlrausch-Williams-Watts function"
+external-source: kww
+

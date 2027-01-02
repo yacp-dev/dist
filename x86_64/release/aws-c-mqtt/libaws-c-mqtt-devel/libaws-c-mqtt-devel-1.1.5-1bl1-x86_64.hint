@@ -1,0 +1,6 @@
+category: Libs
+requires: libaws-c-mqtt1.1 pkg-config libaws-c-http-devel
+sdesc: "C99 implementation of the MQTT 3.1.1 specification (development)"
+ldesc: "C99 implementation of the MQTT 3.1.1 specification"
+external-source: aws-c-mqtt
+

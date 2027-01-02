@@ -1,0 +1,10 @@
+category: Net
+build-depends: cygport ctags libglib2.0-devel
+sdesc: "Network Abstraction Layer (licensing & readmes)"
+ldesc: "Netembryo is a network abstraction library (originated from an old
+wrapper socket) plus some miscellaneous utility functions used as a foundation
+for feng, libnemesi, and felix."
+skip:
+
+homepage: https://github.com/lscube/netembryo
+license: LGPL-2.1-or-later

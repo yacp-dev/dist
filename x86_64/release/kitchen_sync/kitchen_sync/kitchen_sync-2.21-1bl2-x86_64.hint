@@ -1,0 +1,6 @@
+category: Database
+requires: cygwin libgcc1 libmariadb3 libpq5 libstdc++6 libxxhash0 libyaml-cpp0.9
+sdesc: "Fast efficiently sync database without dumping & reloading"
+ldesc: "Fast unidirectional synchronization - make or efficiently update a
+copy of a database, without slow dumping & reloading."
+

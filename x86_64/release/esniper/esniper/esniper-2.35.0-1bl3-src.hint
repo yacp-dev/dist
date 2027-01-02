@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport libcurl-devel
+sdesc: "Lightweight console application for sniping eBay auctions"
+ldesc: "esniper is a simple, lightweight tool for sniping ebay auctions."
+skip:
+
+homepage: https://sourceforge.net/projects/esniper/
+license: BSD-2-Clause

@@ -1,0 +1,7 @@
+category: Math
+requires: cygwin libstdc++6
+sdesc: "Multi-Dimensional Array Library for C++ (runtime)"
+ldesc: "Blitz++ is a C++ template class library that provides high-performance
+multidimensional array containers for scientific computing."
+external-source: blitz
+

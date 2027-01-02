@@ -1,0 +1,5 @@
+category: Devel
+requires: cygwin pkg-config
+sdesc: "Simple unit tester for C/C++"
+ldesc: "A simple unit tester for C (or C++ as well) on Linux."
+

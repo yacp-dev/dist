@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Quake 2 PAK file library (runtime)"
+ldesc: "paklib provides easy-to-use pak-file access for the well-known
+Quake 2 PAK files."
+external-source: paklib
+

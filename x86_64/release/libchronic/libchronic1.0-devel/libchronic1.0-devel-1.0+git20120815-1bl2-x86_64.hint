@@ -1,0 +1,6 @@
+category: Libs
+requires: libchronic1.0_0 pkg-config
+sdesc: "Chronic-Dev Team Common Code (development)"
+ldesc: "Chronic-Dev Team Common Code"
+external-source: libchronic
+

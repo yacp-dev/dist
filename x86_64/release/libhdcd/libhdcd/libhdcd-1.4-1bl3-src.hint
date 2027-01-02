@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "HDCD decoder library (utilities)"
+ldesc: "A stand-alone library for High Definition Compatible Digital (HDCD)
+decoding and analysis based on foo_hdcd and ffmpeg's af_hdcd."
+skip:
+
+homepage: https://github.com/bp0/libhdcd
+license: Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT

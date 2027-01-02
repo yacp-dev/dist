@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libzstd1 zlib0
+sdesc: "Library to access DWARF debugging information (utilities, licensing & readmes)"
+ldesc: "libdwarf is a library for reading DWARF2 and later DWARF debugging
+information, and includes dwarfdump for printing DWARF information in readable
+format."
+

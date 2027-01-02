@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "LinuxSampler Control Protocol API (runtime)"
+ldesc: "liblscp is an implementation of the LinuxSampler control protocol,
+proposed as a C language API."
+external-source: liblscp
+

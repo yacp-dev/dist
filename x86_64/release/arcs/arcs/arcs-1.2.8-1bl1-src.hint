@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport libboost-devel libbtllib-devel sparsehash zlib-devel
+sdesc: "Scaffold genome sequence assemblies using linked or long read sequencing data"
+ldesc: "Scaffold genome sequence assemblies using linked or long read sequencing data"
+skip:
+
+homepage: https://github.com/BirolLab/arcs
+license: GPL-3.0-or-later AND MIT

@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Automated alignment trimming in phylogenetic analyses"
+ldesc: "Automated alignment trimming in phylogenetic analyses"
+skip:
+
+homepage: https://github.com/inab/trimal
+license: GPL-3.0-or-later

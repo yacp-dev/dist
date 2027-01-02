@@ -1,0 +1,9 @@
+category: Security
+build-depends: cygport libQt5Core-devel libsignond-devel pkg-config
+sdesc: "OAuth 1.0/2.0 plugin for the SignOn daemon"
+ldesc: "This plugin for the Accounts-SSO SignOn daemon handles the OAuth
+1.0 and 2.0 authentication protocols."
+skip:
+
+homepage: https://gitlab.com/accounts-sso/signon-plugin-oauth2
+license: LGPL-2.1-only

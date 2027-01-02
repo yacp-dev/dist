@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport zlib-devel
+sdesc: "Convert VMDK files to/from raw disk images"
+ldesc: "vmdktool converts raw filesystems to VMDK files and vice versa."
+skip:
+
+homepage: https://people.freebsd.org/~brian/vmdktool/
+license: BSD-2-Clause

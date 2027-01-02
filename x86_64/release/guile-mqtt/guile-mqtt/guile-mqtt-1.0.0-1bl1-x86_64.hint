@@ -1,0 +1,7 @@
+category: Libs
+requires: guile3.0 libmosquitto1
+sdesc: "Guile bindings for the libmosquitto MQTT client library"
+ldesc: "Guile MQTT provides GOOPS-based Guile Scheme bindings for the
+libmosquitto MQTT client library, relying on lower-level bindings created by
+NYACC directly from mosquitto.h."
+

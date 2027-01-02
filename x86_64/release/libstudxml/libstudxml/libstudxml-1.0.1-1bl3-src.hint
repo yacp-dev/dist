@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libexpat-devel
+sdesc: "Modern C++ XML API (licensing & readmes)"
+ldesc: "libstudxml is a streaming XML pull parser and streaming XML
+serializer implementation for modern, standard C++."
+skip:
+
+homepage: https://www.codesynthesis.com/projects/libstudxml/
+license: MIT

@@ -1,0 +1,6 @@
+category: Comm
+requires: bash cygwin libminiupnpc21 libncursesw10 libSDL1.2_0
+sdesc: "Terminal emulator and communications package"
+ldesc: "Qodem is an open-source re-implementation of the Qmodem(tm)
+shareware communications package, updated for more modern uses."
+

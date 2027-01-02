@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "SSTV encoder/decoder C library (runtime)"
+ldesc: "SSTV encoder/decoder C library"
+external-source: libsstv
+

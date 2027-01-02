@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcurl-devel libjansson-devel
+sdesc: "Monkeysphere validation library (licensing & readmes)"
+ldesc: "Monkeysphere validation library"
+skip:
+
+homepage: https://web.archive.org/web/20151010024800/http://floss.scru.org/libmsv/
+license: GPL-3.0-or-later

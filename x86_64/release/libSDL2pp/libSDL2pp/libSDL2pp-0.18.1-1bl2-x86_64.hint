@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++11 bindings/wrapper for SDL2 (licensing & readmes)"
+ldesc: "This library provides C++11 bindings/wrapper for SDL2 and satellite
+libraries."
+

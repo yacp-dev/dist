@@ -1,0 +1,6 @@
+category: Utils
+requires: libopenlava0 libtirpc-devel pkg-config
+sdesc: "Distributed resource management (development)"
+ldesc: "Distributed resource management"
+external-source: openlava
+

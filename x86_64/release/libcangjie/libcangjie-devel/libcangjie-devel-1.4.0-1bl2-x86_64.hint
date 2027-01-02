@@ -1,0 +1,6 @@
+category: Libs
+requires: libcangjie3 libsqlite3-devel pkg-config
+sdesc: "Library implementing the Cangjie input method (development)"
+ldesc: "This is a C library implementing the Cangjie input method."
+external-source: libcangjie
+

@@ -1,0 +1,8 @@
+category: Database
+build-depends: cygport libpq-devel ruby
+sdesc: "Run tests on an isolated, temporary Postgres database"
+ldesc: "Run tests on an isolated, temporary Postgres database"
+skip:
+
+homepage: https://eradman.com/ephemeralpg/
+license: ISC

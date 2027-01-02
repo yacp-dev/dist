@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "ISDN utilities (licensing & readmes)"
+ldesc: "ISDN utilities"
+skip:
+
+homepage: https://github.com/leggewie-DM/libcapi20
+license: GPL-2.0-or-later AND LGPL-2.1-or-later

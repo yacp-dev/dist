@@ -1,0 +1,5 @@
+category: Archive
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Crack legacy zip encryption with Biham and Kocher's known plaintext attack"
+ldesc: "Crack legacy zip encryption with Biham and Kocher's known plaintext attack"
+

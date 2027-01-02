@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Very low footprint DOM-style JSON parser (runtime)"
+ldesc: "Very low footprint DOM-style JSON parser written in portable C89
+(sometimes referred to as ANSI C)."
+external-source: json-parser
+

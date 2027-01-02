@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin liballegro5.2 libfreetype6 libgcc1 libGL1 libglfw3 libglut3 libSDL2_2.0_0 libstdc++6
+sdesc: "Bloat-free Graphical User interface for C++ with minimal dependencies (runtime)"
+ldesc: "Dear ImGui is a bloat-free graphical user interface library for
+C++. It outputs optimized vertex buffers that you can render anytime in your
+3D-pipeline enabled application. It is fast, portable, renderer agnostic and
+self-contained (no external dependencies)."
+external-source: imgui
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Portable C library to calculate integers and bitsets of arbitrary length (licensing & readmes)"
+ldesc: "libbig_int is a portable C library to calculate integers and
+bitsets of arbitrary length. The sources were taken from the big_int PHP library
+by Alexander Valyalkin."
+skip:
+
+homepage: https://github.com/mlafeldt/libbig_int
+license: LicenseRef-libbig_int

@@ -1,0 +1,6 @@
+category: Libs
+requires: libcurl-devel libglib2.0-devel libglyr1 libsqlite3-devel pkg-config
+sdesc: "Music related metadata searchengine, both with commandline interface and C API (development)"
+ldesc: "Music related metadata searchengine, both with commandline interface and C API"
+external-source: glyr
+

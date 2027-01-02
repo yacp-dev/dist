@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "Keccak-family hashing library (runtime)"
+ldesc: "libkeccak is a bit-oriented lanewise implementation of the Keccak-family with
+support for extend output size, state marshalling, algorithm tuning with
+implicit parameters, secure erasure of sensitive data, and HMAC."
+external-source: libkeccak
+

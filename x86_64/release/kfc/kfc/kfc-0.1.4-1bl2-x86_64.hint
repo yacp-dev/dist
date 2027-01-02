@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin
+sdesc: "Terminal-emulator color palette setter written in POSIX C99"
+ldesc: "Terminal-emulator color palette setter written in POSIX C99"
+

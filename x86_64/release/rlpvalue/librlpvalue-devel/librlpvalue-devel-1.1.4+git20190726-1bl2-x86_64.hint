@@ -1,0 +1,7 @@
+category: Libs
+requires: librlpvalue0 pkg-config
+sdesc: "Ethereum RLP value stream C++ library (development)"
+ldesc: "A universal value class for use with Ethereum RLP
+encoding/decoding."
+external-source: rlpvalue
+

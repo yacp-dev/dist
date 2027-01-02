@@ -1,0 +1,11 @@
+category: Devel
+build-depends: cygport bison flex gperf libfastlz-devel zlib-devel
+sdesc: "Verilog Code Coverage Analyzer"
+ldesc: "Covered is a Verilog code coverage utility using VCD/LXT/FST
+dumpfiles (or VPI interface) and the design to generate line, toggle, memory,
+combinational logic, FSM state/arc and assertion coverage report metrics
+viewable via GUI or ASCII format."
+skip:
+
+homepage: https://sourceforge.net/projects/covered/
+license: GPL-2.0-or-later AND MIT

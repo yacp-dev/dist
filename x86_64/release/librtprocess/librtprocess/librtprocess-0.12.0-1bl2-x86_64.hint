@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Raw preprocessing and demosaic library (licensing & readmes)"
+ldesc: "This is a project that aims to make some of RawTherapee's highly
+optimized raw processing routines readily available for other FOSS photo
+editing software."
+

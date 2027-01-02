@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Library written in C++ with common features (runtime)"
+ldesc: "Library written in C++ with common features"
+external-source: lambdacommon
+

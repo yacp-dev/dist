@@ -1,0 +1,6 @@
+category: Libs
+requires: libshveu5 pkg-config
+sdesc: "Library for controlling the SH-Mobile VEU (development)"
+ldesc: "Library for controlling the SH-Mobile VEU"
+external-source: libshveu
+

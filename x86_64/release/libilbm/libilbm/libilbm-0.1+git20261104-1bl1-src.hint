@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport help2man libiff-devel
+sdesc: "Parser library for the ILBM (licensing & readmes)"
+ldesc: "Parser library for the ILBM"
+skip:
+
+homepage: https://github.com/svanderburg/libilbm
+license: MIT

@@ -1,0 +1,10 @@
+category: X11
+build-depends: cygport libX11-devel
+sdesc: "Retrieve and display color information of a pixel on the screen"
+ldesc: "xroma is a simple command-line tool for retrieving and displaying
+the color information of a pixel on the screen. It utilizes the Xlib library to
+interact with the X Window System."
+skip:
+
+homepage: https://github.com/gapan/xroma
+license: GPL-3.0-or-later

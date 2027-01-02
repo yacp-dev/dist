@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Parser for argv that works similarly to getopt (licensing & readmes)"
+ldesc: "Parser for argv that works similarly to getopt"
+skip:
+
+homepage: https://github.com/jibsen/parg
+license: MIT-0

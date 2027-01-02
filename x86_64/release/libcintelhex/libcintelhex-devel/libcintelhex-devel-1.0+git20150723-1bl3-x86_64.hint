@@ -1,0 +1,6 @@
+category: Libs
+requires: libcintelhex0 pkg-config
+sdesc: "C library for parsing Intel HEX files (development)"
+ldesc: "C library for parsing Intel HEX files"
+external-source: libcintelhex
+

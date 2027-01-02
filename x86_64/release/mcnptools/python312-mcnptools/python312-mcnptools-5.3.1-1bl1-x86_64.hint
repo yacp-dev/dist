@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libgcc1 libhdf5_320 libmcnptools5 libstdc++6 python312
+sdesc: "C++ library, utilities, and Python bindings for MCNP (python312 bindings)"
+ldesc: "MCNPTools is a C++ software library with SWIG-generated Python
+bindings and utility programs for reading and manipulating output files from
+the MCNP (Monte Carlo N-Particle) radiation transport code."
+external-source: mcnptools
+

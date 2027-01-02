@@ -1,0 +1,9 @@
+category: Security
+build-depends: cygport libboost-devel libssl-devel
+sdesc: "Crawler for the Bitcoin network"
+ldesc: "Bitcoin-seeder is a crawler for the Bitcoin network, which
+exposes a list of reliable nodes via a built-in DNS server."
+skip:
+
+homepage: https://github.com/sipa/bitcoin-seeder
+license: MIT

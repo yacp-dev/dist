@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libargp-devel libevent-devel libgmp-devel libjansson-devel libssl-devel
+sdesc: "Bitcoin library in C, SPV wallet & more (utilities)"
+ldesc: "Tiny bitcoin library, with lightweight client and utils."
+skip:
+
+homepage: https://github.com/jgarzik/picocoin
+license: Apache-2.0 AND BSD-3-Clause AND MIT

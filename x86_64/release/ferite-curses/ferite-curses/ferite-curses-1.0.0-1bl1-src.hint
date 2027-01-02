@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport ferite libferite-devel libncurses-devel libpcre-devel
+sdesc: "Ferite curses module"
+ldesc: "This is a Ferite binding to the standard Unix Curses terminal
+interface library."
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/
+license: BSD-3-Clause

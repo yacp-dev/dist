@@ -1,0 +1,6 @@
+category: Libs
+requires: libsufary0 pkg-config
+sdesc: "Suffix Array Library (development)"
+ldesc: "Suffix Array Library"
+external-source: sufary
+

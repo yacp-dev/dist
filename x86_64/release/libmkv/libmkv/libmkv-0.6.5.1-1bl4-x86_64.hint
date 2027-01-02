@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Lightweight Matroska muxer written for HandBrake (licensing & readmes)"
+ldesc: "This library is ment to be an alternative to the official
+libmatroska library.
+It is writen (Thanks Haali) in plain C, and intended to be very portable."
+

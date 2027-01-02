@@ -1,0 +1,7 @@
+category: Libs
+requires: libe00compr1 pkg-config
+sdesc: "Library to Read/Write Compressed E00 Files (development)"
+ldesc: "E00compr is an ANSI C library that reads and writes Arc/Info
+compressed E00 files."
+external-source: e00compr
+

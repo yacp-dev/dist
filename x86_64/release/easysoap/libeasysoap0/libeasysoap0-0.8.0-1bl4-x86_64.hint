@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libexpat1 libgcc1 libstdc++6
+sdesc: "C++ library for SOAP (runtime)"
+ldesc: "EasySoap++ is a C++ library for SOAP, the Simple Object Access Protocol
+released under the GNU LGPL."
+external-source: easysoap
+

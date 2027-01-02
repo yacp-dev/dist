@@ -1,0 +1,6 @@
+category: Libs
+requires: girepository-GLib2.0 libglib2.0-devel libhdate_glib0
+sdesc: "LibHdate Gobject bindings (GObject introspection)"
+ldesc: "LibHdate Gobject bindings"
+external-source: libhdate-glib
+

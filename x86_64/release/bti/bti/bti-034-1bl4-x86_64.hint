@@ -1,0 +1,6 @@
+category: Net
+requires: bash cygwin libcurl4 libjson-c5 liboauth0 libpcre1 libxml2_2
+sdesc: "Bash Twitter Idiocy"
+ldesc: "Allows you to pipe your bash input to twitter in an easy and fast
+manner to annoy the whole world."
+

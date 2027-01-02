@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libglib2.0_0 libiconv2 libjson-c5 libxml2_2
+sdesc: "Common function set for MON-suite (runtime)"
+ldesc: "This library is common function set for MON-suite. MONDAI: MON Data
+Access Interface."
+external-source: libmondai
+

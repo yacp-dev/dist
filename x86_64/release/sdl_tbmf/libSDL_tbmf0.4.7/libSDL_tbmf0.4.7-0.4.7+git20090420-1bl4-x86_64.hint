@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libSDL1.2_0 libstdc++6
+sdesc: "SDL TBMF library (runtime)"
+ldesc: "SDL_tbmf is a library for loading and using TBMF files in a SDL
+application."
+external-source: sdl_tbmf
+

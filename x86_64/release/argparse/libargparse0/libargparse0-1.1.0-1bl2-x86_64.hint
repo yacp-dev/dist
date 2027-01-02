@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Command-line arguments parsing library (runtime)"
+ldesc: "Command-line arguments parsing library"
+external-source: argparse
+

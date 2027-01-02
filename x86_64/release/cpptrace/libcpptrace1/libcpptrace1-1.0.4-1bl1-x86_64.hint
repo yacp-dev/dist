@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libdwarf2 libgcc1 libstdc++6
+sdesc: "Simple, portable, and self-contained stacktrace library for C++11 and newer (runtime)"
+ldesc: "Cpptrace is a simple and portable C++ stacktrace library
+supporting C++11 and greater on Linux, macOS, and Windows including MinGW and
+Cygwin environments."
+external-source: cpptrace
+

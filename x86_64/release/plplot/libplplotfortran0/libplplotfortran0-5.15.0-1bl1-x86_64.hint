@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgfortran5 libplplot17
+sdesc: "Scientific plotting library (runtime / Fortran)"
+ldesc: "PLplot is a cross-platform library for creating scientific plots:
+x-y plots, semi-log and log-log plots, contour plots, 3D surface and mesh plots,
+bar charts and pie charts. It writes to many file formats and interactive
+devices, and has bindings for C, C++, Fortran, Lua, Python and Tcl/Tk."
+external-source: plplot
+

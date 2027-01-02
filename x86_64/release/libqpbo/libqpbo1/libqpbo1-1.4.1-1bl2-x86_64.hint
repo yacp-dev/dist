@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "QPBO implementation (runtime)"
+ldesc: "QPBO implementation"
+external-source: libqpbo
+

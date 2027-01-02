@@ -1,0 +1,13 @@
+category: Math
+build-depends: cygport gcc-fortran python3
+sdesc: "Library for dense and sparse matrix operations and deep learning primitives (utilities)"
+ldesc: "LIBXSMM is a high performance library for small dense and sparse
+linear algebra operations, including GEMM and element-wise primitives often
+seen in deep learning applications. It also serves as the reference
+implementation of Tensor Processing Primitives (TPP), a programming abstraction
+for efficient and portable deep learning and HPC workloads. Code generation is
+mainly based on Just-In-Time (JIT) code specialization."
+skip:
+
+homepage: https://github.com/libxsmm/libxsmm
+license: BSD-3-Clause

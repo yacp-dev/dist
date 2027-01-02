@@ -1,0 +1,8 @@
+category: Database
+requires: cygwin libarchive13 libJudy1 libxxhash0
+sdesc: "Efficient tool for storing and querying series of events (runtime)"
+ldesc: "TrailDB is an efficient tool for storing and querying series of
+events. This repository contains the core C library and the tdb command line
+tool."
+external-source: traildb
+

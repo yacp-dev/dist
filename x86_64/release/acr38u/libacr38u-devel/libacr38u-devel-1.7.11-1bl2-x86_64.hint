@@ -1,0 +1,6 @@
+category: Security
+requires: libacr38u0 pkg-config
+sdesc: "Non CCID driver for ACR38 AC1038-based Smart Card Reader (development)"
+ldesc: "Non CCID driver for ACR38 AC1038-based Smart Card Reader"
+external-source: acr38u
+

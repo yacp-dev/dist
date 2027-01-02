@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "C++ reflection library (licensing & readmes)"
+ldesc: "Ponder is a C++ multi-purpose reflection library. It provides an
+abstraction for most of the high-level concepts of C++: classes, enumerations,
+functions, properties."
+

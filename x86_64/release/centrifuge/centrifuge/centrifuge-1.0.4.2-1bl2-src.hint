@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Classifier for metagenomic sequences"
+ldesc: "Classifier for metagenomic sequences"
+skip:
+
+homepage: https://github.com/DaehwanKimLab/centrifuge
+license: GPL-3.0-or-later

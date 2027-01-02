@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libdbus1-devel
+sdesc: "Lightweight implementation of Desktop Notification Spec (licensing & readmes)"
+ldesc: "libtinynotify is an alternate implementation of the Desktop
+Notification Specification."
+skip:
+
+homepage: https://github.com/projg2/libtinynotify
+license: BSD-2-Clause

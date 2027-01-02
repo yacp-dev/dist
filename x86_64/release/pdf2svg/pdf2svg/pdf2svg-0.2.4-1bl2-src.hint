@@ -1,0 +1,9 @@
+category: Graphics
+build-depends: cygport libcairo-devel libglib2.0-devel libpoppler-glib-devel
+sdesc: "Small tool to convert PDF files into SVG"
+ldesc: "pdf2svg is based on poppler and cairo and can convert pdf to svg
+files."
+skip:
+
+homepage: https://cityinthesky.co.uk/opensource/pdf2svg/
+license: GPL-2.0-or-later

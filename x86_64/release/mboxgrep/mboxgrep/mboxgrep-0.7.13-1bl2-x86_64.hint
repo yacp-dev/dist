@@ -1,0 +1,8 @@
+category: Mail
+requires: cygwin libbz2_1 libpcre2_8_0 zlib0
+sdesc: "Scan a mailbox for messages matching a regular expression"
+ldesc: "mboxgrep is a small utility that scans a mailbox for messages
+matching a regular expression. Found messages can be either displayed on
+standard output, counted, deleted, piped to a shell command or written to
+another mailbox."
+

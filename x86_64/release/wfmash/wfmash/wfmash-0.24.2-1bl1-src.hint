@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport bedtools libbz2-devel libdeflate-devel libgsl-devel libhts-devel liblodepng-devel liblzma-devel libwfa2-devel libwfa2cpp-devel samtools zlib-devel
+sdesc: "Base-accurate DNA sequence alignments using WFA and mashmap3"
+ldesc: "wfmash is an aligner for pangenomes that combines efficient
+homology mapping with base-level alignment. It uses MashMap 3.5 to find
+approximate mappings between sequences, then applies WFA (Wave Front Alignment)
+to obtain base-level alignments."
+skip:
+
+homepage: https://github.com/waveygang/wfmash
+license: MIT AND BSD-3-Clause AND BSL-1.0 AND GPL-2.0-or-later AND LGPL-2.1-or-later

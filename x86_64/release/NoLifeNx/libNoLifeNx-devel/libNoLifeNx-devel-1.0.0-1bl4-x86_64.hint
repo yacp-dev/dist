@@ -1,0 +1,6 @@
+category: Libs
+requires: libNoLifeNx1 pkg-config
+sdesc: "Library to read NX files (development)"
+ldesc: "Library to read NX files"
+external-source: NoLifeNx
+

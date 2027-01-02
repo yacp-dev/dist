@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libgcc1 libncursesw10 libstdc++6
+sdesc: "Visual binary diff, visually compare binary files"
+ldesc: "Visual Binary Diff (VBinDiff) displays files in hex & ASCII and can
+highlight the differences between 2 files."
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: girepository-GLib2.0 libglib2.0-devel libskeltrack0.1_0
+sdesc: "Free Software skeleton tracking library (GObject Introspection data)"
+ldesc: "Skeltrack is a Free and Open Source Software library for tracking
+the human skeleton joints from depth images."
+external-source: skeltrack
+

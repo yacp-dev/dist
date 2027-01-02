@@ -1,0 +1,8 @@
+category: Libs
+requires: libpolyclipping22 pkg-config
+sdesc: "Polygon and line clipping and offsetting library (development)"
+ldesc: "The Clipper library performs line & polygon clipping -
+intersection, union, difference & exclusive-or, and line & polygon offsetting.
+The library is based on Vatti's clipping algorithm."
+external-source: clipper
+

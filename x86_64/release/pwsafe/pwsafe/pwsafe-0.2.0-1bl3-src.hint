@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libreadline-devel libssl-devel libX11-devel libXmu-devel
+sdesc: "Generate passwords and manage encrypted password databases"
+ldesc: "Commandline tool compatible with Counterpane's Passwordsafe"
+skip:
+
+homepage: https://github.com/nsd20463/pwsafe
+license: GPL-2.0-or-later

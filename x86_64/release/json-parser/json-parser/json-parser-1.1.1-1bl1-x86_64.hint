@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Very low footprint DOM-style JSON parser (licensing & readmes)"
+ldesc: "Very low footprint DOM-style JSON parser written in portable C89
+(sometimes referred to as ANSI C)."
+

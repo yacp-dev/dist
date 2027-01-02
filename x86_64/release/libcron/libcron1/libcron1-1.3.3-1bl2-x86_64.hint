@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "A C++ scheduling library using cron formatting. (runtime)"
+ldesc: "libcron is a C++ scheduling library using cron formatting."
+external-source: libcron
+

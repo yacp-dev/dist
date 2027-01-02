@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libglib2.0-devel
+sdesc: "GDBus-based IPC library for modern C++ (licensing & readmes)"
+ldesc: "Ipcgull is a C++ IPC library that takes advantage of modern C++17
+features to provide a simple interface for developers to handle IPC."
+skip:
+
+homepage: https://github.com/PixlOne/ipcgull
+license: GPL-3.0-or-later

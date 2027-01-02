@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Simple library for font loading and glyph rasterization (licensing & readmes)"
+ldesc: "fcft is a small font loading and glyph rasterization library built on-top of
+FontConfig, FreeType2 and pixman."
+

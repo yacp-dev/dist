@@ -1,0 +1,9 @@
+category: Comm
+build-depends: cygport libminiupnpc-devel libncurses-devel libSDL-devel
+sdesc: "Terminal emulator and communications package"
+ldesc: "Qodem is an open-source re-implementation of the Qmodem(tm)
+shareware communications package, updated for more modern uses."
+skip:
+
+homepage: https://qodem.sourceforge.io/
+license: CC0-1.0 AND MIT

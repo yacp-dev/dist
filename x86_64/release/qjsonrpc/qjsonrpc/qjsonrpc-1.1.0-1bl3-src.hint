@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libQt5Core-devel
+sdesc: "Qt implementation of the JSON-RPC protocol (utilities)"
+ldesc: "QJsonRpc is a Qt implementation of the JSON-RPC protocol. It
+integrates nicely with Qt, leveraging Qt's meta object system in order to
+provide services over the JSON-RPC protocol."
+skip:
+
+homepage: https://bitbucket.org/devonit/qjsonrpc

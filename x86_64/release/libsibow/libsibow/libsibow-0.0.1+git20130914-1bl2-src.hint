@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport libopencv-devel
+sdesc: "Simple C++ library for Bag of Words (utilities)"
+ldesc: "Simple C++ library for Bag of Words"
+skip:
+
+homepage: https://github.com/Norbert87/Libsibow

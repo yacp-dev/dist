@@ -1,0 +1,6 @@
+category: Libs
+requires: libqpbo1 pkg-config
+sdesc: "QPBO implementation (development)"
+ldesc: "QPBO implementation"
+external-source: libqpbo
+

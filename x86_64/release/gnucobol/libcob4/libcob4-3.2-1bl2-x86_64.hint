@@ -1,0 +1,8 @@
+category: Devel
+requires: cygwin libcjson1 libdb18.1 libgmp10 libintl8 libncursesw10 libxml2_2
+sdesc: "Free and open-source COBOL compiler (runtime)"
+ldesc: "GnuCOBOL (formerly OpenCOBOL) is a free COBOL compiler. cobc
+translates COBOL source to executable using intermediate C, designated C
+compiler and linker."
+external-source: gnucobol
+

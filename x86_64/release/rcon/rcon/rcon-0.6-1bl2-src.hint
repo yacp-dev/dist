@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport bash-completion-devel check libglib2.0-devel
+sdesc: "Source RCON client for command line"
+ldesc: "rcon is a command line application that can be used as a Source
+RCON client.
+It will send commands to the given server, and print the reply to stdout."
+skip:
+
+homepage: https://github.com/n0la/rcon
+license: BSD-2-Clause

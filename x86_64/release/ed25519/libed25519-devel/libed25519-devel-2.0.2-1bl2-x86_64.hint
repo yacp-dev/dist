@@ -1,0 +1,7 @@
+category: Libs
+requires: libed25519_2.0.0 pkg-config
+sdesc: "RFC8032 compatible Ed25519 implementation (development)"
+ldesc: "Ed25519 digital signature algorithm is described in RFC8032. This
+repository aims to provide modularized implementation of this algorithm."
+external-source: ed25519
+

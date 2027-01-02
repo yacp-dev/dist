@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Audio decoder and TOC parser adapters for libarcstk (licensing & readmes)"
+ldesc: "libarcsdec provides a high-level C++17 API for sample and metadata
+input for libarcstk, offering audio decoder and TOC parser adapters for
+lossless audio formats and cuesheets."
+

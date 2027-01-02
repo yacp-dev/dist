@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin-devel libgsl-devel libpqstego0 pkg-config
+sdesc: "Library for Perturbed Quantization Steganography (development)"
+ldesc: "PQStego is a C implementation of J. Fridrich algorithm for
+embedding secret messages in JPEG images as described in her paper
+'Perturbed quantization steganography with wet paper codes'."
+external-source: libpqstego
+

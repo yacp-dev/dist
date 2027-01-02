@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libCatch2-devel
+sdesc: "Toolkit to calculate and verify AccurateRip checksums and ids (licensing & readmes)"
+ldesc: "libarcstk is a C++17 library for computing AccurateRip checksums of
+decoded audio samples, verifying local checksums against AccurateRip reference
+values, calculating AccurateRip IDs from TOC information, and parsing
+AccurateRip database responses."
+skip:
+
+homepage: https://codeberg.org/tristero/libarcstk
+license: MIT

@@ -1,0 +1,7 @@
+category: Libs
+requires: libSDL_tbmf0.4.7 pkg-config
+sdesc: "SDL TBMF library (development)"
+ldesc: "SDL_tbmf is a library for loading and using TBMF files in a SDL
+application."
+external-source: sdl_tbmf
+

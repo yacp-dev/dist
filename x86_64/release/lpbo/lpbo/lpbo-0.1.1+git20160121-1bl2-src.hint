@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libpbo-devel
+sdesc: "Pbo tool that utilizes libpbo"
+ldesc: "Pbo tool that utilizes libpbo"
+skip:
+
+homepage: https://github.com/Learath2/lpbo
+license: BSD-3-Clause

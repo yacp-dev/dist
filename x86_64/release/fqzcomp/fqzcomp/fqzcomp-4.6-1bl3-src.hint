@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport 
+sdesc: "Fastq compression program"
+ldesc: "Fqzcomp is a basic fastq compressor, designed primarily for high performance.
+Despite that it is comparable to bzip2 for compression levels."
+skip:
+
+homepage: https://sourceforge.net/projects/fqzcomp/
+license: BSD-3-Clause

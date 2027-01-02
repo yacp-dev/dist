@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport autoconf-archive liblzma-devel libnfc-devel
+sdesc: "Fork of mfoc integrating hardnested code from the proxmark"
+ldesc: "Fork of mfoc integrating hardnested code from the proxmark"
+skip:
+
+homepage: https://github.com/nfc-tools/mfoc-hardnested
+license: GPL-2.0-or-later AND BSD-2-Clause AND MIT

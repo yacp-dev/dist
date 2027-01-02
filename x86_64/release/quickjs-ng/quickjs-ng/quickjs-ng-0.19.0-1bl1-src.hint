@@ -1,0 +1,9 @@
+category: Interpreters
+build-depends: cygport 
+sdesc: "QuickJS, the Next Generation: a mighty JavaScript engine (utilities)"
+ldesc: "QuickJS is a small and embeddable JavaScript engine. It aims to
+support the latest ECMAScript specification."
+skip:
+
+homepage: https://quickjs-ng.github.io/quickjs/
+license: MIT AND Unicode-3.0

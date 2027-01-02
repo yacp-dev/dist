@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport help2man libiff-devel
+sdesc: "Parser library for 8SVX: 8-bit digitally sampled audio voices (utilities)"
+ldesc: "lib8svx is a portable parser library built on top of libiff,
+for 8SVX files containing digitally sampled audio voices consisting of 8-bit
+samples. The 8SVX file format is frequently used on the Commodore Amiga."
+skip:
+
+homepage: https://github.com/svanderburg/lib8svx
+license: MIT

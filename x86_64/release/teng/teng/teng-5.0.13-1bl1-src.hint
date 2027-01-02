@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport bison flex libCatch2-devel libglib2.0-devel libpcre2-devel
+sdesc: "General purpose templating system (licensing & readmes)"
+ldesc: "General purpose templating system"
+skip:
+
+homepage: https://github.com/seznam/teng
+license: LGPL-2.1-or-later AND Zlib

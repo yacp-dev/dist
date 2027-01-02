@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libopencv3.4 libstdc++6
+sdesc: "Simple C++ library for Bag of Words (runtime)"
+ldesc: "Simple C++ library for Bag of Words"
+external-source: libsibow
+

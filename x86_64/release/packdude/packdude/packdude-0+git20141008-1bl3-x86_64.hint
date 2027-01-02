@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libarchive13 libcurl4 libsqlite3_0 zlib0
+sdesc: "Lightweight, permissively-licensed package manager"
+ldesc: "packdude is a lightweight, permissively-licensed package manager
+for Linux (https://www.kernel.org/) distributions."
+

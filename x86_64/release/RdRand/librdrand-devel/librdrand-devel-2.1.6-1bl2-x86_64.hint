@@ -1,0 +1,8 @@
+category: Libs
+requires: librdrand1 pkg-config
+sdesc: "Library for RNG with Intel's RdRand usage (development)"
+ldesc: "RdRand is an instruction for returning random numbers from an Intel
+on-chip hardware random number generator. RdRand is available in Ivy Bridge and
+later processors."
+external-source: RdRand
+

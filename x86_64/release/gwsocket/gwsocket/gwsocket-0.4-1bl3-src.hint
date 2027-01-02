@@ -1,0 +1,11 @@
+category: Net
+build-depends: cygport libssl-devel
+sdesc: "Fast, standalone, language-agnostic WebSocket server RFC6455 compliant"
+ldesc: "gwsocket is a simple, standalone, language-agnostic, RFC6455
+compliant WebSocket Server, written in C. It sits between your application and
+the client's browser, giving fast bidirectional communication between these two
+with ease and flexibility."
+skip:
+
+homepage: https://gwsocket.io/
+license: MIT

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C implementation of geodesic routines (runtime)"
+ldesc: "C implementation of the geodesic routines in GeographicLib"
+external-source: geographiclib-c
+

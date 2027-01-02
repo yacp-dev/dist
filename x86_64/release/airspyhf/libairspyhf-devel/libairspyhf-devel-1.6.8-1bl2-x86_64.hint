@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin-devel libairspyhf0 pkg-config
+sdesc: "High performance software defined radio for the HF and VHF bands (development)"
+ldesc: "High performance software defined radio for the HF and VHF bands"
+external-source: airspyhf
+

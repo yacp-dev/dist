@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++11 library for reading TMX files (licensing & readmes)"
+ldesc: "libtmx is a C++11 library for reading TMX files. TMX is a XML
+dialect used in Tiled, a tile map editor."
+

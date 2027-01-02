@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Induced Suffix Array with LCP construction (runtime)"
+ldesc: "Induced Suffix Array with LCP construction"
+external-source: sais-lite-lcp
+

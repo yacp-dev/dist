@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libGL-devel libGLU-devel
+sdesc: "OpenGL wrapper library (licensing & readmes)"
+ldesc: "Library for creating portable OpenGL applications with
+easy-to-code scene setup and selection operations."
+skip:
+
+homepage: https://bioinformatics.org/
+license: GPL-2.0-or-later

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Library for Tinkerforge's C/C++ bindings (runtime)"
+ldesc: "This project offers a shared library for Tinkerforge's C/C++
+bindings"
+external-source: libtinkerforge
+

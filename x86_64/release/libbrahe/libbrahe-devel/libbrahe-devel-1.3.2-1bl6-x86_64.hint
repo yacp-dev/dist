@@ -1,0 +1,7 @@
+category: Libs
+requires: libbrahe1.3_3 pkg-config
+sdesc: "Heterogeneous C library of numeric functions (development)"
+ldesc: "Brahe is where I put all sorts of useful mathematic functions that
+don't seem to fit anywhere else."
+external-source: libbrahe
+

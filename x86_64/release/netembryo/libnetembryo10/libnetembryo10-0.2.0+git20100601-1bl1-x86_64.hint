@@ -1,0 +1,8 @@
+category: Net
+requires: cygwin
+sdesc: "Network Abstraction Layer (runtime)"
+ldesc: "Netembryo is a network abstraction library (originated from an old
+wrapper socket) plus some miscellaneous utility functions used as a foundation
+for feng, libnemesi, and felix."
+external-source: netembryo
+

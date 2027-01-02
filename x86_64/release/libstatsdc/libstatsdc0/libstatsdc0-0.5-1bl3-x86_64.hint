@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "C client library for the etsy/statsd daemon (runtime)"
+ldesc: "libstatsdc is a C client library to the etsy/statsd statistics
+daemon."
+external-source: libstatsdc
+

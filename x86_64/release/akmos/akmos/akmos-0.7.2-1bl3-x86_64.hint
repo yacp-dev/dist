@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libakmos7
+sdesc: "Cryptography toolkit (utilities)"
+ldesc: "Akmos provides symmetric encryption/decryption, computing message
+digests (hashes) and calculating a message authentication code (MAC)."
+

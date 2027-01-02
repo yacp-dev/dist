@@ -1,0 +1,7 @@
+category: Utils
+requires: bash cygwin
+sdesc: "Utility for finding interesting messages in log files"
+ldesc: "Logwarn searches for interesting messages in log files, where
+interesting is defined by a user-supplied list of positive and negative extended
+regular expressions."
+

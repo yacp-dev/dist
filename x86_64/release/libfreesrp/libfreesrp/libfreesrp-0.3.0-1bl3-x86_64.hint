@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libfreesrp0 libgcc1 libstdc++6
+sdesc: "Small C++ library to interface with the FreeSRP (utilities)"
+ldesc: "libfreesrp is a small C++ library that uses libusb to program and
+configure the FreeSRP hardware and both receive and transmit RF signals."
+

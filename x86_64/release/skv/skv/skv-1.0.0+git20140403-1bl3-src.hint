@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport check
+sdesc: "Silly Key Value store (licensing & readmes)"
+ldesc: "Silly Key Value store"
+skip:
+
+homepage: https://github.com/rossdylan/SKV

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fortuna PRNG Library (licensing & readmes)"
+ldesc: "Fortuna library functions extracted from PostgreSQL source"
+skip:
+
+homepage: https://github.com/waitman/libfortuna
+license: PostgreSQL AND BSD-2-Clause AND BSD-3-Clause AND MIT

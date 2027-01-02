@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Library for sorting and ranking distributed data using MPI (licensing & readmes)"
+ldesc: "The Datatype Comparison (DTCMP) Library provides pre-defined and
+user-defined comparison operations to compare the values of two
+items which can be arbitrary MPI datatypes."
+

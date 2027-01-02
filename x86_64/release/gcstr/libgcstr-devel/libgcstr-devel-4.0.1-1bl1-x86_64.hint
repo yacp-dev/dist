@@ -1,0 +1,6 @@
+category: Libs
+requires: libgc-devel libgcstr0 pkg-config
+sdesc: "Safe garbage collected strings for C, inspired by Go (development)"
+ldesc: "Safe garbage collected strings for C, inspired by Go"
+external-source: gcstr
+

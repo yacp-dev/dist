@@ -1,0 +1,6 @@
+category: Libs
+requires: libwararch1.0.1 pkg-config
+sdesc: "Library to extract files from Blizzard's WAR archive format (development)"
+ldesc: "Library to extract files from Blizzard's WAR archive format"
+external-source: libwararch
+

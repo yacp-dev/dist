@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "AWS SDK for C module for IO and TLS (licensing & readmes)"
+ldesc: "AWS SDK for C module for IO and TLS"
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcairo-devel
+sdesc: "Cairo plotting library (licensing & readmes)"
+ldesc: "kplot is an open source Cairo plotting library."
+skip:
+
+homepage: https://github.com/kristapsdz/kplot
+license: ISC

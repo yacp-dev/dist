@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libcairo-devel libglib2.0-devel libpango1.0-devel libX11-devel scdoc
+sdesc: "Markup language for status bars"
+ldesc: "lesbar is a programming language agnostic view layer for creating
+desktop widgets and status bars."
+skip:
+
+homepage: https://git.sr.ht/~salmiak/lesbar
+license: MIT

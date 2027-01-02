@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libg15daemon_client-devel libg15render-devel
+sdesc: "Scriptable command interface to libg15render(3) drawing functions"
+ldesc: "Scriptable command interface to libg15render(3) drawing functions"
+skip:
+
+homepage: https://gitlab.com/menelkir/g15composer
+license: GPL-2.0-or-later

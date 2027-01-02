@@ -1,0 +1,6 @@
+category: Libs
+requires: libsvg2fps0 pkg-config
+sdesc: "Render SVG animation as series of PNG images (development)"
+ldesc: "libsvg2fps is a library to render an SVG animation as PNG frames."
+external-source: libsvg2fps
+

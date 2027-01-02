@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Fast Assembly Mpeg Encoding library (runtime)"
+ldesc: "libfame is a video encoding library. It can currently encode MPEG-1
+and MPEG-4 rectangular video, as well as MPEG-4 video with arbitrary shape."
+external-source: libfame
+

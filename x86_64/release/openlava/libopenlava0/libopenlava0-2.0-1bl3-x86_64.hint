@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libtirpc3
+sdesc: "Distributed resource management (runtime)"
+ldesc: "Distributed resource management"
+external-source: openlava
+

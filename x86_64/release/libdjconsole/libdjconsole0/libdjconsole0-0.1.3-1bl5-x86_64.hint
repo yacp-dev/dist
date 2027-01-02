@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libusb0
+sdesc: "Driver for the DJ Console (runtime)"
+ldesc: "Libdjconsole is a driver for the DJ Console, built on top of
+libusb."
+external-source: libdjconsole
+

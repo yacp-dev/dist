@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libCatch2-devel libhidapi-devel
+sdesc: "Communicate with Nitrokey devices (licensing & readmes)"
+ldesc: "libnitrokey is a project to communicate with Nitrokey Pro and Storage devices
+in a clean and easy manner."
+skip:
+
+homepage: https://github.com/Nitrokey/libnitrokey
+license: LGPL-3.0-or-later

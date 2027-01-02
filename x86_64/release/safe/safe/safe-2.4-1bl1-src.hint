@@ -1,0 +1,10 @@
+category: Security
+build-depends: cygport libsodium-devel
+sdesc: "Password protected secret keeper"
+ldesc: "Secrets are encrypted and stored on disk using a key derivated from
+your master password. An agent can retain the key in memory so you don't have to
+type the password over and over."
+skip:
+
+homepage: https://z3bra.org/safe/
+license: ISC

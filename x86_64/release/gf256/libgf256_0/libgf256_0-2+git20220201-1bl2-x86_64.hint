@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin
+sdesc: "Fast 8-bit Galois Field Math in C (runtime)"
+ldesc: "This library provides efficient implementations of bulk GF(2^^8)
+math operations over memory buffers, which are common operations in
+application-layer Forward Error Correction. This library is the basis for all
+of my fast FEC software."
+external-source: gf256
+

@@ -1,0 +1,6 @@
+category: Devel
+requires: 
+sdesc: "A cross-platform C and C++ unit testing framework for the 21st century (licensing & readmes)"
+ldesc: "Criterion is a cross-platform C and C++ unit testing framework for
+the 21st century."
+

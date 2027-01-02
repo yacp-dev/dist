@@ -1,0 +1,6 @@
+category: Libs
+requires: libchan0 pkg-config
+sdesc: "Pure C implementation of Go channels (development)"
+ldesc: "Pure C implementation of Go channels"
+external-source: chan
+

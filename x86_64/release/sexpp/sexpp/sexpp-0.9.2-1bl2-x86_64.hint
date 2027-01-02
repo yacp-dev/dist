@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libsexpp0 libstdc++6
+sdesc: "C++ Library for SEXP (S-expressions) (utilities)"
+ldesc: "This is a C++ library for working with S-Expressions."
+

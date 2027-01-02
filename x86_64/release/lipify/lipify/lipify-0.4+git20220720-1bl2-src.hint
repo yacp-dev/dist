@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C library for https://api.ipify.org (utilities)"
+ldesc: "lipify connects to https://api.ipify.org to query your current IP
+address. Both IPv4 and IPv6 is supported, for connecting to the ipify server and
+returning your address."
+skip:
+
+homepage: https://github.com/troglobit/lipify
+license: ISC

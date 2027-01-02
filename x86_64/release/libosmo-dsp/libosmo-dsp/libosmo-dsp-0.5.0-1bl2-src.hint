@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libfftw3-devel
+sdesc: "Library with SDR DSP primitives (licensing & readmes)"
+ldesc: "C-language library for common DSP (Digital Signal Processing) primitives for
+SDR (Software Defined Radio)."
+skip:
+
+homepage: https://osmocom.org/projects/libosmo-dsp
+license: GPL-2.0-or-later

@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libargp libccoin0 libevent2.1_7 libjansson4 libssl3
+sdesc: "Bitcoin library in C, SPV wallet & more (utilities)"
+ldesc: "Tiny bitcoin library, with lightweight client and utils."
+

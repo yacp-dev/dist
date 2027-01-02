@@ -1,0 +1,9 @@
+category: Math
+build-depends: cygport xbyak
+sdesc: "Optimal ate pairing over Barreto-Naehrig curves (licensing & readmes)"
+ldesc: "High-Speed Software Implementation of the Optimal Ate Pairing over
+Barreto-Naehrig Curves"
+skip:
+
+homepage: https://github.com/herumi/ate-pairing/
+license: BSD-3-Clause

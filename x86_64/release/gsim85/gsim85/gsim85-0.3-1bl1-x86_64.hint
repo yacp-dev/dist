@@ -1,0 +1,7 @@
+category: Devel
+requires: cygwin libgdk_pixbuf2.0_0 libglib2.0_0 libgtk2.0_0 libintl8
+sdesc: "8085 microprocessor simulator"
+ldesc: "GSim85 is an 8085 microprocessor simulator with a graphical user
+interface. It can be used to test 8085 programs before actually implementing
+them on a target board."
+

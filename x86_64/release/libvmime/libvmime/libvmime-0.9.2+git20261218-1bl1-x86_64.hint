@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "MIME and Mail Library for C++ (licensing & readmes)"
+ldesc: "VMime is a powerful C++ class library for working with RFC-822 and
+MIME messages and Internet messaging services like IMAP, POP or SMTP."
+

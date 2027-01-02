@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin librdkafka1 libtimeseries1 libwandio6 libyaml0_2
+sdesc: "Time-series abstraction library (utilities)"
+ldesc: "Time-series abstraction library"
+

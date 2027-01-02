@@ -1,0 +1,9 @@
+category: Net
+requires: cygwin libconfuse1 libgnutls30 libnettle9
+sdesc: "Dynamic DNS client with SSL/TLS support "
+ldesc: "Inadyn is a small and simple Dynamic DNS, DDNS, client with HTTPS
+support. Commonly available in many GNU/Linux distributions, used in off the
+shelf routers and Internet gateways to automate the task of keeping your
+Internet name in sync with your public¹ IP address. It can also be used in
+installations with redundant (backup) connections to the Internet."
+

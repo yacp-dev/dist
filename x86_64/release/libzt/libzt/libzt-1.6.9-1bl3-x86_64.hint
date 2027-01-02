@@ -1,0 +1,7 @@
+category: Libs
+requires: bash
+sdesc: "Library of Useful C Utilities (utilities)"
+ldesc: "LibZT is a collection of tools or utilities that I have built or
+pickedup over the years. It is primarily focused on systems development but
+does include useful utilities for unix(command line) application development."
+

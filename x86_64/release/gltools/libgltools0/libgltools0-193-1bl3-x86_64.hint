@@ -1,0 +1,6 @@
+category: X11
+requires: cygwin libGL1 libstdc++6
+sdesc: "GLTools library (runtime)"
+ldesc: "GLTools library"
+external-source: gltools
+

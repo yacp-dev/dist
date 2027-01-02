@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "The stocks quotes library (utilities)"
+ldesc: "Libstocks is a C library which can be included in any software to
+fetch stocks quotes. It is currently able to get quotes from a lot of stock
+markets (US, European, Canada ...)."
+skip:
+
+homepage: https://sourceforge.net/projects/libstocks/
+license: LGPL-2.1-or-later

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C client library for the etsy/statsd daemon (licensing & readmes)"
+ldesc: "libstatsdc is a C client library to the etsy/statsd statistics
+daemon."
+skip:
+
+homepage: https://github.com/minaguib/libstatsdc
+license: BSD-2-Clause

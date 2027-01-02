@@ -1,0 +1,10 @@
+category: Graphics
+build-depends: cygport libX11-devel
+sdesc: "Lossy LZW compression, reduces GIF file sizes by 30-50%"
+ldesc: "This is an encoder (based on gifsicle) which implements lossy
+LZW compression.
+It can reduce animgif file sizes by 30%—50% at a cost of some dithering/noise."
+skip:
+
+homepage: https://github.com/kornelski/giflossy
+license: GPL-2.0-or-later

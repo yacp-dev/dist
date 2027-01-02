@@ -1,0 +1,6 @@
+category: Editors
+requires: cygwin libncursesw10
+sdesc: "Ncurses-based console hexeditor"
+ldesc: "Hexcurse is a curses-base hex editing utility that can open, edit,
+and save files, editing both the hexadecimal and decimal values."
+

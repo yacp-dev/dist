@@ -1,0 +1,8 @@
+category: Libs
+requires: libmpifx1 pkg-config libevent-devel libhwloc-devel libopenmpi-devel zlib-devel
+sdesc: "Modern Fortran wrappers around MPI routines (development)"
+ldesc: "The open source library MpiFx provides modern Fortran (Fortran 2003) wrappers
+around routines of the MPI library to make their use as simple as possible.
+Currently several data distribution routines are covered."
+external-source: mpifx
+

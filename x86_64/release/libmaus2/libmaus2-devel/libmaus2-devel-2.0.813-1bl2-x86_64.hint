@@ -1,0 +1,6 @@
+category: Libs
+requires: libcurl-devel libdeflate-devel libmaus2_2 libparasail-devel libsnappy-devel pkg-config zlib-devel
+sdesc: "Collection of data structures and algorithms (development)"
+ldesc: "libmaus2 is a collection of data structures and algorithms."
+external-source: libmaus2
+

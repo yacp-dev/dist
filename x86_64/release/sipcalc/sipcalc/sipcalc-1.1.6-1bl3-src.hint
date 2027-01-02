@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport 
+sdesc: "Advanced console based ip subnet calculator"
+ldesc: "Sipcalc is an advanced console based ip subnet calculator."
+skip:
+
+homepage: https://www.routemeister.net/projects/sipcalc/
+license: BSD-3-Clause

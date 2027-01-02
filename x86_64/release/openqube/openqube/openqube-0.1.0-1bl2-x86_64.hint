@@ -1,0 +1,7 @@
+category: Science
+requires: 
+sdesc: "Library for reading quantum chemistry data files (licensing & readmes)"
+ldesc: "OpenQube is an open-source C++ library for reading quantum chemistry data
+files, and calculating volumetric data such as molecular orbitals and electron
+densities."
+

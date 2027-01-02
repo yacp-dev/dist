@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport bison flex perl perl-XML-LibXML
+sdesc: "ADMS is a code generator for some of Verilog-A (utilities)"
+ldesc: "ADMS is a code generator that converts electrical compact device
+models specified in high-level description language into ready-to-compile C
+code for the API of spice simulators. Based on transformations specified in XML
+language, ADMS transforms Verilog-AMS code into other target languages."
+skip:
+
+homepage: https://github.com/Qucs/ADMS
+license: GPL-3.0-or-later

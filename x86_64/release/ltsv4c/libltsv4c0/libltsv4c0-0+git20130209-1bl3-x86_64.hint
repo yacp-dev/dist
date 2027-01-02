@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Ltsv parser in C89 (runtime)"
+ldesc: "ltsv (http://ltsv.org/) parser in C89."
+external-source: ltsv4c
+

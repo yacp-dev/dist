@@ -1,0 +1,7 @@
+category: Libs
+requires: libQt5Core-devel libQt5Gui-devel libQtAwesome1 pkg-config
+sdesc: "Font Awesome support for Qt applications (development)"
+ldesc: "QtAwesome is a simple library that can be used to add Font
+Awesome icons to your Qt application."
+external-source: QtAwesome
+

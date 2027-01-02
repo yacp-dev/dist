@@ -1,0 +1,9 @@
+category: Libs
+requires: libgrapple0.9_2 libssl-devel pkg-config
+sdesc: "Library for client-server game networking (development)"
+ldesc: "Grapple is designed to be a simple network layer, allowing the
+addition of multiplayer features to a game (or other application) for as little
+as a dozen lines of code. However it is also fully featured, so if you want more
+from your networking, you can have it."
+external-source: libgrapple
+

@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport zlib-devel
+sdesc: "Few really fast tools to convert, filter and update OpenStreetMap data files"
+ldesc: "A few really fast tools to convert, filter and update OpenStreetMap
+data files."
+skip:
+
+homepage: https://gitlab.com/osm-c-tools/osmctools
+license: AGPL-3.0-or-later

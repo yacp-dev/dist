@@ -1,0 +1,10 @@
+category: Text
+build-depends: cygport 
+sdesc: "Network Kanji Filter"
+ldesc: "Nkf is a yet another kanji code converter among networks, hosts
+and terminals. It converts input kanji code to designated kanji code such as
+ISO-2022-JP, Shift_JIS, EUC-JP, UTF-8, UTF-16 or UTF-32."
+skip:
+
+homepage: https://github.com/nurse/nkf
+license: Zlib

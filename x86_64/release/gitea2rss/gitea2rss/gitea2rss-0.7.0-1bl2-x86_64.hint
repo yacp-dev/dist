@@ -1,0 +1,5 @@
+category: Net
+requires: cygwin libcurl4 libgcc1 libjsoncpp27 libstdc++6
+sdesc: "Generates RSS feeds from Gitea releases or tags"
+ldesc: "gitea2rss Generates RSS feeds from Gitea releases or tags."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libaws-c-auth1.2 pkg-config libaws-c-http-devel libaws-c-sdkutils-devel
+sdesc: "C99 library implementation of AWS client-side authentication (development)"
+ldesc: "C99 library implementation of AWS client-side authentication"
+external-source: aws-c-auth
+

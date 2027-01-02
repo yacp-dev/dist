@@ -1,0 +1,8 @@
+category: Utils
+requires: cygwin
+sdesc: "Enhanced version of dd for forensics and security"
+ldesc: "dcfldd is a modified version of GNU dd for forensics and security.
+It can hash the input data on the fly, report progress, wipe disks with a known
+pattern, verify an image or wipe bit for bit, write to multiple outputs at
+once, split the output and pipe output and logs to commands."
+

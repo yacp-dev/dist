@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport flex libgdk_pixbuf2.0-devel libglib2.0-devel libgsf1-devel libxml2-devel zlib-devel
+sdesc: "Glib-based library for loading and manipulating 3D objects (utilities)"
+ldesc: "Libg3d is a glib-based library for loading and manipulating 3D objects. It
+supports a wide range of file formats for 3D objects and textures. Its plugin
+interface makes it easily expandable. The code has been split off from the
+g3dviewer project, which now depends on this library."
+skip:
+
+homepage: http://automagically.de/g3dviewer/
+license: LGPL-2.1-or-later

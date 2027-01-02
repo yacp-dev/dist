@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Text Wrapping Library with I18N (utilities)"
+ldesc: "Word-wrapping (or line-folding) is one of frequently used
+text-processing."
+skip:
+
+homepage: https://sourceforge.net/projects/libtextwrap/
+license: BSD-3-Clause

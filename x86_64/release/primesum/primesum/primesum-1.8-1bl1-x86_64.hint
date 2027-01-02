@@ -1,0 +1,8 @@
+category: Math
+requires: cygwin libgcc1 libgomp1 libprimesum1 libstdc++6
+sdesc: "Sum of the primes below x (utilities)"
+ldesc: "primesum is a command-line program that computes the sum of the
+primes below an integer x ≤ 10^31 as quickly as possible using a modified
+version of the combinatorial prime counting function algorithm. primesum has
+already been used to compute many new prime sum world records!"
+

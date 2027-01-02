@@ -1,0 +1,6 @@
+category: Libs
+requires: libccss-cairo1-devel libccss-gtk1_6 libgtk2.0-devel pkg-config
+sdesc: "CSS library with optional cairo and gtk support (development / gtk)"
+ldesc: "CSS library with optional cairo and gtk support"
+external-source: ccss
+

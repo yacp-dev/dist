@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C++ class library for writing CGI applications (licensing & readmes)"
+ldesc: "C++ class library for writing CGI applications"
+

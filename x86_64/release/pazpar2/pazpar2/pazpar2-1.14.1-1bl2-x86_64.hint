@@ -1,0 +1,8 @@
+category: Net
+requires: cygwin libxml2_2 libxslt libyaz5
+sdesc: "Metasearching middleware webservice"
+ldesc: "Pazpar2 is a high-performance, user interface-independent, data
+model-independent metasearching middleware webservice featuring merging,
+relevance ranking, record sorting, and faceted results. It is the engine
+behind our hosted MasterKey metasearch solution."
+

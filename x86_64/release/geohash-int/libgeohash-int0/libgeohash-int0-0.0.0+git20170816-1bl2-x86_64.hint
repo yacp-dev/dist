@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Fast C99 GeoHash library (runtime)"
+ldesc: "A fast C99 geohash library which only provide int64 as hash result."
+external-source: geohash-int
+

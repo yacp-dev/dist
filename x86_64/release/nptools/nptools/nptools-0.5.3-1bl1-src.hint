@@ -1,0 +1,9 @@
+category: Games
+build-depends: cygport libboost-devel libnpa-devel libunshield-devel zlib-devel
+sdesc: "Collection of utilities for manipulating Nitroplus game files"
+ldesc: "nptools is a collection of utilities for manipulating nitroplus
+game files."
+skip:
+
+homepage: https://github.com/FGRE/nptools
+license: GPL-3.0-or-later

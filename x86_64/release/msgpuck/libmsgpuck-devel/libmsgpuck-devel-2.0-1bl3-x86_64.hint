@@ -1,0 +1,6 @@
+category: Libs
+requires: libmsgpuck1 pkg-config
+sdesc: "Simple and efficient MsgPack binary serialization library (development)"
+ldesc: "Simple and efficient MsgPack binary serialization library"
+external-source: msgpuck
+

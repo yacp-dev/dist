@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin
+sdesc: "Unix command line queue utility"
+ldesc: "These small utilities allow creating very lightweight job queue
+systems which require no setup, maintenance, supervision, or any long-running
+processes."
+

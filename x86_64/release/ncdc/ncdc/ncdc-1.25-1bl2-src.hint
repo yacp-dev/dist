@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libbz2-devel libglib2.0-devel libgnutls-devel libmaxminddb-devel libncurses-devel libsqlite3-devel zlib-devel
+sdesc: "Modern and lightweight direct connect client with a friendly ncurses interface"
+ldesc: "Modern and lightweight direct connect client with a friendly ncurses interface"
+skip:
+
+homepage: https://dev.yorhel.nl/ncdc
+license: MIT

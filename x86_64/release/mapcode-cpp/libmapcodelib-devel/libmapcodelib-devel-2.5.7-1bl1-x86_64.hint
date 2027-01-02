@@ -1,0 +1,6 @@
+category: Libs
+requires: libmapcodelib2 pkg-config
+sdesc: "Mapcode Library for C/C++ (development)"
+ldesc: "Mapcode Library for C/C++"
+external-source: mapcode-cpp
+

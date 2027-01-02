@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libjunos0 libxml2_2
+sdesc: "JUNOScript client library (utilities)"
+ldesc: "This is a C client library to access routers running JUNOS
+software. It offeres an API to connect to the device and issue JUNOScript
+commands."
+

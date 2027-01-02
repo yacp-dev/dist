@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Fast and memory-efficient sequencing error corrector"
+ldesc: "Lighter is a kmer-based error correction method for whole genome sequencing
+data. Lighter uses sampling (rather than counting) to obtain a set of kmers
+that are likely from the genome. Using this information, Lighter can correct
+the reads containing sequence errors."
+skip:
+
+homepage: https://github.com/mourisl/lighter
+license: GPL-3.0-or-later

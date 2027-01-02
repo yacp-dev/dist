@@ -1,0 +1,10 @@
+category: Web
+requires: libmacrosystem0 pkg-config
+sdesc: "Powerful C++ template system (development)"
+ldesc: "MacroSystem is a powerful C++ template system designed to separate data
+processing from content generation. With MacroSystem you can do recursive
+macro replacing, nested if-else and ifnot-else constructs, easy importing and
+exporting of macro files. It has been used to create dynamic web content, 
+mail template systems, and many kinds of preprocessing utilities."
+external-source: macrosystem
+

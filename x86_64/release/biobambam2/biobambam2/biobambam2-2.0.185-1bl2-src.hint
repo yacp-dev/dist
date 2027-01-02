@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libmaus2-devel libsnappy-devel libxerces-c-devel zlib-devel
+sdesc: "Tools for early stage alignment file processing"
+ldesc: "This package contains some tools for processing BAM files."
+skip:
+
+homepage: https://gitlab.com/german.tischler/biobambam2
+license: GPL-3.0-or-later AND MIT

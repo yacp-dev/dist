@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran libzofu-devel zofu
+sdesc: "Fortran 95 JSON Parser (licensing & readmes)"
+ldesc: "Fortran 95 JSON Parser"
+skip:
+
+homepage: https://github.com/josephalevin/fson
+license: MIT

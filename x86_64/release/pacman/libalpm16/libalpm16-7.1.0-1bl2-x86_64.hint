@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libarchive13 libcurl4 libgpgme45 libintl8 libssl3
+sdesc: "Simple library-based package manager (runtime)"
+ldesc: "pacman is a utility which manages software packages in Linux. It
+uses simple compressed files as a package format, and maintains a text-based
+package database (more of a hierarchy), just in case some hand tweaking is
+necessary."
+external-source: pacman
+

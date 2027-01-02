@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library for simulating key press events under X11 (licensing & readmes)"
+ldesc: "Library for simulating key press events under X11"
+

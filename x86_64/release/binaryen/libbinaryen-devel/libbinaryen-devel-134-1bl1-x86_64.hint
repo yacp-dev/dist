@@ -1,0 +1,8 @@
+category: Devel
+requires: libbinaryen0 pkg-config
+sdesc: "Compiler infrastructure and toolchain library for WebAssembly (development)"
+ldesc: "Binaryen is a compiler and toolchain infrastructure library for WebAssembly,
+written in C++. It aims to make compiling to WebAssembly easy, fast, and
+effective."
+external-source: binaryen
+

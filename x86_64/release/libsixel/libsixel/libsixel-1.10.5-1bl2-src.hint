@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libcurl-devel libgd-devel libgdk_pixbuf2.0-devel libglib2.0-devel libjpeg-devel libpng-devel
+sdesc: "Lightweight, fast implementation of DEC SIXEL graphics codec (utilities)"
+ldesc: "This package provides encoder/decoder implementation for DEC SIXEL
+graphics, and some converter programs."
+skip:
+
+homepage: https://github.com/libsixel/libsixel
+license: MIT

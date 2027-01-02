@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libuiomux1
+sdesc: "Library for controlling the SH-Mobile VEU (runtime)"
+ldesc: "Library for controlling the SH-Mobile VEU"
+external-source: libshveu
+

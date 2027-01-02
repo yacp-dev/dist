@@ -1,0 +1,5 @@
+category: Interpreters
+requires: cygwin libgc1 libltdl7 libsee1
+sdesc: "Simple ECMAScript Engine (utilities)"
+ldesc: "A full JavaScript interpreter and runtime library in C."
+

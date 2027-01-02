@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport libcjson-devel liblz4-devel mbedtls-devel
+sdesc: "Tool to manipulate common file formats for the Nintendo Switch"
+ldesc: "hactool is a tool to view information about, decrypt, and extract
+common file formats for the Nintendo Switch, especially Nintendo Content
+Archives."
+skip:
+
+homepage: https://github.com/SciresM/hactool
+license: ISC

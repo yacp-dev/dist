@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libstdc++6
+sdesc: "Tiny JSON library for C++11 (runtime)"
+ldesc: "json11 is a tiny JSON library for C++11, providing JSON parsing and
+serialization."
+external-source: json11
+

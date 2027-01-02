@@ -1,0 +1,7 @@
+category: Science
+requires: cygwin liblbfgs1
+sdesc: "Fast implementation of Conditional Random Fields (runtime)"
+ldesc: "CRFSuite is an implementation of Conditional Random Fields (CRFs)
+for labeling sequential data."
+external-source: crfsuite
+

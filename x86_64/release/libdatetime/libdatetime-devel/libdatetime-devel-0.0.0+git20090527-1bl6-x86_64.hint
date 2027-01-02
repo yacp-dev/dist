@@ -1,0 +1,7 @@
+category: Libs
+requires: libdatetime0 pkg-config
+sdesc: "C++ library for handling dates and times (development)"
+ldesc: "This class knows nothing about timezones or the like. It simply
+calculates the date and time of a timestamp passed (or vice-versa)."
+external-source: libdatetime
+

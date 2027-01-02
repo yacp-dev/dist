@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1 liblzma5 libnfc5
+sdesc: "Fork of mfoc integrating hardnested code from the proxmark"
+ldesc: "Fork of mfoc integrating hardnested code from the proxmark"
+

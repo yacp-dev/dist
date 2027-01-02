@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libglib2.0-devel libncurses-devel
+sdesc: "Terminal emulator library (licensing & readmes)"
+ldesc: "Based on ROTE, libvterm is a terminal emulator library which
+attempts to mimic both VT100 and rxvt capabilities. Although the natural
+display apparatus is curses, the API is simple enough to grow and adopt other
+mechanisms."
+skip:
+
+homepage: https://sourceforge.net/projects/libvterm/
+license: GPL-2.0-or-later

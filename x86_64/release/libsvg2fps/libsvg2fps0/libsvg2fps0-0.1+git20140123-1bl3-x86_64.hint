@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcairo2 libgdk_pixbuf2.0_0 libglib2.0_0 libgtk3_0 libwebkitgtk3.0_0
+sdesc: "Render SVG animation as series of PNG images (runtime)"
+ldesc: "libsvg2fps is a library to render an SVG animation as PNG frames."
+external-source: libsvg2fps
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libGL1 libstdc++6
+sdesc: "Utility library for OpenGL (runtime)"
+ldesc: "Utility library for OpenGL"
+external-source: glu3
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libccss1_6 libcroco0.6-devel libglib2.0-devel pkg-config
+sdesc: "CSS library with optional cairo and gtk support (development)"
+ldesc: "CSS library with optional cairo and gtk support"
+external-source: ccss
+

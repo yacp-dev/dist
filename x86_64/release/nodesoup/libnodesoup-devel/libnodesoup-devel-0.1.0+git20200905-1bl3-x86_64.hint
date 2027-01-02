@@ -1,0 +1,6 @@
+category: Libs
+requires: libnodesoup0 pkg-config
+sdesc: "Force-directed graph layout with Fruchterman-Reingold (development)"
+ldesc: "Force-directed graph layout with Fruchterman-Reingold"
+external-source: nodesoup
+

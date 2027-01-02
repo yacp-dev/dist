@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin-devel libsharp0 pkg-config
+sdesc: "Library for fast spherical harmonic transforms (development)"
+ldesc: "Library for fast spherical harmonic transforms, see
+https://arxiv.org/abs/1303.4945"
+external-source: libsharp
+

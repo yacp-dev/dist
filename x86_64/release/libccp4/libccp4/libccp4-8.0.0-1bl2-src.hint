@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran libmmdb2-devel
+sdesc: "Collaborative Computational Project No. 4 (licensing & readmes)"
+ldesc: "Collaborative Computational Project No. 4"
+skip:
+
+homepage: https://www.ccp4.ac.uk/
+license: LGPL-3.0-or-later

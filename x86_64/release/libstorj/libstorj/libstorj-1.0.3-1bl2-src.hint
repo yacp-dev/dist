@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libcurl-devel libjson-c-devel libmicrohttpd-devel libnettle-devel libuv-devel
+sdesc: "Client library and CLI for encrypted file transfer on the Storj network (utilities)"
+ldesc: "Asynchronous multi-platform C client library and CLI for encrypted
+file transfer on the Storj network."
+skip:
+
+homepage: https://github.com/storj-archived/libstorj
+license: LGPL-2.1-or-later AND BSD-2-Clause AND MIT

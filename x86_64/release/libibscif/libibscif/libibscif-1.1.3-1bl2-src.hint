@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libibverbs-devel
+sdesc: "User space library for OFED/SCIF that plugs into libibverbs"
+ldesc: "User space library for OFED/SCIF that plugs into libibverbs"
+skip:
+
+homepage: https://www.openfabrics.org/
+license: BSD-2-Clause OR GPL-2.0-only

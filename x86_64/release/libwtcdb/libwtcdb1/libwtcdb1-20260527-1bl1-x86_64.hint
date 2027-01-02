@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libbfio1 libcdata1 libcerror1 libclocale1 libcnotify1
+sdesc: "Library and tools to access Windows thumbnail cache databases (runtime)"
+ldesc: "libwtcdb is a library to access the Windows (Vista/7) Explorer
+thumbnail cache database (WTCDB) format (thumbcache.db)."
+external-source: libwtcdb
+

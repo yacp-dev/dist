@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libglib2.0-devel libssl-devel
+sdesc: "Tool to install and validate signed files"
+ldesc: "Tool to install and validate signed files"
+skip:
+
+homepage: https://github.com/containers/validator
+license: LGPL-2.1-or-later

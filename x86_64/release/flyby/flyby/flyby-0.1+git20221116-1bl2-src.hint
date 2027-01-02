@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport libcmocka-devel libncurses-devel libpredict-devel
+sdesc: "Satellite tracking program"
+ldesc: "Flyby is a console based satellite tracking program that can track
+a satellite across the sky with an antenna and adjust your radio with uplink and
+downlink frequency doppler shift."
+skip:
+
+homepage: https://github.com/la1k/flyby
+license: GPL-2.0-or-later

@@ -1,0 +1,7 @@
+category: Libs
+requires: libpithy0 pkg-config
+sdesc: "Fast compression / decompression library (development)"
+ldesc: "pithys roots can be traced back to Googles snappy compression
+library, but has diverged quite a bit."
+external-source: pithy
+

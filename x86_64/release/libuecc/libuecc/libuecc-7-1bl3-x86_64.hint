@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Very small Elliptic Curve Cryptography library (licensing & readmes)"
+ldesc: "Very small Elliptic Curve Cryptography library that is well suited
+for embedded software."
+

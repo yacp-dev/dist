@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "System downtime monitoring and reporting tool"
+ldesc: "downtimed is a program for monitoring operating system downtime,
+uptime, shutdowns and crashes and for keeping record of such events."
+skip:
+
+homepage: https://dist.epipe.com/downtimed/
+license: BSD-2-Clause

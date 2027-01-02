@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport ferite libImlib2-devel libferite-devel libpcre-devel
+sdesc: "Ferite image module"
+ldesc: "Ferite image module"
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/

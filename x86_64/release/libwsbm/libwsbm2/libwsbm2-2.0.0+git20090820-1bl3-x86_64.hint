@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "General-purpose user-space buffer manager (runtime)"
+ldesc: "General-purpose user-space buffer manager"
+external-source: libwsbm
+

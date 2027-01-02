@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport check libcurl-devel libglib2.0-devel libsqlite3-devel
+sdesc: "Music related metadata searchengine, both with commandline interface and C API (utilities)"
+ldesc: "Music related metadata searchengine, both with commandline interface and C API"
+skip:
+
+homepage: https://github.com/sahib/glyr
+license: LGPL-3.0-or-later AND MIT

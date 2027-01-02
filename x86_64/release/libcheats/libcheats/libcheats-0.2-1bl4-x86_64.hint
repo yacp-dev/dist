@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Portable C library to read, manipulate, and write cheat codes in text format (licensing & readmes)"
+ldesc: "Portable C library to read, manipulate, and write cheat codes in text format"
+

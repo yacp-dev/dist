@@ -1,0 +1,11 @@
+category: Math
+requires: libxsmm2 libxsmmf2 pkg-config
+sdesc: "Library for dense and sparse matrix operations and deep learning primitives (development)"
+ldesc: "LIBXSMM is a high performance library for small dense and sparse
+linear algebra operations, including GEMM and element-wise primitives often
+seen in deep learning applications. It also serves as the reference
+implementation of Tensor Processing Primitives (TPP), a programming abstraction
+for efficient and portable deep learning and HPC workloads. Code generation is
+mainly based on Just-In-Time (JIT) code specialization."
+external-source: libxsmm
+

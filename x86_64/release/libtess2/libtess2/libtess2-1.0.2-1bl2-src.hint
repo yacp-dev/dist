@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Game and tools oriented refactored version of GLU tesselator (licensing & readmes)"
+ldesc: "This is refactored version of the original libtess which comes with
+the GLU reference implementation. The code is good quality polygon tesselator
+and triangulator. The original code comes with rather horrible interface and
+its' performance suffers from lots of small memory allocations. The main point
+of the refactoring has been the interface and memory allocation scheme."
+skip:
+
+homepage: https://github.com/memononen/libtess2
+license: SGI-B-2.0

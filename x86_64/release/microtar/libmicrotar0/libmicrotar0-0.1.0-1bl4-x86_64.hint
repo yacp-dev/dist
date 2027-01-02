@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Lightweight tar library written in ANSI C (runtime)"
+ldesc: "Lightweight tar library written in ANSI C"
+external-source: microtar
+

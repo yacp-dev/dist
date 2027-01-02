@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libboost_filesystem1.66 libboost_locale1.66 libboost_log1.66 libboost_regex1.66 libboost_system1.66 libcurl4 libgcc1 libstdc++6
+sdesc: "Collection of C++ and CMake utility libraries (runtime)"
+ldesc: "Collection of C++ and CMake utility libraries"
+external-source: leatherman
+

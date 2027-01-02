@@ -1,0 +1,7 @@
+category: Libs
+requires: libschwa4 pkg-config
+sdesc: "Schwa Lab core C++ library and tools (development)"
+ldesc: "Schwa Lab core NLP tools, including the C++ implementation of
+docrep and the docrep command-line tools."
+external-source: libschwa
+

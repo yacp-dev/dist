@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for generating assembly code on run time (licensing & readmes)"
+ldesc: "GNU lightning is a library to aid in making portable programs
+that compiles assembly code at run time."
+skip:
+
+homepage: https://www.gnu.org/software/lightning/
+license: LGPL-3.0-or-later

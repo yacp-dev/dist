@@ -1,0 +1,10 @@
+category: Games
+build-depends: cygport libGL-devel libX11-devel libglfw-devel libiconv-devel libnfd-devel libraylib-devel zlib-devel
+sdesc: "Modern cross-platform PC-8801 emulator based on M88"
+ldesc: "M88M is a port of the PC-8801 series emulator M88 by cisc, with a
+raylib frontend. You need the ROM images dumped from your own PC-8801; put
+them into ~/.config/m88m/roms, or into the directory named by M88M_ROM_DIR."
+skip:
+
+homepage: https://github.com/bubio/M88M
+license: BSD-2-Clause AND LicenseRef-M88 AND OFL-1.1 AND Zlib

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Behavior driven development in C (licensing & readmes)"
+ldesc: "CSpec is a Behaviour-driven Development
+(https://behaviour-driven.org/) framework for C."
+

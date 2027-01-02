@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libavcodec-devel libavfilter-devel libavformat-devel libavutil-devel libboost-devel libcurl-devel libjsoncpp-devel libmicrohttpd-devel libQt5Core-devel libQt5Gui-devel libQt5Quick-devel libswscale-devel libtinyxml2-devel libgtest-devel libgmock-devel libQt5QuickControls2-devel libQt5Svg-devel
+sdesc: "C++ library providing access to files located in various cloud services (utilities)"
+ldesc: "A C++ library providing access to files located in various cloud
+services licensed under GNU LGPLv2.1. It is focused on the basic operations on
+those services."
+skip:
+
+homepage: https://github.com/lemourin/libcloudstorage
+license: LGPL-2.1-or-later

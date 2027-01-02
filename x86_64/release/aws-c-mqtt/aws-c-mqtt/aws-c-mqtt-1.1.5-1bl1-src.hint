@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libaws-c-common-devel libaws-c-http-devel libaws-c-io-devel
+sdesc: "C99 implementation of the MQTT 3.1.1 specification (licensing & readmes)"
+ldesc: "C99 implementation of the MQTT 3.1.1 specification"
+skip:
+
+homepage: https://github.com/awslabs/aws-c-mqtt
+license: Apache-2.0

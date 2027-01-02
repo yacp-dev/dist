@@ -1,0 +1,10 @@
+category: Security
+build-depends: cygport libcurl-devel libgmp-devel libjansson-devel zlib-devel
+sdesc: "Optimized multi-algorithm CPU miner"
+ldesc: "cpuminer-opt is a fork of cpuminer-multi by TPruvot with
+optimizations imported from other miners and additional optimizations by Jay D
+Dee."
+skip:
+
+homepage: https://github.com/JayDDee/cpuminer-opt
+license: GPL-2.0-or-later AND BSD-2-Clause AND BSD-4-Clause AND CC0-1.0 AND ISC AND MIT

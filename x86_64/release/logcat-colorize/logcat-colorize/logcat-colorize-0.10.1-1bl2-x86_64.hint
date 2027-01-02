@@ -1,0 +1,5 @@
+category: Text
+requires: cygwin libboost_program_options1.66 libboost_regex1.66 libgcc1 libstdc++6
+sdesc: "Colorizes Android Debug Bridge (adb)'s logcat output"
+ldesc: "Colorizes Android Debug Bridge (adb)'s logcat output"
+

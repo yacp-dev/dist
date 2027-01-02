@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Ethereum RLP value stream C++ library (runtime)"
+ldesc: "A universal value class for use with Ethereum RLP
+encoding/decoding."
+external-source: rlpvalue
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: bash cygwin libibverbs1
+sdesc: "QLogic InfiniPath HCA Userspace Driver"
+ldesc: "QLogic hardware driver for use with libibverbs user space verbs
+access library.  This driver supports QLogic InfiniPath based cards."
+

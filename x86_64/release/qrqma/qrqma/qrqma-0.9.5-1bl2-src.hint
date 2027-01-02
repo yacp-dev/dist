@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Jinja templates for C++ (licensing & readmes)"
+ldesc: "qrqma is a C++ implementaion of Jinja templates that tries to go as
+far as possible to reach Jinja's flexibility while retaining as much C++
+mentality as possible. Please bear in mind that qrqma is not a 1to1 drop in
+replacement for Jinja since some of Jinja's features simply cannot be realized
+in C++. Also qrqma is still missing some features."
+skip:
+
+homepage: https://github.com/nerdmaennchen/qrqma
+license: MIT

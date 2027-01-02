@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran libminpack-devel
+sdesc: "Library which implements robust statistical estimates (licensing & readmes)"
+ldesc: "Library which implements robust statistical estimates"
+skip:
+
+homepage: https://integral.physics.muni.cz/oakleaf/
+license: LGPL-3.0-or-later AND GPL-3.0-or-later

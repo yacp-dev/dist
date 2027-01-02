@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran
+sdesc: "Parallel framework for deep learning (licensing & readmes)"
+ldesc: "Parallel framework for deep learning"
+skip:
+
+homepage: https://github.com/modern-fortran/neural-fortran
+license: MIT

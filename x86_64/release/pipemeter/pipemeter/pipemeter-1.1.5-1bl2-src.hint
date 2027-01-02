@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport procps-ng time
+sdesc: "Shows speed of data moving from input to output"
+ldesc: "Shows percentage complete if regular file specified.
+Allows tuning of block size and display interval.
+Support for dd style block size specification."
+skip:
+
+homepage: https://launchpad.net/pipemeter
+license: GPL-2.0-or-later

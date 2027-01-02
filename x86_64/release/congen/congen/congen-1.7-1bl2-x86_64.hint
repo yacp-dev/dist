@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libcongen0 libgcc1 libstdc++6 libtcd1 ruby
+sdesc: "Constants generator for tidal constituents (utilities)"
+ldesc: "Constants generator for tidal constituents"
+

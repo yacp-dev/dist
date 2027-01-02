@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C library implementing the Kohlrausch-Williams-Watts function (runtime)"
+ldesc: "C library implementing the Kohlrausch-Williams-Watts function"
+external-source: kww
+

@@ -1,0 +1,7 @@
+category: Science
+requires: cygwin libgcc1 libgfortran5 liblapack0 libxc15
+sdesc: "PAW dataset generator for 1st-principle simulations (runtime)"
+ldesc: "A Projector Augmented Wave (PAW) code for generating atom-centered
+functions."
+external-source: atompaw
+

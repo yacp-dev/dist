@@ -1,0 +1,6 @@
+category: Libs
+requires: libemokit0 pkg-config
+sdesc: "C library for accessing the emotiv epoc headset (development)"
+ldesc: "C library for accessing the emotiv epoc headset"
+external-source: emokit-c
+

@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport CUnit
+sdesc: "Some useful directory-oriented functions in C (licensing & readmes)"
+ldesc: "libdirutils is a utility library inspired by similar functionality
+in the Go and Python programming languages; it provides functions similar to
+rm -r and mkdir -p, as well as a convenience function to combine the
+functionality of access(2) and stat(2)."
+skip:
+
+homepage: https://github.com/kisom/libdirutils
+license: ISC

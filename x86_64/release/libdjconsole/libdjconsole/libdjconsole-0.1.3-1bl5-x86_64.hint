@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Driver for the DJ Console (licensing & readmes)"
+ldesc: "Libdjconsole is a driver for the DJ Console, built on top of
+libusb."
+

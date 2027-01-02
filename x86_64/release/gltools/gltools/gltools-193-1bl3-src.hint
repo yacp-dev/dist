@@ -1,0 +1,8 @@
+category: X11
+build-depends: cygport libGL-devel libGLU-devel libglut-devel
+sdesc: "GLTools library (licensing & readmes)"
+ldesc: "GLTools library"
+skip:
+
+homepage: https://github.com/msteinert/gltools
+license: BSD-3-Clause

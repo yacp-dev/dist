@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgomp1 librdrand1
+sdesc: "Library for RNG with Intel's RdRand usage (licensing & readmes)"
+ldesc: "RdRand is an instruction for returning random numbers from an Intel
+on-chip hardware random number generator. RdRand is available in Ivy Bridge and
+later processors."
+

@@ -1,0 +1,6 @@
+category: Audio
+requires: cygwin libgcc1 libSDL2_2.0_0 lib_Foundation1 lame
+sdesc: "Simple synth tracker"
+ldesc: "Music tracker with SID-like synthetic software instruments and a
+limited number of tracks, written in C11."
+

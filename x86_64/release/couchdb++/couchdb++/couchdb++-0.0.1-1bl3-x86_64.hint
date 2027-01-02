@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C++ library for communicating with Apache CouchDB (licensing & readmes)"
+ldesc: "C++ library for communicating with Apache CouchDB"
+

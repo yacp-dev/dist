@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport asciidoc docbook-xml45 libcurl-devel libjsoncpp-devel
+sdesc: "Generates RSS feeds from Gitea releases or tags"
+ldesc: "gitea2rss Generates RSS feeds from Gitea releases or tags."
+skip:
+
+homepage: https://codeberg.org/tastytea/gitea2rss
+license: GPL-3.0-only

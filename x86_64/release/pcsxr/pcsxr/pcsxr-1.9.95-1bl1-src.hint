@@ -1,0 +1,8 @@
+category: Games
+build-depends: cygport gettext-devel intltool libarchive-devel libcdio-devel libGL-devel libglib2.0-devel libgtk3-devel libSDL2-devel libX11-devel libXext-devel libXtst-devel libXv-devel libXxf86vm-devel zlib-devel
+sdesc: "PlayStation Emulator based on PCSX-df 1.9"
+ldesc: "PCSX-Reloaded is a PlayStation Emulator based on PCSX-df 1.9."
+skip:
+
+homepage: https://github.com/frealgagu/PCSX-Reloaded/
+license: GPL-2.0-or-later AND GPL-3.0-or-later

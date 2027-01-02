@@ -1,0 +1,8 @@
+category: Math
+requires: cygwin libgcc1 libgfortran5 libstdc++6
+sdesc: "C++/Fortran-90 arbitrary precision package (runtime)"
+ldesc: "ARPREC is a software package for performing arbitrary precision
+arithmetic. It consists of a revision and extension of Bailey's earlier MPFUN
+package, enhanced with special IEEE numerical techniques."
+external-source: arprec
+

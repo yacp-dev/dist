@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Library to control OSRAM Lightify (runtime)"
+ldesc: "Library to control OSRAM Lightify"
+external-source: liblightify
+

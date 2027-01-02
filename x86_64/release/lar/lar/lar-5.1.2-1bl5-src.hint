@@ -1,0 +1,9 @@
+category: Archive
+build-depends: cygport 
+sdesc: "UNIX program to manipulate archive files in the CP/M LBR (LiBRary) format"
+ldesc: "LAR is a UNIX program to manipulate archive files in the CP/M LBR
+(LiBRary) format."
+skip:
+
+homepage: https://seasip.info/Unix/Lar/
+license: LicenseRef-Public-Domain AND GPL-1.0-or-later

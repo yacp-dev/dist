@@ -1,0 +1,6 @@
+category: Libs
+requires: libcjson-devel libjansson-devel libjson-c-devel libmustach1 pkg-config
+sdesc: "C implementation of mustache templating (development)"
+ldesc: "C implementation of mustache templating"
+external-source: mustach
+

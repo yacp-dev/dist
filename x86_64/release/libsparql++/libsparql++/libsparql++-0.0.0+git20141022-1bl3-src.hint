@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport librfc-devel libxml2-devel
+sdesc: "SPARQL Protocol and RDF Query Language (SPARQL) library for C++14 (licensing & readmes)"
+ldesc: "SPARQL Protocol and RDF Query Language (SPARQL) library for C++14"
+skip:
+
+homepage: https://github.com/datagraph/libsparql
+license: Unlicense

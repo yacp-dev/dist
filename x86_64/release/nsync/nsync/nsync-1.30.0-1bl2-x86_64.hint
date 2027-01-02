@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C library that exports various synchronization primitives (licensing & readmes)"
+ldesc: "nsync is a C library that exports various synchronization
+primitives."
+

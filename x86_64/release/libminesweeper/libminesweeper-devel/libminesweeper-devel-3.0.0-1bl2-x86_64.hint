@@ -1,0 +1,6 @@
+category: Libs
+requires: libminesweeper3 pkg-config
+sdesc: "Library for handling Minesweeper game logic (development)"
+ldesc: "Library for handling Minesweeper game logic"
+external-source: libminesweeper
+

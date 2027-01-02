@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libssl3
+sdesc: "Lightweight serious irc lib + icat example application (runtime)"
+ldesc: "Lightweight serious irc lib + icat example application"
+external-source: libsrsirc
+

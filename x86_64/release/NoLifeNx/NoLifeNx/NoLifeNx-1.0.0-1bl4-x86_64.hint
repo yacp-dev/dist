@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library to read NX files (licensing & readmes)"
+ldesc: "Library to read NX files"
+

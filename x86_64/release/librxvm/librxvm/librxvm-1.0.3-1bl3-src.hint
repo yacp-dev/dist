@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Non-backtracking NFA-based regular expression library (utilities)"
+ldesc: "librxvm is a C library for matching regular expressions on large
+sets of data."
+skip:
+
+homepage: https://github.com/eriknyquist/librxvm
+license: Apache-2.0

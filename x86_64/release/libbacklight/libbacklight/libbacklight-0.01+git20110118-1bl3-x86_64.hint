@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Backlight Library (licensing & readmes)"
+ldesc: "libbacklight provides an abstraction layer that allows
+applications to identify the appropriate Linux backlight device for their use."
+

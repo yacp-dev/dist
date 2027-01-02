@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcurl4 libgcc1 libguile3.0_1
+sdesc: "Guile library for client-side URL transfers based on libcurl"
+ldesc: "guile-curl is a project that has procedures that allow Guile to do
+client-side URL transfers, like requesting documents from http or ftp servers."
+

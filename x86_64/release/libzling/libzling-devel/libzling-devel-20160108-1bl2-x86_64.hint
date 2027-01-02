@@ -1,0 +1,6 @@
+category: Libs
+requires: libzling0 pkg-config
+sdesc: "Fast and niubility compression library (development)"
+ldesc: "Fast and niubility compression library"
+external-source: libzling
+

@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Mapping and Assembly with Qualities, mapping NGS reads to reference genomes"
+ldesc: "Maq stands for Mapping and Assembly with Quality It builds assembly by mapping
+short reads to reference sequences."
+skip:
+
+homepage: https://sourceforge.net/projects/maq/
+license: GPL-3.0-or-later AND LGPL-2.1-or-later AND MIT

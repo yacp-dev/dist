@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libX11_6 libXft2
+sdesc: "Daemon-less notifications without D-Bus"
+ldesc: "Daemon-less notifications without D-Bus"
+

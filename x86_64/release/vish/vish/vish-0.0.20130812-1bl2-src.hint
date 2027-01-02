@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libvisa-devel
+sdesc: "Commandline interface for Virtual Instrument Software Architecture"
+ldesc: "Commandline interface for Virtual Instrument Software Architecture"
+skip:
+
+homepage: http://www.librevisa.org/
+license: GPL-3.0-or-later

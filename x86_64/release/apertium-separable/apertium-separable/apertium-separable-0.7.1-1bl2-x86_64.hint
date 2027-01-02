@@ -1,0 +1,7 @@
+category: Text
+requires: cygwin libgcc1 libicu76 liblttoolbox3 libstdc++6 pkg-config
+sdesc: "Module for reordering separable/discontiguous multiwords"
+ldesc: "Lttoolbox provides a module for reordering separable/discontiguous
+multiwords and processing them in the pipeline. Multiwords are manually written
+in an additional xml-format dictionary."
+

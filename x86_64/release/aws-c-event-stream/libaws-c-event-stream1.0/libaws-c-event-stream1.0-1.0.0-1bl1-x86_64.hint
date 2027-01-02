@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaws-c-common1.0 libaws-c-io1.1 libaws-checksums1.0
+sdesc: "C99 implementation of the vnd.amazon.eventstream content-type (runtime)"
+ldesc: "C99 implementation of the vnd.amazon.eventstream content-type"
+external-source: aws-c-event-stream
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libglib2.0-devel libgssh1_1 pkg-config
+sdesc: "Friendly GIO wrapper for libssh (development)"
+ldesc: "LibGSSH wraps libssh (0.6 or newer) with GIO-like friendly
+asynchronous API."
+external-source: libgssh
+

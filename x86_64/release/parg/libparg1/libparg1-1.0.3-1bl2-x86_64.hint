@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Parser for argv that works similarly to getopt (runtime)"
+ldesc: "Parser for argv that works similarly to getopt"
+external-source: parg
+

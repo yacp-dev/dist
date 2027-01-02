@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport libg15daemon_client-devel libg15render-devel
+sdesc: "Simple G15Daemon client"
+ldesc: "G15tailf is a simple G15Daemon client that outputs the last 6
+lines of a file and writes it's output on the G15's LCD. It watches the file
+for changes and updates automatically."
+skip:
+
+homepage: https://gitlab.com/menelkir/g15utils
+license: GPL-2.0-or-later AND MIT

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Simple and efficient MsgPack binary serialization library (runtime)"
+ldesc: "Simple and efficient MsgPack binary serialization library"
+external-source: msgpuck
+

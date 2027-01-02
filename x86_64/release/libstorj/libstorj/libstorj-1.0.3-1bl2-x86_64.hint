@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcurl4 libjson-c5 libstorj0 libuv1
+sdesc: "Client library and CLI for encrypted file transfer on the Storj network (utilities)"
+ldesc: "Asynchronous multi-platform C client library and CLI for encrypted
+file transfer on the Storj network."
+

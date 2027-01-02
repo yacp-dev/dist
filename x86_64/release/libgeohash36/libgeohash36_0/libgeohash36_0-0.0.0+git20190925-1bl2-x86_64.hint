@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C implementation of Geohash-36 (runtime)"
+ldesc: "C implementation of Geohash-36"
+external-source: libgeohash36
+

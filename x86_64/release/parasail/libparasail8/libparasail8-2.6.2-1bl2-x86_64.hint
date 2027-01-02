@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin zlib0
+sdesc: "Pairwise Sequence Alignment Library (runtime)"
+ldesc: "Pairwise Sequence Alignment Library"
+external-source: parasail
+

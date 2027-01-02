@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Silly Key Value store (runtime)"
+ldesc: "Silly Key Value store"
+external-source: skv
+

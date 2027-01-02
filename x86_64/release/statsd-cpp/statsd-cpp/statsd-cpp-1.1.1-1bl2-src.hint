@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Cpp client for the Etsy StatsD server (licensing & readmes)"
+ldesc: "Cpp client for the Etsy StatsD server"
+skip:
+
+homepage: https://github.com/euskadi31/statsd-cpp
+license: MIT

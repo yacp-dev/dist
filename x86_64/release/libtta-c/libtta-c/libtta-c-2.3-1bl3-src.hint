@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "TTA ANSI-C library (utilities)"
+ldesc: "This package contains a full-futured codec library for realtime
+encoding and decoding of True Audio (TTA) files."
+skip:
+
+homepage: https://sourceforge.net/projects/tta/
+license: LGPL-3.0-or-later

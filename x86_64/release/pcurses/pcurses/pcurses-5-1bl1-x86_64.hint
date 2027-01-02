@@ -1,0 +1,8 @@
+category: Utils
+requires: cygwin libalpm16 libgcc1 libncursesw10 libstdc++6
+sdesc: "A curses package management tool for Archlinux"
+ldesc: "pcurses is a curses frontend to libalpm. It supports regexp
+filtering and searching any package property, customizable colorcoding and
+sorting, external command execution with package list string replacements, and
+user defined macros and hotkeys."
+

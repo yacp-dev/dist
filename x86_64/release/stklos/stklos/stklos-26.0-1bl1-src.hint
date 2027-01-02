@@ -1,0 +1,11 @@
+category: Scheme
+build-depends: cygport libffi-devel libgc-devel libgmp-devel libpcre2-devel libreadline-devel
+sdesc: "Fast and light R7RS Scheme system with CLOS object system"
+ldesc: "STklos is a free Scheme system mostly compliant with the language
+features defined in R7RS small. It aims to be fast and light, based on an
+ad-hoc Virtual Machine with a CLOS-based object system, a full numerical tower,
+FFI, PCRE2 regular expressions, Unicode support, and Posix threads."
+skip:
+
+homepage: https://stklos.net/
+license: GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.0-or-later AND LGPL-3.0-or-later AND BSD-3-Clause AND MIT AND GFDL-1.3-or-later

@@ -1,0 +1,9 @@
+category: Science
+requires: libTempestRemap0 pkg-config
+sdesc: "Remapping software for climate applications (development)"
+ldesc: "TempestRemap is a conservative, consistent and monotone remapping
+package for arbitrary grid geometry with support for finite volumes and finite
+elements. There is still quite a bit of work to be done, but any feedback is
+appreciated on the software in its current form."
+external-source: tempestremap
+

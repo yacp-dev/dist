@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin
+sdesc: "Simple utility that logs different sources to syslog"
+ldesc: "Simple utility that logs different sources to syslog"
+

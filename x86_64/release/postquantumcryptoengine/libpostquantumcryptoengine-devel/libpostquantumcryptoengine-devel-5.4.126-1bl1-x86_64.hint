@@ -1,0 +1,6 @@
+category: Libs
+requires: libpostquantumcryptoengine1 pkg-config
+sdesc: "Extension to the bctoolbox lib providing Post Quantum Cryptography (development)"
+ldesc: "Extension to the bctoolbox lib providing Post Quantum Cryptography"
+external-source: postquantumcryptoengine
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: librudewebplatform2 pkg-config
+sdesc: "C++ Web Framework used by rudeserver (development)"
+ldesc: "C++ Web Framework used by rudeserver"
+external-source: rudewebplatform
+

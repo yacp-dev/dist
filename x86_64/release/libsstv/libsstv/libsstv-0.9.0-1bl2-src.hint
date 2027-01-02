@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libMagick-devel libsndfile-devel pkg-config
+sdesc: "SSTV encoder/decoder C library (utilities)"
+ldesc: "SSTV encoder/decoder C library"
+skip:
+
+homepage: https://github.com/rimio/libsstv
+license: MIT

@@ -1,0 +1,9 @@
+category: Database
+build-depends: cygport libyajl-devel
+sdesc: "WhiteDB memory database (utilities)"
+ldesc: "WhiteDB is a lightweight database library operating fully in main
+memory. Disk is used only for dumping/restoring database and logging."
+skip:
+
+homepage: https://github.com/priitj/whitedb
+license: GPL-3.0-or-later AND Zlib

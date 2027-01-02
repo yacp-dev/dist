@@ -1,0 +1,7 @@
+category: Libs
+requires: libcspec0 pkg-config
+sdesc: "Behavior driven development in C (development)"
+ldesc: "CSpec is a Behaviour-driven Development
+(https://behaviour-driven.org/) framework for C."
+external-source: cspec
+

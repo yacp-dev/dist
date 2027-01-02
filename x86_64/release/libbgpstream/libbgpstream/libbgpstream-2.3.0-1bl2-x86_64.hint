@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libbgpstream4
+sdesc: "Open-source software framework for live and historical BGP data analysis (utilities)"
+ldesc: "An open-source software framework for live and historical BGP data
+analysis, supporting scientific research, operational monitoring, and
+post-event analysis."
+

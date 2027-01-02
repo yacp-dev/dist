@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgtest-devel
+sdesc: "Alternative LAZ implementation for C++ and JavaScript (licensing & readmes)"
+ldesc: "LAZperf is an alternative LAZ implementation. It supports compilation to WASM
+via Emscripten so that LAZ data can be decoded in a browser."
+skip:
+
+homepage: https://github.com/hobuinc/laz-perf
+license: Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport cmake cpptoml libsdsl-devel python3-devel python3-setuptools samtools
+sdesc: "Bioinformatics Technology Lab common code library (licensing & readmes)"
+ldesc: "Bioinformatics Technology Lab common code library"
+skip:
+
+homepage: https://github.com/BirolLab/btllib
+license: GPL-3.0-or-later AND MIT

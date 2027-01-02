@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport 
+sdesc: "SINTEF Spline Library (licensing & readmes)"
+ldesc: "SISL is a comprehensive NURBS library for the modeling and interrogation of
+curves and surfaces."
+skip:
+
+homepage: https://github.com/SINTEF-Geometry/SISL
+license: AGPL-3.0-or-later

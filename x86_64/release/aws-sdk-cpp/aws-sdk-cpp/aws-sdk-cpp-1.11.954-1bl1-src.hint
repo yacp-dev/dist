@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libaws-c-common-devel libaws-c-event-stream-devel libaws-c-http-devel libaws-c-io-devel libaws-c-s3-devel libaws-checksums-devel libaws-crt-cpp-devel libcurl-devel libpulse-devel libssl-devel zlib-devel
+sdesc: "AWS SDK for C++ (licensing & readmes)"
+ldesc: "The AWS SDK for C++ provides a modern C++ (version C++ 11 or
+later) interface for Amazon Web Services (AWS). It is meant to be performant and
+fully functioning with low- and high-level SDKs, while minimizing dependencies
+and providing platform portability (Windows, OSX, Linux, and mobile)."
+skip:
+
+homepage: https://github.com/aws/aws-sdk-cpp
+license: Apache-2.0 AND MIT

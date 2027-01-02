@@ -1,0 +1,7 @@
+category: Devel
+requires: cygwin libcob4 libintl8
+sdesc: "Free and open-source COBOL compiler (utilities)"
+ldesc: "GnuCOBOL (formerly OpenCOBOL) is a free COBOL compiler. cobc
+translates COBOL source to executable using intermediate C, designated C
+compiler and linker."
+

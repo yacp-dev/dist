@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin-devel libglib2.0-devel libhdate-devel libhdate_glib0 pkg-config
+sdesc: "LibHdate Gobject bindings (development)"
+ldesc: "LibHdate Gobject bindings"
+external-source: libhdate-glib
+

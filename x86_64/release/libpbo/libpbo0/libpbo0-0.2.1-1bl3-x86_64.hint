@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Library to work with Arma PBO files (runtime)"
+ldesc: "Library to work with Arma PBO files"
+external-source: libpbo
+

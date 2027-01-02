@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libtinynotify0
+sdesc: "Simple CLI client for libtinynotify (runtime)"
+ldesc: "tinynotify-send is a simple CLI client for libtinynotify."
+external-source: tinynotify-send
+

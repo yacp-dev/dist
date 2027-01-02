@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin librdkafka1 libwandio6
+sdesc: "Time-series abstraction library (runtime)"
+ldesc: "Time-series abstraction library"
+external-source: libtimeseries
+

@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin
+sdesc: "Scalable Video Technology for HEVC (runtime)"
+ldesc: "The Scalable Video Technology for HEVC Encoder (SVT-HEVC Encoder)
+is an HEVC-compliant encoder library core that achieves excellent
+density-quality tradeoffs, and is highly optimized for Intel® Xeon™ Scalable
+Processor and Xeon™ D processors."
+external-source: SVT-HEVC
+

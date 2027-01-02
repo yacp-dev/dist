@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "XML Schema Datatypes (XSD) library for C++14 (licensing & readmes)"
+ldesc: "libxsd++ is an XML Schema Datatypes (XSD) library for C++14."
+

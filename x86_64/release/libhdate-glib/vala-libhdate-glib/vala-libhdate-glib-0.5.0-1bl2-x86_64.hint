@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "LibHdate Gobject bindings (vala bindings)"
+ldesc: "LibHdate Gobject bindings"
+external-source: libhdate-glib
+

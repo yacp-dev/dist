@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport libevent-devel libmsgpack-c-devel libncurses-devel libssh-devel
+sdesc: "Instant Terminal Sharing"
+ldesc: "Tmate is a fork of tmux. It provides an instant pairing solution."
+skip:
+
+homepage: https://github.com/tmate-io/tmate
+license: ISC AND BSD-3-Clause AND BSD-4-Clause

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaws-c-cal1.0 libaws-c-common1.0 libgcc1 libs2n1
+sdesc: "AWS SDK for C module for IO and TLS (runtime)"
+ldesc: "AWS SDK for C module for IO and TLS"
+external-source: aws-c-io
+

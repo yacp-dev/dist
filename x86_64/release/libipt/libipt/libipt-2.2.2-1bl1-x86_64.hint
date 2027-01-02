@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libipt-sb2 libipt2
+sdesc: "Intel(R) Processor Trace decoder library (utilities)"
+ldesc: "The Intel Processor Trace (Intel PT) Decoder Library is Intel's
+reference implementation for decoding Intel PT. It can be used as a standalone
+library or it can be partially or fully integrated into your tool."
+

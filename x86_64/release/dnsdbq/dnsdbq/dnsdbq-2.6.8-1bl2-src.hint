@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport libcurl-devel libjansson-devel
+sdesc: "DNSDB API Client, C Version"
+ldesc: "This is a pure C99 program that accesses passive DNS database
+systems."
+skip:
+
+homepage: https://github.com/dnsdb/dnsdbq
+license: Apache-2.0 AND ISC

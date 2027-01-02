@@ -1,0 +1,8 @@
+category: Libs
+requires: libbgpstream4 pkg-config
+sdesc: "Open-source software framework for live and historical BGP data analysis (development)"
+ldesc: "An open-source software framework for live and historical BGP data
+analysis, supporting scientific research, operational monitoring, and
+post-event analysis."
+external-source: libbgpstream
+

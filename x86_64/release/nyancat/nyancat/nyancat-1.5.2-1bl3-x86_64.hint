@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin
+sdesc: "Nyancat rendered in your terminal"
+ldesc: "Nyancat in your terminal, rendered through ANSI escape sequences."
+

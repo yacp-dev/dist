@@ -1,0 +1,6 @@
+category: Text
+requires: cygwin libcrfpp0 libgcc1 libiconv2 libmecab2 libstdc++6
+sdesc: "Yet Another Japanese Dependency Structure Analyzer (runtime)"
+ldesc: "Yet Another Japanese Dependency Structure Analyzer"
+external-source: cabocha
+

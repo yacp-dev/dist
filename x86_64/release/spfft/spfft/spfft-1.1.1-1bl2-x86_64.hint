@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Sparse 3D FFT library with MPI, OpenMP, CUDA and ROCm support (licensing & readmes)"
+ldesc: "A 3D FFT library for sparse frequency domain data written in C++
+with support for MPI, OpenMP, CUDA and ROCm."
+

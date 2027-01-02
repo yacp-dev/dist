@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libboost-devel libtprl-devel libtpproto-devel boost.m4
+sdesc: "Administration client for servers supporting the configuration protocol"
+ldesc: "Administration client for servers supporting the configuration protocol"
+skip:
+
+homepage: https://github.com/thousandparsec/tpadmin-cpp
+license: GPL-2.0-or-later

@@ -1,0 +1,6 @@
+category: Libs
+requires: libopencv-devel libsibow0.0 pkg-config
+sdesc: "Simple C++ library for Bag of Words (development)"
+ldesc: "Simple C++ library for Bag of Words"
+external-source: libsibow
+

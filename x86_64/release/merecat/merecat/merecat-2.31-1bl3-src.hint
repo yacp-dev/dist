@@ -1,0 +1,10 @@
+category: Net
+build-depends: cygport libconfuse-devel libcrypt-devel
+sdesc: "Small and made-easy HTTP/HTTPS server based on Jef Poskanzer's thttpd"
+ldesc: "Merecat started out as a pun at Mongoose, but is now useful for
+actual web serving purposes. It is however not a real Meerekat, merely yet
+another copycat, forked from the great thttpd created by Jef Poskanzer."
+skip:
+
+homepage: https://github.com/troglobit/merecat
+license: BSD-2-Clause

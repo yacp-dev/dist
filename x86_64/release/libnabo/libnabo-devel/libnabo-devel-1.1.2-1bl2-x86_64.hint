@@ -1,0 +1,10 @@
+category: Math
+requires: eigen3 libnabo1 pkg-config
+sdesc: "Fast K Nearset Neighbor library for low-dimensional spaces (development)"
+ldesc: "libnabo is a fast K Nearest Neighbour library for low-dimensional spaces. It
+provides a clean, legacy-free, scalar-type-agnostic API thanks to C++
+templates. Its current CPU implementation is strongly inspired by ANN, but
+with more compact data types. On the average, libnabo is 5% to 20% faster than
+ANN."
+external-source: libnabo
+

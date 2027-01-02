@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libwandio-devel
+sdesc: "C library to read corsaro v2 flowtuple files (utilities)"
+ldesc: "C library to read corsaro v2 flowtuple files"
+skip:
+
+homepage: https://github.com/Merit-Research/libflowtuple
+license: ISC

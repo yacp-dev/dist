@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libexpat1 libgcc1 libstdc++6
+sdesc: "Aux library used in bachan projects (runtime)"
+ldesc: "Aux library used in bachan projects"
+external-source: coda
+

@@ -1,0 +1,6 @@
+category: Net
+requires: girepository-GLib2.0 girepository-Json1.0 girepository-Soup2.4 libevd0.2_0 libglib2.0-devel libuuid1
+sdesc: "Peer-to-peer inter-process communication library (GObject Introspection data)"
+ldesc: "Peer-to-peer inter-process communication library"
+external-source: EventDance
+

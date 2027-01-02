@@ -1,0 +1,8 @@
+category: Web
+build-depends: cygport 
+sdesc: "Tiny Tiny HTTPD"
+ldesc: "tiny tiny httpd written in C."
+skip:
+
+homepage: https://github.com/mattn/tinytinyhttpd
+license: BSD-2-Clause

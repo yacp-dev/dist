@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libssl3 libstdc++6
+sdesc: "Lightweight C++ library for Countly (runtime)"
+ldesc: "countly-cpp is a lightweight C++ library for Countly."
+external-source: countly-cpp
+

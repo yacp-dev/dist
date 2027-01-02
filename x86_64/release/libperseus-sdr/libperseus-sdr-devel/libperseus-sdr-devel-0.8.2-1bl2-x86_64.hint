@@ -1,0 +1,6 @@
+category: Libs
+requires: libperseus-sdr0 pkg-config
+sdesc: "Perseus Software Defined Radio Control Library for Linux (development)"
+ldesc: "Perseus Software Defined Radio Control Library for Linux"
+external-source: libperseus-sdr
+

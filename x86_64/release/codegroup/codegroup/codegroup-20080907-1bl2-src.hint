@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport 
+sdesc: "Encode / decode binary file as five letter codegroups"
+ldesc: "Encode / decode binary file as five letter codegroups"
+skip:
+
+homepage: https://www.fourmilab.ch/codegroup/
+license: LicenseRef-Public-Domain

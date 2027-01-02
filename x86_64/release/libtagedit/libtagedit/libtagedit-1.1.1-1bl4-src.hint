@@ -1,0 +1,11 @@
+category: Audio
+build-depends: cygport flac-devel libiconv-devel libogg-devel libvorbis-devel
+sdesc: "C++ interface to music file tag editing (licensing & readmes)"
+ldesc: "libtagedit provides a C++ and python interface to music file tag
+editing which should be as easy as possible. It has a plugin structure and is
+easily extendable. Currently, it includes plugins for MP3 (ID3v2 r/w and ID3v1
+reading), OGG and FLAC files."
+skip:
+
+homepage: https://sourceforge.net/projects/libtagedit/
+license: GPL-2.0-or-later

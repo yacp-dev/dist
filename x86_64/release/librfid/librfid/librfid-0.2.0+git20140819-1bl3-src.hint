@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libusb-devel
+sdesc: "Free Software RFID library (utilities)"
+ldesc: "librfid is a Free Software RFID library. It implements the PCD
+(reader) side protocol stack of ISO 14443 A, ISO 14443 B, ISO 15693, Mifare
+Ultralight and Mifare Classic. Support for iCODE*1 and other 13.56MHz based
+transponders is planned."
+skip:
+
+homepage: https://github.com/dpavlin/librfid
+license: GPL-2.0-or-later

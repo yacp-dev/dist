@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libusb-devel
+sdesc: "Driver for the DJ Console (licensing & readmes)"
+ldesc: "Libdjconsole is a driver for the DJ Console, built on top of
+libusb."
+skip:
+
+homepage: https://sourceforge.net/projects/djplay/
+license: GPL-2.0-or-later

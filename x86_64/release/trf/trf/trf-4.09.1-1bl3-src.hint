@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Tandem repeats finder"
+ldesc: "Tandem Repeats Finder: a program to analyze DNA sequences"
+skip:
+
+homepage: https://github.com/Benson-Genomics-Lab/TRF
+license: AGPL-3.0-or-later

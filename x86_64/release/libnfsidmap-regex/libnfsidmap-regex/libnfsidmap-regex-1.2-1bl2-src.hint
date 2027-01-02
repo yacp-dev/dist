@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libnfsidmap-devel
+sdesc: "libnfsidmap plugin using regex based mapping"
+ldesc: "libnfsidmap plugin using regex based mapping"
+skip:
+
+homepage: https://github.com/isginf/libnfsidmap-regex
+license: BSD-3-Clause

@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Fastq compression program"
+ldesc: "Fqzcomp is a basic fastq compressor, designed primarily for high performance.
+Despite that it is comparable to bzip2 for compression levels."
+

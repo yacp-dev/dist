@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libaws-c-cal-devel libaws-c-common-devel libs2n-devel
+sdesc: "AWS SDK for C module for IO and TLS (licensing & readmes)"
+ldesc: "AWS SDK for C module for IO and TLS"
+skip:
+
+homepage: https://github.com/awslabs/aws-c-io
+license: Apache-2.0

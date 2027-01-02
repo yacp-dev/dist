@@ -1,0 +1,6 @@
+category: Libs
+requires: libuterus0 pkg-config
+sdesc: "Set of tools to convert, merge, filter and export tick data files (development)"
+ldesc: "Set of tools to convert, merge, filter and export tick data files"
+external-source: uterus
+

@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport asciidoctor cppunit gettext-devel libargon2-devel libintl-devel libncurses-devel libssl-devel libyacurs-devel
+sdesc: "Yet Another Password Encryption Tool"
+ldesc: "YAPET is a text based password manager using the Blowfish
+encryption algorithm. Because of its small footprint and very few library
+dependencies, it is suited for installing on desktop and server systems alike."
+skip:
+
+homepage: https://github.com/RafaelOstertag/yapet
+license: GPL-3.0-or-later AND LicenseRef-yapet-OpenSSL-exception

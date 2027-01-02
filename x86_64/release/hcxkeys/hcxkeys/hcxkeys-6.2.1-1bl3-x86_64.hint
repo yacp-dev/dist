@@ -1,0 +1,6 @@
+category: Security
+requires: cygwin libOpenCL1 libssl3
+sdesc: "Small set of tools to generate plainmasterkeys"
+ldesc: "Small set of tools to generate plainmasterkeys (rainbowtables) and
+hashes for the use with latest hashcat and John the Ripper."
+

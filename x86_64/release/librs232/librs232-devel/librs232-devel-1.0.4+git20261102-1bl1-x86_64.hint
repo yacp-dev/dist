@@ -1,0 +1,6 @@
+category: Libs
+requires: librs232_1 pkg-config
+sdesc: "Multiplatform library for serial communications over RS-232 (development)"
+ldesc: "Multiplatform library for serial communications over RS-232"
+external-source: librs232
+

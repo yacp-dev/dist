@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Open-source library for the IEC 61850 protocols (licensing & readmes)"
+ldesc: "libIEC61850 is an open-source implementation of an IEC 61850
+client and server library implementing the protocols MMS, GOOSE, SV, and
+R-Session."
+

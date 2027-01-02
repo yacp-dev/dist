@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libcrypt-devel
+sdesc: "Cisco style telnet command-line interface (licensing & readmes)"
+ldesc: "libcli provides a shared library for including a Cisco-like
+command-line interface into other software. It's a telnet interface
+which supports command-line editing, history, authentication and
+callbacks for a user-definable function tree."
+skip:
+
+homepage: https://github.com/dparrish/libcli
+license: LGPL-2.1-only

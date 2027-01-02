@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Fortuna PRNG Library (runtime)"
+ldesc: "Fortuna library functions extracted from PostgreSQL source"
+external-source: libfortuna
+

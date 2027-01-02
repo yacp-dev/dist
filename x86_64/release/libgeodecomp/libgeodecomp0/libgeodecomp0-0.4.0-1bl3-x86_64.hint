@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libboost_filesystem1.66 libboost_system1.66 libgcc1 libopenmpi40 libstdc++6
+sdesc: "Auto-parallelizing library to speed up computer simulations (runtime)"
+ldesc: "LibGeoDecomp is an auto-parallelizing library to speed up your
+stencil code based computer simulations. It runs on virtually all current
+architectures, be it multi-cores, GPUs, or large scale MPI clusters."
+external-source: libgeodecomp
+

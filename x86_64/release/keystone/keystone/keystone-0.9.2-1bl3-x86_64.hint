@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libkeystone0
+sdesc: "Keystone assembler framework (utilities)"
+ldesc: "Keystone is a lightweight multi-platform, multi-architecture assembler
+framework."
+

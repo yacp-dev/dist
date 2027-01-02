@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libQt5Core5 libstdc++6
+sdesc: "XML-RPC lib for Qt (runtime)"
+ldesc: "libmaia is a easy-to-use XML-RPC library for Qt"
+external-source: libmaia
+

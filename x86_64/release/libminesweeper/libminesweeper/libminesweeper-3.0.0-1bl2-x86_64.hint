@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library for handling Minesweeper game logic (licensing & readmes)"
+ldesc: "Library for handling Minesweeper game logic"
+

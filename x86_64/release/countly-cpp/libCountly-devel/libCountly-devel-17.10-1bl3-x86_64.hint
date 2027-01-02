@@ -1,0 +1,6 @@
+category: Libs
+requires: libCountly0 libssl-devel pkg-config
+sdesc: "Lightweight C++ library for Countly (development)"
+ldesc: "countly-cpp is a lightweight C++ library for Countly."
+external-source: countly-cpp
+

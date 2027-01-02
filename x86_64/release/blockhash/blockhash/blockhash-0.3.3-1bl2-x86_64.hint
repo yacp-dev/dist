@@ -1,0 +1,8 @@
+category: Utils
+requires: cygwin libMagickWand7_10
+sdesc: "256 bit perceptual hashes of images"
+ldesc: "Blockhash is a set of libraries (Python and JavaScript, currently)
+implementing a variation of the perceptual image hashing algorithm described
+by Bian Yang, Fan Gu and Xiamu Niu in their paper Block Mean Value Based Image
+Perceptual Hashing"
+

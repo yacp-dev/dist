@@ -1,0 +1,6 @@
+category: Utils
+requires: libtinynotify-cli1 libtinynotify-devel pkg-config
+sdesc: "Simple CLI client for libtinynotify (development)"
+ldesc: "tinynotify-send is a simple CLI client for libtinynotify."
+external-source: tinynotify-send
+

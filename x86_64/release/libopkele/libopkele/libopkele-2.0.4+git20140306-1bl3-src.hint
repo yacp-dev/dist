@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libcurl-devel libexpat-devel libkonforka-devel libssl-devel libtidy-devel libuuid-devel libxslt pkg-config
+sdesc: "C++ implementation of an OpenID decentralized identity system (licensing & readmes)"
+ldesc: "libopkele is a c++ implementation of an OpenID decentralized
+identity system.
+It provides OpenID protocol handling, leaving authentication and user
+interaction to the implementor."
+skip:
+
+homepage: https://github.com/klevernothings/libopkele
+license: MIT

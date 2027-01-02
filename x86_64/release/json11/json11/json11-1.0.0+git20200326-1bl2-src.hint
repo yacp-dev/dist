@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Tiny JSON library for C++11 (licensing & readmes)"
+ldesc: "json11 is a tiny JSON library for C++11, providing JSON parsing and
+serialization."
+skip:
+
+homepage: https://github.com/dropbox/json11
+license: MIT

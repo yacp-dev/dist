@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin zlib0
+sdesc: "Lightweight PNG C library (runtime)"
+ldesc: "Lightweight PNG C library"
+external-source: pnglite
+

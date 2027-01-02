@@ -1,0 +1,9 @@
+category: Audio
+build-depends: cygport 
+sdesc: "MP3 Concatenater"
+ldesc: "mp3cat copies a byte stream, skipping everything except mp3 frames
+with valid headers."
+skip:
+
+homepage: https://github.com/tomclegg/mp3cat
+license: GPL-2.0-or-later

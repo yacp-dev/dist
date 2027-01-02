@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libsimdutf39 libstdc++6
+sdesc: "Fast C++ lexer for extracting named exports from CommonJS modules (runtime)"
+ldesc: "A fast C++ lexer for extracting named exports from CommonJS
+modules. This library performs static analysis to detect CommonJS export
+patterns without executing the code."
+external-source: merve
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport librudeconfig-devel librudesocket-devel
+sdesc: "C++ interface for various shipping services like UPS (licensing & readmes)"
+ldesc: "C++ interface for various shipping services like UPS"
+skip:
+
+homepage: https://github.com/mflood/rudeshipping
+license: GPL-2.0-or-later

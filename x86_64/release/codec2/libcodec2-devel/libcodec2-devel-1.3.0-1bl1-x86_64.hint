@@ -1,0 +1,8 @@
+category: Audio
+requires: libcodec2_1.3 pkg-config
+sdesc: "Next-Generation Digital Voice for Two-Way Radio (development)"
+ldesc: "Codec 2 is an open source (LGPL licensed) speech codec for 2400
+bit/s and below. This package contains the development files required to
+compile programs that use codec2."
+external-source: codec2
+

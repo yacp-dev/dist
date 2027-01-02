@@ -1,0 +1,6 @@
+category: Libs
+requires: libfakekey0 libX11-devel libXtst-devel pkg-config
+sdesc: "Library for simulating key press events under X11 (development)"
+ldesc: "Library for simulating key press events under X11"
+external-source: libfakekey
+

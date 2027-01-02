@@ -1,0 +1,6 @@
+category: X11
+requires: cygwin libgcc1 libstdc++6 libvdpau1 libX11_6
+sdesc: "VDPAU info tool"
+ldesc: "Vdpauinfo, a tool to query the capabilities of a VDPAU
+implementation"
+

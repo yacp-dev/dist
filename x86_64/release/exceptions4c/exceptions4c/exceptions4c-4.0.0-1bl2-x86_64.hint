@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Exception handling framework for C (licensing & readmes)"
+ldesc: "Bring the power of exceptions to your C applications with this tiny, portable
+library."
+

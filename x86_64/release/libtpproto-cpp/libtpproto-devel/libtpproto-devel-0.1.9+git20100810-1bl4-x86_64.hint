@@ -1,0 +1,7 @@
+category: Libs
+requires: libtpproto2 pkg-config
+sdesc: "Client-side protocol and game library in C++ (development)"
+ldesc: "This is a client side protocol library for Thousand
+Parsec written in C++."
+external-source: libtpproto-cpp
+

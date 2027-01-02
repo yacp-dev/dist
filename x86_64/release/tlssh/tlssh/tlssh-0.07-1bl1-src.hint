@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport libgtest-devel libmonotonic_clock-devel libssl-devel openssl pkg-config
+sdesc: "TLS Shell"
+ldesc: "Like SSH, but built as a simple layer on top of SSL/TLS.
+Authentication uses client certificates only, never usernames or passwords."
+skip:
+
+homepage: https://github.com/ThomasHabets/tlssh
+license: BSD-3-Clause

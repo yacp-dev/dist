@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport liblapack-devel libnetcdf-devel
+sdesc: "Remapping software for climate applications (utilities)"
+ldesc: "TempestRemap is a conservative, consistent and monotone remapping
+package for arbitrary grid geometry with support for finite volumes and finite
+elements. There is still quite a bit of work to be done, but any feedback is
+appreciated on the software in its current form."
+skip:
+
+homepage: https://github.com/ClimateGlobalChange/tempestremap
+license: BSD-3-Clause AND BSD-2-Clause

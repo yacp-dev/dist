@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libgcc1 libsodium26 libssl3 libstdc++6
+sdesc: "Fast encryption command line tool"
+ldesc: "High performance command line tool for stream encryption"
+

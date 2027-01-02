@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Geohash C implementation (runtime)"
+ldesc: "Geohash C implementation"
+external-source: geohash-zhicheng
+

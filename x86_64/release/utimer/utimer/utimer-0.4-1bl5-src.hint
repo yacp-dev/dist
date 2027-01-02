@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport intltool libglib2.0-devel libintl-devel
+sdesc: "Command-line multifunction timer tool"
+ldesc: "Command-line multifunction timer tool"
+skip:
+
+homepage: https://launchpad.net/utimer
+license: GPL-3.0-or-later

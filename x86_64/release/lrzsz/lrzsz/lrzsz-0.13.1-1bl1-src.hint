@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport gettext-devel
+sdesc: "Tools for zmodem/xmodem/ymodem file transfer"
+ldesc: "lrzsz is a unix communication package providing the XMODEM, YMODEM
+ZMODEM file transfer protocols."
+skip:
+
+homepage: https://www.ohse.de/uwe/software/lrzsz.html
+license: GPL-2.0-or-later

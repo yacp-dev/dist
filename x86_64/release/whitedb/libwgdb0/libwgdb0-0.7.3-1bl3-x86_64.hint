@@ -1,0 +1,7 @@
+category: Database
+requires: cygwin libyajl2
+sdesc: "WhiteDB memory database (runtime)"
+ldesc: "WhiteDB is a lightweight database library operating fully in main
+memory. Disk is used only for dumping/restoring database and logging."
+external-source: whitedb
+

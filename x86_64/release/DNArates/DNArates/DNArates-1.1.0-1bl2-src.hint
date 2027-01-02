@@ -1,0 +1,7 @@
+category: Science
+build-depends: cygport 
+sdesc: "Estimating site-specific nucleotide substitution rates by maximum likelihood"
+ldesc: "Estimating site-specific nucleotide substitution rates by maximum likelihood"
+skip:
+
+homepage: https://www.life.illinois.edu/gary/programs/DNArates.html

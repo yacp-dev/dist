@@ -1,0 +1,9 @@
+category: Libs
+requires: libfishsound-devel liboggplay2 liboggz-devel libtheora-devel pkg-config
+sdesc: "Library for drop-in playback of Xiph.Org media (development)"
+ldesc: "liboggplay is designed to allow drop-in playback of Xiph.Org media
+in an application. It handles demuxing and decoding, generates timestamps for
+raw data, maintains synchronisation across multiple streams, and provides a
+lock-free buffer implementation for easy multithreading."
+external-source: liboggplay
+

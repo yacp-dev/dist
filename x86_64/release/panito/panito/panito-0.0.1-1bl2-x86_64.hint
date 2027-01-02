@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libpanito1
+sdesc: "Calculate genome wide average nucleotide identity (gwANI) (utilities)"
+ldesc: "Calculate genome wide average nucleotide identity (gwANI) for a multiFASTA
+alignment"
+

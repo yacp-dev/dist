@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Redis client written in C++ (licensing & readmes)"
+ldesc: "This is a C++ client library for Redis. It's based on hiredis,
+and is compatible with C++ 17, C++ 14, and C++ 11."
+

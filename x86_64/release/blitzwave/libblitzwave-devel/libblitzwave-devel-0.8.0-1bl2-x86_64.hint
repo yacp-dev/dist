@@ -1,0 +1,6 @@
+category: Libs
+requires: bash libblitz-devel libblitzwave0 pkg-config
+sdesc: "C++ wavelet mini-library (development)"
+ldesc: "C++ wavelet mini-library"
+external-source: blitzwave
+

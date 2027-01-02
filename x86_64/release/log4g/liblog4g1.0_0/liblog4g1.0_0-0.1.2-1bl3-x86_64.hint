@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcouchdb-glib1.0_2 libglib2.0_0 libintl8 libxml2_2
+sdesc: "GObject-based logging utility (runtime)"
+ldesc: "This is Log4g, a port of Log4j to the GObject framework."
+external-source: log4g
+

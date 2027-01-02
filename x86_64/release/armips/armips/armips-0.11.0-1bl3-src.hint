@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport 
+sdesc: "Assembler for various ARM and MIPS platforms"
+ldesc: "Assembler for various ARM and MIPS platforms"
+skip:
+
+homepage: https://github.com/Kingcom/armips
+license: MIT AND BSL-1.0

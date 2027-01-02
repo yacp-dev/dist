@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libfuzzylite6 libgcc1 libstdc++6
+sdesc: "Fuzzy logic control library in C++ (licensing & readmes)"
+ldesc: "Fuzzy logic control library in C++"
+

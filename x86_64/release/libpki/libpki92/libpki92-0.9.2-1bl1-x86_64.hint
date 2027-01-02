@@ -1,0 +1,8 @@
+category: Security
+requires: cygwin libmariadb3 libopenldap2 libpq5 libssl3 libxml2_2
+sdesc: "Easy-to-use high-level library for PKI-enabled applications (runtime)"
+ldesc: "LibPKI is an easy-to-use high-level library for PKI-enabled
+applications. It provides support for X.509 certificates, CRLs, OCSP, SCEP,
+EST, CMC, PRQP, PKCS#11 HSMs, and LDAP/HTTP/file URLs on top of OpenSSL."
+external-source: libpki
+

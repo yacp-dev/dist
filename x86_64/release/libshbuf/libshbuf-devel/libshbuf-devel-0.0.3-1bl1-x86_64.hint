@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin-devel libshbuf0 pkg-config
+sdesc: "Shared buffer library for high-throughput, low-latency IPC (development)"
+ldesc: "libshbuf implements a shared buffer IPC mechanism, providing a
+faster and more flexible replacement for standard Unix FIFOs based on SysV
+shared memory, semaphores, and message queues."
+external-source: libshbuf
+

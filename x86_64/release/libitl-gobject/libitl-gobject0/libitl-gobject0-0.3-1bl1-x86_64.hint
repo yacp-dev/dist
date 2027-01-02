@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libglib2.0_0 libitl0
+sdesc: "GObject bindings & introspection data for the ITL library (runtime)"
+ldesc: "GObject bindings & introspection data for the ITL library."
+external-source: libitl-gobject
+

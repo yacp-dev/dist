@@ -1,0 +1,6 @@
+category: Libs
+requires: libfortuna0 pkg-config
+sdesc: "Fortuna PRNG Library (development)"
+ldesc: "Fortuna library functions extracted from PostgreSQL source"
+external-source: libfortuna
+

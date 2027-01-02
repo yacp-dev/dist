@@ -1,0 +1,6 @@
+category: Libs
+requires: libcredid0 pkg-config
+sdesc: "Credid client API implementation (development)"
+ldesc: "Credid client API implementation"
+external-source: libcredid
+

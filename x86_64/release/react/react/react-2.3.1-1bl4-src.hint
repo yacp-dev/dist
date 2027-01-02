@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libboost-devel
+sdesc: "Realtime call tree for C++ (licensing & readmes)"
+ldesc: "React is a library for measuring time consumption of different
+parts of your program. You can think of it as a real-time callgrind with no
+overhead and user-defined call branches."
+skip:
+
+homepage: https://github.com/reverbrain/react
+license: LGPL-2.1-or-later

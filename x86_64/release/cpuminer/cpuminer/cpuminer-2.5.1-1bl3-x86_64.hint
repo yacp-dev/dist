@@ -1,0 +1,6 @@
+category: Security
+requires: cygwin libcurl4 libjansson4
+sdesc: "CPU miner for Litecoin and Bitcoin"
+ldesc: "This is a multi-threaded CPU miner for Litecoin and Bitcoin,
+fork of Jeff Garzik's reference cpuminer."
+

@@ -1,0 +1,7 @@
+category: Graphics
+requires: cygwin libfmt12 libgcc1 liblodepng0 libstdc++6
+sdesc: "Tile graphics converter with flexible and composable command line options"
+ldesc: "Flexible and composable tile graphics converter supporting
+Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Mega Drive and PC
+Engine formats."
+

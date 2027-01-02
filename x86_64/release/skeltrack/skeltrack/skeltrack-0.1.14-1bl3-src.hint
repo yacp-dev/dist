@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport gobject-introspection gtk-doc libfreenect-devel libglib2.0-devel
+sdesc: "Free Software skeleton tracking library (licensing & readmes)"
+ldesc: "Skeltrack is a Free and Open Source Software library for tracking
+the human skeleton joints from depth images."
+skip:
+
+homepage: https://github.com/joaquimrocha/Skeltrack
+license: LGPL-3.0-or-later

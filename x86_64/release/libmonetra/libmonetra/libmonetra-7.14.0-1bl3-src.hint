@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libssl-devel
+sdesc: "Library for credit card processing through Monetra (licensing & readmes)"
+ldesc: "This is the library to allow connections to an Monetra Payment
+Processing Daemon via SSL and TCP/IP."
+skip:
+
+homepage: https://www.monetra.com/support
+license: BSD-3-Clause AND BSD-4-Clause AND ISC AND Zlib

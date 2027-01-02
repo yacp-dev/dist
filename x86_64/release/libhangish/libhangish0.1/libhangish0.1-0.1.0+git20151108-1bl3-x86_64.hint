@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libprotobuf32 libQt5Core5 libQt5Script5 libstdc++6
+sdesc: "Hangouts qt library based on Hangish (runtime)"
+ldesc: "Hangouts qt library based on Hangish"
+external-source: libhangish
+

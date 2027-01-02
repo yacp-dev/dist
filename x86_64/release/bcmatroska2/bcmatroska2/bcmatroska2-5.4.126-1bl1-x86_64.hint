@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Matroska library for mediastreamer2 (licensing & readmes)"
+ldesc: "Matroska library for mediastreamer2"
+

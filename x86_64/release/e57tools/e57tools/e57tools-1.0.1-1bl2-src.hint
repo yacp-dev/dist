@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libboost-devel libE57Format-devel
+sdesc: "Tools for working with E57 format 3D data, based on libE57Format"
+ldesc: "Tools for working with E57 format 3D data, based on libE57Format"
+skip:
+
+homepage: https://github.com/ryanfb/e57tools
+license: BSL-1.0

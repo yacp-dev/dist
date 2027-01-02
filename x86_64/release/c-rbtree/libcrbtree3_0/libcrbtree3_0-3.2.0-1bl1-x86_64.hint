@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Standalone Red-Black Tree Implementation in Standard ISO-C11 (runtime)"
+ldesc: "Standalone Red-Black Tree Implementation in Standard ISO-C11"
+external-source: c-rbtree
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libuv-devel libuvwasi-devel
+sdesc: "Fast, deterministic, and pedantic WebAssembly interpreter written in C++ (utilities)"
+ldesc: "Fizzy aims to be a fast, deterministic, and pedantic WebAssembly
+interpreter written in C++."
+skip:
+
+homepage: https://github.com/wasmx/fizzy
+license: Apache-2.0

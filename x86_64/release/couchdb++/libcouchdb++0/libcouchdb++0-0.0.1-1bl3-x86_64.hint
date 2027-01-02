@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcurl4 libgcc1 libstdc++6
+sdesc: "C++ library for communicating with Apache CouchDB (runtime)"
+ldesc: "C++ library for communicating with Apache CouchDB"
+external-source: couchdb++
+

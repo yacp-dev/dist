@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libdrm-devel libpciaccess-devel
+sdesc: "Backlight Library (licensing & readmes)"
+ldesc: "libbacklight provides an abstraction layer that allows
+applications to identify the appropriate Linux backlight device for their use."
+skip:
+
+homepage: https://cgit.freedesktop.org/libbacklight/
+license: MIT

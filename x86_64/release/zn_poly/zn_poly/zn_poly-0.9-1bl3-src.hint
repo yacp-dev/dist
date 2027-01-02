@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgmp-devel
+sdesc: "Library for polynomial arithmetic (licensing & readmes)"
+ldesc: "zn_poly is a C library for polynomial arithmetic in Z/nZ[x], where
+n is any modulus that fits into an unsigned long."
+skip:
+
+homepage: https://web.maths.unsw.edu.au/~davidharvey/code/zn_poly/
+license: (GPL-2.0-only OR GPL-3.0-only) AND LGPL-2.1-or-later AND GPL-2.0-or-later

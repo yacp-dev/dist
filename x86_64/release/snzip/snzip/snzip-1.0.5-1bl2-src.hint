@@ -1,0 +1,12 @@
+category: Archive
+build-depends: cygport libsnappy-devel
+sdesc: "Compression/decompression tool based on snappy"
+ldesc: "Snzip is one of command line tools using snappy. This supports
+several file formats; framing-format, old framing-format, hadoop-snappy format,
+raw format and obsolete three formats used by snzip, snappy-java and
+snappy-in-java before official framing-format was defined. The default format is
+framing-format."
+skip:
+
+homepage: https://github.com/kubo/snzip
+license: BSD-2-Clause

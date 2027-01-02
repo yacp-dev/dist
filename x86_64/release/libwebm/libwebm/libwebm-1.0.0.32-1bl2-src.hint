@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libgmock-devel libgtest-devel pkg-config
+sdesc: "WebM File Parser (utilities)"
+ldesc: "WebM File Parser"
+skip:
+
+homepage: https://chromium.googlesource.com/webm/libwebm
+license: BSD-3-Clause

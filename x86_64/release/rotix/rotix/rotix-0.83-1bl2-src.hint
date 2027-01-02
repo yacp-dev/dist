@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport gettext libintl-devel
+sdesc: "Generate rotational obfuscations"
+ldesc: "Generate rotational obfuscations"
+skip:
+
+homepage: https://github.com/shemminga/rotix
+license: GPL-2.0-or-later

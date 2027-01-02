@@ -1,0 +1,7 @@
+category: Libs
+requires: libbelr1 pkg-config libbctoolbox-devel
+sdesc: "Belledonne Communications' language recognition library (development)"
+ldesc: "Belr is Belledonne Communications' language recognition library,
+written in C++11."
+external-source: belr
+

@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport dbus libQt5Core-devel libfreefare-devel libndef-devel libnfc-devel
+sdesc: "C++/Qt daemon that exposes NFC devices through D-Bus"
+ldesc: "QNFCd is a C++/Qt daemon that exposes NFC devices through D-Bus."
+skip:
+
+homepage: https://github.com/nfc-tools/qnfcd
+license: GPL-3.0-or-later

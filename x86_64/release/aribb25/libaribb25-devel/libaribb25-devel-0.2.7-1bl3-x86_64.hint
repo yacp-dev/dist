@@ -1,0 +1,6 @@
+category: Libs
+requires: libaribb25_0 libpcsclite-devel pkg-config
+sdesc: "Basic implementation of the ARIB STD-B25 public standard (development)"
+ldesc: "Basic implementation of the ARIB STD-B25 public standard."
+external-source: aribb25
+

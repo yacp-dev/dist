@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport libbz2-devel libffi-devel liblzma-devel libreadline-devel libsqlite3-devel libssl-devel m4 tcl-devel zlib-devel
+sdesc: "StriNg Oriented and symBOlic Language"
+ldesc: "SNOBOL4 (StriNg Oriented and symBOlic Language) is a language for
+text processing, pattern matching, and much more, first designed and implemented
+at Bell Telephone Laboratories, Inc. (BTL) in the 1970's."
+skip:
+
+homepage: https://www.regressive.org/snobol4/
+license: BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND ISC AND MIT

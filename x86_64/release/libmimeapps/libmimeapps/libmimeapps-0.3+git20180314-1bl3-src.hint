@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library of Association between MIME types and applications (licensing & readmes)"
+ldesc: "Library of Association between MIME types and applications"
+skip:
+
+homepage: https://github.com/Chocimier/libmimeapps
+license: BSD-2-Clause

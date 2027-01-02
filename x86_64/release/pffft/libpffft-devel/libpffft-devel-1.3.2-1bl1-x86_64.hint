@@ -1,0 +1,9 @@
+category: Libs
+requires: libpffft1 pkg-config
+sdesc: "Pretty Fast FFT (PFFFT) library (development)"
+ldesc: "PFFFT does 1D Fast Fourier Transforms of single and double
+precision real and complex vectors. It is fast, correct, and small. This is a
+fork of Julien Pommier's original library, adding double precision, further SIMD
+backends, a C++ wrapper and CMake support."
+external-source: pffft
+

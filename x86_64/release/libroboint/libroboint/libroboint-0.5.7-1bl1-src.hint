@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libusb1.0-devel
+sdesc: "Fischertechnik ROBO Interface Library (utilities)"
+ldesc: "Open Source version of the fischertechnik ROBO Interface Library
+for Unix like systems"
+skip:
+
+homepage: https://gitlab.com/Humpelstilzchen/libroboint
+license: LGPL-2.1-or-later AND GPL-3.0-or-later

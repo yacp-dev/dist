@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libssl3 libstdc++6 zlib0
+sdesc: "Http server with local dynamic or precompiled repository containers (runtime)"
+ldesc: "Libnavajo makes it easy to run an HTTP server into your own application,
+implement dynamic pages, and include all the web pages you want (local or
+compiled into your project)"
+external-source: libnavajo
+

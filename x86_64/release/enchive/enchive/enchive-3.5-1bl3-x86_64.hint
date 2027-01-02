@@ -1,0 +1,8 @@
+category: Security
+requires: cygwin libcurve25519-donna1
+sdesc: "Encrypted personal archives"
+ldesc: "Enchive is a tool to encrypt files to yourself for long-term
+archival. It's a focused, simple alternative to more complex solutions such as
+GnuPG or encrypted filesystems. Enchive has no external dependencies and is
+trivial to build for local use. Portability is emphasized over performance."
+

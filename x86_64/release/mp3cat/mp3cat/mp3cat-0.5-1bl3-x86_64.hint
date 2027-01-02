@@ -1,0 +1,6 @@
+category: Audio
+requires: bash cygwin
+sdesc: "MP3 Concatenater"
+ldesc: "mp3cat copies a byte stream, skipping everything except mp3 frames
+with valid headers."
+

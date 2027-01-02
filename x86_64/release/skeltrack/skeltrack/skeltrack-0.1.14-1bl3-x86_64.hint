@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Free Software skeleton tracking library (licensing & readmes)"
+ldesc: "Skeltrack is a Free and Open Source Software library for tracking
+the human skeleton joints from depth images."
+

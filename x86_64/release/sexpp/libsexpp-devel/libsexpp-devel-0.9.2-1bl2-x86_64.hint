@@ -1,0 +1,6 @@
+category: Libs
+requires: libsexpp0 pkg-config
+sdesc: "C++ Library for SEXP (S-expressions) (development)"
+ldesc: "This is a C++ library for working with S-Expressions."
+external-source: sexpp
+

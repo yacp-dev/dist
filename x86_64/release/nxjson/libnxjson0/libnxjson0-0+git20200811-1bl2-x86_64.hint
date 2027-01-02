@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Very small JSON parser written in C (runtime)"
+ldesc: "Very small JSON parser written in C"
+external-source: nxjson
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gettext libboost-devel libleatherman-devel
+sdesc: "Library to report hypervisor information from inside a VM (licensing & readmes)"
+ldesc: "Library to report hypervisor information from inside a VM"
+skip:
+
+homepage: https://github.com/puppetlabs/libwhereami
+license: Apache-2.0

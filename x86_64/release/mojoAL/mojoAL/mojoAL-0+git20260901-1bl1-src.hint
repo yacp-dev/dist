@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libSDL3-devel
+sdesc: "SDL3-based implementation of OpenAL (licensing & readmes)"
+ldesc: "SDL3-based implementation of OpenAL"
+skip:
+
+homepage: https://github.com/icculus/mojoAL
+license: Zlib

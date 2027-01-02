@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gobject-introspection gtk-doc libcouchdb-glib1.0-devel libgirepository1.0-devel libglib2.0-devel libintl-devel libxml2-devel
+sdesc: "GObject-based logging utility (licensing & readmes)"
+ldesc: "This is Log4g, a port of Log4j to the GObject framework."
+skip:
+
+homepage: https://github.com/msteinert/log4g
+license: LGPL-2.1-or-later

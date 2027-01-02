@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport gettext-devel libiconv-devel libssl-devel
+sdesc: "TCG Software Stack implementation (licensing & readmes)"
+ldesc: "TCG Software Stack implementation"
+skip:
+
+homepage: https://sourceforge.net/projects/trousers/
+license: BSD-3-Clause

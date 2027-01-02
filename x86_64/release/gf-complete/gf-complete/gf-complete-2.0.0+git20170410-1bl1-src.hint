@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Comprehensive Library for Galois Field Arithmetic (licensing & readmes)"
+ldesc: "Comprehensive Library for Galois Field Arithmetic"
+skip:
+
+homepage: https://github.com/ceph/gf-complete
+license: BSD-3-Clause

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libpcsclite-devel
+sdesc: "Basic implementation of the ARIB STD-B25 public standard (licensing & readmes)"
+ldesc: "Basic implementation of the ARIB STD-B25 public standard."
+skip:
+
+homepage: https://code.videolan.org/videolan/aribb25
+license: ISC

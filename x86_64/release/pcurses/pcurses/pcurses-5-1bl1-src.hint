@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport libalpm-devel libboost-devel libncurses-devel
+sdesc: "A curses package management tool for Archlinux"
+ldesc: "pcurses is a curses frontend to libalpm. It supports regexp
+filtering and searching any package property, customizable colorcoding and
+sorting, external command execution with package list string replacements, and
+user defined macros and hotkeys."
+skip:
+
+homepage: https://github.com/schuay/pcurses
+license: GPL-3.0-or-later

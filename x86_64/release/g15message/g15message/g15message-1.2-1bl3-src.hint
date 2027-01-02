@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libg15daemon_client-devel libg15render-devel
+sdesc: "Simple message/alert client for G15daemon"
+ldesc: "A simple message/alert tool for g15daemon and the Logitech G15."
+skip:
+
+homepage: https://gitlab.com/menelkir/g15message
+license: GPL-2.0-or-later

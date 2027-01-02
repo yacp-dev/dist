@@ -1,0 +1,6 @@
+category: Libs
+requires: libphf1 pkg-config
+sdesc: "Minimal perfect hash library (development)"
+ldesc: "Minimal perfect hash library"
+external-source: libphf
+

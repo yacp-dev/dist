@@ -1,0 +1,13 @@
+category: X11
+build-depends: cygport libease-devel libX11-devel libXmu-devel
+sdesc: "Utility to get and set information about X11 windows and the pointer"
+ldesc: "xlayout is a terminal based utility to get and set information
+about X11 windows and the pointer. Its designed to be easily integrated into
+bash shell scripts and takes advantage of the X11 protocol to allow it to
+access remote X11 desktops. With the aid of the libease library, xlayout
+provides you with the ability to smoothly ease the windows and pointer into
+position."
+skip:
+
+homepage: https://github.com/garysb/xlayout
+license: GPL-2.0-or-later

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport ferite libferite-devel libmcrypt-devel libmhash-devel libpcre-devel
+sdesc: "Ferite crypt module"
+ldesc: "This package provides tools to allow the encryption and decryption
+of strings within ferite."
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/
+license: BSD-3-Clause

@@ -1,0 +1,10 @@
+category: Net
+build-depends: cygport autoconf-archive gettext-devel libintl-devel libssl-devel txt2man
+sdesc: "Light command line download accelerator"
+ldesc: "Axel tries to accelerate the downloading process by using multiple
+connections for one file, similar to DownThemAll and other famous programs.
+It can also use multiple mirrors for one download."
+skip:
+
+homepage: https://github.com/axel-download-accelerator/axel
+license: GPL-2.0-or-later AND MIT

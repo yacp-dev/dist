@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libfftw3_3 libgcc1 libgomp1 libstdc++6
+sdesc: "Sparse 3D FFT library with MPI, OpenMP, CUDA and ROCm support (runtime)"
+ldesc: "A 3D FFT library for sparse frequency domain data written in C++
+with support for MPI, OpenMP, CUDA and ROCm."
+external-source: spfft
+

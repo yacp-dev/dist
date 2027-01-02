@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport autoconf-archive hdf5 libexpat-devel libhdf5-devel liblzma-devel libpng-devel
+sdesc: "Set of tools to convert, merge, filter and export tick data files (utilities)"
+ldesc: "Set of tools to convert, merge, filter and export tick data files"
+skip:
+
+homepage: https://github.com/hroptatyr/uterus
+license: BSD-3-Clause AND LGPL-2.1-or-later

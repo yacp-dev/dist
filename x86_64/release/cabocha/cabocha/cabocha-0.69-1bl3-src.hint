@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport gettext-devel libcrfpp-devel libiconv-devel libmecab-devel
+sdesc: "Yet Another Japanese Dependency Structure Analyzer (utilities)"
+ldesc: "Yet Another Japanese Dependency Structure Analyzer"
+skip:
+
+homepage: https://taku910.github.io/cabocha/
+license: BSD-3-Clause OR LGPL-2.1-or-later

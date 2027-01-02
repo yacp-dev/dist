@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport cli11 gcc-fortran libfftw3-devel libgtest-devel nlohmann_json
+sdesc: "Sparse 3D FFT library with MPI, OpenMP, CUDA and ROCm support (licensing & readmes)"
+ldesc: "A 3D FFT library for sparse frequency domain data written in C++
+with support for MPI, OpenMP, CUDA and ROCm."
+skip:
+
+homepage: https://github.com/eth-cscs/SpFFT
+license: BSD-3-Clause

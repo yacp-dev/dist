@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libboost-devel libusb1.0-devel
+sdesc: "Small C++ library to interface with the FreeSRP (utilities)"
+ldesc: "libfreesrp is a small C++ library that uses libusb to program and
+configure the FreeSRP hardware and both receive and transmit RF signals."
+skip:
+
+homepage: https://github.com/myriadrf/libfreesrp
+license: GPL-3.0-or-later AND BSD-2-Clause AND MIT

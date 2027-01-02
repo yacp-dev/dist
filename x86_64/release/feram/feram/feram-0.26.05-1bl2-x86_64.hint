@@ -1,0 +1,5 @@
+category: Science
+requires: bash cygwin libfftw3-omp3 libfftw3_3 libgfortran5 libgomp1 liblapack0 ruby
+sdesc: "Fast molecular dynamics (MD) simulator for bulk and thin-film ferroelectrics"
+ldesc: "Fast molecular dynamics (MD) simulator for bulk and thin-film ferroelectrics"
+

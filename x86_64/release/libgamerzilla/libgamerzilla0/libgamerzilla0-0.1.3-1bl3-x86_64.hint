@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcurl4 libjansson4
+sdesc: "Library for updating trophy information in hubzilla (runtime)"
+ldesc: "Library for updating trophy information in hubzilla"
+external-source: libgamerzilla
+

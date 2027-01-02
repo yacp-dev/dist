@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libssl3 libzstd1 zlib0
+sdesc: "Millistream Data Feed C/C++ API (runtime)"
+ldesc: "Millistream Data Feed C/C++ API"
+external-source: libmdf
+

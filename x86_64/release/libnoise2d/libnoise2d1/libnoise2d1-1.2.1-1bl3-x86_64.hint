@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libxxhash0
+sdesc: "C++ library that is used to generate coherent noise (runtime)"
+ldesc: "2D adaption and extension of libnoise by Jason Bevins, a C++ library that is
+used to generate coherent noise."
+external-source: libnoise2d
+

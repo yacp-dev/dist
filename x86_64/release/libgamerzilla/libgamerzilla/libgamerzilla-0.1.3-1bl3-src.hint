@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcurl-devel libjansson-devel
+sdesc: "Library for updating trophy information in hubzilla (utilities)"
+ldesc: "Library for updating trophy information in hubzilla"
+skip:
+
+homepage: https://github.com/dulsi/libgamerzilla
+license: Zlib

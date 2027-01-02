@@ -1,0 +1,12 @@
+category: Text
+build-depends: cygport libcurl-devel libssl-devel
+sdesc: "General-purpose preprocessor for metaprogramming"
+ldesc: "M8 is a command line tool for preprocessing text files. Its syntax
+is customizable, and easy to distinguish from its surrounding text. Custom
+macros can be added, allowing it to be specialized for various uses. M8 executes
+macros that match a defined regex, running either a built-in macro, an external
+program, or a remote API, and replaces the call point with the response string."
+skip:
+
+homepage: https://github.com/octobanana/m8
+license: MIT AND BSD-2-Clause

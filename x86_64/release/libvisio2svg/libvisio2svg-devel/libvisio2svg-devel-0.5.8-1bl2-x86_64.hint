@@ -1,0 +1,7 @@
+category: Libs
+requires: librevenge0.0-devel libvisio2svg0 libxml2-devel pkg-config
+sdesc: "Library/Tools to convert Microsoft (MS) Visio documents (VSS and VSD) to SVG (development)"
+ldesc: "Library/Utilities to convert Microsoft (MS) Visio Documents and
+Stencils (VSS and VSD) to SVG."
+external-source: libvisio2svg
+

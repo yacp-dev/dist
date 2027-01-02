@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Cross-platform MIDI file manipulation and I/O library with microtonal tunings (licensing & readmes)"
+ldesc: "Cross-platform MIDI file manipulation and I/O library with microtonal tunings"
+skip:
+
+homepage: https://github.com/an146/libvomid
+license: LicenseRef-libvomid AND BSD-3-Clause AND (MPL-1.1 OR GPL-2.0-or-later)

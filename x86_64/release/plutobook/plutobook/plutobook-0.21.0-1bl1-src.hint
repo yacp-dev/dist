@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libcairo-devel libcurl-devel libexpat-devel libfontconfig-devel libfreetype-devel libharfbuzz-devel libicu-devel libturbojpeg-devel libwebp-devel
+sdesc: "Paged HTML rendering library (utilities)"
+ldesc: "PlutoBook is a robust HTML rendering library tailored for paged
+media. It takes HTML or XML as input, applies CSS stylesheets, and lays out
+elements across one or more pages, which can then be rendered as Bitmap images
+or PDF documents."
+skip:
+
+homepage: https://github.com/plutoprint/plutobook
+license: MPL-2.0 AND MIT AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)

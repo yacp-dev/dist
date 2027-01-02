@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Lightweight implementation of Desktop Notification Spec (licensing & readmes)"
+ldesc: "libtinynotify is an alternate implementation of the Desktop
+Notification Specification."
+

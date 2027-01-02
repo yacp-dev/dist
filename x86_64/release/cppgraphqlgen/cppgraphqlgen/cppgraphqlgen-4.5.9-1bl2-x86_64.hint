@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libboost_program_options1.66 libgcc1 libgraphql4 libstdc++6
+sdesc: "C++ GraphQL schema service generator (utilities)"
+ldesc: "C++ GraphQL schema service generator"
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Open-source implementation of the IETF Service Location Protocol (utilities)"
+ldesc: "The OpenSLP project is an effort to develop an open-source
+implementation of the IETF Service Location Protocol suitable for commercial
+and non-commercial application."
+skip:
+
+homepage: https://sourceforge.net/projects/openslp/
+license: BSD-3-Clause

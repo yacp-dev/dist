@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for handling various encoding, used in PHP's mbstring extension (licensing & readmes)"
+ldesc: "This is Libmbfl, a streamable multibyte character code filter and converter
+library."
+

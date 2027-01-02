@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libfmt12 libgcc1 libspdlog1.17 libstdc++6
+sdesc: "Basic Spectator library for instrumenting C++ applications (runtime)"
+ldesc: "Simple library for instructing code to record dimensional
+time series."
+external-source: spectator-cpp
+

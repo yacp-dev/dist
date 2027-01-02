@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Cryptography toolkit (utilities)"
+ldesc: "Akmos provides symmetric encryption/decryption, computing message
+digests (hashes) and calculating a message authentication code (MAC)."
+skip:
+
+homepage: https://github.com/melanhit/akmos
+license: BSD-3-Clause

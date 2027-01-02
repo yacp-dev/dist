@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libtyranny1
+sdesc: "Implementation of the missing half of libyaml (utilities)"
+ldesc: "Implementation of the missing half of libyaml"
+

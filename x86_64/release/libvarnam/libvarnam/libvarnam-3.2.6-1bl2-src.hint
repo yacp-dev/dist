@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport check libffi-devel libsqlite3-devel make ruby ruby-devel
+sdesc: "Open source, cross platform transliterator for Indian languages (licensing & readmes)"
+ldesc: "libvarnam is a cross platform, self learning, open source library
+which support transliteration and reverse transliteration for Indian
+languages. At the core is a C shared library providing algorithms and patterns
+for transliteration. libvarnam has a simple learning module built-in which can
+learn words to improve the transliteration experience."
+skip:
+
+homepage: https://github.com/varnamproject/libvarnam
+license: MPL-2.0 AND MIT AND BSD-3-Clause AND BSD-2-Clause AND BSD-1-Clause AND LicenseRef-Frontier-Artistic

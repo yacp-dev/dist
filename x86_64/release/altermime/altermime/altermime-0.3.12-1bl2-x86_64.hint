@@ -1,0 +1,6 @@
+category: Mail
+requires: cygwin
+sdesc: "Alter MIME-encoded mailpacks"
+ldesc: "alterMIME is a small program which is used to alter MIME-encoded
+mailpacks."
+

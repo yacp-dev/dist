@@ -1,0 +1,7 @@
+category: Devel
+requires: libcutter-devel libgdkcutter-pixbuf0 libgdk_pixbuf2.0-devel pkg-config
+sdesc: "Unit Testing Framework for C and C++ (development / gdk_pixbuf)"
+ldesc: "Cutter is a Unit Testing Framework for C and C++. Cutter's interface is easy
+to write, easy to debug your code and fun to run tests."
+external-source: cutter
+

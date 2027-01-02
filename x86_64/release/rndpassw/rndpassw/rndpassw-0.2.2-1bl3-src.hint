@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "CLI random password generator"
+ldesc: "CLI random password generator"
+skip:
+
+homepage: https://github.com/melanhit/rndpassw
+license: BSD-3-Clause

@@ -1,0 +1,7 @@
+category: Devel
+requires: pkg-config
+sdesc: "Abstraction Library for Parallel Kernel Acceleration"
+ldesc: "The alpaka library is a header-only C++20 abstraction library for
+accelerator development. Its aim is to provide performance portability across
+accelerators by abstracting the underlying levels of parallelism."
+

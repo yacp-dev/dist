@@ -1,0 +1,9 @@
+category: Audio
+build-depends: cygport libiconv-devel libtag-devel
+sdesc: "Command-line utility to convert ID3 tags in mp3 files between encodings"
+ldesc: "MP3Unicode is a command line utility to convert ID3 tags in mp3
+files between different encodings."
+skip:
+
+homepage: https://github.com/alonbl/mp3unicode
+license: GPL-2.0-or-later

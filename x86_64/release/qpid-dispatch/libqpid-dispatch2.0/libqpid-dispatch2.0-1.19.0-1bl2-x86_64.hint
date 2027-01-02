@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin
+sdesc: "High-performance, lightweight AMQP 1.0 message router (runtime)"
+ldesc: "A high-performance, lightweight AMQP 1.0 message router,
+written in C and built on Qpid Proton. It provides flexible and scalable
+interconnect between any AMQP endpoints, whether they be clients, brokers or
+other AMQP-enabled services."
+external-source: qpid-dispatch
+

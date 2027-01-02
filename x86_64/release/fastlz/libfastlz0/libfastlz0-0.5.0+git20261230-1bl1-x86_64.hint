@@ -1,0 +1,9 @@
+category: Archive
+requires: cygwin
+sdesc: "Free, open-source, portable real-time compression library (runtime)"
+ldesc: "FastLZ is a lossless data compression library designed for
+real-time compression and decompression. It favors speed over compression
+ratio. Decompression requires no memory. Decompression algorithm is very simple,
+and thus extremely fast."
+external-source: fastlz
+

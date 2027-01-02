@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libSDL2-devel zlib-devel
+sdesc: "MIDI play library with OPN2 (YM2612) emulator (licensing & readmes)"
+ldesc: "libOPNMIDI is a free MIDI to WAV conversion library with OPN2
+(YM2612) emulation."
+skip:
+
+homepage: https://github.com/Wohlstand/libOPNMIDI
+license: GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2.0-only AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND BSD-3-Clause AND BSL-1.0 AND MIT AND LicenseRef-fmgen

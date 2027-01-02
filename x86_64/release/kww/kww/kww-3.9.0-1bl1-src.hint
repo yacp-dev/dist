@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C library implementing the Kohlrausch-Williams-Watts function (licensing & readmes)"
+ldesc: "C library implementing the Kohlrausch-Williams-Watts function"
+skip:
+
+homepage: https://jugit.fz-juelich.de/mlz/lib/kww
+license: GPL-3.0-or-later

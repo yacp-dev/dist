@@ -1,0 +1,5 @@
+category: Interpreters
+requires: cygwin liblinenoise0
+sdesc: "Lenguaje de programación de código abierto para latinos y de habla hispana (utilities)"
+ldesc: "Lenguaje de programación de código abierto para latinos y de habla hispana"
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libGL-devel libGLU-devel liboglappth2 pkg-config
+sdesc: "OpenGL wrapper library (development)"
+ldesc: "Library for creating portable OpenGL applications with
+easy-to-code scene setup and selection operations."
+external-source: liboglappth
+

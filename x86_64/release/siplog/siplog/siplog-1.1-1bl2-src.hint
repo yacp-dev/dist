@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Multi-threaded library for low-latency/high-volume SIP logging (licensing & readmes)"
+ldesc: "Multi-threaded library for low-latency/high-volume SIP logging"
+skip:
+
+homepage: https://github.com/sippy/siplog

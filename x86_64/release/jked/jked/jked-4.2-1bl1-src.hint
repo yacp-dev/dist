@@ -1,0 +1,9 @@
+category: Editors
+build-depends: cygport libncurses-devel pkg-config
+sdesc: "Minimal yet full-featured text editor"
+ldesc: "Minimal yet full-featured text editor written in C++ with syntax
+highlighting, symbol locator, split views, session restore, and background
+build support."
+skip:
+
+homepage: https://git.skyjake.fi/skyjake/jked

@@ -1,0 +1,7 @@
+category: Libs
+requires: libfreenect-devel libglib2.0-devel libskeltrack0.1_0 pkg-config
+sdesc: "Free Software skeleton tracking library (development)"
+ldesc: "Skeltrack is a Free and Open Source Software library for tracking
+the human skeleton joints from depth images."
+external-source: skeltrack
+

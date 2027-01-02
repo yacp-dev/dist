@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel
+sdesc: "Library to extract files from Blizzard's WAR archive format (licensing & readmes)"
+ldesc: "Library to extract files from Blizzard's WAR archive format"
+skip:
+
+homepage: https://github.com/Stratagus/libwararch
+license: LGPL-2.1-or-later

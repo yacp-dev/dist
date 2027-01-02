@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libssh2-devel
+sdesc: "Simple SSH tunnel library (licensing & readmes)"
+ldesc: "libsshtunnel is a simple SSH tunnel library to let your networking
+app connect to a host running behind a SSH server."
+skip:
+
+homepage: https://github.com/bk138/libsshtunnel
+license: BSD-3-Clause

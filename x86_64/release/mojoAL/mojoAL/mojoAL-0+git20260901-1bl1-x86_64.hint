@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "SDL3-based implementation of OpenAL (licensing & readmes)"
+ldesc: "SDL3-based implementation of OpenAL"
+

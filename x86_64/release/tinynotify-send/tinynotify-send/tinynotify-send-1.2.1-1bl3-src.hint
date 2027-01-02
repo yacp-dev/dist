@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libtinynotify-devel
+sdesc: "Simple CLI client for libtinynotify (utilities)"
+ldesc: "tinynotify-send is a simple CLI client for libtinynotify."
+skip:
+
+homepage: https://github.com/projg2/tinynotify-send
+license: BSD-2-Clause

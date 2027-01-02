@@ -1,0 +1,8 @@
+category: Security
+requires: cygwin libgcc1 libhidapi0 libsqlite3_0 libssl3 libstdc++6
+sdesc: "Private, decentralized cryptocurrency"
+ldesc: "Bytecoin is a private, decentralized cryptocurrency with an open
+source code that allows everyone to take part in the network development of
+Bytecoin. Privacy and security are naturally proponents of Bytecoin and it’s
+best solution for those who want to keep their finances private."
+

@@ -1,0 +1,10 @@
+category: Games
+build-depends: cygport 
+sdesc: "Generates ASCII tractors"
+ldesc: "This program generates ASCII tractors using the universal tractor
+coefficient (TC). The intended audience is practical ASCII tractor theorists and
+lay people interested in abstract tractor theory."
+skip:
+
+homepage: https://vergenet.net/~conrad/software/tractorgen/
+license: GPL-2.0-or-later

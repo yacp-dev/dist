@@ -1,0 +1,6 @@
+category: Libs
+requires: liblua-devel libwreport3 pkg-config
+sdesc: "C++ library and applications to work with weather reports (development)"
+ldesc: "wreport is a C++ library for working with weather reports."
+external-source: wreport
+

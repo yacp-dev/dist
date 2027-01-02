@@ -1,0 +1,7 @@
+category: Libs
+requires: libtz0 pkg-config
+sdesc: "Timezone handling for C (development)"
+ldesc: "Library for handling time in different timezones. Based on Arthur
+David Olson tzcode."
+external-source: libtz
+

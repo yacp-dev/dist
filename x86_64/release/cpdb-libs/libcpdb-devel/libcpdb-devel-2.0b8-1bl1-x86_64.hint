@@ -1,0 +1,9 @@
+category: Libs
+requires: libcpdb-frontend3 libcpdb3 libglib2.0-devel pkg-config
+sdesc: "Frontend and Backend Libraries for the common printing dialog (development)"
+ldesc: "Frontend and backend libraries for the Common Print Dialog
+Backends (CPDB) project. They allow CPDB frontends (the print dialogs) and
+backends (the modules communicating with the different printing systems) to
+communicate with each other via D-Bus."
+external-source: cpdb-libs
+

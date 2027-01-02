@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libpcre1 libstdc++6
+sdesc: "C++ wrapper-class for the great library PCRE (runtime)"
+ldesc: "PCRE++ is a C++ wrapper-class for the great library PCRE."
+external-source: pcre++
+

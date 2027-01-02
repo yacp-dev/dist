@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran liblapack-devel
+sdesc: "High-performance library for evaluation of molecular integrals (utilities)"
+ldesc: "High-performance library for evaluation of molecular integrals"
+skip:
+
+homepage: https://zenodo.org/records/5798035
+license: GPL-3.0-only

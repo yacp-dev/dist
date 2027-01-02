@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport libcurl-devel libjansson-devel
+sdesc: "Command line tool to use the DNSDB Flexible Search API extensions"
+ldesc: "dnsdbflex is a pure C99 program that accesses passive DNS database
+systems such as the DNSDB Flex API server at Farsight Security."
+skip:
+
+homepage: https://github.com/farsightsec/dnsdbflex
+license: Apache-2.0 AND ISC

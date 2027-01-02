@@ -1,0 +1,6 @@
+category: Libs
+requires: librudeshipping2 pkg-config
+sdesc: "C++ interface for various shipping services like UPS (development)"
+ldesc: "C++ interface for various shipping services like UPS"
+external-source: rudeshipping
+

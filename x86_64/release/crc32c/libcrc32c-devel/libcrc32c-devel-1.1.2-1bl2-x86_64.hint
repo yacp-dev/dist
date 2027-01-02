@@ -1,0 +1,8 @@
+category: Libs
+requires: libcrc32c1 pkg-config
+sdesc: "CRC32C implementation with support for CPU-specific acceleration instructions (development)"
+ldesc: "This project collects a few CRC32C implementations under an
+umbrella that dispatches to a suitable implementation based on the host
+computer's hardware capabilities."
+external-source: crc32c
+

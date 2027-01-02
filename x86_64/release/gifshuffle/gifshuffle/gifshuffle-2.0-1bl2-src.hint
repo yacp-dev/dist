@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport 
+sdesc: "GIF colourmap steganography"
+ldesc: "GIF colourmap steganography"
+skip:
+
+homepage: https://darkside.com.au/gifshuffle/
+license: LicenseRef-Public-Domain AND HPND

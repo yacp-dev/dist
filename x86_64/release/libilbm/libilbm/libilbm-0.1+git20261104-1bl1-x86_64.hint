@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libilbm0
+sdesc: "Parser library for the ILBM (licensing & readmes)"
+ldesc: "Parser library for the ILBM"
+

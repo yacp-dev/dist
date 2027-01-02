@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ library to parse/evaluate mathematical expressions (runtime)"
+ldesc: "C++ library to parse/evaluate mathematical expressions"
+external-source: mathex
+

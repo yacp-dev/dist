@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libferite1 libintl8
+sdesc: "Ferite gettext module"
+ldesc: "Ferite gettext module"
+

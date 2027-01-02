@@ -1,0 +1,10 @@
+category: Text
+build-depends: cygport liblapack-devel
+sdesc: "Acoustic model training tools"
+ldesc: "This is SphinxTrain, Carnegie Mellon University's open source
+acoustic model trainer. This directory contains the scripts and instructions
+necessary for building models for the CMU Sphinx Recognizer."
+skip:
+
+homepage: https://github.com/cmusphinx/sphinxtrain
+license: BSD-2-Clause AND BSD-3-Clause

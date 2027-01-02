@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C++ library to parse/evaluate mathematical expressions (licensing & readmes)"
+ldesc: "C++ library to parse/evaluate mathematical expressions"
+

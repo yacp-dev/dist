@@ -1,0 +1,7 @@
+category: Libs
+requires: libcryptopp8.9 pkg-config
+sdesc: "Free C++ class library of cryptographic schemes (development)"
+ldesc: "Crypto++ Library is a free C++ class library of cryptographic
+schemes."
+external-source: cryptopp
+

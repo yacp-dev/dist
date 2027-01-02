@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libroboint0
+sdesc: "Fischertechnik ROBO Interface Library (utilities)"
+ldesc: "Open Source version of the fischertechnik ROBO Interface Library
+for Unix like systems"
+

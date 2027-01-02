@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcurl-devel libdeflate-devel libgmp-devel libparasail-devel libsnappy-devel zlib-devel
+sdesc: "Collection of data structures and algorithms (licensing & readmes)"
+ldesc: "libmaus2 is a collection of data structures and algorithms."
+skip:
+
+homepage: https://gitlab.com/german.tischler/libmaus2
+license: GPL-3.0-or-later AND MIT AND BSD-2-Clause AND Zlib

@@ -1,0 +1,6 @@
+category: Libs
+requires: libopenct1 pkg-config
+sdesc: "Drivers for several smart card readers (development)"
+ldesc: "Drivers for several smart card readers"
+external-source: openct
+

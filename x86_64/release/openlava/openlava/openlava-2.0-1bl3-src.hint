@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libncurses-devel libtirpc-devel tcl-devel
+sdesc: "Distributed resource management (utilities)"
+ldesc: "Distributed resource management"
+skip:
+
+homepage: https://github.com/FSchumacher/openlava
+license: GPL-2.0-or-later

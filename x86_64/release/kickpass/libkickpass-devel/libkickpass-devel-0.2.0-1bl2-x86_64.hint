@@ -1,0 +1,8 @@
+category: Security
+requires: libkickpass0 pkg-config
+sdesc: "Stupid simple password safe (development)"
+ldesc: "Kickpass is a stupid simple password safe. It keep each password in
+a specific safe, protected with modern cryptography. Its main user interface is
+command line."
+external-source: kickpass
+

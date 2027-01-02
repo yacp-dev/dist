@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport check gettext libcurl-devel libgpgme-devel libintl-devel libssl-devel zlib-devel
+sdesc: "APT like system for Slackware package management (utilities)"
+ldesc: "slapt-get tries to emulate Debian's apt-get as closely as
+possible."
+skip:
+
+homepage: https://github.com/jaos/slapt-get
+license: GPL-2.0-or-later

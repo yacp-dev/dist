@@ -1,0 +1,7 @@
+category: Text
+requires: cygwin
+sdesc: "Smaller, cheaper, faster SED implementation"
+ldesc: "This is a smaller, cheaper, faster SED implementation. Minix uses
+it. GNU used to use it, until they built their own sed around an extended
+(some would say over-extended) regexp package."
+

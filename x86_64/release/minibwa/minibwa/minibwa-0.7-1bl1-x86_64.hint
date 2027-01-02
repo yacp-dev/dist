@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libmimalloc3 libsais2 zlib0
+sdesc: "Successor of bwa-mem for short-read alignment"
+ldesc: "Minibwa aligns short reads against a reference genome. It is the
+successor of bwa-mem with a different algorithm, over three times as fast as the
+original bwa-mem and twice as fast as bwa-mem2 at comparable accuracy. It also
+works with accurate long reads."
+

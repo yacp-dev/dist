@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libusb1.0-devel libX11-devel libXtst-devel
+sdesc: "Open source drivers for the Novint Falcon haptic controller (utilities)"
+ldesc: "libnifalcon is a development library for the NovInt Falcon, and is an open
+source, crossplatform alternative to NovInt’s SDK."
+skip:
+
+homepage: https://github.com/libnifalcon/libnifalcon
+license: BSD-3-Clause AND LGPL-2.1-or-later

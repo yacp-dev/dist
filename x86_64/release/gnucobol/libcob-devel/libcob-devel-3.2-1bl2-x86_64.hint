@@ -1,0 +1,8 @@
+category: Devel
+requires: bash libcjson-devel libcob4 libdb-devel libgmp-devel libncurses-devel libxml2-devel pkg-config
+sdesc: "Free and open-source COBOL compiler (development)"
+ldesc: "GnuCOBOL (formerly OpenCOBOL) is a free COBOL compiler. cobc
+translates COBOL source to executable using intermediate C, designated C
+compiler and linker."
+external-source: gnucobol
+

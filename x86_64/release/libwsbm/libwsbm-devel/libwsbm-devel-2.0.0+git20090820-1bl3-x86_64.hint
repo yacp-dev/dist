@@ -1,0 +1,6 @@
+category: Libs
+requires: libwsbm2 pkg-config
+sdesc: "General-purpose user-space buffer manager (development)"
+ldesc: "General-purpose user-space buffer manager"
+external-source: libwsbm
+

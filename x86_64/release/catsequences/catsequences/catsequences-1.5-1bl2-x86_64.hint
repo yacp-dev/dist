@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin
+sdesc: "Tool for concatenating fasta alignments for supermatrix phylogenetic analyses"
+ldesc: "Tool for concatenating fasta alignments for supermatrix phylogenetic analyses"
+

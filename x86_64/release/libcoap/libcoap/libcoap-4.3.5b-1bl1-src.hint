@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport CUnit libssl-devel
+sdesc: "C-Implementation of CoAP (utilities)"
+ldesc: "libcoap implements a lightweight application-protocol for devices
+that are constrained their resources such as computing power, RF range,
+memory, bandwith, or network packet sizes. This protocol, CoAP was
+standardized in the IETF as RFC 7252."
+skip:
+
+homepage: https://github.com/obgm/libcoap
+license: BSD-2-Clause AND BSD-3-Clause

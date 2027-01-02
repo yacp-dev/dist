@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libcsv3 libjsmn0 libparsebgp2 librdkafka1 libsqlite3_0 libwandio6
+sdesc: "Open-source software framework for live and historical BGP data analysis (runtime)"
+ldesc: "An open-source software framework for live and historical BGP data
+analysis, supporting scientific research, operational monitoring, and
+post-event analysis."
+external-source: libbgpstream
+

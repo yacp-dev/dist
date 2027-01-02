@@ -1,0 +1,6 @@
+category: Database
+requires: cygwin libwgdb0
+sdesc: "WhiteDB memory database (utilities)"
+ldesc: "WhiteDB is a lightweight database library operating fully in main
+memory. Disk is used only for dumping/restoring database and logging."
+

@@ -1,0 +1,5 @@
+category: Net
+requires: bash cygwin
+sdesc: "Scan for subdomains using bruteforcing techniques"
+ldesc: "Scan for subdomains using bruteforcing techniques"
+

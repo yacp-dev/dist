@@ -1,0 +1,8 @@
+category: Devel
+requires: cygwin libgcc1 libiconv2 libstdc++6
+sdesc: "IBM Jikes Compiler for the Java Language"
+ldesc: "JikesTM is a compiler for the JavaTM language. The Jikes project
+strives for strict adherence to the Java Language and Java Virtual Machine
+Specifications. Jikes' most popular feature is it's extremely fast compile
+speed."
+

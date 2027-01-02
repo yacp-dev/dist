@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Credid client API implementation (licensing & readmes)"
+ldesc: "Credid client API implementation"
+skip:
+
+homepage: https://github.com/Credid/libcredid-client
+license: GPL-3.0-or-later

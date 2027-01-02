@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Constants generator for tidal constituents (runtime)"
+ldesc: "Constants generator for tidal constituents"
+external-source: congen
+

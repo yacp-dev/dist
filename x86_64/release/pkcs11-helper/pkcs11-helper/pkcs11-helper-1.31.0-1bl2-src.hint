@@ -1,0 +1,14 @@
+category: Libs
+build-depends: cygport libgnutls-devel libnspr-devel libnss-devel libssl-devel mbedtls-devel
+sdesc: "Library for using PKCS11 providers (licensing & readmes)"
+ldesc: "pkcs11-helper is a library that simplifies the interaction with
+PKCS11 providers for end-user applications using a simple API and optional
+OpenSSL engine. The library allows using multiple PKCS#11 providers at the same
+time, enumerating available token certificates, or selecting a certificate
+directly by serialized id, handling card removal and card insert events,
+handling card re-insert to a different slot, supporting session expiration and
+much more all using a simple API."
+skip:
+
+homepage: https://github.com/OpenSC/pkcs11-helper/
+license: BSD-3-Clause OR GPL-2.0-or-later

@@ -1,0 +1,10 @@
+category: Text
+build-depends: cygport 
+sdesc: "Generic Base2/16/32/64 Encoding for C++"
+ldesc: "stlencoders is a C++ implementation of the Base16, Base32 and
+Base64 encoding schemes as defined in RFC 4648. Base2, i.e. binary encoding, is
+also supported."
+skip:
+
+homepage: https://github.com/tkem/stlencoders
+license: MIT

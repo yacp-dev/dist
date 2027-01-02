@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport 
+sdesc: "Program for cryptanalyzing xor encryption with variable key length"
+ldesc: "Program for cryptanalyzing xor encryption with variable key length"
+skip:
+
+homepage: https://www.habets.pp.se/synscan/programs_xor-analyze.html
+license: GPL-2.0-or-later

@@ -1,0 +1,9 @@
+category: Text
+build-depends: cygport check libraptor2-devel librasqal-devel librdf-devel perl-XML-Parser
+sdesc: "Lightweight RDF triplestore"
+ldesc: "RedStore is a lightweight RDF triplestore written in C using the
+Redland library."
+skip:
+
+homepage: https://github.com/njh/redstore
+license: GPL-3.0-or-later

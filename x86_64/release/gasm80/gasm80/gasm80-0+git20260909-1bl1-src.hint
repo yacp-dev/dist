@@ -1,0 +1,11 @@
+category: Devel
+build-depends: cygport 
+sdesc: "Generic assembler for Z80/6502"
+ldesc: "Gasm80 is a small assembler for Z80 and 6502 programs, including
+their undocumented instructions. It uses a command line syntax similar to NASM
+and can write listing and symbol files. It was developed to support the CVBasic
+compiler for ColecoVision."
+skip:
+
+homepage: https://github.com/nanochess/gasm80
+license: BSD-2-Clause

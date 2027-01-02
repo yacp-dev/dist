@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Parser for GPMF™ formatted telemetry data used within GoPro® cameras (utilities)"
+ldesc: "Parser for GPMF™ formatted telemetry data used within GoPro® cameras"
+skip:
+
+homepage: https://github.com/gopro/gpmf-parser
+license: Apache-2.0 OR MIT

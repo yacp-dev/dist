@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libncursesw10
+sdesc: "Cozy fireplace in your terminal"
+ldesc: "Cozy fireplace in your terminal"
+

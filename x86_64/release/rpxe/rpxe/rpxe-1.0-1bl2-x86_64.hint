@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin
+sdesc: "Small unix tool for evaluating reverse polish notation expressions"
+ldesc: "Small unix tool for evaluating reverse polish notation expressions"
+

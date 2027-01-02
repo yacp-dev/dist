@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin
+sdesc: "Estimating site-specific nucleotide substitution rates by maximum likelihood"
+ldesc: "Estimating site-specific nucleotide substitution rates by maximum likelihood"
+

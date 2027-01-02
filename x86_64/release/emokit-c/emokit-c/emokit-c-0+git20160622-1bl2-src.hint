@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libhidapi-devel libmcrypt-devel
+sdesc: "C library for accessing the emotiv epoc headset (utilities)"
+ldesc: "C library for accessing the emotiv epoc headset"
+skip:
+
+homepage: https://github.com/openyou/emokit-c
+license: BSD-3-Clause AND ISC

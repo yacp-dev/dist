@@ -1,0 +1,7 @@
+category: Audio
+requires: cygwin libcddb2 libgcc1 libstdc++6 libtag2
+sdesc: "Utility for tagging MP3s and other taggable audio file formats"
+ldesc: "TagLookup is a utility for tagging MP3s and other taggable audio
+file formats. It inspects a set of audio files and uses their lengths to look
+up an appropriate disc from a CDDB-compatible service."
+

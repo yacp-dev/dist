@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Portable MurmurHash Implementation (licensing & readmes)"
+ldesc: "MurmurHash is one of the most commonly used non-cryptographic hash functions.
+This project bundles it into a shared library to avoid code duplication.
+Further it provides compatibility even for big-endian systems."
+skip:
+
+homepage: https://github.com/kloetzl/libmurmurhash
+license: LicenseRef-Public-Domain

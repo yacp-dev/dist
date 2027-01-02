@@ -1,0 +1,11 @@
+category: Games
+requires: 
+sdesc: "WorldForge client entity library (licensing & readmes)"
+ldesc: "Eris is a client library for the Worldforge system. It's meant to
+be used by any client which wishes to easily interact with a Worldforge server.
+
+It handles the client-side implementation of the meta-server protocol, and
+querying game servers; out-of-game (OOG) operations (via the Lobby and Rooms),
+and most importantly, in-game (IG) operations such as entity creation,
+movement and attribute updates."
+

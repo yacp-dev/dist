@@ -1,0 +1,6 @@
+category: Text
+requires: bash libcabocha5 pkg-config
+sdesc: "Yet Another Japanese Dependency Structure Analyzer (development)"
+ldesc: "Yet Another Japanese Dependency Structure Analyzer"
+external-source: cabocha
+

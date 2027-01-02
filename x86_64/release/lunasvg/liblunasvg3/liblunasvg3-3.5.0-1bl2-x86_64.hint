@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libplutovg1 libstdc++6
+sdesc: "SVG rendering and manipulation library in C++ (runtime)"
+ldesc: "LunaSVG is an SVG rendering library in C++, designed to be lightweight and
+portable, offering efficient rendering and manipulation of Scalable Vector
+Graphics (SVG) files."
+external-source: lunasvg
+

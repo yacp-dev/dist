@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Software for computing mincut/maxflow in a graph (licensing & readmes)"
+ldesc: "Software for computing mincut/maxflow in a graph"
+skip:
+
+homepage: https://github.com/gerddie/maxflow
+license: GPL-3.0-or-later

@@ -1,0 +1,6 @@
+category: Libs
+requires: libcapi20_3 pkg-config
+sdesc: "ISDN utilities (development)"
+ldesc: "ISDN utilities"
+external-source: libcapi20
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Keystone assembler framework (utilities)"
+ldesc: "Keystone is a lightweight multi-platform, multi-architecture assembler
+framework."
+skip:
+
+homepage: https://github.com/keystone-engine/keystone
+license: GPL-2.0-only AND LicenseRef-keystone-FOSS-exception AND NCSA AND BSD-3-Clause AND Spencer-94 AND ISC

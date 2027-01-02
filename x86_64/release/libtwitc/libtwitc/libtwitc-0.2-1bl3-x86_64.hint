@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C Support Library for Twitter (licensing & readmes)"
+ldesc: "C Support Library for Twitter"
+

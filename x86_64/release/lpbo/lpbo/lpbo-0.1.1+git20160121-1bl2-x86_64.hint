@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libpbo0
+sdesc: "Pbo tool that utilizes libpbo"
+ldesc: "Pbo tool that utilizes libpbo"
+

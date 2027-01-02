@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcairo-devel libgdk_pixbuf2.0-devel libglib2.0-devel libgtk3-devel libwebkitgtk3.0-devel
+sdesc: "Render SVG animation as series of PNG images (licensing & readmes)"
+ldesc: "libsvg2fps is a library to render an SVG animation as PNG frames."
+skip:
+
+homepage: https://github.com/tynn/libsvg2fps
+license: GPL-3.0-or-later

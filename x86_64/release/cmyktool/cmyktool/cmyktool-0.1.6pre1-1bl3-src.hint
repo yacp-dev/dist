@@ -1,0 +1,9 @@
+category: Graphics
+build-depends: cygport libcairo-devel libgdk_pixbuf2.0-devel libglib2.0-devel libgtk2.0-devel libintl-devel libjpeg-devel liblcms-devel libtiff-devel libX11-devel gettext-devel
+sdesc: "GUI utility to manage color profiles & convert from RGB to CMYK"
+ldesc: "CMYKTool is a new utility intended to build on the functionality of
+my old CMYK separation plugin for the GIMP."
+skip:
+
+homepage: https://blackfiveimaging.co.uk/index.php?article=02Software%2F05CMYKTool
+license: GPL-3.0-or-later AND LGPL-2.1-or-later

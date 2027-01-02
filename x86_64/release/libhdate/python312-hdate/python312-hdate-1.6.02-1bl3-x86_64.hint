@@ -1,0 +1,11 @@
+category: Libs
+requires: cygwin libgcc1 libhdate1 libstdc++6 python312
+sdesc: "C library for Hebrew dates (python312 bindings)"
+ldesc: "libhdate is a C library for Hebrew calendar information, including dates,
+holidays, and times of day. The package includes: hcal and hdate, command line
+programs for the Hebrew calendar, dates and times of day information. Also
+included are library bindings to other programming languages (C++, pascal,
+python, perl, ruby, php). The api is also of general use for calculating solar
+times anywhere on Earth for any astronomical date (julian day number)."
+external-source: libhdate
+

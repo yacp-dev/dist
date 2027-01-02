@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeohash-lyokato1 pkg-config
+sdesc: "GeoHash C Library (development)"
+ldesc: "GeoHash C Library"
+external-source: geohash-lyokato
+

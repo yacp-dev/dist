@@ -1,0 +1,8 @@
+category: Libs
+requires: liblightstone1.5.0 libusb1.0-devel pkg-config
+sdesc: "Open Source Library for communicating with the Lightstone USB Biometrics Widget (development)"
+ldesc: "This is a C-based development library for the Lightstone, a
+Biometric USB device distributed with the Journey to Wild Divine Relaxation
+Software (https://wilddivine.com/)"
+external-source: liblightstone
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libexpat-devel libmesode0 libssl-devel pkg-config
+sdesc: "Fork of libstrophe for use in Profanity (development)"
+ldesc: "libmesode is a fork of libstrophe (http://strophe.im/libstrophe/) for use in
+Profanity (http://www.profanity.im/)."
+external-source: libmesode
+

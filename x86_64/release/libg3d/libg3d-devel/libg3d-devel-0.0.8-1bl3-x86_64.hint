@@ -1,0 +1,9 @@
+category: Libs
+requires: libg3d0 libglib2.0-devel pkg-config
+sdesc: "Glib-based library for loading and manipulating 3D objects (development)"
+ldesc: "Libg3d is a glib-based library for loading and manipulating 3D objects. It
+supports a wide range of file formats for 3D objects and textures. Its plugin
+interface makes it easily expandable. The code has been split off from the
+g3dviewer project, which now depends on this library."
+external-source: libg3d
+

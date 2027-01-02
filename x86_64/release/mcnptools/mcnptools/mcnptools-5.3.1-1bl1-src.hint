@@ -1,0 +1,10 @@
+category: Science
+build-depends: cygport hdf5 libaec-devel libboost-devel libhdf5-devel libtiff-devel python3-devel python312-pip python312-setuptools python312-wheel zlib-devel
+sdesc: "C++ library, utilities, and Python bindings for MCNP (utilities)"
+ldesc: "MCNPTools is a C++ software library with SWIG-generated Python
+bindings and utility programs for reading and manipulating output files from
+the MCNP (Monte Carlo N-Particle) radiation transport code."
+skip:
+
+homepage: https://mcnp.lanl.gov
+license: BSD-3-Clause AND HPND

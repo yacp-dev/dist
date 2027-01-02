@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libusb1.0
+sdesc: "Free implementation of the Object Exchange protocol (runtime)"
+ldesc: "Free implementation of the Object Exchange protocol"
+external-source: openobex
+

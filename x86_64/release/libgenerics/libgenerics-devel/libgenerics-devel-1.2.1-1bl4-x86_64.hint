@@ -1,0 +1,8 @@
+category: Libs
+requires: libgenerics0 libxml2-devel pkg-config
+sdesc: "General c++ utility library (development)"
+ldesc: "Libgenerics is a c++ library that provides object services to analyse class
+type at runtime sharing the definitions between dynamic modules. It provides
+serialization services abstraction too. It's an absolute generic library."
+external-source: libgenerics
+

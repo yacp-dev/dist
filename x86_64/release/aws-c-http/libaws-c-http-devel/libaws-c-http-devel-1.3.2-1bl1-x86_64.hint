@@ -1,0 +1,6 @@
+category: Libs
+requires: libaws-c-http1.3 pkg-config libaws-c-compression-devel libaws-c-io-devel
+sdesc: "C99 implementation of the HTTP/1.1 and HTTP/2 specifications (development)"
+ldesc: "C99 implementation of the HTTP/1.1 and HTTP/2 specifications"
+external-source: aws-c-http
+

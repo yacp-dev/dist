@@ -1,0 +1,7 @@
+category: Libs
+requires: libfds0 libxml2-devel pkg-config
+sdesc: "Flow Data Storage library (development)"
+ldesc: "libfds is a library for processing IPFIX flow data. It provides tools for
+processing records and management of templates and Information Elements."
+external-source: libfds
+

@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libunistring-devel
+sdesc: "Cowsay with fumos"
+ldesc: "Like the classic cowsay, but featuring Touhou fumos, written in C."
+skip:
+
+homepage: https://github.com/randomtwdude/fumosay
+license: BSD-3-Clause

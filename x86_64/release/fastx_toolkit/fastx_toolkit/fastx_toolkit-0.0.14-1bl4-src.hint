@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport libgtextutils-devel
+sdesc: "FASTA/FASTQ pre-processing programs"
+ldesc: "The FASTX-Toolkit is a collection of command line tools for
+Short-Reads FASTA/FASTQ files preprocessing."
+skip:
+
+homepage: https://github.com/agordon/fastx_toolkit
+license: AGPL-3.0-or-later

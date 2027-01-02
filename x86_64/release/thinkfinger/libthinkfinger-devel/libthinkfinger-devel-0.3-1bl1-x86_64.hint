@@ -1,0 +1,9 @@
+category: Utils
+requires: libthinkfinger0 libusb-devel pkg-config
+sdesc: "Driver for the UPEK/SGS Thomson Microelectronics fingerprint reader (development)"
+ldesc: "ThinkFinger is a driver for the UPEK/SGS Thomson Microelectronics
+fingerprint reader (USB ID 0483:2016) found in Dell, IBM/Lenovo, and Toshiba
+laptops. It provides libthinkfinger and the tf-tool utility for acquiring and
+verifying fingerprints."
+external-source: thinkfinger
+

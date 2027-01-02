@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgda5.0_4 libglib2.0_0 libmidgard2_12
+sdesc: "Base library of the Midgard Content Repository (utilities)"
+ldesc: "Midgard2 is an Open Source Content Repository. It provides an
+object-oriented and replicated environment for building data-intensive
+applications for both web and the desktop."
+

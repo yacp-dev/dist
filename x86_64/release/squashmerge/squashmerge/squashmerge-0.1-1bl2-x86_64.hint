@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin liblz4_1 liblzo2_2 xdelta3
+sdesc: "Merge the deltas created using squashdelta"
+ldesc: "Merge the deltas created using squashdelta"
+

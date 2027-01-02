@@ -1,0 +1,10 @@
+category: Graphics
+build-depends: cygport libfmt-devel liblodepng-devel pkg-config
+sdesc: "Tile graphics converter with flexible and composable command line options"
+ldesc: "Flexible and composable tile graphics converter supporting
+Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Mega Drive and PC
+Engine formats."
+skip:
+
+homepage: https://github.com/Optiroc/SuperFamiconv
+license: MIT

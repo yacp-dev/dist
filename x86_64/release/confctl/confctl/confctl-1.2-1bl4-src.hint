@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Utility to access C-like configuration files from shell scripts"
+ldesc: "Confctl is a tool designed for easy access to configuration files
+in C-like syntax from shell scripts."
+skip:
+
+homepage: https://github.com/trasz/confctl/
+license: BSD-2-Clause AND BSD-3-Clause

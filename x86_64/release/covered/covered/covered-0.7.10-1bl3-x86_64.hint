@@ -1,0 +1,8 @@
+category: Devel
+requires: cygwin libfastlz0 zlib0
+sdesc: "Verilog Code Coverage Analyzer"
+ldesc: "Covered is a Verilog code coverage utility using VCD/LXT/FST
+dumpfiles (or VPI interface) and the design to generate line, toggle, memory,
+combinational logic, FSM state/arc and assertion coverage report metrics
+viewable via GUI or ASCII format."
+

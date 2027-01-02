@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libnfsidmap0
+sdesc: "libnfsidmap plugin using regex based mapping"
+ldesc: "libnfsidmap plugin using regex based mapping"
+

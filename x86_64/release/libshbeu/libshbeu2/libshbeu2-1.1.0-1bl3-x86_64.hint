@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libuiomux1
+sdesc: "Library for controlling Renesas SH-Mobile BEU (Blend/Overlay) hardware (runtime)"
+ldesc: "Library for controlling Renesas SH-Mobile BEU (Blend/Overlay) hardware"
+external-source: libshbeu
+

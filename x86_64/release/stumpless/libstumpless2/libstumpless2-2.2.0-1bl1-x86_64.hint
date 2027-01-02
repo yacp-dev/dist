@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1
+sdesc: "C logging library built for high performance and a rich feature set (runtime)"
+ldesc: "C logging library built for high performance and a rich feature set"
+external-source: stumpless
+

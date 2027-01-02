@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Longest Prefix Match (LPM) library (licensing & readmes)"
+ldesc: "Longest Prefix Match (LPM) library supporting IPv4 and IPv6."
+skip:
+
+homepage: https://github.com/rmind/liblpm
+license: BSD-2-Clause

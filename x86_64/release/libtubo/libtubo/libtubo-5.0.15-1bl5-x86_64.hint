@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libglib2.0_0
+sdesc: "Library to thread process std-in/std-err/std-out from fork() child (utilities)"
+ldesc: "Libtubo Interprocess Communication is small and simple function
+set to enable a process to run any other process in the background and
+communicate via the stdout, stderr and stdin file descriptors. This library
+is used by Rodent filemanager but is also available here for other programs
+to use freely."
+

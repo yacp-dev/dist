@@ -1,0 +1,6 @@
+category: Libs
+requires: bash libpcre++0 pkg-config
+sdesc: "C++ wrapper-class for the great library PCRE (development)"
+ldesc: "PCRE++ is a C++ wrapper-class for the great library PCRE."
+external-source: pcre++
+

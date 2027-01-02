@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "SPARQL Protocol and RDF Query Language (SPARQL) library for C++14 (licensing & readmes)"
+ldesc: "SPARQL Protocol and RDF Query Language (SPARQL) library for C++14"
+

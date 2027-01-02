@@ -1,0 +1,6 @@
+category: Libs
+requires: libco2mon1 libhidapi-devel pkg-config
+sdesc: "CLI for MasterKit CO2 Monitor (development)"
+ldesc: "CLI for MasterKit CO2 Monitor"
+external-source: co2mon
+

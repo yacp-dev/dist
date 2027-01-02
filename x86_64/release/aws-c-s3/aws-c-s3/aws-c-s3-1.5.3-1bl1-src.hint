@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libaws-c-auth-devel libaws-c-cal-devel libaws-c-common-devel libaws-c-http-devel libaws-c-io-devel libaws-checksums-devel
+sdesc: "C99 library implementation for communicating with the S3 service (utilities)"
+ldesc: "C99 library implementation for communicating with the S3 service"
+skip:
+
+homepage: https://github.com/awslabs/aws-c-s3
+license: Apache-2.0

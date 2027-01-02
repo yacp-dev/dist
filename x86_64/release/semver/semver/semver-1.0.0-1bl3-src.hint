@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Semantic version parser and serializer written in ANSI C (licensing & readmes)"
+ldesc: "Semantic version v2.0 parser and render written in ANSI C with zero
+dependencies."
+skip:
+
+homepage: https://github.com/h2non/semver.c
+license: MIT

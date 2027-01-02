@@ -1,0 +1,6 @@
+category: Libs
+requires: libcouchdb++0 pkg-config
+sdesc: "C++ library for communicating with Apache CouchDB (development)"
+ldesc: "C++ library for communicating with Apache CouchDB"
+external-source: couchdb++
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libwebm1
+sdesc: "WebM File Parser (utilities)"
+ldesc: "WebM File Parser"
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libaws-c-cal-devel libaws-c-common-devel libaws-c-http-devel libaws-c-io-devel libaws-c-sdkutils-devel
+sdesc: "C99 library implementation of AWS client-side authentication (licensing & readmes)"
+ldesc: "C99 library implementation of AWS client-side authentication"
+skip:
+
+homepage: https://github.com/awslabs/aws-c-auth
+license: Apache-2.0

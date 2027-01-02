@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport liblz4-devel libpugixml-devel libzstd-devel zlib-devel
+sdesc: "Library to load and write XISF format from PixInsight (licensing & readmes)"
+ldesc: "LibXISF is a C++ library that can read and write XISF files
+produced by PixInsight. It implements the XISF 1.0 specification."
+skip:
+
+homepage: https://gitea.nouspiro.space/nou/libXISF
+license: GPL-3.0-or-later

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Cross-platform MIDI file manipulation and I/O library with microtonal tunings (licensing & readmes)"
+ldesc: "Cross-platform MIDI file manipulation and I/O library with microtonal tunings"
+

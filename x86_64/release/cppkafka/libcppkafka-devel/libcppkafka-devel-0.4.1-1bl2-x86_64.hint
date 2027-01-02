@@ -1,0 +1,9 @@
+category: Libs
+requires: libcppkafka0.4.1 librdkafka-devel pkg-config
+sdesc: "Modern C++ Apache Kafka client library (development)"
+ldesc: "cppkafka allows C++ applications to consume and produce messages
+using the Apache Kafka protocol. The library is built on top of librdkafka, and
+provides a high level API that uses modern C++ features to make it easier to
+write code while keeping the wrapper's performance overhead to a minimum."
+external-source: cppkafka
+

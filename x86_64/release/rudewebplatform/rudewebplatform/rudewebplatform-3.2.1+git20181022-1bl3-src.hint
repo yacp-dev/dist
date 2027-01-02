@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport librudecgi-devel librudeconfig-devel librudedatabase-devel librudesession-devel librudesmtp-devel librudesocket-devel
+sdesc: "C++ Web Framework used by rudeserver (licensing & readmes)"
+ldesc: "C++ Web Framework used by rudeserver"
+skip:
+
+homepage: https://github.com/mflood/rudewebplatform
+license: GPL-2.0-or-later

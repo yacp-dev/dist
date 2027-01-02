@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "TTA ANSI-C library (runtime)"
+ldesc: "This package contains a full-futured codec library for realtime
+encoding and decoding of True Audio (TTA) files."
+external-source: libtta-c
+

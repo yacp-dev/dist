@@ -1,0 +1,10 @@
+category: Security
+build-depends: cygport gettext libgdk_pixbuf2.0-devel libglib2.0-devel libgringotts-devel libgtk2.0-devel libintl-devel libmcrypt-devel libpango1.0-devel libpopt-devel
+sdesc: "Safebox for your data"
+ldesc: "Gringotts is a secure notes manager for Linux and other UNIX-like
+systems. It is based on libgringotts, which provides a backend for managing the
+data files on the disk."
+skip:
+
+homepage: https://sourceforge.net/projects/gringotts.berlios/
+license: GPL-2.0-or-later

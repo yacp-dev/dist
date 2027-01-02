@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport autoconf-archive check
+sdesc: "Library to control OSRAM Lightify (utilities)"
+ldesc: "Library to control OSRAM Lightify"
+skip:
+
+homepage: https://github.com/coldtobi/liblightify
+license: BSD-3-Clause

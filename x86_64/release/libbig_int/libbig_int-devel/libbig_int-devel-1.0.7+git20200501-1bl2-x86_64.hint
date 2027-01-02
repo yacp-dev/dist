@@ -1,0 +1,8 @@
+category: Libs
+requires: libbig_int0 pkg-config
+sdesc: "Portable C library to calculate integers and bitsets of arbitrary length (development)"
+ldesc: "libbig_int is a portable C library to calculate integers and
+bitsets of arbitrary length. The sources were taken from the big_int PHP library
+by Alexander Valyalkin."
+external-source: libbig_int
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libdbus1-devel libplayback1_0 pkg-config
+sdesc: "Playback management client API (development)"
+ldesc: "libplayback is a client API that allows an application to declare
+its playback state."
+external-source: libplayback
+

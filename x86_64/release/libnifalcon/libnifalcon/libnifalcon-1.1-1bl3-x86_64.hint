@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libnifalcon1.1 libstdc++6 libX11_6 libXtst6
+sdesc: "Open source drivers for the Novint Falcon haptic controller (utilities)"
+ldesc: "libnifalcon is a development library for the NovInt Falcon, and is an open
+source, crossplatform alternative to NovInt’s SDK."
+

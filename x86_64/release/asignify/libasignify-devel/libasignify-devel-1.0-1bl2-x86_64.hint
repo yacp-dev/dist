@@ -1,0 +1,6 @@
+category: Libs
+requires: libasignify1 pkg-config
+sdesc: "Yet another signify tool (development)"
+ldesc: "Yet another signify tool"
+external-source: asignify
+

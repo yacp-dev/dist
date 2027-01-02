@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Implementation of the XDG Base Directory specifications (licensing & readmes)"
+ldesc: "Implementation of the XDG Base Directory specifications"
+skip:
+
+homepage: https://github.com/devnev/libxdg-basedir
+license: MIT

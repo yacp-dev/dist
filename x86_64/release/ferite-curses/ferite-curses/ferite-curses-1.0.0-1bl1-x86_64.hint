@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libferite1 libncursesw10
+sdesc: "Ferite curses module"
+ldesc: "This is a Ferite binding to the standard Unix Curses terminal
+interface library."
+

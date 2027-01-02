@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libdap27 libdapclient6 libgcc1 libstdc++6
+sdesc: "Implementation of DAP 2.0 and DAP4.0 (utilities)"
+ldesc: "A C++ SDK which contains an implementation of DAP 2.0 and DAP4.0."
+

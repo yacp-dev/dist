@@ -1,0 +1,7 @@
+category: Libs
+requires: libfly0 pkg-config
+sdesc: "Simple parallel for and parallel tasks execution library (development)"
+ldesc: "libfly is a C library which strive to be simple way of doing
+parallel tasks."
+external-source: libfly
+

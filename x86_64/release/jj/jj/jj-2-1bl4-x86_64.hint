@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libglib2.0_0 libloudmouth1_0
+sdesc: "Simple FIFO and filesystem based Jabber/XMPP client"
+ldesc: "jj is a simple FIFO and filesystem based Jabber/XMPP client. jj is
+inspired by ii IRC client."
+

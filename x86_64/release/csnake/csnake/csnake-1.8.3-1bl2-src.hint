@@ -1,0 +1,8 @@
+category: Games
+build-depends: cygport libargp-devel libncurses-devel
+sdesc: "Snake game in c with no dependencies"
+ldesc: "Snake game in c with no dependencies"
+skip:
+
+homepage: https://gitlab.com/payoliin/csnake/
+license: EUPL-1.2

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Easy and fast C++11 logging library (runtime)"
+ldesc: "logg is an easy and fast logging library for C++11. It logs to
+standard output with optional colors and can save the log to a file."
+external-source: logg
+

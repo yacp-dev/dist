@@ -1,0 +1,6 @@
+category: Libs
+requires: libglib2.0-devel libitl-devel libitl-gobject0 pkg-config
+sdesc: "GObject bindings & introspection data for the ITL library (development)"
+ldesc: "GObject bindings & introspection data for the ITL library."
+external-source: libitl-gobject
+

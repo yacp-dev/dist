@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1
+sdesc: "Small, easy-to-use, hard-to-misuse cryptographic library (runtime)"
+ldesc: "The Hydrogen library is a small, easy-to-use, hard-to-misuse cryptographic
+library."
+external-source: libhydrogen
+

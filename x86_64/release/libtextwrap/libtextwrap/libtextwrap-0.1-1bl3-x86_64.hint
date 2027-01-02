@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libtextwrap1
+sdesc: "Text Wrapping Library with I18N (utilities)"
+ldesc: "Word-wrapping (or line-folding) is one of frequently used
+text-processing."
+

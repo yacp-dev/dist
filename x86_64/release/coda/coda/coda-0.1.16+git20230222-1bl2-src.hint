@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libexpat-devel
+sdesc: "Aux library used in bachan projects (utilities)"
+ldesc: "Aux library used in bachan projects"
+skip:
+
+homepage: https://github.com/bachan/coda
+license: GPL-3.0-or-later

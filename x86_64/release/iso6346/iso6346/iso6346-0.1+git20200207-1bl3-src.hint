@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Validate a ISO6346 compliant container number against the supplied check digit (utilities)"
+ldesc: "Validate a ISO6346 compliant container number against the supplied check digit"
+skip:
+
+homepage: https://github.com/meMuszr/iso6346
+license: GPL-3.0-or-later

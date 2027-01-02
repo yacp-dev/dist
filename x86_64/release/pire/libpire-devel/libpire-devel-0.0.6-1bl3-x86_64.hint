@@ -1,0 +1,6 @@
+category: Libs
+requires: libpire0 pkg-config
+sdesc: "Perl Incompatible Regular Expressions library (development)"
+ldesc: "PIRE is a fast regular expression library written in C++."
+external-source: pire
+

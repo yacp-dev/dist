@@ -1,0 +1,9 @@
+category: Games
+build-depends: cygport libncurses-devel
+sdesc: "Fast-paced action strategy game"
+ldesc: "Curse of War is a fast-paced action strategy game for Linux
+originally implemented using ncurses user interface."
+skip:
+
+homepage: https://github.com/a-nikolaev/curseofwar
+license: GPL-3.0-or-later

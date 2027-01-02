@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libg15daemon_client-devel libg15render-devel libgtop2.0-devel
+sdesc: "A CPU/Memory/Swap usage meter for G15Daemon"
+ldesc: "A CPU/Memory/Swap usage meter for G15Daemon"
+skip:
+
+homepage: https://gitlab.com/menelkir/g15stats
+license: GPL-2.0-or-later

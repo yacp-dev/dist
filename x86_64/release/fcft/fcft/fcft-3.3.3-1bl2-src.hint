@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check libfontconfig-devel libfreetype-devel libharfbuzz-devel libpixman1-devel libutf8proc-devel scdoc tllist
+sdesc: "Simple library for font loading and glyph rasterization (licensing & readmes)"
+ldesc: "fcft is a small font loading and glyph rasterization library built on-top of
+FontConfig, FreeType2 and pixman."
+skip:
+
+homepage: https://codeberg.org/dnkl/fcft
+license: MIT AND Zlib

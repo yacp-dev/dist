@@ -1,0 +1,8 @@
+category: Libs
+requires: libglib2.0-devel libjansson-devel libsearpc1 pkg-config
+sdesc: "Simple and easy-to-use C language RPC framework (development)"
+ldesc: "Searpc is a simple C language RPC framework based on GObject
+system. Searpc handles the serialization/deserialization part of RPC, the
+transport part is left to users."
+external-source: libsearpc
+

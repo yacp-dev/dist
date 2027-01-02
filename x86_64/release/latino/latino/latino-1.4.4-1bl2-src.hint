@@ -1,0 +1,8 @@
+category: Interpreters
+build-depends: cygport liblinenoise-devel
+sdesc: "Lenguaje de programación de código abierto para latinos y de habla hispana (utilities)"
+ldesc: "Lenguaje de programación de código abierto para latinos y de habla hispana"
+skip:
+
+homepage: https://github.com/lenguaje-latino/latino
+license: MIT

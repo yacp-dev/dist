@@ -1,0 +1,7 @@
+category: Security
+requires: cygwin libgdk_pixbuf2.0_0 libglib2.0_0 libgringotts2 libgtk2.0_0 libintl8 libpango1.0_0 libpopt0
+sdesc: "Safebox for your data"
+ldesc: "Gringotts is a secure notes manager for Linux and other UNIX-like
+systems. It is based on libgringotts, which provides a backend for managing the
+data files on the disk."
+

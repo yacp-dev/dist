@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libsnmp++-devel libssl-devel pkg-config
+sdesc: "SNMP agent API for C++ based on SNMP++ (licensing & readmes)"
+ldesc: "AGENT++ is a multithreaded C++ API for building SNMP v1/v2c/v3
+agents on top of SNMP++."
+skip:
+
+homepage: https://www.agentpp.com/api/cpp/agent_pp.html
+license: Apache-2.0

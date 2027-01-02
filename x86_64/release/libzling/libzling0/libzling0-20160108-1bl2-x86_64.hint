@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Fast and niubility compression library (runtime)"
+ldesc: "Fast and niubility compression library"
+external-source: libzling
+

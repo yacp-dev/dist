@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libco2mon1
+sdesc: "CLI for MasterKit CO2 Monitor (licensing & readmes)"
+ldesc: "CLI for MasterKit CO2 Monitor"
+

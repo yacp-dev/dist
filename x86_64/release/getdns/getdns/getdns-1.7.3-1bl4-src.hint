@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport check libev-devel libevent-devel libidn2-devel libjsmn-devel libssl-devel libunbound-devel libuv-devel libyxml-devel
+sdesc: "Modern asynchronous DNS API (utilities)"
+ldesc: "getdns is a modern asynchronous DNS API. It implements DNS entry
+points from a design developed and vetted by application developers, in an API
+specification. The open source C implementation of getdns is developed and
+maintained in collaboration by NLnet Labs, Sinodun and No Mountain Software.
+This implementation is licensed under the New BSD License."
+skip:
+
+homepage: https://getdnsapi.net/
+license: BSD-3-Clause

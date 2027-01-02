@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libmcrypt-devel libmhash-devel zlib-devel
+sdesc: "Plausible deniable file cryptography"
+ldesc: "Plausible deniable file cryptography"
+skip:
+
+homepage: https://www.winstonsmith.info/julia/elettra/
+license: WTFPL

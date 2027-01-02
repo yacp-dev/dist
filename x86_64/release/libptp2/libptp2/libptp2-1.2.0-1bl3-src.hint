@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library and client for communicating with PTP enabled devices (licensing & readmes)"
+ldesc: "libptp2 is a library used to communicate with PTP devices like
+still imaging cameras or MP3 players (KODAK mc3). You can download files or
+tweak camera properties using ptpcam program boundled with libptp2."
+skip:
+
+homepage: https://sourceforge.net/projects/libptp/
+license: GPL-3.0-or-later

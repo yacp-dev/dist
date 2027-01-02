@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Cpp client for the Etsy StatsD server (licensing & readmes)"
+ldesc: "Cpp client for the Etsy StatsD server"
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: liblapack-devel libtrlan0 pkg-config
+sdesc: "Thick-restart Lanczos method for eigenproblems (development)"
+ldesc: "This software package implements the thick-restart Lanczos method."
+external-source: trlan
+

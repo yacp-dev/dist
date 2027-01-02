@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Simple Super Nintendo ROM image inspection utility"
+ldesc: "superfamicheck is a simple command line utility that shows (and
+optionally fixes) header info for super nintendo / super famicom ROM images."
+

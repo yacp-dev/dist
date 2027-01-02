@@ -1,0 +1,12 @@
+category: Science
+build-depends: cygport libbz2-devel libxxhash-devel zlib-devel
+sdesc: "Efficient phylogenetic tree inference for massive taxonomic datasets"
+ldesc: "VeryFastTree infers approximately-maximum-likelihood phylogenetic
+trees from nucleotide or protein sequence alignments. It is a highly tuned
+implementation based on FastTree-2 that uses parallelization and vectorization
+to speed up the inference of huge alignments, keeping the same phases, methods,
+heuristics and command line arguments."
+skip:
+
+homepage: https://github.com/citiususc/veryfasttree
+license: GPL-3.0-only AND BSD-3-Clause AND MPL-2.0 AND MIT AND BSL-1.0

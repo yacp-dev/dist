@@ -1,0 +1,9 @@
+category: Security
+build-depends: cygport libOpenCL-devel libssl-devel
+sdesc: "Small set of tools to generate plainmasterkeys"
+ldesc: "Small set of tools to generate plainmasterkeys (rainbowtables) and
+hashes for the use with latest hashcat and John the Ripper."
+skip:
+
+homepage: https://github.com/ZerBea/hcxkeys
+license: MIT

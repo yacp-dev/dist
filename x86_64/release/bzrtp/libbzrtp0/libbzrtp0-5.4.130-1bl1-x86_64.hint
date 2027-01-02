@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libbctoolbox1 libsqlite3_0
+sdesc: "Opensource implementation of ZRTP keys exchange protocol (runtime)"
+ldesc: "BZRTP is an opensource implementation of ZRTP keys exchange
+protocol."
+external-source: bzrtp
+

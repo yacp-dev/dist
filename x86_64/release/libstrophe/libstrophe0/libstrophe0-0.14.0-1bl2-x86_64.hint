@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libexpat1 libssl3 zlib0
+sdesc: "Simple, lightweight C library for writing XMPP clients (runtime)"
+ldesc: "libstrophe is a lightweight XMPP client library written in C. It
+has minimal dependencies and is configurable for various environments."
+external-source: libstrophe
+

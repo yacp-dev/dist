@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1 libglib2.0_0 libgmp10 libgsf1_114 libiconv2 libssl3 libstdc++6
+sdesc: "Used to break the encryption on old Microsoft Excel and Microsoft Word files"
+ldesc: "Used to break the encryption on old Microsoft Excel and Microsoft Word files"
+

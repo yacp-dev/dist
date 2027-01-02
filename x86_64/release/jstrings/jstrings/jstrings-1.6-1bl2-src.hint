@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport libiconv-devel
+sdesc: "Tool for finding JIS-based Japanese characters in binary data"
+ldesc: "Tool for finding JIS-based Japanese characters in binary data"
+skip:
+
+homepage: https://github.com/drojaazu/jstrings
+license: MIT

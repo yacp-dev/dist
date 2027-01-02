@@ -1,0 +1,8 @@
+category: Libs
+requires: libglib2.0-devel libsqlheavy0.2_0 libsqlite3-devel pkg-config
+sdesc: "Wrapper on top of SQLite with a GObject-based interface (development)"
+ldesc: "SQLHeavy is a wrapper on top of SQLite with a GObject-based
+interface, providing very nice APIs for C and Vala, GObject Introspection
+support, and additional functionality not present in SQLite."
+external-source: sqlheavy
+

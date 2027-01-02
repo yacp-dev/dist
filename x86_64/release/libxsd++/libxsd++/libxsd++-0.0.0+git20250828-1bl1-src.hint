@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel
+sdesc: "XML Schema Datatypes (XSD) library for C++14 (licensing & readmes)"
+ldesc: "libxsd++ is an XML Schema Datatypes (XSD) library for C++14."
+skip:
+
+homepage: https://github.com/datagraph/libxsd
+license: Unlicense

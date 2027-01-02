@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport 
+sdesc: "C++ class library for easily creating TCP/UDP client/server applications (utilities)"
+ldesc: "Libsocketcpp provides a easy-to-use C++ class. With this class, TCP
+and UDP functionality can be added to any program quickly and easily."
+skip:
+
+homepage: https://sourceforge.net/projects/libsocket/
+license: LGPL-2.0-or-later

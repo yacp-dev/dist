@@ -1,0 +1,8 @@
+category: Libs
+requires: libjunos0 pkg-config
+sdesc: "JUNOScript client library (development)"
+ldesc: "This is a C client library to access routers running JUNOS
+software. It offeres an API to connect to the device and issue JUNOScript
+commands."
+external-source: libjunos
+

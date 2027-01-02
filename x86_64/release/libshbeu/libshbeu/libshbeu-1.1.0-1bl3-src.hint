@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libuiomux-devel
+sdesc: "Library for controlling Renesas SH-Mobile BEU (Blend/Overlay) hardware (licensing & readmes)"
+ldesc: "Library for controlling Renesas SH-Mobile BEU (Blend/Overlay) hardware"
+skip:
+
+homepage: https://github.com/pedwo/libshbeu
+license: MIT

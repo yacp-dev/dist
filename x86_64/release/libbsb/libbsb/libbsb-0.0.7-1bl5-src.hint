@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport libpng-devel libtiff-devel
+sdesc: "Portable C library for reading and writing BSB format image files (utilities)"
+ldesc: "libbsb is a portable C library for reading and writing BSB format
+image files. Typically used for nautical charts, BSB charts use the .KAP or .CAP
+extension and store cartographic information in addition to a run-length encoded
+raster image. libbsb is capable of recovering truncated or otherwise corrupted
+.KAP files. The library is released under the terms of the LGPL."
+skip:
+
+homepage: https://sourceforge.net/projects/libbsb/
+license: LGPL-2.1-or-later

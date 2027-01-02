@@ -1,0 +1,9 @@
+category: Security
+build-depends: cygport libssl-devel
+sdesc: "Small domain block cipher to encrypt small objects ( < 128 bits ) (utilities)"
+ldesc: "libFNR - A reference implementation library for FNR encryption
+scheme."
+skip:
+
+homepage: https://github.com/cisco/libfnr
+license: LGPL-2.1-or-later

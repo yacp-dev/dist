@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libgcc1 libgd3 libstdc++6
+sdesc: "Japanese banner"
+ldesc: "Advanced banner(1). Generate AA (ASCII Art) for given string with
+font file."
+

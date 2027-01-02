@@ -1,0 +1,9 @@
+category: Database
+build-depends: cygport check libdb-devel libprotobuf-c-devel protobuf-c zlib-devel
+sdesc: "Time-series database"
+ldesc: "Readingdb is a time-series database designed for efficiency and
+speed."
+skip:
+
+homepage: https://github.com/stevedh/readingdb
+license: BSD-2-Clause AND GPL-3.0-or-later

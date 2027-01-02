@@ -1,0 +1,12 @@
+category: Libs
+requires: cygwin libgnutls30 libmbedx509_1 libnss3 libssl3
+sdesc: "Library for using PKCS11 providers (runtime)"
+ldesc: "pkcs11-helper is a library that simplifies the interaction with
+PKCS11 providers for end-user applications using a simple API and optional
+OpenSSL engine. The library allows using multiple PKCS#11 providers at the same
+time, enumerating available token certificates, or selecting a certificate
+directly by serialized id, handling card removal and card insert events,
+handling card re-insert to a different slot, supporting session expiration and
+much more all using a simple API."
+external-source: pkcs11-helper
+

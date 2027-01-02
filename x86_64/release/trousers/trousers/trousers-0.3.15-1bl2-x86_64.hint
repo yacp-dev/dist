@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libssl3
+sdesc: "TCG Software Stack implementation (licensing & readmes)"
+ldesc: "TCG Software Stack implementation"
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libboost-devel liblog4cxx-devel libsqlite3-devel
+sdesc: "C++ implementation of the Paxos distributed consensus protocol (utilities)"
+ldesc: "libpaxos-cpp is a C++ implementation of the Paxos distributed
+consensus protocol."
+skip:
+
+homepage: https://github.com/solatis/libpaxos-cpp
+license: BSD-3-Clause

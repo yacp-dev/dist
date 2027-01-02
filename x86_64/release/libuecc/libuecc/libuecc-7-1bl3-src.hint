@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Very small Elliptic Curve Cryptography library (licensing & readmes)"
+ldesc: "Very small Elliptic Curve Cryptography library that is well suited
+for embedded software."
+skip:
+
+homepage: https://github.com/neocturne/libuecc
+license: BSD-2-Clause

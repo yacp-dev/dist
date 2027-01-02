@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Simple implementation of msgpack in C (licensing & readmes)"
+ldesc: "libmpack is a small binary serialization/RPC library that implements both the
+msgpack and msgpack-rpc specifications."
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel libgtest-devel rapidjson-devel
+sdesc: "C++ GraphQL schema service generator (utilities)"
+ldesc: "C++ GraphQL schema service generator"
+skip:
+
+homepage: https://github.com/microsoft/cppgraphqlgen
+license: MIT

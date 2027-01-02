@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Induced Suffix Array with LCP construction (licensing & readmes)"
+ldesc: "Induced Suffix Array with LCP construction"
+skip:
+
+homepage: https://github.com/elventear/sais-lite-lcp
+license: MIT

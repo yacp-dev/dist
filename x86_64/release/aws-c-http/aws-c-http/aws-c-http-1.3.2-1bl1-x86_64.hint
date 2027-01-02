@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libaws-c-common1.0 libaws-c-http1.3 libaws-c-io1.1
+sdesc: "C99 implementation of the HTTP/1.1 and HTTP/2 specifications (utilities)"
+ldesc: "C99 implementation of the HTTP/1.1 and HTTP/2 specifications"
+

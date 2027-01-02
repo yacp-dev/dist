@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libaws-c-common-devel libaws-c-io-devel libaws-checksums-devel
+sdesc: "C99 implementation of the vnd.amazon.eventstream content-type (licensing & readmes)"
+ldesc: "C99 implementation of the vnd.amazon.eventstream content-type"
+skip:
+
+homepage: https://github.com/awslabs/aws-c-event-stream
+license: Apache-2.0

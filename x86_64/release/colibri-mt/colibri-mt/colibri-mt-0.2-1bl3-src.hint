@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport libbz2-devel libcolibricore-devel zlib-devel
+sdesc: "Machine Translation framework using k-NN classifiers with the Moses decoder (utilities)"
+ldesc: "Machine Translation framework that wraps around the Moses Decoder and
+enables k-NN classifier techniques to be used for modelling source-side-context"
+skip:
+
+homepage: https://github.com/proycon/colibri-mt
+license: GPL-3.0-only AND LGPL-2.1-or-later

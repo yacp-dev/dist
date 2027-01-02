@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libexpat1 libhdf5_320 libltdl7 libpng16 libuterus0
+sdesc: "Set of tools to convert, merge, filter and export tick data files (utilities)"
+ldesc: "Set of tools to convert, merge, filter and export tick data files"
+

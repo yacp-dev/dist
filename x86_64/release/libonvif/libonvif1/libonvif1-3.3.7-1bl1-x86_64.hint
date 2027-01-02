@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libxml2_2
+sdesc: "Client side implementation of the ONVIF specification (runtime)"
+ldesc: "Client side implementation of the ONVIF specification"
+external-source: libonvif
+

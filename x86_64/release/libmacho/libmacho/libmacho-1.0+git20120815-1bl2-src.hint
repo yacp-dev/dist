@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libchronic1.0-devel
+sdesc: "Small C library capable of parsing and altering Mach-O binaries (utilities)"
+ldesc: "Small C library capable of parsing and altering Mach-O binaries"
+skip:
+
+homepage: https://github.com/posixninja/libmacho
+license: GPL-3.0-or-later

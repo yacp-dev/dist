@@ -1,0 +1,6 @@
+category: Libs
+requires: libmcache0 pkg-config
+sdesc: "C++&Python memcache client (development)"
+ldesc: "C++ implementation of memcache client."
+external-source: mcache-client
+

@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libgfortran5 liblapack0
+sdesc: "Searches maximum, minimum and saddle-point states of finite size dipole arrays"
+ldesc: "Searches maximum, minimum and saddle-point states of finite size dipole arrays"
+

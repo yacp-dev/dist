@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library for controlling the SH-Mobile VEU (licensing & readmes)"
+ldesc: "Library for controlling the SH-Mobile VEU"
+

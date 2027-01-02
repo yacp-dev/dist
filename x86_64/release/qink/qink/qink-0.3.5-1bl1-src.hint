@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport libinklevel-devel libQtCore4-devel libQtGui4-devel
+sdesc: "Simple printer ink level monitor based on libinklevel and Qt4"
+ldesc: "QInk is a simple printer ink level monitor based on libinklevel
+and Qt4. It supports printers attached via parallel port or USB for brands
+supported by libinklevel."
+skip:
+
+homepage: https://launchpad.net/qink
+license: GPL-2.0-or-later AND LGPL-2.1-only

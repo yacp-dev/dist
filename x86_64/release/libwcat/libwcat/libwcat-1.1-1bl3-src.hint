@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for the watchcat software watchdog (licensing & readmes)"
+ldesc: "libwcat is an API to watchcatd, a software watchdog that uses an
+approach not as drastic as the usual watchdog solutions. It tries to kill the
+locked process only."
+skip:
+
+homepage: https://oss.digirati.com.br/watchcatd/
+license: LGPL-2.1-or-later

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libgomp1 libstdc++6
+sdesc: "Bioinformatics Technology Lab common code library (runtime)"
+ldesc: "Bioinformatics Technology Lab common code library"
+external-source: btllib
+

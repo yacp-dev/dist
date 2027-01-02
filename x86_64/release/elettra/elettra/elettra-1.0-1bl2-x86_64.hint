@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libmcrypt4 libmhash2 zlib0
+sdesc: "Plausible deniable file cryptography"
+ldesc: "Plausible deniable file cryptography"
+

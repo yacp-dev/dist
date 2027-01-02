@@ -1,0 +1,6 @@
+category: Database
+requires: cygwin libevent2.1_7 libyajl2
+sdesc: "Fast persistent NoSQL database with an HTTP/JSON interface"
+ldesc: "Pincaster is an in-memory, persistent data store for geographic
+data and key/dictionnary pairs, with replication and a HTTP/JSON interface."
+

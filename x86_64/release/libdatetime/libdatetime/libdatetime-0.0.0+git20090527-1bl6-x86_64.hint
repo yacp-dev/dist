@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++ library for handling dates and times (licensing & readmes)"
+ldesc: "This class knows nothing about timezones or the like. It simply
+calculates the date and time of a timestamp passed (or vice-versa)."
+

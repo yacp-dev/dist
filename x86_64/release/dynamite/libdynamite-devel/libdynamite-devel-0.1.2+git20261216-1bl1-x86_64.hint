@@ -1,0 +1,8 @@
+category: Libs
+requires: libdynamite0 pkg-config
+sdesc: "PKWARE Data Compression decompressor tool and library (development)"
+ldesc: "Dynamite is a tool and library for decompressing data compressed
+with PKWARE Data Compression Library and it was created from the specification
+provided by a post in the comp.compression newsgroup."
+external-source: dynamite
+

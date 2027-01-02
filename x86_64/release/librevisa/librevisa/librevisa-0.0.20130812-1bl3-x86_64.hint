@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Compliant implementation of the VISA standard (licensing & readmes)"
+ldesc: "LibreVISA aims to be a compliant implementation of the VISA
+standard in a free software library."
+

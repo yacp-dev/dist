@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport gmock-devel gtest-devel libssl-devel
+sdesc: "Signed HTTP Exchange library (utilities)"
+ldesc: "Signed HTTP Exchange(SXG) is file format which contains an HTTP
+exchange (request and response) signed by a publisher's origin."
+skip:
+
+homepage: https://github.com/google/libsxg
+license: Apache-2.0

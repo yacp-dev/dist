@@ -1,0 +1,6 @@
+category: Graphics
+requires: cygwin libcairo2 libglib2.0_0 libpoppler-glib8
+sdesc: "Small tool to convert PDF files into SVG"
+ldesc: "pdf2svg is based on poppler and cairo and can convert pdf to svg
+files."
+

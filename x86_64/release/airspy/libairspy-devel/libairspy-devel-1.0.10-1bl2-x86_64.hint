@@ -1,0 +1,6 @@
+category: Libs
+requires: libairspy0 pkg-config
+sdesc: "Usermode driver and associated tools for airspy (development)"
+ldesc: "Usermode driver and associated tools for airspy"
+external-source: airspy
+

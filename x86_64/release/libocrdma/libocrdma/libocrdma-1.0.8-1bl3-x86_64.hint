@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libibverbs1
+sdesc: "User space driver for the Emulex OneConnect RDMA adapters"
+ldesc: "User space driver for the Emulex OneConnect RDMA adapters. This
+driver is a plug-in module for libibverbs that allows programs to use Emulex
+RDMA hardware directly from userspace."
+

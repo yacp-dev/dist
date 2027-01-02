@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libtirpc3 libxml2_2
+sdesc: "Implementation of DAP 2.0 and DAP4.0 (runtime)"
+ldesc: "A C++ SDK which contains an implementation of DAP 2.0 and DAP4.0."
+external-source: libdap
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Implementation of the XDG Base Directory specifications (licensing & readmes)"
+ldesc: "Implementation of the XDG Base Directory specifications"
+

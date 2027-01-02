@@ -1,0 +1,6 @@
+category: Libs
+requires: girepository-GLib2.0 libglib2.0-devel libitl-gobject0
+sdesc: "GObject bindings & introspection data for the ITL library (GObject Introspection data)"
+ldesc: "GObject bindings & introspection data for the ITL library."
+external-source: libitl-gobject
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libgtest-devel libkokkos-devel libkokkoskernels-devel
+sdesc: "Serialization and checkpointing library for C++, with Kokkos support (licensing & readmes)"
+ldesc: "Magistrate is a C++ serialization and checkpointing library from
+the DARMA tasking ecosystem, supporting optional Kokkos and Kokkos Kernels
+integration."
+skip:
+
+homepage: https://github.com/DARMA-tasking/magistrate
+license: BSD-3-Clause

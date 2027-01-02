@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libglib2.0-devel
+sdesc: "Library for parsing mms:// and mmsh:// network streams (licensing & readmes)"
+ldesc: "libmms is a library for downloading (streaming) media files
+using the mmst and mmsh protocols."
+skip:
+
+homepage: https://sourceforge.net/projects/libmms/
+license: LGPL-2.0-or-later

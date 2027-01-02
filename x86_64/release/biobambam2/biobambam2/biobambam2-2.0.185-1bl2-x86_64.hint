@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libgomp1 libmaus2_2 libsnappy1 libstdc++6 zlib0
+sdesc: "Tools for early stage alignment file processing"
+ldesc: "This package contains some tools for processing BAM files."
+

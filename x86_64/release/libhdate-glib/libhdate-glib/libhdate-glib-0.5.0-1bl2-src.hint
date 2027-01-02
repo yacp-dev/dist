@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gobject-introspection libglib2.0-devel libhdate-devel libvala0.56-devel vala
+sdesc: "LibHdate Gobject bindings (licensing & readmes)"
+ldesc: "LibHdate Gobject bindings"
+skip:
+
+homepage: https://github.com/yaacov/libhdate-glib
+license: GPL-3.0-or-later

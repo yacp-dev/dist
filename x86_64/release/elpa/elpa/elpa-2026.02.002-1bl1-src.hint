@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport gcc-fortran libevent-devel libhwloc-devel liblapack-devel libopenmpi-devel libscalapack-devel zlib-devel
+sdesc: "Eigenvalue SoLvers for Petaflop-Applications (utilities)"
+ldesc: "ELPA (Eigenvalue SoLvers for Petaflop-Applications) is a
+Fortran-based high-performance computational library for the massively parallel
+solution of symmetric or Hermitian, standard or generalized eigenvalue
+problems."
+skip:
+
+homepage: https://gitlab.mpcdf.mpg.de/elpa/elpa
+license: LGPL-3.0-only AND LGPL-3.0-or-later

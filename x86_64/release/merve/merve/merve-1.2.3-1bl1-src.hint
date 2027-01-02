@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libgtest-devel libsimdutf-devel
+sdesc: "Fast C++ lexer for extracting named exports from CommonJS modules (licensing & readmes)"
+ldesc: "A fast C++ lexer for extracting named exports from CommonJS
+modules. This library performs static analysis to detect CommonJS export
+patterns without executing the code."
+skip:
+
+homepage: https://github.com/nodejs/merve
+license: Apache-2.0 OR MIT

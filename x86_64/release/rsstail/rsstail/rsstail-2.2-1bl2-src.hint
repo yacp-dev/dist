@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport libiconv-devel libmrss-devel
+sdesc: "Tail-like RSS-reader"
+ldesc: "RSSTail is more or less an rss reader: it monitors an rss-feed and
+if it detects a new entry it'll emit only that new entry."
+skip:
+
+homepage: https://github.com/folkertvanheusden/rsstail
+license: GPL-2.0-or-later

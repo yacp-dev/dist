@@ -1,0 +1,10 @@
+category: Security
+build-depends: cygport libgcrypt-devel libgpg-error-devel libgnutls-devel libidn-devel libintl-devel libtasn1-devel gettext-devel
+sdesc: "Free implementation of the Kerberos 5 network security system (utilities)"
+ldesc: "Shishi is an implementation of the Kerberos 5 network
+authentication system, as specified in RFC 4120. Shishi can be used to
+authenticate users in distributed systems. Shishi is part of a GNU system."
+skip:
+
+homepage: https://www.gnu.org/software/shishi/
+license: GPL-3.0-or-later

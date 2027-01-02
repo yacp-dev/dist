@@ -1,0 +1,6 @@
+category: Devel
+requires: cygwin libstdc++6
+sdesc: "Better c++filt and a better undname.exe, in one binary"
+ldesc: "demumble demangles both Itanium and Visual Studio symbols. It
+runs on both POSIX and Windows."
+

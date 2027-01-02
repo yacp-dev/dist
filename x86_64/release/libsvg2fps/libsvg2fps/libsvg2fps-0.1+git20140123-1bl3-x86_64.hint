@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Render SVG animation as series of PNG images (licensing & readmes)"
+ldesc: "libsvg2fps is a library to render an SVG animation as PNG frames."
+

@@ -1,0 +1,8 @@
+category: X11
+build-depends: cygport gettext intltool libgdk_pixbuf2.0-devel libglib2.0-devel libgpgme-devel libgtk3-devel libintl-devel libpolkit-gobject1-devel libslapt-devel polkit
+sdesc: "GTK version of slapt-get"
+ldesc: "This is a GTK version of slapt-get."
+skip:
+
+homepage: https://github.com/jaos/gslapt
+license: GPL-2.0-or-later

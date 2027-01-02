@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libhdf5_320 libstdc++6
+sdesc: "C++ wrapper for the HDF5 C-library (runtime)"
+ldesc: "h5cpp is a modern C++ wrapper for the HDF5 C-API. It provides a
+domain-agnostic and easy-to-use interface to the full functionality of HDF5."
+external-source: h5cpp
+

@@ -1,0 +1,10 @@
+category: Math
+build-depends: cygport libgdk_pixbuf2.0-devel libglib2.0-devel libgtk2.0-devel libpango1.0-devel
+sdesc: "Mathematical programming environment"
+ldesc: "This is the GTK+ port of euler, a program for quicly and
+interactively computing with real and complex numbers and matrices. It features
+advanced graphics capabilities and a simple programming language."
+skip:
+
+homepage: https://sourceforge.net/projects/euler/
+license: GPL-2.0-or-later

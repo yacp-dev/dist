@@ -1,0 +1,10 @@
+category: Audio
+build-depends: cygport fftw3 libao-devel libfftw3-devel libgtk2.0-devel
+sdesc: "Digital audio post-processing, restoration, filtering and mixdown tool"
+ldesc: "The Postfish is a digital audio post-processing, restoration,
+filtering and mixdown tool.  It works as a linear audio filter, much like a
+rack of analog effects."
+skip:
+
+homepage: https://gitlab.xiph.org/xiph/postfish
+license: GPL-2.0-or-later AND TU-Berlin-2.0

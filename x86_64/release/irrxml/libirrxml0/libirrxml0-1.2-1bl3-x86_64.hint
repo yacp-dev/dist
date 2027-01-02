@@ -1,0 +1,11 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Simple and fast open source xml parser for C++ (runtime)"
+ldesc: "irrXML is a simple and fast open source xml parser for C++. Why
+another xml parser? The strenghts of irrXML are its speed and its simplicity.
+It ideally fits into realtime projects which need to read xml data without
+overhead, like games. irrXML was originally written as part of the Irrlicht
+Engine but after it has become quite mature it now has become a separate
+project."
+external-source: irrxml
+

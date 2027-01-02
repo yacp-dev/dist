@@ -1,0 +1,9 @@
+category: Audio
+build-depends: cygport libmpg123-devel
+sdesc: "Analyzes and adjusts mp3 files so that they have the same volume"
+ldesc: "Tired of reaching for your volume knob every time your mp3 player
+changes to a new song?"
+skip:
+
+homepage: https://sourceforge.net/projects/mp3gain/
+license: LGPL-2.1-or-later

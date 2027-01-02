@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library to report hypervisor information from inside a VM (licensing & readmes)"
+ldesc: "Library to report hypervisor information from inside a VM"
+

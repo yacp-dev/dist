@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libccss-gtk1_6 libccss1_6 libglib2.0_0 libgtk2.0_0
+sdesc: "CSS library with optional cairo and gtk support (utilities)"
+ldesc: "CSS library with optional cairo and gtk support"
+

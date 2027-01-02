@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Smart pointers for the (GNU) C programming language (licensing & readmes)"
+ldesc: "This project is a tentative attempt to bring smart pointer
+constructs to the (GNU) C programming language."
+

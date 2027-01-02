@@ -1,0 +1,9 @@
+category: Database
+requires: cygwin
+sdesc: "kivaloo data store"
+ldesc: "Kivaloo (pronounced kee-va-lieu) is a collection of utilities which
+together form a data store associating keys of up to 255 bytes with values of
+up to 255 bytes. It was designed to satisfy the needs of the Tarsnap online
+backup service for high-performance key-value storage, although it is not yet
+being used for that purpose."
+

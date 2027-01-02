@@ -1,0 +1,8 @@
+category: Libs
+requires: libglib2.0-devel libmidgard2_12 pkg-config
+sdesc: "Base library of the Midgard Content Repository (development)"
+ldesc: "Midgard2 is an Open Source Content Repository. It provides an
+object-oriented and replicated environment for building data-intensive
+applications for both web and the desktop."
+external-source: midgard-core
+

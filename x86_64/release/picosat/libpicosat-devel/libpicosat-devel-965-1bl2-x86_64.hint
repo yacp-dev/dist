@@ -1,0 +1,6 @@
+category: Libs
+requires: libpicosat1 pkg-config
+sdesc: "SAT solver (development)"
+ldesc: "SAT solver"
+external-source: picosat
+

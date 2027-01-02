@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport asciidoc docbook-xml45 libssh2-devel libxml2-devel libxslt
+sdesc: "JUNOScript client library (utilities)"
+ldesc: "This is a C client library to access routers running JUNOS
+software. It offeres an API to connect to the device and issue JUNOScript
+commands."
+skip:
+
+homepage: https://github.com/tokkee/libjunos
+license: BSD-2-Clause

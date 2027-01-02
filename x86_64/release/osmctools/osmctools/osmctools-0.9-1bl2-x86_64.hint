@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin zlib0
+sdesc: "Few really fast tools to convert, filter and update OpenStreetMap data files"
+ldesc: "A few really fast tools to convert, filter and update OpenStreetMap
+data files."
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcurl4 libgnutls30 libjansson4 libmicrohttpd12 liborcania2.3 libyder1.4 zlib0
+sdesc: "HTTP Framework for REST Applications in C (runtime)"
+ldesc: "HTTP Framework for REST API in C, using JSON or not, with websockets or not,
+with streaming data or not."
+external-source: ulfius
+

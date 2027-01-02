@@ -1,0 +1,9 @@
+category: Mail
+build-depends: cygport 
+sdesc: "Alter MIME-encoded mailpacks"
+ldesc: "alterMIME is a small program which is used to alter MIME-encoded
+mailpacks."
+skip:
+
+homepage: https://github.com/inflex/alterMIME
+license: BSD-2-Clause

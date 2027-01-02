@@ -1,0 +1,8 @@
+category: Games
+requires: cygwin-devel libphysfs-devel libpng-devel libradius-engine1 libSDL-devel libSDL_sound-devel lua5.1-devel pkg-config zlib-devel
+sdesc: "Lua based real-time 2D graphics game engine (development)"
+ldesc: "Radius Engine is a Lua script-based real-time 2D graphics engine
+designed for rapidly prototyping games. Built on top of SDL and OpenGL, games
+made with Radius Engine are portable to both Windows and Linux."
+external-source: radius-engine
+

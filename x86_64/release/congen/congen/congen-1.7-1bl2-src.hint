@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libtcd-devel
+sdesc: "Constants generator for tidal constituents (utilities)"
+ldesc: "Constants generator for tidal constituents"
+skip:
+
+homepage: https://flaterco.com/xtide/
+license: GPL-3.0-or-later

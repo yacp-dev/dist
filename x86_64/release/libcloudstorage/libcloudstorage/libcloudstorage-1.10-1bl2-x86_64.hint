@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libavcodec63 libavfilter12 libavformat63 libavutil61 libcloudstorage1 libgcc1 libintl8 libjsoncpp27 libQt5Core5 libQt5Gui5 libQt5Quick5 libstdc++6 libswscale10
+sdesc: "C++ library providing access to files located in various cloud services (utilities)"
+ldesc: "A C++ library providing access to files located in various cloud
+services licensed under GNU LGPLv2.1. It is focused on the basic operations on
+those services."
+

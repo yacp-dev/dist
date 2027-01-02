@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Shared buffer library for high-throughput, low-latency IPC (licensing & readmes)"
+ldesc: "libshbuf implements a shared buffer IPC mechanism, providing a
+faster and more flexible replacement for standard Unix FIFOs based on SysV
+shared memory, semaphores, and message queues."
+skip:
+
+homepage: https://0pointer.de/lennart/projects/libshbuf/
+license: GPL-2.0-or-later

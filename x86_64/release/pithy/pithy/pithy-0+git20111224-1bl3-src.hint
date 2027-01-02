@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fast compression / decompression library (licensing & readmes)"
+ldesc: "pithys roots can be traced back to Googles snappy compression
+library, but has diverged quite a bit."
+skip:
+
+homepage: https://github.com/johnezang/pithy
+license: BSD-3-Clause

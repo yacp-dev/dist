@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Shared buffer library for high-throughput, low-latency IPC (licensing & readmes)"
+ldesc: "libshbuf implements a shared buffer IPC mechanism, providing a
+faster and more flexible replacement for standard Unix FIFOs based on SysV
+shared memory, semaphores, and message queues."
+

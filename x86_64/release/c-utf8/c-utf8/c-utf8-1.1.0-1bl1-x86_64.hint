@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "UTF-8 Handling in Standard ISO C11 (licensing & readmes)"
+ldesc: "The c-utf8 project implements utility functions around handling
+UTF-8 in standard ISO C11."
+

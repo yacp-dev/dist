@@ -1,0 +1,9 @@
+category: Libs
+requires: libscrypt-kdf1 pkg-config
+sdesc: "Scrypt key derivation function (development)"
+ldesc: "The scrypt key derivation function was originally developed for
+use in the Tarsnap online backup system and is designed to be far more secure
+against hardware brute-force attacks than alternative functions such as
+PBKDF2 or bcrypt."
+external-source: scrypt
+

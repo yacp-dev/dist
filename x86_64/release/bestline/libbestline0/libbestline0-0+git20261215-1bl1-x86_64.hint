@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "ANSI Standard X3.64 Teletypewriter Command Session Library (runtime)"
+ldesc: "ANSI Standard X3.64 Teletypewriter Command Session Library"
+external-source: bestline
+

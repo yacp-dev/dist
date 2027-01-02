@@ -1,0 +1,9 @@
+category: Scheme
+build-depends: cygport libOpenCL-devel libgmp-devel libncurses-devel libonig-devel libssl-devel
+sdesc: "Free and fast interpreter for Scheme as specified in the R6RS"
+ldesc: "Mosh is a free and fast interpreter for Scheme as specified in the
+R6RS. The current release of Mosh supports all of the features R6RS."
+skip:
+
+homepage: https://github.com/higepon/mosh
+license: BSD-2-Clause AND BSD-3-Clause AND MIT

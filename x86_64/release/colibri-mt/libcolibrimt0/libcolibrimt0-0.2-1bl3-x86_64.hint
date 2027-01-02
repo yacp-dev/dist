@@ -1,0 +1,7 @@
+category: Science
+requires: cygwin libcolibricore0 libgcc1 libstdc++6
+sdesc: "Machine Translation framework using k-NN classifiers with the Moses decoder (runtime)"
+ldesc: "Machine Translation framework that wraps around the Moses Decoder and
+enables k-NN classifier techniques to be used for modelling source-side-context"
+external-source: colibri-mt
+

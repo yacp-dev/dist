@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin-devel libmms0 pkg-config
+sdesc: "Library for parsing mms:// and mmsh:// network streams (development)"
+ldesc: "libmms is a library for downloading (streaming) media files
+using the mmst and mmsh protocols."
+external-source: libmms
+

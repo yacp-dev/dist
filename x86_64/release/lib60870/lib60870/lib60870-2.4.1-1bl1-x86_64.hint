@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "IEC 60870-5-101/104 master/slave library (licensing & readmes)"
+ldesc: "lib60870 is a C implementation of the IEC 60870-5-101 and IEC
+60870-5-104 protocols for master/client and slave/server applications."
+

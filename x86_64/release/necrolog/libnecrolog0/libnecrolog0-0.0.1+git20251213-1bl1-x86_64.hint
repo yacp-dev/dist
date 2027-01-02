@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Tiny but powerfull logging for C++ (runtime)"
+ldesc: "Tiny but powerfull logging for C++"
+external-source: necrolog
+

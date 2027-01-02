@@ -1,0 +1,7 @@
+category: Science
+requires: 
+sdesc: "PAired-eND Assembler for DNA sequences (vala bindings)"
+ldesc: "PANDASEQ is a program to align Illumina reads, optionally with PCR primers
+embedded in the sequence, and reconstruct an overlapping sequence."
+external-source: pandaseq
+

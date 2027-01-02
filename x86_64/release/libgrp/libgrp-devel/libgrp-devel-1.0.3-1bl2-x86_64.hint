@@ -1,0 +1,6 @@
+category: Libs
+requires: libgrp1.0.3 libMagick-devel pkg-config
+sdesc: "Library to convert Blizzard GRP images to common image formats (development)"
+ldesc: "Library to convert Blizzard GRP images to common image formats"
+external-source: libgrp
+

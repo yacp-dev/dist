@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "SDL TBMF library (licensing & readmes)"
+ldesc: "SDL_tbmf is a library for loading and using TBMF files in a SDL
+application."
+

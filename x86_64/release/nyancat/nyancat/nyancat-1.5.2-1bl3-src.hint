@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Nyancat rendered in your terminal"
+ldesc: "Nyancat in your terminal, rendered through ANSI escape sequences."
+skip:
+
+homepage: https://github.com/klange/nyancat
+license: NCSA

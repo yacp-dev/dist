@@ -1,0 +1,9 @@
+category: Libs
+requires: libopenfhe1
+sdesc: "Open-Source Fully Homomorphic Encryption Library (development)"
+ldesc: "Fully Homomorphic Encryption (FHE) is a powerful cryptographic
+primitive that enables performing computations over encrypted data without
+having access to the secret key. OpenFHE is an open-source FHE library that
+includes efficient implementations of all common FHE schemes."
+external-source: openfhe
+

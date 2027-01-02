@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libcjson1 libgcc1 liblinenoise0 librandomx0 libsecp256k1_7 libssl3
+sdesc: "Novel DAG based cryptocurrency"
+ldesc: "Novel DAG based cryptocurrency"
+

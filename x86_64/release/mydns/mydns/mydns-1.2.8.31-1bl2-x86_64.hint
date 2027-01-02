@@ -1,0 +1,5 @@
+category: Net
+requires: cygwin libintl8 libmariadb3
+sdesc: "Next Generation DNS Server for fast and scalable sql based DNS services"
+ldesc: "Next Generation DNS Server for fast and scalable sql based DNS services"
+

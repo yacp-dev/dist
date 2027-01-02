@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport bison flex libaws-cpp-sdk-devel libaws-cpp-sdk0 libaws-crt-cpp-devel libgtest-devel libgtest0 libreadline-devel zlib-devel
+sdesc: "Command line client (shell) for AWS DynamoDB (utilities)"
+ldesc: "ddbsh is a simple CLI for DynamoDB modeled on isql, and the MySQL
+CLIs. ddbsh is open source. For more information about this, see the Licensing
+section below."
+skip:
+
+homepage: https://github.com/awslabs/dynamodb-shell
+license: Apache-2.0

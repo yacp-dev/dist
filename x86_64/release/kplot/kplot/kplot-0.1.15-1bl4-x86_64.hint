@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Cairo plotting library (licensing & readmes)"
+ldesc: "kplot is an open source Cairo plotting library."
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Automatic OpenCL & CUDA kernel tuner (licensing & readmes)"
+ldesc: "CLTune is a C++ library which can be used to automatically tune
+your OpenCL and CUDA kernels. The only thing you'll need to provide is a
+tuneable kernel and a list of allowed parameters and values."
+

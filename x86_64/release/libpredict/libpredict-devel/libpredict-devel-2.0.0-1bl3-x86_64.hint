@@ -1,0 +1,6 @@
+category: Libs
+requires: libpredict2 pkg-config
+sdesc: "Satellite orbit prediction library (development)"
+ldesc: "Satellite orbit prediction library"
+external-source: libpredict
+

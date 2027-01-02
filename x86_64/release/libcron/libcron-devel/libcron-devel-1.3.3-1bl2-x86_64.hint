@@ -1,0 +1,6 @@
+category: Libs
+requires: libcron1 libdate-tz-devel pkg-config libdate-tz-devel
+sdesc: "A C++ scheduling library using cron formatting. (development)"
+ldesc: "libcron is a C++ scheduling library using cron formatting."
+external-source: libcron
+

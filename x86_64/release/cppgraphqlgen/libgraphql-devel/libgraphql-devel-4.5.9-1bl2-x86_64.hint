@@ -1,0 +1,6 @@
+category: Libs
+requires: libgraphql4
+sdesc: "C++ GraphQL schema service generator"
+ldesc: "C++ GraphQL schema service generator"
+external-source: cppgraphqlgen
+

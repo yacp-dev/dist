@@ -1,0 +1,6 @@
+category: Libs
+requires: libclambdacommon1
+sdesc: "Library written in C++ with common features (development / c)"
+ldesc: "Library written in C++ with common features"
+external-source: lambdacommon
+

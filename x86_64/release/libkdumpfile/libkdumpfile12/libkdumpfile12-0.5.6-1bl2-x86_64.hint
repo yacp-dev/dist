@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaddrxlat3 liblzo2_2 libsnappy1 libzstd1 zlib0
+sdesc: "Kernel coredump file access (runtime)"
+ldesc: "Kernel coredump file access"
+external-source: libkdumpfile
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Pure C implementation of Go channels (licensing & readmes)"
+ldesc: "Pure C implementation of Go channels"
+skip:
+
+homepage: https://github.com/tylertreat/chan
+license: Apache-2.0

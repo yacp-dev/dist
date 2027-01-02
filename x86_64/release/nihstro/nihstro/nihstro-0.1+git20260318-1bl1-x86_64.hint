@@ -1,0 +1,9 @@
+category: Devel
+requires: cygwin libboost_program_options1.66 libgcc1 libstdc++6
+sdesc: "3DS shader assembler and disassembler"
+ldesc: "nihstro is a collection of tools for 3DS shaders targeted at
+homebrew development and/or reverse engineering. Currently, it supports
+assembling 3DS shader binaries from assembly source code and disassembling
+shaders from shbin files. It also provides C++ interfaces for analyzing and
+runtime-compiling shaders."
+

@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libmasa0.51 libstdc++6
+sdesc: "Method of Manufactured Solutions Repository"
+ldesc: "MASA (Manufactured Analytical Solution Abstraction) is a library
+written in C++ (with C, python and Fortran90 interfaces) which provides a
+suite of manufactured solutions for the software verification of partial
+differential equation solvers in multiple dimensions."
+

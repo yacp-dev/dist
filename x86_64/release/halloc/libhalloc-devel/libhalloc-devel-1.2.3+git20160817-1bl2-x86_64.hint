@@ -1,0 +1,8 @@
+category: Libs
+requires: libhalloc0 pkg-config
+sdesc: "Hierarchical Allocator for C (development)"
+ldesc: "Hierarchical memory allocation interface - an extension to standard
+malloc/free interface that simplifies tasks  of memory disposal in cases
+whenallocated structures exhibit hierarchical properties."
+external-source: halloc
+

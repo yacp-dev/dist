@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin
+sdesc: "I-Doser .drg files to .sbg converter"
+ldesc: "This program converts the .drg propiatary file format into the open
+source SBaGen format."
+

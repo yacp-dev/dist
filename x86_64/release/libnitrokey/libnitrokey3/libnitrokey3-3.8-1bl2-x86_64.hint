@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libhidapi0 libstdc++6
+sdesc: "Communicate with Nitrokey devices (runtime)"
+ldesc: "libnitrokey is a project to communicate with Nitrokey Pro and Storage devices
+in a clean and easy manner."
+external-source: libnitrokey
+

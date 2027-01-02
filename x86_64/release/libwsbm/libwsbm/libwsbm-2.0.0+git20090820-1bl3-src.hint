@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libdrm-devel
+sdesc: "General-purpose user-space buffer manager (licensing & readmes)"
+ldesc: "General-purpose user-space buffer manager"
+skip:
+
+homepage: https://gitlab.freedesktop.org/mesa/libwsbm
+license: MIT

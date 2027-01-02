@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Portable C library to read, manipulate, and write cheat codes in text format (runtime)"
+ldesc: "Portable C library to read, manipulate, and write cheat codes in text format"
+external-source: libcheats
+

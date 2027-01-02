@@ -1,0 +1,6 @@
+category: Security
+requires: libscrypt0 pkg-config
+sdesc: "Replacement for bcrypt (development)"
+ldesc: "Linux scrypt shared library"
+external-source: libscrypt
+

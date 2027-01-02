@@ -1,0 +1,8 @@
+category: Libs
+requires: libmetaphysicl11 pkg-config
+sdesc: "Metaprogramming and operator-overloaded classes for numerical simulations (development)"
+ldesc: "MetaPhysicL provides C++ template metaprogramming and
+operator-overloaded classes for numerical simulations, including automatic
+differentiation."
+external-source: metaphysicl
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Very small JSON parser written in C (licensing & readmes)"
+ldesc: "Very small JSON parser written in C"
+

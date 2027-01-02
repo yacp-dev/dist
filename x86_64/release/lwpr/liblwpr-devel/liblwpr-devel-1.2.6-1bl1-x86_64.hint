@@ -1,0 +1,6 @@
+category: Science
+requires: liblwpr1 pkg-config
+sdesc: "Locally Weighted Projection Regression Library (development)"
+ldesc: "Locally Weighted Projection Regression Library"
+external-source: lwpr
+

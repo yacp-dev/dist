@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Functions you wish were in libc (runtime)"
+ldesc: "libxtend is a library of miscellaneous generic C functions, the
+likes of which you might find in libc or libm."
+external-source: libxtend
+

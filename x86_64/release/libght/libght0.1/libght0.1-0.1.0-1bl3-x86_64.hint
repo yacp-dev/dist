@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libxml2_2
+sdesc: "Library for storing and accessing multi-dimensional point clouds (runtime)"
+ldesc: "A file format and library for storing and rapidly accessing point cloud data,
+in particular LIDAR data."
+external-source: libght
+

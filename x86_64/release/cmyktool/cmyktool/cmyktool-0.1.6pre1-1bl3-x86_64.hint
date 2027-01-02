@@ -1,0 +1,6 @@
+category: Graphics
+requires: cygwin libcairo2 libgcc1 libgdk_pixbuf2.0_0 libglib2.0_0 libgtk2.0_0 libintl8 libjpeg8 liblcms1 libstdc++6 libtiff7 libX11_6
+sdesc: "GUI utility to manage color profiles & convert from RGB to CMYK"
+ldesc: "CMYKTool is a new utility intended to build on the functionality of
+my old CMYK separation plugin for the GIMP."
+

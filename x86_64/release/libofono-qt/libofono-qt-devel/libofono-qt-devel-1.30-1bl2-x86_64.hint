@@ -1,0 +1,6 @@
+category: Libs
+requires: libofono-qt1 pkg-config
+sdesc: "Qt bindings for Ofono (development)"
+ldesc: "Qt bindings for Ofono"
+external-source: libofono-qt
+

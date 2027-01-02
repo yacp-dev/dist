@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libpcre-devel libserd0-devel libzix0-devel
+sdesc: "Lightweight C library for storing RDF statements in memory (utilities)"
+ldesc: "Sord is a lightweight C library for storing RDF statements in memory."
+skip:
+
+homepage: https://gitlab.com/drobilla/sord
+license: 0BSD

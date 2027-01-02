@@ -1,0 +1,6 @@
+category: Science
+requires: 
+sdesc: "Celestial Mechanics and Astronomical Calculation Library (licensing & readmes)"
+ldesc: "libnova is a general purpose, double precision, Celestial Mechanics,
+Astrometry and Astrodynamics library."
+

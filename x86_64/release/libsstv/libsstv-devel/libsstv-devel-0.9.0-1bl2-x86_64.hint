@@ -1,0 +1,6 @@
+category: Libs
+requires: libsstv0 pkg-config
+sdesc: "SSTV encoder/decoder C library (development)"
+ldesc: "SSTV encoder/decoder C library"
+external-source: libsstv
+

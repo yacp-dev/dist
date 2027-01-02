@@ -1,0 +1,7 @@
+category: Science
+requires: cygwin
+sdesc: "Celestial Mechanics and Astronomical Calculation Library (runtime)"
+ldesc: "libnova is a general purpose, double precision, Celestial Mechanics,
+Astrometry and Astrodynamics library."
+external-source: libnova
+

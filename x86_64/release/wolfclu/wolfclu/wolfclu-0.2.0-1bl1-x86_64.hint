@@ -1,0 +1,7 @@
+category: Security
+requires: cygwin libgcc1 libwolfssl46
+sdesc: "The wolfSSL Command Line Utility wolfCLU"
+ldesc: "wolfCLU is a command line utility for wolfSSL, providing operations
+for encryption, decryption, hashing, benchmarking, X.509 certificate
+management, key generation, OCSP, PKCS#7/8/12, and TLS client/server testing."
+

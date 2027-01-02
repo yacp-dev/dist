@@ -1,0 +1,6 @@
+category: Libs
+requires: libcm7 libGL-devel libglib2.0-devel libGLU-devel libX11-devel libXcomposite-devel libXdamage-devel libXext-devel libXfixes-devel libXtst-devel pkg-config
+sdesc: "Composite management library (development)"
+ldesc: "Composite management library"
+external-source: libcm
+

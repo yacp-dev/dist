@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libssl-devel libxxhash-devel
+sdesc: "Citrix XenServer .xva disk extraction tool"
+ldesc: "Citrix XenServer .xva disk extraction tool"
+skip:
+
+homepage: https://github.com/eriklax/xva-img
+license: GPL-2.0-or-later

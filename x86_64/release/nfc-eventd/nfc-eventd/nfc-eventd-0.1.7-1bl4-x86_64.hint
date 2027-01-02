@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libdbus-glib_1_2 libglib2.0_0 libnfc5
+sdesc: "NFC monitor daemon"
+ldesc: "Nfc-eventd is a NFC monitor daemon which is able to launch modules
+(libraries) on action (tag inserted or removed)"
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Library for integrating doge into C/C++ applications (runtime)"
+ldesc: "Library for integrating doge into C/C++ applications"
+external-source: libdoge
+

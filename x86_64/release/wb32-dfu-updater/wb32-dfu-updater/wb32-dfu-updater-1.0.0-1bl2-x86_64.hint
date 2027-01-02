@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libusb1.0
+sdesc: "USB programmer for downloading and uploading firmware to/from USB devices"
+ldesc: "wb32-dfu-updater is a host tool used to download and upload
+firmware to/from WB32 MCU via USB."
+

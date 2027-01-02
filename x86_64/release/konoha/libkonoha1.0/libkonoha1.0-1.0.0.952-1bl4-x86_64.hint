@@ -1,0 +1,6 @@
+category: Interpreters
+requires: cygwin libmemcached11
+sdesc: "Statically-typed scripting language for ubiquitous and dependable computing (runtime)"
+ldesc: "Statically-typed scripting language for ubiquitous and dependable computing"
+external-source: konoha
+

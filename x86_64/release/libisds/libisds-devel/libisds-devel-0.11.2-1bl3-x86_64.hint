@@ -1,0 +1,7 @@
+category: Libs
+requires: libcurl-devel libisds5 libxml2-devel pkg-config
+sdesc: "Client library for accessing ISDS Soap services (development)"
+ldesc: "This is library for accessing ISDS (Data Box Information System) SOAP services
+as defined in Czech ISDS Act (300/2008 Coll.)"
+external-source: libisds
+

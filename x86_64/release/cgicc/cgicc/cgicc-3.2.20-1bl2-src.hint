@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C++ class library for writing CGI applications (licensing & readmes)"
+ldesc: "C++ class library for writing CGI applications"
+skip:
+
+homepage: https://www.gnu.org/software/cgicc/
+license: LGPL-3.0-or-later

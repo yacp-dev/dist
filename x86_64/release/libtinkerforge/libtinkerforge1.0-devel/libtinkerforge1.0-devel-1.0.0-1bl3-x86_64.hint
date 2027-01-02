@@ -1,0 +1,7 @@
+category: Libs
+requires: libtinkerforge1.0_0 pkg-config
+sdesc: "Library for Tinkerforge's C/C++ bindings (development)"
+ldesc: "This project offers a shared library for Tinkerforge's C/C++
+bindings"
+external-source: libtinkerforge
+

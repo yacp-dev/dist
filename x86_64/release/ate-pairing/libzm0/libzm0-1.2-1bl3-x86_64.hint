@@ -1,0 +1,7 @@
+category: Math
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Optimal ate pairing over Barreto-Naehrig curves (runtime)"
+ldesc: "High-Speed Software Implementation of the Optimal Ate Pairing over
+Barreto-Naehrig Curves"
+external-source: ate-pairing
+

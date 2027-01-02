@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin-devel libitl0 pkg-config
+sdesc: "Islamic Tools and Libraries (development)"
+ldesc: "The Islamic Tools and Libraries (ITL) project provides a fully
+featured library for performing common Islamic calculations."
+external-source: itl
+

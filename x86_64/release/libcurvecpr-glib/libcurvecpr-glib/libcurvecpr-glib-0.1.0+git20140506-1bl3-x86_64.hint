@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "GLib bindings for libcurvecpr (licensing & readmes)"
+ldesc: "libcurvecpr-glib builds on libcurvecpr to provide a working
+C-language example implementation of CurveCP."
+

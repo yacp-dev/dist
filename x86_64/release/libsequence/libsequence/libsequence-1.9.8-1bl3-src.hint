@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel
+sdesc: "C++ class library for evolutionary genetic analysis (utilities)"
+ldesc: "C++ class library for evolutionary genetic analysis"
+skip:
+
+homepage: https://github.com/molpopgen/libsequence
+license: GPL-3.0-or-later

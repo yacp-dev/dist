@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Mozilla's Universal Charset Detector C/C++ API (licensing & readmes)"
+ldesc: "libchardet is based on Mozilla Universal Charset Detector
+library and, detects the character set used to encode data."
+skip:
+
+homepage: https://github.com/Joungkyun/libchardet
+license: MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later

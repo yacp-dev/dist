@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libMagickC++7_5 libMagickCore7_10 libstdc++6
+sdesc: "Library to convert Blizzard GRP images to common image formats (runtime)"
+ldesc: "Library to convert Blizzard GRP images to common image formats"
+external-source: libgrp
+

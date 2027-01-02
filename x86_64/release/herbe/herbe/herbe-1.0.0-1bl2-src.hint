@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libfreetype-devel libX11-devel libXft-devel
+sdesc: "Daemon-less notifications without D-Bus"
+ldesc: "Daemon-less notifications without D-Bus"
+skip:
+
+homepage: https://github.com/dudik/herbe
+license: MIT

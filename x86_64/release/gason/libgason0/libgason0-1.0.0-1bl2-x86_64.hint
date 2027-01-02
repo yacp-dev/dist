@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "Lightweight and fast JSON parser for C++ (runtime)"
+ldesc: "gason is new version of vjson parser. It's still very fast and have
+very simple interface. Completly new api, different internal representation
+and using new C++ standard features explains why parser get a new name."
+external-source: gason
+

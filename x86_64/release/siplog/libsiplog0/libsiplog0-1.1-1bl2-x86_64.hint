@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Multi-threaded library for low-latency/high-volume SIP logging (runtime)"
+ldesc: "Multi-threaded library for low-latency/high-volume SIP logging"
+external-source: siplog
+

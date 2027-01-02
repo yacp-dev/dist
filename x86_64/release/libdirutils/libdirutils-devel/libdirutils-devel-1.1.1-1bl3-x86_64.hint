@@ -1,0 +1,9 @@
+category: Libs
+requires: libdirutils0 pkg-config
+sdesc: "Some useful directory-oriented functions in C (development)"
+ldesc: "libdirutils is a utility library inspired by similar functionality
+in the Go and Python programming languages; it provides functions similar to
+rm -r and mkdir -p, as well as a convenience function to combine the
+functionality of access(2) and stat(2)."
+external-source: libdirutils
+

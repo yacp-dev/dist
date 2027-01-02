@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 liblightify0 libstdc++6
+sdesc: "Library to control OSRAM Lightify (utilities)"
+ldesc: "Library to control OSRAM Lightify"
+

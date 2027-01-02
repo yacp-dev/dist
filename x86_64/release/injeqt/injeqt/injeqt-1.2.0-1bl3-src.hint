@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libQt5Core-devel
+sdesc: "Dependency injection framework for Qt5 (licensing & readmes)"
+ldesc: "Dependency injection is an implementation of inverse of control
+and can be used to increase program modularity and extendability. In general it
+also results in more testable source code."
+skip:
+
+homepage: https://github.com/vogel/injeqt
+license: LGPL-2.1-or-later

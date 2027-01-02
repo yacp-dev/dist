@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Semantic version parser and serializer written in ANSI C (runtime)"
+ldesc: "Semantic version v2.0 parser and render written in ANSI C with zero
+dependencies."
+external-source: semver
+

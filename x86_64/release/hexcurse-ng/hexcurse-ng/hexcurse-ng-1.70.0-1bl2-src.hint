@@ -1,0 +1,9 @@
+category: Editors
+build-depends: cygport libncurses-devel
+sdesc: "Ncurses-based console hexeditor"
+ldesc: "Hexcurse is a curses-base hex editing utility that can open, edit,
+and save files, editing both the hexadecimal and decimal values."
+skip:
+
+homepage: https://github.com/prso/hexcurse-ng
+license: GPL-2.0-or-later

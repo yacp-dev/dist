@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport libhdf5-devel libImath3.2-devel zlib-devel
+sdesc: "Open framework for storing and sharing scene data (utilities)"
+ldesc: "Alembic is an open computer graphics interchange framework. Alembic
+distills complex, animated scenes into a non-procedural,
+application-independent set of baked geometric results. This 'distillation' of
+scenes into baked geometry is exactly analogous to the distillation of lighting
+and rendering scenes into rendered image data."
+skip:
+
+homepage: https://github.com/alembic/alembic
+license: BSD-3-Clause

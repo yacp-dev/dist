@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for bookmarking, saving recent activites, managing settings of CoreApps (licensing & readmes)"
+ldesc: "Library for bookmarking, saving recent activites, managing settings
+for CuboCore Application Suite."
+

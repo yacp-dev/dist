@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libgcc1 libgsl19 libhts3 libstdc++6 zlib0
+sdesc: "Fast approximate aligner for long DNA sequences"
+ldesc: "Fast approximate aligner for long DNA sequences"
+

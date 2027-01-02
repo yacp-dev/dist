@@ -1,0 +1,7 @@
+category: Security
+requires: libfnr1 libssl-devel pkg-config
+sdesc: "Small domain block cipher to encrypt small objects ( < 128 bits ) (development)"
+ldesc: "libFNR - A reference implementation library for FNR encryption
+scheme."
+external-source: libfnr
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libdoge1
+sdesc: "Library for integrating doge into C/C++ applications (utilities)"
+ldesc: "Library for integrating doge into C/C++ applications"
+

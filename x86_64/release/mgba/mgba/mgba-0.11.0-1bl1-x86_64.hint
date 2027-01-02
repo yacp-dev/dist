@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libdiscord-rpc3 libgcc1 libmgba0.11 libpng16 libQt5Core5 libQt5Gui5 libQt5Multimedia5 libSDL2_2.0_0 libstdc++6
+sdesc: "Game Boy Advance Emulator (utilities)"
+ldesc: "mGBA is an emulator for running Game Boy Advance games. It aims to
+be faster and more accurate than many existing Game Boy Advance emulators, as
+well as adding features that other emulators lack. It also supports Game Boy and
+Game Boy Color games."
+

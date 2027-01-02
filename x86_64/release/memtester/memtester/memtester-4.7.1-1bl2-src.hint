@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Userspace utility for testing the memory subsystem for faults"
+ldesc: "memtester is a utility for testing the memory subsystem in a
+computer to determine if it is faulty."
+skip:
+
+homepage: https://pyropus.ca./software/memtester/
+license: GPL-2.0-only

@@ -1,0 +1,7 @@
+category: Libs
+requires: libspng0 pkg-config zlib-devel
+sdesc: "Simpler, modern libpng alternative (development)"
+ldesc: "libspng is a C library for reading and writing Portable Network
+Graphics (PNG) format files with a focus on security and ease of use."
+external-source: libspng
+

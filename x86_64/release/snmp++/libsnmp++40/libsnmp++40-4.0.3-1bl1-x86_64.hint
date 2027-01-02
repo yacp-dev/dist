@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libssl3 libstdc++6
+sdesc: "SNMP++ API (runtime)"
+ldesc: "SNMP++ API"
+external-source: snmp++
+

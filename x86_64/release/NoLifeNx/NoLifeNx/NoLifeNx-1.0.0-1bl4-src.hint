@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport liblz4-devel
+sdesc: "Library to read NX files (licensing & readmes)"
+ldesc: "Library to read NX files"
+skip:
+
+homepage: https://github.com/NoLifeDev/NoLifeNx
+license: AGPL-3.0-or-later

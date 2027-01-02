@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple thread safe annotation based C++ profiler (licensing & readmes)"
+ldesc: "Simple thread safe annotation based C++ profiler"
+skip:
+
+homepage: https://github.com/kabicm/semiprof
+license: BSD-3-Clause

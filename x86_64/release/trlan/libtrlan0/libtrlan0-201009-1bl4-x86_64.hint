@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgfortran5 liblapack0
+sdesc: "Thick-restart Lanczos method for eigenproblems (runtime)"
+ldesc: "This software package implements the thick-restart Lanczos method."
+external-source: trlan
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin liblzma5
+sdesc: "Set of tools to convert, merge, filter and export tick data files (runtime)"
+ldesc: "Set of tools to convert, merge, filter and export tick data files"
+external-source: uterus
+

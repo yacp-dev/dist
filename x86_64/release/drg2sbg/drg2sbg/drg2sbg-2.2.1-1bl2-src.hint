@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport 
+sdesc: "I-Doser .drg files to .sbg converter"
+ldesc: "This program converts the .drg propiatary file format into the open
+source SBaGen format."
+skip:
+
+homepage: https://github.com/manuel-arguelles/drg2sbg
+license: GPL-2.0-or-later AND MIT

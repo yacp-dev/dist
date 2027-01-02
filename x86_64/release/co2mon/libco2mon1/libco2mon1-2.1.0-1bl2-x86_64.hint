@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libhidapi0
+sdesc: "CLI for MasterKit CO2 Monitor (runtime)"
+ldesc: "CLI for MasterKit CO2 Monitor"
+external-source: co2mon
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Mail handling library (licensing & readmes)"
+ldesc: "libmail is an open source C library which supports mail checking through POP3,
+IMAP4 and local unix-like mailboxes and maildirs. It is intended to be used by
+developers when integrating mail checking capabilities to their applications."
+

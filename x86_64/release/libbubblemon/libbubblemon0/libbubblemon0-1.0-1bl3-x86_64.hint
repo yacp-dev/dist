@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Library for making bubbling meters (runtime)"
+ldesc: "This is a library for making bubbling meters like the original
+bubbling load monitor."
+external-source: libbubblemon
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library the provides Tomboy like capabilities into an application (licensing & readmes)"
+ldesc: "Library the provides Tomboy like capabilities into an application"
+

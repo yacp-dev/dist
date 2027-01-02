@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin-devel libccaudio2_2 libgsm-devel libucommon-devel pkg-config speex-devel
+sdesc: "C++ class framework for manipulating audio data (development)"
+ldesc: "GNU ccAudio2 is a stand-alone portable C++ class framework for
+manipulating audio data. It has existed for some time as GNU GPL licensed
+package and has most recently been designated a GNU package. It is commonly
+used in GNU Bayonne."
+external-source: ccaudio2
+

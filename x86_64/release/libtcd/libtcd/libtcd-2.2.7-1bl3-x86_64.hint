@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Tide Constituent Database Library (licensing & readmes)"
+ldesc: "libtcd provides a software API for reading and writing Tide
+Constituent Database (TCD) files."
+

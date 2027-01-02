@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport c-stdaux
+sdesc: "UTF-8 Handling in Standard ISO C11 (licensing & readmes)"
+ldesc: "The c-utf8 project implements utility functions around handling
+UTF-8 in standard ISO C11."
+skip:
+
+homepage: https://github.com/c-util/c-utf8
+license: Apache-2.0 OR LGPL-2.1-or-later

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C++ key/value database library (licensing & readmes)"
+ldesc: "C++ key/value database library"
+skip:
+
+homepage: https://github.com/jgarzik/pgdb2
+license: MIT

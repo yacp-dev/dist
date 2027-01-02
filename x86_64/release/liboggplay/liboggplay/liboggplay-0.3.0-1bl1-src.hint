@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libfishsound-devel libkate-devel liboggz-devel libskeleton-devel libtheora-devel libtiger-devel
+sdesc: "Library for drop-in playback of Xiph.Org media (utilities)"
+ldesc: "liboggplay is designed to allow drop-in playback of Xiph.Org media
+in an application. It handles demuxing and decoding, generates timestamps for
+raw data, maintains synchronisation across multiple streams, and provides a
+lock-free buffer implementation for easy multithreading."
+skip:
+
+homepage: https://gitlab.xiph.org/xiph/liboggplay
+license: BSD-3-Clause AND (MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later)

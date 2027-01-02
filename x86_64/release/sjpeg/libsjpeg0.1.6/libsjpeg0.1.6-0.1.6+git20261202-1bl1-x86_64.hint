@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Simple jpeg encoder (runtime)"
+ldesc: "Simple jpeg encoder"
+external-source: sjpeg
+

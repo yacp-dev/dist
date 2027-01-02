@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport libarpack-devel libglpk-devel libgmp-devel liblapack-devel libxml2-devel
+sdesc: "Creating and manipulating undirected and directed graphs (licensing & readmes)"
+ldesc: "igraph is a free software package for creating and manipulating
+undirected and directed graphs. It includes implementations for classic graph
+theory problems like minimum spanning trees and network flow, and also
+implements algorithms for some recent network analysis methods, like community
+structure search."
+skip:
+
+homepage: https://igraph.org/
+license: GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-only AND CECILL-B AND BSD-2-Clause AND BSD-3-Clause AND MIT AND (Apache-2.0 OR MIT) AND Qhull

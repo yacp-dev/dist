@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libavcodec63 libavfilter12 libavformat63 libavutil61 libboost_filesystem1.66 libboost_system1.66 libcurl4 libgcc1 libjsoncpp27 libmicrohttpd12 libstdc++6 libswscale10 libtinyxml2_6
+sdesc: "C++ library providing access to files located in various cloud services (runtime)"
+ldesc: "A C++ library providing access to files located in various cloud
+services licensed under GNU LGPLv2.1. It is focused on the basic operations on
+those services."
+external-source: libcloudstorage
+

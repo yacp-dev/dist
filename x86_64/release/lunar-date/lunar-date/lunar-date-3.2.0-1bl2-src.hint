@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gettext gobject-introspection libglib2.0-devel libintl-devel vala
+sdesc: "Chinese lunar date library (utilities)"
+ldesc: "LunarDate is a chinese lunar library."
+skip:
+
+homepage: https://github.com/yetist/lunar-date/
+license: LGPL-2.1-only

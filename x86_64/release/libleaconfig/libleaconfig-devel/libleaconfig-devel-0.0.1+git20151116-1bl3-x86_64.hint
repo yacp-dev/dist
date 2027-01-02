@@ -1,0 +1,6 @@
+category: Libs
+requires: libleaconfig0 pkg-config
+sdesc: "Library that provides basic configuration capabilities (development)"
+ldesc: "Library that provides basic configuration capabilities"
+external-source: libleaconfig
+

@@ -1,0 +1,5 @@
+category: Text
+requires: cygwin libgcc1 libiconv2 libstdc++6
+sdesc: "Tool for finding JIS-based Japanese characters in binary data"
+ldesc: "Tool for finding JIS-based Japanese characters in binary data"
+

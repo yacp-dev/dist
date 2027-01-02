@@ -1,0 +1,6 @@
+category: Science
+requires: bash cygwin libgcc1 libgtextutils0.7_0 libstdc++6 perl_base
+sdesc: "FASTA/FASTQ pre-processing programs"
+ldesc: "The FASTX-Toolkit is a collection of command line tools for
+Short-Reads FASTA/FASTQ files preprocessing."
+

@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libfreetype6 libgcc1 libiconv2 libpng16 libstdc++6 libxml2_2 libxslt zlib0
+sdesc: "Processor of xml2swf and swf2xml"
+ldesc: "swfmill is an xml2swf and swf2xml processor with import
+functionalities."
+

@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport bash-completion-devel bison flex libffi-devel libncurses-devel libsqlite3-devel mcpp sqlite3 zlib-devel
+sdesc: "Translator of Horn clauses into parallel C++"
+ldesc: "Soufflé is a translator of Horn clauses into parallel C++.
+Soufflé language has similarities to Datalog, and is used as a
+domain-specific language for analysis problems."
+skip:
+
+homepage: https://github.com/souffle-lang/souffle
+license: UPL-1.0 AND BSL-1.0 AND MIT

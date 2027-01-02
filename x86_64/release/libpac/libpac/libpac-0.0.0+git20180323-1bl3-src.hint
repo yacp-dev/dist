@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libduktape-devel
+sdesc: "C library for handling proxy autoconfiguration (PAC) files (licensing & readmes)"
+ldesc: "This is a C library for handling proxy autoconfiguration files. You
+can also use it to test your PAC files."
+skip:
+
+homepage: https://github.com/ldx/libpac
+license: Apache-2.0 AND MIT

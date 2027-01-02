@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin
+sdesc: "Extract files from a YAFFS2 file system image"
+ldesc: "Unyaffs is a program to extract files from a YAFFS2 file system
+image. Currently it can only extract images created by mkyaffs2image."
+

@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libcurl4 libgcc1 libgpgme45 libintl8 libslapt0
+sdesc: "APT like system for Slackware package management (utilities)"
+ldesc: "slapt-get tries to emulate Debian's apt-get as closely as
+possible."
+

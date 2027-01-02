@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libbz2-devel libglib2.0-devel libzzip-devel pkg-config zlib-devel
+sdesc: "Library to manipulate the Standard Test Data Format (licensing & readmes)"
+ldesc: "The FreeSTDF project is about providing open source (free)
+resources for people out there who wish to manipulate the Standard Test Data
+Format (STDF)."
+skip:
+
+homepage: https://freestdf.sourceforge.io/
+license: BSD-3-Clause

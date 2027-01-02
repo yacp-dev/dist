@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fast, lean, efficient geohash C library (utilities)"
+ldesc: "Fast, lean, efficient geohash C library"
+skip:
+
+homepage: https://github.com/skeeto/geohash
+license: Unlicense

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libalac0 libgcc1 libstdc++6
+sdesc: "Fast, modern C++ DSP framework (runtime)"
+ldesc: "Fast, modern C++ DSP framework"
+external-source: kfr
+

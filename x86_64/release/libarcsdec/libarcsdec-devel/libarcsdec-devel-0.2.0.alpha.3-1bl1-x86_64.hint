@@ -1,0 +1,8 @@
+category: Libs
+requires: libarcsdec0.2.0 libarcstk-devel pkg-config
+sdesc: "Audio decoder and TOC parser adapters for libarcstk (development)"
+ldesc: "libarcsdec provides a high-level C++17 API for sample and metadata
+input for libarcstk, offering audio decoder and TOC parser adapters for
+lossless audio formats and cuesheets."
+external-source: libarcsdec
+

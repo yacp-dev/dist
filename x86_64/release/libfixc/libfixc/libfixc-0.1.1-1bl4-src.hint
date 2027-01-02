@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gperf libargp-devel libexpat-devel libxml2 libxslt zlib-devel
+sdesc: "Simple fix<->fixml<->memory converter (utilities)"
+ldesc: "Simple fix<->fixml<->memory converter"
+skip:
+
+homepage: https://github.com/hroptatyr/libfixc
+license: BSD-3-Clause

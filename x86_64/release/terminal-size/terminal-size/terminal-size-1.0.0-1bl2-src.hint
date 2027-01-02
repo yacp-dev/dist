@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport util-linux
+sdesc: "Get the terminal window size"
+ldesc: "Get the terminal window size"
+skip:
+
+homepage: https://github.com/sindresorhus/macos-terminal-size
+license: MIT

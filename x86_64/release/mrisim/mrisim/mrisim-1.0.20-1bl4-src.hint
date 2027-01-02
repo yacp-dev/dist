@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport libminc-devel libnetcdf-devel zlib-devel
+sdesc: "MRI Simulator"
+ldesc: "MRI Simulator"
+skip:
+
+homepage: https://github.com/BIC-MNI/mrisim
+license: LicenseRef-MINC

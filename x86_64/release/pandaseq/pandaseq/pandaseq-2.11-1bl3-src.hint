@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport libbz2-devel libcurl-devel zlib-devel
+sdesc: "PAired-eND Assembler for DNA sequences (licensing & readmes)"
+ldesc: "PANDASEQ is a program to align Illumina reads, optionally with PCR primers
+embedded in the sequence, and reconstruct an overlapping sequence."
+skip:
+
+homepage: https://github.com/neufeld/pandaseq
+license: GPL-3.0-or-later

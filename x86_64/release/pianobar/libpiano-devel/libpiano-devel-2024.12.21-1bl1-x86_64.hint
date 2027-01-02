@@ -1,0 +1,10 @@
+category: Audio
+requires: libcurl-devel libjson-c-devel libpiano0 pkg-config
+sdesc: "Console-based client for the personalized online radio Pandora (development)"
+ldesc: "pianobar is a free/open-source, console-based client for the
+personalized online radio Pandora. It supports playing and managing
+stations, rating songs, viewing upcoming songs and song history,
+customizing keybindings and text output, remote control via FIFO and
+eventcmd interface, and proxy support."
+external-source: pianobar
+

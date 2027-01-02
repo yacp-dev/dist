@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libexpat1 libssl3
+sdesc: "Fork of libstrophe for use in Profanity (runtime)"
+ldesc: "libmesode is a fork of libstrophe (http://strophe.im/libstrophe/) for use in
+Profanity (http://www.profanity.im/)."
+external-source: libmesode
+

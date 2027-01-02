@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libzstd-devel zlib-devel
+sdesc: "Library to access DWARF debugging information (utilities, licensing & readmes)"
+ldesc: "libdwarf is a library for reading DWARF2 and later DWARF debugging
+information, and includes dwarfdump for printing DWARF information in readable
+format."
+skip:
+
+homepage: https://github.com/davea42/libdwarf-code
+license: LGPL-2.1-only AND GPL-2.0-only AND BSD-2-Clause AND BSD-3-Clause AND NCSA

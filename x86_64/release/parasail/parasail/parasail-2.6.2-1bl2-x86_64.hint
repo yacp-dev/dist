@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libgomp1 libparasail8 libstdc++6
+sdesc: "Pairwise Sequence Alignment Library (utilities)"
+ldesc: "Pairwise Sequence Alignment Library"
+

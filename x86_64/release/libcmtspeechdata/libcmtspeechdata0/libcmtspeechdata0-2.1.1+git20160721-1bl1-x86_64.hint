@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin
+sdesc: "Modem speech data handling library (runtime)"
+ldesc: "libcmtspeechdata is the userspace side for Nokia's CMT Speech Data
+SSI protocol. The library provides an application interface for implementing
+the speech data path for cellular voice calls. It does not contain any
+functionality for setting up and managing the call signaling path."
+external-source: libcmtspeechdata
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libuuid1
+sdesc: "MXF I/O library written in C (runtime)"
+ldesc: "MXF I/O library written in C"
+external-source: libMXF
+

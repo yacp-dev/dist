@@ -1,0 +1,7 @@
+category: Libs
+requires: libqmlbind0 pkg-config
+sdesc: "C library for creating QML bindings (development)"
+ldesc: "libqmlbind is a C library for creating QML bindings for other
+languages easily through exporting objects and classes to QML."
+external-source: libqmlbind
+

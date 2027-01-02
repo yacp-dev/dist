@@ -1,0 +1,11 @@
+category: Mail
+build-depends: cygport libdb-devel libsasl2-devel libssl-devel zlib-devel
+sdesc: "Tool to synchronize IMAP4 and Maildir mailboxes"
+ldesc: "isync is a command line application which synchronizes mailboxes;
+currently Maildir and IMAP4 mailboxes are supported.  New messages, message
+deletions and flag changes can be propagated both ways.  isync is suitable for
+use in IMAP-disconnected mode."
+skip:
+
+homepage: https://sourceforge.net/projects/isync/
+license: GPL-2.0-or-later

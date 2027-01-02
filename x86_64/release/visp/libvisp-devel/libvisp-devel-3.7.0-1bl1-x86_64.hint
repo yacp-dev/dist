@@ -1,0 +1,9 @@
+category: Libs
+requires: bash libCoin-devel libdmtx-devel libflann-devel libfreenect-devel libGL-devel libGLU-devel libgsl-devel liblz4-devel libopencv-devel libpcl-devel libpng-devel libqhull-devel libusb1.0-devel libvisp3.7 libVTK9.7-devel libzbar-devel pkg-config zlib-devel
+sdesc: "Visual Servoing Platform (development)"
+ldesc: "ViSP standing for Visual Servoing Platform is a modular cross
+platform library that allows prototyping and developing applications using
+visual tracking and visual servoing technics at the heart of the researches done
+by Inria Rainbow team (previously Lagadic team)."
+external-source: visp
+

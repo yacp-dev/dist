@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin
+sdesc: "GIF colourmap steganography"
+ldesc: "GIF colourmap steganography"
+

@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport libbz2-devel zlib-devel
+sdesc: "Blat-like Fast Accurate Search Tool"
+ldesc: "BFAST facilitates the fast and accurate mapping of short reads to
+reference sequences."
+skip:
+
+homepage: https://sourceforge.net/projects/bfast/
+license: GPL-2.0-or-later

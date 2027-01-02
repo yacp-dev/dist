@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libpng-devel zlib-devel
+sdesc: "PDF library extracted from TeX's dvipdfmx (licensing & readmes)"
+ldesc: "PDF library extracted from TeX's dvipdfmx"
+skip:
+
+homepage: https://github.com/sile-typesetter/libtexpdf
+license: GPL-2.0-or-later

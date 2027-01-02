@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libdbus1_3
+sdesc: "Lightweight implementation of Desktop Notification Spec (runtime)"
+ldesc: "libtinynotify is an alternate implementation of the Desktop
+Notification Specification."
+external-source: libtinynotify
+

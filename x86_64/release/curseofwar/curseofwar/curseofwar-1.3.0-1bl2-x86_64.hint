@@ -1,0 +1,6 @@
+category: Games
+requires: cygwin libncursesw10
+sdesc: "Fast-paced action strategy game"
+ldesc: "Curse of War is a fast-paced action strategy game for Linux
+originally implemented using ncurses user interface."
+

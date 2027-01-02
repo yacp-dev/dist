@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libpcre2_8_0 libsodium26
+sdesc: "Vanity address generator for tor onion v3 (ed25519) hidden services"
+ldesc: "Vanity address generator for tor onion v3 (ed25519) hidden services"
+

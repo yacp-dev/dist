@@ -1,0 +1,7 @@
+category: Libs
+requires: libjacui-sdl1.2_0 pkg-config
+sdesc: "Just Another C++ User Interface Library (development)"
+ldesc: "jacui is intended to be a simple, lightweight, cross-platform,
+modern C++ user interface library."
+external-source: jacui
+

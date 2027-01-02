@@ -1,0 +1,6 @@
+category: Libs
+requires: libaws-c-io1.1 pkg-config libaws-c-cal-devel libs2n-devel
+sdesc: "AWS SDK for C module for IO and TLS (development)"
+ldesc: "AWS SDK for C module for IO and TLS"
+external-source: aws-c-io
+

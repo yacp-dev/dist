@@ -1,0 +1,6 @@
+category: Libs
+requires: libdrycli0 pkg-config
+sdesc: "Command-line interface (CLI) library for C++14 (development)"
+ldesc: "Command-line interface (CLI) library for C++14"
+external-source: libdrycli
+

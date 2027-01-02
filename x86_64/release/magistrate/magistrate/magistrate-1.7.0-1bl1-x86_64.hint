@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Serialization and checkpointing library for C++, with Kokkos support (licensing & readmes)"
+ldesc: "Magistrate is a C++ serialization and checkpointing library from
+the DARMA tasking ecosystem, supporting optional Kokkos and Kokkos Kernels
+integration."
+

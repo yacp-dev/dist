@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport gcc-fortran
+sdesc: "Library to read gromacs trajectory and topology files (utilities)"
+ldesc: "This library allows to read GROMACS trr and xtc files and also to
+convert from one format to another."
+skip:
+
+homepage: https://web.archive.org/web/20200226082405/https://www.gromacs.org/Developer_Zone/Programming_Guide/XTC_Library
+license: BSD-2-Clause

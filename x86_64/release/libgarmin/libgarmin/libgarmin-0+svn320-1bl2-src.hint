@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C library to parse and use Garmin image files (utilities)"
+ldesc: "C library to parse and use Garmin image files"
+skip:
+
+homepage: https://sourceforge.net/projects/libgarmin/
+license: GPL-2.0-or-later

@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library to create SCSI commands (CDBs) and parse SCSI/ATA results (licensing & readmes)"
+ldesc: "A library to create SCSI commands (CDBs) and parse the results,
+also for ATA commands and results. This library doesn't deal with actually
+submitting the CDBs or getting the results from the storage device, only with
+the commands themselves."
+skip:
+
+homepage: https://github.com/baruch/libscsicmd
+license: Apache-2.0

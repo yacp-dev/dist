@@ -1,0 +1,9 @@
+category: Math
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ implementation of the classic 3-layer perceptron in library form (runtime)"
+ldesc: "libneural is an extremely tiny library for creating a software
+3-layer backpropagation neural network. This is useful for a very wide variety
+of pattern recognition and classification problems. It is written in C++, based
+on the standard algorithm with NO fancy features like bias terms or momentum."
+external-source: libneural
+

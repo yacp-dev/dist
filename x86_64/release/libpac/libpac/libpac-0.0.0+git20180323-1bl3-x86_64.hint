@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C library for handling proxy autoconfiguration (PAC) files (licensing & readmes)"
+ldesc: "This is a C library for handling proxy autoconfiguration files. You
+can also use it to test your PAC files."
+

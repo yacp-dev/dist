@@ -1,0 +1,7 @@
+category: Libs
+requires: libiff0 pkg-config
+sdesc: "Portable, extensible parser for the Interchange File Format (IFF) (development)"
+ldesc: "libiff is a portable, extensible parser library implemented in
+ANSI C, for EA-IFF 85: Electronic Arts' Interchange File Format (IFF)."
+external-source: libiff
+

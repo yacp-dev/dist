@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libglib2.0_0
+sdesc: "Free Software skeleton tracking library (runtime)"
+ldesc: "Skeltrack is a Free and Open Source Software library for tracking
+the human skeleton joints from depth images."
+external-source: skeltrack
+

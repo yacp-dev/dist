@@ -1,0 +1,7 @@
+category: Math
+requires: libblitz0 pkg-config
+sdesc: "Multi-Dimensional Array Library for C++ (development)"
+ldesc: "Blitz++ is a C++ template class library that provides high-performance
+multidimensional array containers for scientific computing."
+external-source: blitz
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Simple parallel for and parallel tasks execution library (runtime)"
+ldesc: "libfly is a C library which strive to be simple way of doing
+parallel tasks."
+external-source: libfly
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C++14 wrapper for POSIX interfaces (licensing & readmes)"
+ldesc: "C++14 wrapper for POSIX interfaces"
+skip:
+
+homepage: https://github.com/drycpp/libposix
+license: Unlicense

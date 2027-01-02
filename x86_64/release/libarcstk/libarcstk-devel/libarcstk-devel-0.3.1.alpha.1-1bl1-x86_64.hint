@@ -1,0 +1,9 @@
+category: Libs
+requires: libarcstk0.3.1 pkg-config
+sdesc: "Toolkit to calculate and verify AccurateRip checksums and ids (development)"
+ldesc: "libarcstk is a C++17 library for computing AccurateRip checksums of
+decoded audio samples, verifying local checksums against AccurateRip reference
+values, calculating AccurateRip IDs from TOC information, and parsing
+AccurateRip database responses."
+external-source: libarcstk
+

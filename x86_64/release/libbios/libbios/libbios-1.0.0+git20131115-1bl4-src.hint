@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libgsl-devel
+sdesc: "C library of generic data structures and bioinformatics algorithms (licensing & readmes)"
+ldesc: "C library of generic data structures and bioinformatics algorithms"
+skip:
+
+homepage: https://github.com/sbonerlab/libbios
+license: GPL-3.0-or-later

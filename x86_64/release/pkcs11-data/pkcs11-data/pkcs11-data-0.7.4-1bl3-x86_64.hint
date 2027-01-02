@@ -1,0 +1,6 @@
+category: Security
+requires: cygwin libpkcs11-helper1
+sdesc: "PKCS11 data object manipulator"
+ldesc: "pkcs11-data is a tool to manipulate data objects resides on PKCS11
+enabled devices."
+

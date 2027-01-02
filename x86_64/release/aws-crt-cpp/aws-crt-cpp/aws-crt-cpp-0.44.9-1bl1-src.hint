@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libaws-c-auth-devel libaws-c-cal-devel libaws-c-common-devel libaws-c-event-stream-devel libaws-c-http-devel libaws-c-io-devel libaws-c-mqtt-devel libaws-c-s3-devel libaws-c-sdkutils-devel
+sdesc: "C++ wrapper around the aws-c-* libraries (utilities)"
+ldesc: "C++ wrapper around the aws-c-* libraries. Provides Cross-Platform
+Transport Protocols and SSL/TLS implementations for C++."
+skip:
+
+homepage: https://github.com/awslabs/aws-crt-cpp
+license: Apache-2.0

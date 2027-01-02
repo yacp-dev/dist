@@ -1,0 +1,10 @@
+category: Games
+build-depends: cygport libncurses-devel util-linux
+sdesc: "Windows XP blue screen of death simulator"
+ldesc: "bsod simulates the Windows XP blue screen of death in a terminal.
+It shows a random STOP error code, driver file name and memory addresses, and
+exits when a key is pressed."
+skip:
+
+homepage: https://github.com/folkertvanheusden/bsod
+license: LicenseRef-Public-Domain

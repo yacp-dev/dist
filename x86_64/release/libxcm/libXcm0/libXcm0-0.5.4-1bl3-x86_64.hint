@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libX11_6 libXfixes3 libXmu6
+sdesc: "Reference implementation of the X Color Management specification (runtime)"
+ldesc: "The libXcm library contains the a reference implementation of the X
+Color Management specification. The X Color Management specification allows to
+attach colour regions to X windows to communicate with colour servers."
+external-source: libxcm
+

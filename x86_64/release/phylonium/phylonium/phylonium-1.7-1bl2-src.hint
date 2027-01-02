@@ -1,0 +1,11 @@
+category: Science
+build-depends: cygport libdivsufsort64-devel
+sdesc: "Fast and Accurate Estimation of Evolutionary Distances"
+ldesc: "This is the phylonium program for estimating the evolutionary distances
+between closely related genomes. It is much faster than alignment based
+approaches for phylogeny reconstruction and usually more accurate than
+competing alignment-free methods."
+skip:
+
+homepage: https://github.com/EvolBioInf/phylonium
+license: GPL-3.0-or-later AND ISC

@@ -1,0 +1,8 @@
+category: Libs
+requires: libcurl-devel libideviceactivation1.0_2 libimobiledevice1.0-devel libplist2.0-devel libxml2-devel pkg-config
+sdesc: "Library to handle the activation process of iOS devices (development)"
+ldesc: "This project provides an interface to activate and deactivate iOS
+devices by talking to Apple's webservice alongside a command-line utility
+named ideviceactivation."
+external-source: libideviceactivation
+

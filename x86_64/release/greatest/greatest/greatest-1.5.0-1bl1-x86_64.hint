@@ -1,0 +1,5 @@
+category: Devel
+requires: pkg-config
+sdesc: "C testing library in 1 file"
+ldesc: "C testing library in 1 file"
+

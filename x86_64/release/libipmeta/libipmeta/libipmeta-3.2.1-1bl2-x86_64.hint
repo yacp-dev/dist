@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libipmeta4 libwandio6
+sdesc: "IP metadata lookup library (utilities)"
+ldesc: "IP metadata lookup library"
+

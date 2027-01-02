@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libX11-devel libXtst-devel
+sdesc: "Library for simulating key press events under X11 (licensing & readmes)"
+ldesc: "Library for simulating key press events under X11"
+skip:
+
+homepage: https://git.yoctoproject.org/libfakekey/
+license: LGPL-2.0-or-later

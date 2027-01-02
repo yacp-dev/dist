@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport libnfc-devel
+sdesc: "MiFare Classic Universal toolKit"
+ldesc: "MiFare Classic Universal toolKit"
+skip:
+
+homepage: https://github.com/nfc-tools/mfcuk
+license: GPL-2.0-or-later AND BSD-2-Clause

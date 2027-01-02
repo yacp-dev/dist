@@ -1,0 +1,8 @@
+category: Graphics
+build-depends: cygport libgif-devel libjpeg-devel libpng-devel
+sdesc: "Program for generating photomosaics"
+ldesc: "Program for generating photomosaics"
+skip:
+
+homepage: https://www.complang.tuwien.ac.at/schani/metapixel/
+license: GPL-2.0-or-later

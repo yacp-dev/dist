@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libyaml-devel
+sdesc: "Implementation of the missing half of libyaml (utilities)"
+ldesc: "Implementation of the missing half of libyaml"
+skip:
+
+homepage: https://github.com/frozencemetery/libtyranny
+license: MPL-2.0

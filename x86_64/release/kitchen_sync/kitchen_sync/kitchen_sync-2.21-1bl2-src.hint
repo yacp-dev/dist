@@ -1,0 +1,9 @@
+category: Database
+build-depends: cygport libmariadb-devel libpq-devel libpq5 libxxhash-devel libyaml-cpp-devel
+sdesc: "Fast efficiently sync database without dumping & reloading"
+ldesc: "Fast unidirectional synchronization - make or efficiently update a
+copy of a database, without slow dumping & reloading."
+skip:
+
+homepage: https://github.com/willbryant/kitchen_sync
+license: MIT

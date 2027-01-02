@@ -1,0 +1,9 @@
+category: Security
+build-depends: cygport libnfc-devel
+sdesc: "Mifare Classic Offline Cracker"
+ldesc: "MFOC is an open source implementation of offline nested attack by
+Nethemba."
+skip:
+
+homepage: https://github.com/nfc-tools/mfoc
+license: GPL-2.0-or-later AND BSD-2-Clause

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Simple parallel for and parallel tasks execution library (licensing & readmes)"
+ldesc: "libfly is a C library which strive to be simple way of doing
+parallel tasks."
+

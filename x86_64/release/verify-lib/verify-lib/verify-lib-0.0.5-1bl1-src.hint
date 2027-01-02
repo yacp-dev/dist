@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Validates shell library files before sourcing"
+ldesc: "Validates shell library files before sourcing. Compiled binary
+that breaks the bootstrap problem of verifying a shell library from shell by
+checking symlink resolution, path prefixes, ownership, permissions, and
+directory chain integrity."
+skip:
+
+homepage: https://github.com/fkzys/verify-lib
+license: AGPL-3.0-or-later

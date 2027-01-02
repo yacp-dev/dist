@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgeohash-zhicheng0
+sdesc: "Geohash C implementation (utilities)"
+ldesc: "Geohash C implementation"
+

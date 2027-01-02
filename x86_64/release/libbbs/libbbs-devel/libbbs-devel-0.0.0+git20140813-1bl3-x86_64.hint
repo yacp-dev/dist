@@ -1,0 +1,6 @@
+category: Libs
+requires: libbbs0 pkg-config
+sdesc: "telnet Bulletin Board System (BBS) helper library (development)"
+ldesc: "telnet Bulletin Board System (BBS) helper library"
+external-source: libbbs
+

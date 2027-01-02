@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C Library for video and file log (licensing & readmes)"
+ldesc: "C Library for video and file log"
+skip:
+
+homepage: https://github.com/obriante/liblogc
+license: LGPL-3.0-or-later

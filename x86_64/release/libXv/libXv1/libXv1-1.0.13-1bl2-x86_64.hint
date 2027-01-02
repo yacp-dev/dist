@@ -1,0 +1,6 @@
+category: X11
+requires: cygwin libX11_6 libXext6
+sdesc: "X.Org libXv component (runtime)"
+ldesc: "X.Org libXv component"
+external-source: libXv
+

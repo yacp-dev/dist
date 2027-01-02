@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Minimal perfect hash library (licensing & readmes)"
+ldesc: "Minimal perfect hash library"
+skip:
+
+homepage: https://github.com/jons/libphf
+license: CC-BY-3.0-US

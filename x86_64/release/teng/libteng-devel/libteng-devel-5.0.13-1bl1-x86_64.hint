@@ -1,0 +1,6 @@
+category: Libs
+requires: libteng5 pkg-config
+sdesc: "General purpose templating system (development)"
+ldesc: "General purpose templating system"
+external-source: teng
+

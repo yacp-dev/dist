@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Regular expressions library forked from Oniguruma (licensing & readmes)"
+ldesc: "Onigmo is a regular expressions library forked from Oniguruma."
+skip:
+
+homepage: https://github.com/k-takata/Onigmo
+license: BSD-2-Clause

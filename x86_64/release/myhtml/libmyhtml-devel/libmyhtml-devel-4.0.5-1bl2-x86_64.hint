@@ -1,0 +1,6 @@
+category: Libs
+requires: libmyhtml4 pkg-config
+sdesc: "Fast C/C++ HTML 5 Parser (development)"
+ldesc: "Fast C/C++ HTML 5 Parser"
+external-source: myhtml
+

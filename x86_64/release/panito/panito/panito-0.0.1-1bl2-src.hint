@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport check zlib-devel
+sdesc: "Calculate genome wide average nucleotide identity (gwANI) (utilities)"
+ldesc: "Calculate genome wide average nucleotide identity (gwANI) for a multiFASTA
+alignment"
+skip:
+
+homepage: https://github.com/sanger-pathogens/panito
+license: GPL-3.0-or-later AND MIT

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "telnet Bulletin Board System (BBS) helper library (runtime)"
+ldesc: "telnet Bulletin Board System (BBS) helper library"
+external-source: libbbs
+

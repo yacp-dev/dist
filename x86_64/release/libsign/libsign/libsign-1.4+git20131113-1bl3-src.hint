@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgmp-devel
+sdesc: "Simple library to perform common PGP operations (licensing & readmes)"
+ldesc: "A simple library to perform a subset of the operations defined by
+PGP (RFC #4880). Its primary use for yours truly is to verify signatures
+created by GPG and, at a later date, to generate them."
+skip:
+
+homepage: https://github.com/bjorn-oivind/libsign

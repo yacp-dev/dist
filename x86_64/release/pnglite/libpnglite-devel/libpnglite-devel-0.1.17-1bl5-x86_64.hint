@@ -1,0 +1,6 @@
+category: Libs
+requires: libpnglite0 pkg-config zlib-devel
+sdesc: "Lightweight PNG C library (development)"
+ldesc: "Lightweight PNG C library"
+external-source: pnglite
+

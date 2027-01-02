@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libX11_6
+sdesc: "Insomnia's Basic ToolKit (runtime)"
+ldesc: "Insomnia's Basic ToolKit"
+external-source: libibtk
+

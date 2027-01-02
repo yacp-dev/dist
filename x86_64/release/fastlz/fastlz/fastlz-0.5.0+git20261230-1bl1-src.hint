@@ -1,0 +1,11 @@
+category: Archive
+build-depends: cygport 
+sdesc: "Free, open-source, portable real-time compression library (utilities)"
+ldesc: "FastLZ is a lossless data compression library designed for
+real-time compression and decompression. It favors speed over compression
+ratio. Decompression requires no memory. Decompression algorithm is very simple,
+and thus extremely fast."
+skip:
+
+homepage: https://github.com/ariya/FastLZ
+license: MIT

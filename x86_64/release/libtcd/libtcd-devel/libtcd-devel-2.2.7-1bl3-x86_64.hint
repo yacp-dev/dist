@@ -1,0 +1,7 @@
+category: Libs
+requires: libtcd1 pkg-config
+sdesc: "Tide Constituent Database Library (development)"
+ldesc: "libtcd provides a software API for reading and writing Tide
+Constituent Database (TCD) files."
+external-source: libtcd
+

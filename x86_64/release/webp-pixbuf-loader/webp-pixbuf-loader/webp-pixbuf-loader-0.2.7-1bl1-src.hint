@@ -1,0 +1,8 @@
+category: Graphics
+build-depends: cygport libgdk_pixbuf2.0-devel libwebp-devel
+sdesc: "WebP Image format GdkPixbuf loader"
+ldesc: "WebP Image format GdkPixbuf loader"
+skip:
+
+homepage: https://github.com/aruiz/webp-pixbuf-loader
+license: LGPL-2.0-or-later

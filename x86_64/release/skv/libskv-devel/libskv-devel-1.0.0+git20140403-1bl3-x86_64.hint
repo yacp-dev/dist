@@ -1,0 +1,6 @@
+category: Libs
+requires: libskv1 pkg-config
+sdesc: "Silly Key Value store (development)"
+ldesc: "Silly Key Value store"
+external-source: skv
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Tool for verifying the correctness of assembly code (licensing & readmes)"
+ldesc: "checkasm is a tool for verifying the correctness of assembly code,
+as well as performance benchmarking."
+

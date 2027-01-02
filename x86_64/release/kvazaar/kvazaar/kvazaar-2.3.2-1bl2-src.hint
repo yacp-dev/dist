@@ -1,0 +1,8 @@
+category: Video
+build-depends: cygport 
+sdesc: "Open-source HEVC encoder (utilities)"
+ldesc: "Open-source HEVC encoder"
+skip:
+
+homepage: https://github.com/ultravideo/kvazaar
+license: BSD-3-Clause

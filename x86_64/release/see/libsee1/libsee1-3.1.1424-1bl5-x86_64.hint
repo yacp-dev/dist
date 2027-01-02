@@ -1,0 +1,6 @@
+category: Interpreters
+requires: cygwin libgc1 libpcre1
+sdesc: "Simple ECMAScript Engine (runtime)"
+ldesc: "A full JavaScript interpreter and runtime library in C."
+external-source: see
+

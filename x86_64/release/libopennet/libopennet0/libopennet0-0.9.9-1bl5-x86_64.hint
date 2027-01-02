@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Libopennet allows you to open_net() files the same way you open() them now (runtime)"
+ldesc: "Libopennet allows you to open_net() files the same way you open() them now"
+external-source: libopennet
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libtexpdf0 pkg-config
+sdesc: "PDF library extracted from TeX's dvipdfmx (development)"
+ldesc: "PDF library extracted from TeX's dvipdfmx"
+external-source: libtexpdf
+

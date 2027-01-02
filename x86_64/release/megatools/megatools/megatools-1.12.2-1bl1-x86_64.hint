@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libcurl4 libglib2.0_0 libssl3
+sdesc: "Command line client application for Mega"
+ldesc: "Megatools is a collection of programs for accessing Mega service
+from a command line of your desktop or server."
+

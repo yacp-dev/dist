@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple metrics library for C++ programs (licensing & readmes)"
+ldesc: "Simple metrics library for C++ programs"
+skip:
+
+homepage: https://github.com/stellar/medida
+license: Apache-2.0 AND MIT

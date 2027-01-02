@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libwbxml2_1
+sdesc: "WBXML parsing and encoding library (licensing & readmes)"
+ldesc: "The WBXML Library (libwbxml) contains a library and its associated
+tools to parse, encode and handle WBXML documents. The WBXML format is a binary
+representation of XML, defined by the Wap Forum, and used to reduce bandwidth
+in mobile communications."
+

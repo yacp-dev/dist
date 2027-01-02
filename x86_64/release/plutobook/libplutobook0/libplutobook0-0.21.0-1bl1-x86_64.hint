@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libcairo2 libcurl4 libexpat1 libfontconfig1 libfreetype6 libgcc1 libharfbuzz0 libicu76 libstdc++6 libturbojpeg0 libwebp7
+sdesc: "Paged HTML rendering library (runtime)"
+ldesc: "PlutoBook is a robust HTML rendering library tailored for paged
+media. It takes HTML or XML as input, applies CSS stylesheets, and lays out
+elements across one or more pages, which can then be rendered as Bitmap images
+or PDF documents."
+external-source: plutobook
+

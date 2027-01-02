@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Raw preprocessing and demosaic library (licensing & readmes)"
+ldesc: "This is a project that aims to make some of RawTherapee's highly
+optimized raw processing routines readily available for other FOSS photo
+editing software."
+skip:
+
+homepage: https://github.com/CarVac/librtprocess
+license: GPL-3.0-or-later AND BSL-1.0 AND BSD-3-Clause

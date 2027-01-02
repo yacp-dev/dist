@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcairo-devel
+sdesc: "Force-directed graph layout with Fruchterman-Reingold (licensing & readmes)"
+ldesc: "Force-directed graph layout with Fruchterman-Reingold"
+skip:
+
+homepage: https://github.com/olvb/nodesoup
+license: Unlicense

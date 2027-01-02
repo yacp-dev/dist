@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Very low footprint DOM-style JSON parser (licensing & readmes)"
+ldesc: "Very low footprint DOM-style JSON parser written in portable C89
+(sometimes referred to as ANSI C)."
+skip:
+
+homepage: https://github.com/json-parser/json-parser
+license: BSD-2-Clause

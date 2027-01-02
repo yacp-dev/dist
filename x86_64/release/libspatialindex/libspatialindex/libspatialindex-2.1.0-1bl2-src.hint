@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C++ implementation of R*-tree, an MVR-tree and a TPR-tree with C API (licensing & readmes)"
+ldesc: "C++ implementation of R*-tree, an MVR-tree and a TPR-tree with C API"
+skip:
+
+homepage: https://github.com/libspatialindex/libspatialindex
+license: MIT

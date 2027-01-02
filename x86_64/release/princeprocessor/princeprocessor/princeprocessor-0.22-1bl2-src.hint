@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport 
+sdesc: "Standalone password candidate generator using the PRINCE algorithm"
+ldesc: "Standalone password candidate generator using the PRINCE algorithm"
+skip:
+
+homepage: https://github.com/hashcat/princeprocessor
+license: MIT

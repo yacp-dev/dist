@@ -1,0 +1,6 @@
+category: Libs
+requires: libpabc0 pkg-config
+sdesc: "C implementation of BBS+ blind signatures using BLS12-381 (development)"
+ldesc: "C implementation of BBS+ blind signatures using BLS12-381"
+external-source: libpabc
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libsimplepgp0 pkg-config zlib-devel
+sdesc: "C library for loading PGP keys and decrypting PGP messages (development)"
+ldesc: "libsimplepgp is a library for loading PGP keys and decrypting PGP
+messages."
+external-source: libsimplepgp
+

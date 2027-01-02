@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ library for collecting user-defined runtime statistics (runtime)"
+ldesc: "Handystats is C++ library for collecting user-defined in-process runtime
+statistics with low overhead."
+external-source: handystats
+

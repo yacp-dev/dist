@@ -1,0 +1,8 @@
+category: Video
+build-depends: cygport libboost-devel libgtest-devel
+sdesc: "Reference encoder and decoder for SMPTE ST 2042-1 VC-2 Video Compression"
+ldesc: "Reference encoder and decoder for SMPTE ST 2042-1 VC-2 Video Compression"
+skip:
+
+homepage: https://github.com/bbc/vc2-reference
+license: Apache-2.0 AND BSL-1.0 AND MIT

@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport 
+sdesc: "Offline Windows NT Password & Registry Editor"
+ldesc: "Offline Windows NT Password & Registry Editor"
+skip:
+
+homepage: https://pogostick.net/~pnh/ntpasswd/
+license: GPL-2.0-or-later AND LGPL-2.1-only

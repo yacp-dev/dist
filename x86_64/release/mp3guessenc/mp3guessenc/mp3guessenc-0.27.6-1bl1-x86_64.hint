@@ -1,0 +1,6 @@
+category: Audio
+requires: cygwin
+sdesc: "Analyze mpeg audio files and detect the encoder used (when layer III)"
+ldesc: "Small utility for analyzing audio mpeg files and detecting the
+encoder used (when layer III)"
+

@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport 
+sdesc: "Analyzes binary streams and calculates statistical information"
+ldesc: "Analyzes binary streams and calculates statistical information"
+skip:
+
+homepage: https://web.archive.org/web/20130507102710/http://www.roqe.org/stan/
+license: BSD-4-Clause

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Driver for controlling robotic arms by Kinova (licensing & readmes)"
+ldesc: "This driver allows to navigate robotic arms by Kinova. It supports
+different modes for arm navigation and finger control."
+

@@ -1,0 +1,7 @@
+category: Games
+requires: cygwin
+sdesc: "Generates ASCII tractors"
+ldesc: "This program generates ASCII tractors using the universal tractor
+coefficient (TC). The intended audience is practical ASCII tractor theorists and
+lay people interested in abstract tractor theory."
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran libzmq-devel
+sdesc: "Fortran binding for ZeroMQ (licensing & readmes)"
+ldesc: "Fortran binding for ZeroMQ"
+skip:
+
+homepage: https://github.com/zeromq/f77_zmq
+license: LGPL-2.1-or-later

@@ -1,0 +1,10 @@
+category: Text
+build-depends: cygport utf8cpp-devel libicu-devel liblttoolbox-devel python3
+sdesc: "Module for reordering separable/discontiguous multiwords"
+ldesc: "Lttoolbox provides a module for reordering separable/discontiguous
+multiwords and processing them in the pipeline. Multiwords are manually written
+in an additional xml-format dictionary."
+skip:
+
+homepage: https://github.com/apertium/apertium-separable
+license: GPL-3.0-or-later

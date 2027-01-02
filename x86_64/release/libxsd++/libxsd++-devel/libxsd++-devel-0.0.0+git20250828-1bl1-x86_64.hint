@@ -1,0 +1,6 @@
+category: Libs
+requires: libxsd++0 pkg-config
+sdesc: "XML Schema Datatypes (XSD) library for C++14 (development)"
+ldesc: "libxsd++ is an XML Schema Datatypes (XSD) library for C++14."
+external-source: libxsd++
+

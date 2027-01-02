@@ -1,0 +1,9 @@
+category: Devel
+build-depends: cygport 
+sdesc: "Assembler for the Atmel AVR microcontroller family"
+ldesc: "AVRA is an assembler for Atmel AVR microcontrollers, and it is
+almost compatible with Atmel's own assembler, AVRASM32. AVRA is written in C99."
+skip:
+
+homepage: https://github.com/Ro5bert/avra
+license: GPL-2.0-or-later

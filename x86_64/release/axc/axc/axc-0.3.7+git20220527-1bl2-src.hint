@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcmocka-devel libgcrypt-devel libglib2.0-devel libsignal-protocol-c-devel libsqlite3-devel
+sdesc: "Client lib for libsignal-protocol-c (licensing & readmes)"
+ldesc: "Client lib for libsignal-protocol-c"
+skip:
+
+homepage: https://github.com/gkdr/axc
+license: GPL-3.0-only

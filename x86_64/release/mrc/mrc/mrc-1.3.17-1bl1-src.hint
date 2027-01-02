@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport libCatch2-devel libmcfp-devel
+sdesc: "Resource compiler to include data files in executables"
+ldesc: "mrc is a resource compiler that bundles data files into an
+executable. Using the header file it writes, a C++ program can access these
+resources at run time."
+skip:
+
+homepage: https://codeberg.org/mlhekkelman/mrc
+license: BSD-2-Clause

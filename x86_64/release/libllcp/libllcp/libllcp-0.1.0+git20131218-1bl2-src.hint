@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport cutter libcutter-devel libnfc-devel
+sdesc: "LLCP layer for libnfc (licensing & readmes)"
+ldesc: "Libllcp is an implementation of NFC Logical Link Control Protocol (LLCP) for
+libnfc."
+skip:
+
+homepage: https://github.com/nfc-tools/libllcp
+license: LGPL-3.0-or-later

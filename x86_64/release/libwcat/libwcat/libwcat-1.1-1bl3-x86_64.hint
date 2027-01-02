@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Library for the watchcat software watchdog (licensing & readmes)"
+ldesc: "libwcat is an API to watchcatd, a software watchdog that uses an
+approach not as drastic as the usual watchdog solutions. It tries to kill the
+locked process only."
+

@@ -1,0 +1,7 @@
+category: Science
+requires: libxdrfile4 pkg-config
+sdesc: "Library to read gromacs trajectory and topology files (development)"
+ldesc: "This library allows to read GROMACS trr and xtc files and also to
+convert from one format to another."
+external-source: xdrfile
+

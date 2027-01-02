@@ -1,0 +1,6 @@
+category: Libs
+requires: libcairo-devel libccss-cairo1_6 libccss1-devel libcroco0.6-devel libglib2.0-devel librsvg2-devel libsoup2.4-devel pkg-config
+sdesc: "CSS library with optional cairo and gtk support (development / cairo)"
+ldesc: "CSS library with optional cairo and gtk support"
+external-source: ccss
+

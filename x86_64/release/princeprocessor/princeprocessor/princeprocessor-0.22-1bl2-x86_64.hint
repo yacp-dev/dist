@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin libgcc1
+sdesc: "Standalone password candidate generator using the PRINCE algorithm"
+ldesc: "Standalone password candidate generator using the PRINCE algorithm"
+

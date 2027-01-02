@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport python3-devel python312-imaging python312-setuptools
+sdesc: "Small library containing various image processing algorithms (licensing & readmes)"
+ldesc: "Really simple C Library containing various image processing
+algorithms. It includes Python 3 bindings designed to operate on Pillow images
+(PIL.Image)."
+skip:
+
+homepage: https://gitlab.gnome.org/World/OpenPaperwork/libpillowfight
+license: GPL-2.0-or-later

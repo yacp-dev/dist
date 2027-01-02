@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Wrapper library for the BSD sockets API with a nicer C99 interface (licensing & readmes)"
+ldesc: "Wrapper library for the BSD sockets API with a nicer C99 interface"
+skip:
+
+homepage: https://github.com/silentbicycle/socket99
+license: ISC

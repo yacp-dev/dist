@@ -1,0 +1,6 @@
+category: Libs
+requires: libschrift0 pkg-config
+sdesc: "Lightweight TrueType font rendering library (development)"
+ldesc: "libschrift is a lightweight TrueType font rendering library."
+external-source: libschrift
+

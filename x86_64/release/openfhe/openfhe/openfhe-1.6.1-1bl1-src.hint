@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libntl-devel libtcmalloc-devel
+sdesc: "Open-Source Fully Homomorphic Encryption Library (licensing & readmes)"
+ldesc: "Fully Homomorphic Encryption (FHE) is a powerful cryptographic
+primitive that enables performing computations over encrypted data without
+having access to the secret key. OpenFHE is an open-source FHE library that
+includes efficient implementations of all common FHE schemes."
+skip:
+
+homepage: https://github.com/openfheorg/openfhe-development
+license: BSD-2-Clause AND BSD-3-Clause AND MIT AND (BSL-1.0 OR MIT) AND Zlib AND (CC0-1.0 OR OpenSSL OR Apache-2.0)

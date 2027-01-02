@@ -1,0 +1,6 @@
+category: Libs
+requires: libsais-lite-lcp0 pkg-config
+sdesc: "Induced Suffix Array with LCP construction (development)"
+ldesc: "Induced Suffix Array with LCP construction"
+external-source: sais-lite-lcp
+

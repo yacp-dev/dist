@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport 
+sdesc: "ISO 3166 country code finder"
+ldesc: "It's a simple command line utility to lookup country names
+by its two letter ISO 3166 country code. You can use it to find out to which
+country a domain name belongs to."
+skip:
+
+homepage: https://sourceforge.net/projects/countrycodes/
+license: GPL-2.0-or-later

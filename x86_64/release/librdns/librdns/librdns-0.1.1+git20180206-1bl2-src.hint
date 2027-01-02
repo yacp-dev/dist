@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libev-devel libevent-devel libottery-devel libsodium-devel libtweetnacl-devel
+sdesc: "Asynchronous DNS resolver (licensing & readmes)"
+ldesc: "Asynchronous pluggable DNS resolver with many features."
+skip:
+
+homepage: https://github.com/vstakhov/librdns
+license: BSD-2-Clause AND BSD-3-Clause

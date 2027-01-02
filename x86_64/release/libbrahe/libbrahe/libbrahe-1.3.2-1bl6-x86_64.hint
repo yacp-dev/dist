@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libbrahe1.3_3
+sdesc: "Heterogeneous C library of numeric functions (utilities)"
+ldesc: "Brahe is where I put all sorts of useful mathematic functions that
+don't seem to fit anywhere else."
+

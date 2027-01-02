@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ Web Framework used by rudeserver (runtime)"
+ldesc: "C++ Web Framework used by rudeserver"
+external-source: rudewebplatform
+

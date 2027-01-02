@@ -1,0 +1,6 @@
+category: Libs
+requires: libmget0.1_0 pkg-config
+sdesc: "Multithreaded metalink/file/website downloader (like Wget) and C library (development)"
+ldesc: "This is a multithreaded Wget-like tool and library written in C."
+external-source: mget
+

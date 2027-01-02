@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgdsl1
+sdesc: "Configuration File Library (runtime)"
+ldesc: "The Configuration File Library (CFL) is a collection of routines
+for manipulating configuration files. It is a portable library fully written
+from scratch in pure ANSI C. It is designed to offer for C programmers common
+routines for manipulating configuration text files."
+external-source: cfl
+

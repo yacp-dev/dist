@@ -1,0 +1,7 @@
+category: Libs
+requires: libspdlog-devel libspectator_cpp1 pkg-config
+sdesc: "Basic Spectator library for instrumenting C++ applications (development)"
+ldesc: "Simple library for instructing code to record dimensional
+time series."
+external-source: spectator-cpp
+

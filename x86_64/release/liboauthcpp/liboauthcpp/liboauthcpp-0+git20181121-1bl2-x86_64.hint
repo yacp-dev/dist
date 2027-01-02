@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin libgcc1 liboauthcpp0 libstdc++6
+sdesc: "Pure C++ OAuth library (utilities)"
+ldesc: "liboauthcpp is a pure C++ library for performing OAuth requests.
+It doesn't contain any networking code -- you provide for performing HTTP
+requests yourself, however you like -- instead focusing on performing
+OAuth-specific functionality and providing a nice interface for it. If you
+already have infrastructure for making HTTP requests and are looking to add
+OAuth support, liboauthcpp is for you."
+

@@ -1,0 +1,7 @@
+category: Math
+requires: cygwin
+sdesc: "Mersenne Twister Library (runtime)"
+ldesc: "This library provides a public domain C library that implements the Mersenne
+Twister pseudo random number generator."
+external-source: libmtwist
+

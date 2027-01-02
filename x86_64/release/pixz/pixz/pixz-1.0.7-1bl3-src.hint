@@ -1,0 +1,8 @@
+category: Archive
+build-depends: cygport asciidoc docbook-xml45 libarchive-devel liblzma-devel
+sdesc: "Parallel, indexed xz compressor"
+ldesc: "Pixz (pronounced 'pixie') is a parallel, indexing version of XZ"
+skip:
+
+homepage: https://github.com/vasi/pixz
+license: BSD-2-Clause

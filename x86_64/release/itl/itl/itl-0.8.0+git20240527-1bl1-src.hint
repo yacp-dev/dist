@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Islamic Tools and Libraries (licensing & readmes)"
+ldesc: "The Islamic Tools and Libraries (ITL) project provides a fully
+featured library for performing common Islamic calculations."
+skip:
+
+homepage: https://github.com/arabeyes-org/ITL
+license: LGPL-2.1-or-later

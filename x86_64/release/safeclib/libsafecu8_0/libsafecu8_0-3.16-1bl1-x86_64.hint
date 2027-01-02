@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libsafec3
+sdesc: "Safe C Library (runtime / UTF-8)"
+ldesc: "Safec libc extension with all C11 Annex K functions"
+external-source: safeclib
+

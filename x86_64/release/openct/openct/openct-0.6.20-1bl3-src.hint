@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport doxygen libpcsclite-devel libusb-devel
+sdesc: "Drivers for several smart card readers (utilities)"
+ldesc: "Drivers for several smart card readers"
+skip:
+
+homepage: https://github.com/OpenSC/openct
+license: LGPL-2.1-or-later

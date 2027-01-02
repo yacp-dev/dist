@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport eigen3 libCatch2-devel libmatio-devel visit_struct
+sdesc: "C++ wrapper of the matio library (licensing & readmes)"
+ldesc: "matio-cpp is a C++ wrapper for the matio library, automatically dealing with
+memory allocation and deallocation. It can be used for reading and writing
+binary MATLAB .mat files from C++, without the need to access or rely on
+MATLAB's own shared libraries."
+skip:
+
+homepage: https://github.com/gbionics/matio-cpp
+license: BSD-2-Clause AND MIT

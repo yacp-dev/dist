@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport bash-completion-devel libmhash-devel
+sdesc: "Generate or check digests or MACs of files"
+ldesc: "Generate or check digests or MACs of files"
+skip:
+
+homepage: http://mcrypt.hellug.gr/shash/
+license: GPL-2.0-or-later

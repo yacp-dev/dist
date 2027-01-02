@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Public domain cross-platform semantic versioning in c99 (runtime)"
+ldesc: "Public domain cross-platform semantic versioning in c99"
+external-source: sv
+

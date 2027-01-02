@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C library for creating QML bindings (licensing & readmes)"
+ldesc: "libqmlbind is a C library for creating QML bindings for other
+languages easily through exporting objects and classes to QML."
+

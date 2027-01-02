@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libnfc-devel
+sdesc: "Near Field Communication (NFC) tools under POSIX systems"
+ldesc: "lsnfc is a simple command that lists tags which are in your
+NFC device field."
+skip:
+
+homepage: https://github.com/nfc-tools/nfcutils
+license: GPL-3.0-or-later

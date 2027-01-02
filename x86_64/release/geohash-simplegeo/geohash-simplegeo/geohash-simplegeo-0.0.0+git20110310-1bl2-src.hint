@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Pure C implementation of the Geohash algorithm (licensing & readmes)"
+ldesc: "Pure C implementation of the Geohash algorithm"
+skip:
+
+homepage: https://github.com/simplegeo/libgeohash
+license: BSD-3-Clause

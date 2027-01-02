@@ -1,0 +1,12 @@
+category: Games
+build-depends: cygport libncurses-devel libpng-devel libSDL-devel libX11-devel libXext-devel libXv-devel zlib-devel
+sdesc: "Unix based emulator of the Atari 8-bit computers"
+ldesc: "The Atari++ Emulator is a Unix based emulator of the Atari 8-bit
+computers, namely the Atari 400 and 800, the Atari 400XL, 800XL and 130XE, and
+the Atari 5200 game console. The emulator is auto-configurable and will compile
+on a variety of systems. Atari++ 1.30 and up contain a built-in ROM emulation
+that tries to mimic the AtariXL operating system closely."
+skip:
+
+homepage: http://www.xl-project.com/
+license: TPL-1.0

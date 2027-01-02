@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin lib8svx0
+sdesc: "Parser library for 8SVX: 8-bit digitally sampled audio voices (utilities)"
+ldesc: "lib8svx is a portable parser library built on top of libiff,
+for 8SVX files containing digitally sampled audio voices consisting of 8-bit
+samples. The 8SVX file format is frequently used on the Commodore Amiga."
+

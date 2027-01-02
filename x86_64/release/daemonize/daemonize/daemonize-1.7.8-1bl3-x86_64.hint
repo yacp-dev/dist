@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin
+sdesc: "Command line utility to run a program as a Unix daemon"
+ldesc: "Command line utility to run a program as a Unix daemon"
+

@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libtbb-devel
+sdesc: "In-place Parallel Super Scalar Samplesort (IPS⁴o)"
+ldesc: "This is the implementation of the algorithm IPS⁴o presented in the
+paper Engineering In-place (Shared-memory) Sorting Algorithms, which contains an
+in-depth description of its inner workings, as well as an extensive experimental
+performance evaluation."
+skip:
+
+homepage: https://github.com/ips4o/ips4o
+license: BSD-2-Clause

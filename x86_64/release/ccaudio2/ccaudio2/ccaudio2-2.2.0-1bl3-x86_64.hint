@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libccaudio2_2 libgcc1 libstdc++6 libucommon8
+sdesc: "C++ class framework for manipulating audio data (utilities)"
+ldesc: "GNU ccAudio2 is a stand-alone portable C++ class framework for
+manipulating audio data. It has existed for some time as GNU GPL licensed
+package and has most recently been designated a GNU package. It is commonly
+used in GNU Bayonne."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libnmea1 pkg-config
+sdesc: "Nmea 0183 stream tools (development)"
+ldesc: "Nmea 0183 stream tools"
+external-source: libnmea
+

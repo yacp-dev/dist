@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libbctoolbox1 libgcc1 liboqs9 libstdc++6
+sdesc: "Extension to the bctoolbox lib providing Post Quantum Cryptography (runtime)"
+ldesc: "Extension to the bctoolbox lib providing Post Quantum Cryptography"
+external-source: postquantumcryptoengine
+

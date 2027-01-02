@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "RedBlack Balanced Tree Searching and Sorting Library (runtime)"
+ldesc: "RedBlack Balanced Tree Searching and Sorting Library"
+external-source: libredblack
+

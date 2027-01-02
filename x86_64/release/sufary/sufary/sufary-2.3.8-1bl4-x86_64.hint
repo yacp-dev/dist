@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libsufary0 perl_base
+sdesc: "Suffix Array Library (utilities)"
+ldesc: "Suffix Array Library"
+

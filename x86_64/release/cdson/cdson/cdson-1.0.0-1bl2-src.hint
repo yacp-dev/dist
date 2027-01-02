@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C library for the DSON data serialization format, for humans (licensing & readmes)"
+ldesc: "A pure C parsing and serialization library for the DSON data
+serialization format, for humans. cdson is believed to have complete spec
+coverage, though as with any project, there may still be bugs."
+skip:
+
+homepage: https://github.com/frozencemetery/cdson
+license: MPL-2.0

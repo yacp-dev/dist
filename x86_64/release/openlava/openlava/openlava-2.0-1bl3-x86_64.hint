@@ -1,0 +1,5 @@
+category: Utils
+requires: bash cygwin libncursesw10 libopenlava0 libtirpc3 tcl
+sdesc: "Distributed resource management (utilities)"
+ldesc: "Distributed resource management"
+

@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1 libstdc++6 libvisa0
+sdesc: "Commandline interface for Virtual Instrument Software Architecture"
+ldesc: "Commandline interface for Virtual Instrument Software Architecture"
+

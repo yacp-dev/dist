@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Theo everywhere (runtime)"
+ldesc: "Theo everywhere"
+external-source: libtheo
+

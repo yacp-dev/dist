@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libpopt0 libX11_6
+sdesc: "X application which can simulate crystal growth of 2-dimensional hard spheres"
+ldesc: "X application which can simulate crystal growth of 2-dimensional hard spheres"
+

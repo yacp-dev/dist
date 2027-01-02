@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Simple utility that logs different sources to syslog"
+ldesc: "Simple utility that logs different sources to syslog"
+skip:
+
+homepage: https://github.com/nbrownus/mlogger
+license: BSD-4-Clause

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport check
+sdesc: "telnet Bulletin Board System (BBS) helper library (licensing & readmes)"
+ldesc: "telnet Bulletin Board System (BBS) helper library"
+skip:
+
+homepage: https://github.com/pcman-bbs/libbbs
+license: LGPL-2.1-or-later

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Safe C Library (licensing & readmes)"
+ldesc: "Safec libc extension with all C11 Annex K functions"
+skip:
+
+homepage: https://github.com/rurban/safeclib
+license: MIT AND ISC AND Zlib

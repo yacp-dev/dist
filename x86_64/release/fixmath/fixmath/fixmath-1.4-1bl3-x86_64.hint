@@ -1,0 +1,7 @@
+category: Math
+requires: 
+sdesc: "Library of fixed-point math operations and functions (licensing & readmes)"
+ldesc: "Fixmath is a library of fixed-point math operations and functions.
+It is designed to be portable, flexible and fast on platforms without
+floating-point support."
+

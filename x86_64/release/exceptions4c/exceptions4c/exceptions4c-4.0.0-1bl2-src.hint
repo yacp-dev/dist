@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Exception handling framework for C (licensing & readmes)"
+ldesc: "Bring the power of exceptions to your C applications with this tiny, portable
+library."
+skip:
+
+homepage: https://github.com/guillermocalvo/exceptions4c
+license: Apache-2.0

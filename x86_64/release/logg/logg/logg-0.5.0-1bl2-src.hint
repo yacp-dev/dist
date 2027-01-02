@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Easy and fast C++11 logging library (licensing & readmes)"
+ldesc: "logg is an easy and fast logging library for C++11. It logs to
+standard output with optional colors and can save the log to a file."
+skip:
+
+homepage: https://github.com/miway127/logg
+license: LGPL-3.0-or-later

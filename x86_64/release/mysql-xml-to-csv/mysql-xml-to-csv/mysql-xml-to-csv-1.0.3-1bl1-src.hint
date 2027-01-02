@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libexpat-devel
+sdesc: "Convert MySQL XML output to CSV"
+ldesc: "mysql-xml-to-csv converts MySQL XML query results (i.e., produced
+using the mysql(1) command when given the --xml flag) into a CSV file."
+skip:
+
+homepage: https://github.com/archiecobbs/mysql-xml-to-csv
+license: Apache-2.0

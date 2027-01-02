@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ key/value database library (runtime)"
+ldesc: "C++ key/value database library"
+external-source: pgdb2
+

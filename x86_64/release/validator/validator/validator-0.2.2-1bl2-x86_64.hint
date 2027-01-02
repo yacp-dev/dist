@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libglib2.0_0 libssl3
+sdesc: "Tool to install and validate signed files"
+ldesc: "Tool to install and validate signed files"
+

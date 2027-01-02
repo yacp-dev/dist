@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libcsv-devel libjsmn-devel libparsebgp-devel librdkafka-devel libsqlite3-devel libwandio-devel
+sdesc: "Open-source software framework for live and historical BGP data analysis (utilities)"
+ldesc: "An open-source software framework for live and historical BGP data
+analysis, supporting scientific research, operational monitoring, and
+post-event analysis."
+skip:
+
+homepage: https://bgpstream.caida.org/
+license: BSD-2-Clause AND BSD-4-Clause AND MIT

@@ -1,0 +1,11 @@
+category: Security
+build-depends: cygport libssl-devel
+sdesc: "Password storage library for C programmers (utilities)"
+ldesc: "libpwstor is a library implementing a password storage format for C
+programmers. This format provides a reasonable level of security by utilizing
+SHA-256 in addition to a random salt to mitigate dictionary and rainbow table
+attacks."
+skip:
+
+homepage: https://sourceforge.net/projects/kageki/
+license: BSD-2-Clause

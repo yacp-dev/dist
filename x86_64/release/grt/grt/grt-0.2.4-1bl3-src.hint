@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libgtest-devel
+sdesc: "Gesture Recognition Toolkit for real-time machine learning (utilities)"
+ldesc: "The Gesture Recognition Toolkit (GRT) is a cross-platform,
+open-source, C++ machine learning library designed for real-time gesture
+recognition."
+skip:
+
+homepage: https://github.com/nickgillian/grt
+license: MIT AND BSD-3-Clause

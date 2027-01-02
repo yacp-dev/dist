@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libiksemel4
+sdesc: "Fast and portable XML parser and Jabber protocol library (utilities)"
+ldesc: "An XML parser library designed for Jabber applications. It provides
+SAX and DOM APIs and is coded in ANSI C, thus highly portable."
+

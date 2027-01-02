@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libGL-devel libglib2.0-devel libGLU-devel libX11-devel libXcomposite-devel libXdamage-devel libXext-devel libXfixes-devel libXtst-devel
+sdesc: "Composite management library (licensing & readmes)"
+ldesc: "Composite management library"
+skip:
+
+homepage: https://gitlab.gnome.org/Archive/libcm
+license: GPL-2.0-or-later

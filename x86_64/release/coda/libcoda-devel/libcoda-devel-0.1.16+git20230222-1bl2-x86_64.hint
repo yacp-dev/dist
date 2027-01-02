@@ -1,0 +1,6 @@
+category: Libs
+requires: libcoda1 libexpat-devel pkg-config
+sdesc: "Aux library used in bachan projects (development)"
+ldesc: "Aux library used in bachan projects"
+external-source: coda
+

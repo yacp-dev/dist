@@ -1,0 +1,5 @@
+category: Games
+requires: cygwin libargp libncursesw10
+sdesc: "Snake game in c with no dependencies"
+ldesc: "Snake game in c with no dependencies"
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libbtllib1 libgcc1 libgomp1 libsdsl3 libstdc++6 python312 python312-setuptools
+sdesc: "Bioinformatics Technology Lab common code library (python312 bindings)"
+ldesc: "Bioinformatics Technology Lab common code library"
+external-source: btllib
+

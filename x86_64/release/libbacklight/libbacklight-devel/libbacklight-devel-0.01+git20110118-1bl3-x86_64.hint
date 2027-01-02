@@ -1,0 +1,7 @@
+category: Libs
+requires: libbacklight0 pkg-config
+sdesc: "Backlight Library (development)"
+ldesc: "libbacklight provides an abstraction layer that allows
+applications to identify the appropriate Linux backlight device for their use."
+external-source: libbacklight
+

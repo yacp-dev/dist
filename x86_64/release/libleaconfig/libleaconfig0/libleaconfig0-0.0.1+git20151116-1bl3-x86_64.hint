@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Library that provides basic configuration capabilities (runtime)"
+ldesc: "Library that provides basic configuration capabilities"
+external-source: libleaconfig
+

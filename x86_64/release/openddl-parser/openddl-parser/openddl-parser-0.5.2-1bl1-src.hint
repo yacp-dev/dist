@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple and fast OpenDDL Parser (utilities)"
+ldesc: "The OpenDDL-Parser is a small and easy to use library for
+OpenDDL-file-format-parsing. OpenDDL is the shortcut for Open Data Description
+Language, a data-declaration language introduced by Eric Lengyel."
+skip:
+
+homepage: https://github.com/kimkulling/openddl-parser
+license: MIT

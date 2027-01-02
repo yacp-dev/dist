@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libglib2.0-devel
+sdesc: "Library for queueing and sending datapoints to Vaultaire (licensing & readmes)"
+ldesc: "libmarquise is a small C library for writing data frames to
+vaultaire. It writes frames to a spool file which is then read by the
+Marquise daemon."
+skip:
+
+homepage: https://github.com/WhereSoftwareGoesToDie/libmarquise
+license: BSD-3-Clause

@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Realtime call tree for C++ (runtime)"
+ldesc: "React is a library for measuring time consumption of different
+parts of your program. You can think of it as a real-time callgrind with no
+overhead and user-defined call branches."
+external-source: react
+

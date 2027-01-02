@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libibverbs-devel
+sdesc: "Chelsio T3 iWARP HCA Userspace Driver"
+ldesc: "Chelsio T3 iWARP HCA Userspace Driver"
+skip:
+
+homepage: https://www.openfabrics.org/
+license: BSD-2-Clause OR GPL-2.0-only

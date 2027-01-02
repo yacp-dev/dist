@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "OpenGL truetype font renderer (licensing & readmes)"
+ldesc: "GLText is a font rendering library for OpenGL applications usable
+from C++ applications. It uses FreeType to read and render high quality
+TrueType fonts with a minimal footprint."
+

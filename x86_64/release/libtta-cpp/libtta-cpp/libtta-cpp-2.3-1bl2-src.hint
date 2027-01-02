@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Lossless True Audio codec C++ library (licensing & readmes)"
+ldesc: "Lossless True Audio codec C++ library"
+skip:
+
+homepage: https://sourceforge.net/projects/tta/
+license: LGPL-3.0-or-later

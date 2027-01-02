@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libfontconfig1 libfreetype6 libharfbuzz0 libpixman1_0 libutf8proc
+sdesc: "Simple library for font loading and glyph rasterization (runtime)"
+ldesc: "fcft is a small font loading and glyph rasterization library built on-top of
+FontConfig, FreeType2 and pixman."
+external-source: fcft
+

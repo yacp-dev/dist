@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libGBTO3 libgfortran5
+sdesc: "High-performance library for evaluation of molecular integrals (utilities)"
+ldesc: "High-performance library for evaluation of molecular integrals"
+

@@ -1,0 +1,6 @@
+category: X11
+requires: libX11-devel libXext-devel libXv1 pkg-config videoproto xorgproto
+sdesc: "X.Org libXv component (development)"
+ldesc: "X.Org libXv component"
+external-source: libXv
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "A generic and efficient polygon mesh data structure (licensing & readmes)"
+ldesc: "OpenMesh is a generic and efficient data structure for representing
+and manipulating polygonal meshes."
+

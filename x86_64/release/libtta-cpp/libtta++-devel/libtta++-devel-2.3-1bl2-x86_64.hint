@@ -1,0 +1,6 @@
+category: Libs
+requires: libtta++0 pkg-config
+sdesc: "Lossless True Audio codec C++ library (development)"
+ldesc: "Lossless True Audio codec C++ library"
+external-source: libtta-cpp
+

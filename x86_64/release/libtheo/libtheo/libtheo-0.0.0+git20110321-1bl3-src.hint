@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Theo everywhere (licensing & readmes)"
+ldesc: "Theo everywhere"
+skip:
+
+homepage: https://github.com/iratqq/libtheo
+license: BSD-3-Clause AND ISC

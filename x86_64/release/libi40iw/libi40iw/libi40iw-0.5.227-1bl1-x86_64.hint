@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libibverbs1
+sdesc: "Intel Ethernet Connection X722 RDMA Userspace Library"
+ldesc: "libi40iw provides a device-specific RDMA userspace library for
+Intel Ethernet Connection X722 for use with the libibverbs library."
+

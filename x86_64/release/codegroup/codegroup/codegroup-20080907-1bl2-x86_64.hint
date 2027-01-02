@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin
+sdesc: "Encode / decode binary file as five letter codegroups"
+ldesc: "Encode / decode binary file as five letter codegroups"
+

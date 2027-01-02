@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libsodium26 libssl3
+sdesc: "Plain C implementation of the Noise protocol (runtime)"
+ldesc: "Noise-C is a plain C implementation of the Noise Protocol,
+intended as a reference implementation."
+external-source: noise-c
+

@@ -1,0 +1,6 @@
+category: Security
+requires: cygwin libpcsclite1 libusb0
+sdesc: "Non CCID driver for ACR38 AC1038-based Smart Card Reader (runtime)"
+ldesc: "Non CCID driver for ACR38 AC1038-based Smart Card Reader"
+external-source: acr38u
+

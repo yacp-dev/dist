@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Portable C library to read, manipulate, and write cheat codes in text format (licensing & readmes)"
+ldesc: "Portable C library to read, manipulate, and write cheat codes in text format"
+skip:
+
+homepage: https://github.com/mlafeldt/libcheats
+license: MIT

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Parallel framework for deep learning (licensing & readmes)"
+ldesc: "Parallel framework for deep learning"
+

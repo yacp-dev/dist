@@ -1,0 +1,7 @@
+category: Libs
+requires: libhts-devel libtabixpp1 pkg-config
+sdesc: "C++ wrapper to tabix indexer (development)"
+ldesc: "This is a C++ wrapper around tabix project which abstracts some of
+the details of opening and jumping in tabix-indexed files."
+external-source: tabixpp
+

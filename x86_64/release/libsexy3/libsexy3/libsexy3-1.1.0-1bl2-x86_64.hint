@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Custom Gtk3 widgets (licensing & readmes)"
+ldesc: "This is a continuation of the libsexy library. Currently only
+spell-entry has been ported, most of the other widgets are no longer
+needed/used. More may be added in the future."
+

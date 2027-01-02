@@ -1,0 +1,5 @@
+category: Math
+requires: cygwin
+sdesc: "Rational Fortran"
+ldesc: "Ratfor is short for Rational FORTRAN."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgfortran5 liblapack0 libmpifx1 libopenmpifh40
+sdesc: "General library for Non Equilibrium Green's Functions (runtime)"
+ldesc: "libNEGF is a general library for Non Equilibrium Green's Functions."
+external-source: libnegf
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libusb1.0
+sdesc: "Usermode driver and associated tools for airspy (runtime)"
+ldesc: "Usermode driver and associated tools for airspy"
+external-source: airspy
+

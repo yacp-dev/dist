@@ -1,0 +1,6 @@
+category: Libs
+requires: libbambamc0 pkg-config zlib-devel
+sdesc: "Runtime library for reading and writing BAM (genome alignment) files (development)"
+ldesc: "Runtime library for reading and writing BAM (genome alignment) files"
+external-source: bambamc
+

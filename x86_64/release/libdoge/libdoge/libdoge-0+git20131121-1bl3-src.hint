@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for integrating doge into C/C++ applications (utilities)"
+ldesc: "Library for integrating doge into C/C++ applications"
+skip:
+
+homepage: https://github.com/sudowned/libdoge
+license: GPL-2.0-or-later

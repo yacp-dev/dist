@@ -1,0 +1,8 @@
+category: Utils
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Matrix Reloaded in Terminals"
+ldesc: "I wrote a simple terminal program of Matrix digital rain. A part of
+the purpose of this program is to test the performance of terminal emulators.
+Another purpose is just for fun. Enjoy it with fast terminals (e.g., urxvt,
+alacritty, terminology, etc.)!"
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libnsync1
+sdesc: "C library that exports various synchronization primitives (development)"
+ldesc: "nsync is a C library that exports various synchronization
+primitives."
+external-source: nsync
+

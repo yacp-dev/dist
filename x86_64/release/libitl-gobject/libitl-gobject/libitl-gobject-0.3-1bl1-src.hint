@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gobject-introspection libgirepository1.0-devel libglib2.0-devel libitl-devel python3-gi
+sdesc: "GObject bindings & introspection data for the ITL library (licensing & readmes)"
+ldesc: "GObject bindings & introspection data for the ITL library."
+skip:
+
+homepage: https://github.com/aelmahmoudy/libitl-gobject
+license: GPL-3.0-or-later

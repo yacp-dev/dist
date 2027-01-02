@@ -1,0 +1,6 @@
+category: Libs
+requires: libcheats0 pkg-config
+sdesc: "Portable C library to read, manipulate, and write cheat codes in text format (development)"
+ldesc: "Portable C library to read, manipulate, and write cheat codes in text format"
+external-source: libcheats
+

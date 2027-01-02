@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libobexftp0 libopenobex2
+sdesc: "Object Exchange (OBEX) file transfer feature for clients and servers (utilities)"
+ldesc: "ObexFTP implements the Object Exchange (OBEX) file transfer feature for
+clients and servers."
+

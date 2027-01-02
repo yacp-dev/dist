@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 liblz4_1 libstdc++6
+sdesc: "Library to read NX files (runtime)"
+ldesc: "Library to read NX files"
+external-source: NoLifeNx
+

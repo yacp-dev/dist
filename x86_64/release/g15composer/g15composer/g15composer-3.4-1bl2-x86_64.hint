@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libg15daemon_client3 libg15render3
+sdesc: "Scriptable command interface to libg15render(3) drawing functions"
+ldesc: "Scriptable command interface to libg15render(3) drawing functions"
+

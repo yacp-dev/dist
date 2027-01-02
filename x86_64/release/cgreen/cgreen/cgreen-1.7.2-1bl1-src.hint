@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport libxml2-devel
+sdesc: "Modern Unit Test and Mocking Framework for C and C++ (utilities)"
+ldesc: "Cgreen is a modern unit test and mocking framework for C and C++."
+skip:
+
+homepage: https://github.com/cgreen-devs/cgreen
+license: ISC

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgtest-devel
+sdesc: "RFC8032 compatible Ed25519 implementation (licensing & readmes)"
+ldesc: "Ed25519 digital signature algorithm is described in RFC8032. This
+repository aims to provide modularized implementation of this algorithm."
+skip:
+
+homepage: https://github.com/hyperledger-iroha/iroha-ed25519
+license: Apache-2.0 AND MIT

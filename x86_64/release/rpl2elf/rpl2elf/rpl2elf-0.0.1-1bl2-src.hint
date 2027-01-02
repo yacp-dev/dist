@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport zlib-devel
+sdesc: "Small utility to convert Wii U RPL/RPX files to standard ELF format"
+ldesc: "Convert Wii U RPL/RPX files to standard ELF format. This tool is
+still unfinished and for now all it can do is decompress the RPL/RPX zlib
+compressed sections, as well as display important information regarding the ELF
+headers and data."
+skip:
+
+homepage: https://github.com/Relys/rpl2elf
+license: GPL-3.0-or-later

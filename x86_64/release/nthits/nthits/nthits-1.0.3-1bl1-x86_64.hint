@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libbtllib1 libgcc1 libgomp1 libstdc++6
+sdesc: "Identifying repeats in high-throughput sequencing data"
+ldesc: "ntHits is a tool for efficiently counting and filtering k-mers
+based on their frequencies."
+

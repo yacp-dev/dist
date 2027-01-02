@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libusb1.0
+sdesc: "Libraries for accessing data from Omron medical devices (runtime)"
+ldesc: "Libraries for accessing data from Omron medical devices"
+external-source: libomron
+

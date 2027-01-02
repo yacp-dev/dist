@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libceelog0 libglib2.0_0 libintl8
+sdesc: "Tool for receiving, filtering and searching CEE/Lumberjack logs (utilities)"
+ldesc: "The ceelog project provides libceelog, a library for receiving,
+filtering and searching a stream or log of CEE/Lumberjack syslog records, and
+an associated command-line tool, named ceelog."
+

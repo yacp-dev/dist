@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libzling0
+sdesc: "Fast and niubility compression library (utilities)"
+ldesc: "Fast and niubility compression library"
+

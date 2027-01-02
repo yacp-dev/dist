@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libglib2.0_0 libglyr1
+sdesc: "Music related metadata searchengine, both with commandline interface and C API (utilities)"
+ldesc: "Music related metadata searchengine, both with commandline interface and C API"
+

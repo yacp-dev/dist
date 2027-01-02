@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libdbus-glib_1-devel libglib2.0-devel libnfc-devel
+sdesc: "NFC monitor daemon"
+ldesc: "Nfc-eventd is a NFC monitor daemon which is able to launch modules
+(libraries) on action (tag inserted or removed)"
+skip:
+
+homepage: https://github.com/nfc-tools/nfc-eventd
+license: GPL-3.0-or-later AND BSD-2-Clause

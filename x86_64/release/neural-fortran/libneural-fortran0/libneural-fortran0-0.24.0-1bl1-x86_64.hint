@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libgfortran5
+sdesc: "Parallel framework for deep learning (runtime)"
+ldesc: "Parallel framework for deep learning"
+external-source: neural-fortran
+

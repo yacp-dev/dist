@@ -1,0 +1,7 @@
+category: Libs
+requires: libuecc0 pkg-config
+sdesc: "Very small Elliptic Curve Cryptography library (development)"
+ldesc: "Very small Elliptic Curve Cryptography library that is well suited
+for embedded software."
+external-source: libuecc
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libilbm0 pkg-config
+sdesc: "Parser library for the ILBM (development)"
+ldesc: "Parser library for the ILBM"
+external-source: libilbm
+

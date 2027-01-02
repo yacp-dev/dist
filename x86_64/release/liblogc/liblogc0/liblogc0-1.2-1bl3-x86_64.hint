@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "C Library for video and file log (runtime)"
+ldesc: "C Library for video and file log"
+external-source: liblogc
+

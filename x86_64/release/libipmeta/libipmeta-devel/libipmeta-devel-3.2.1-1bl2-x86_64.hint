@@ -1,0 +1,6 @@
+category: Libs
+requires: libipmeta4 pkg-config
+sdesc: "IP metadata lookup library (development)"
+ldesc: "IP metadata lookup library"
+external-source: libipmeta
+

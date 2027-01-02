@@ -1,0 +1,6 @@
+category: Libs
+requires: libsrsirc0 pkg-config
+sdesc: "Lightweight serious irc lib + icat example application (development)"
+ldesc: "Lightweight serious irc lib + icat example application"
+external-source: libsrsirc
+

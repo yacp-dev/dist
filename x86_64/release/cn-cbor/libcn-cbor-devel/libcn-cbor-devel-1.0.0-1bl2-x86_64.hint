@@ -1,0 +1,6 @@
+category: Libs
+requires: libcn-cbor1 pkg-config
+sdesc: "Constrained node implementation of CBOR in C (development)"
+ldesc: "Constrained node implementation of CBOR in C"
+external-source: cn-cbor
+

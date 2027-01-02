@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Base64 Encoding/Decoding Routines (utilities)"
+ldesc: "libb64 is a library of ANSI C routines for fast encoding/decoding
+data into and from a base64-encoded format. C++ wrappers are included, as well
+as the source code for standalone encoding and decoding executables."
+skip:
+
+homepage: https://sourceforge.net/projects/libb64/
+license: CC-PDDC

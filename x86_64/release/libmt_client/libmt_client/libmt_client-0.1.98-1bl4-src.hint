@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libglib2.0-devel libmaitretarot-devel
+sdesc: "Backend library for the maitretarot clients (licensing & readmes)"
+ldesc: "Backend library for the maitretarot clients"
+skip:
+
+homepage: https://www.nongnu.org/maitretarot/
+license: GPL-2.0-or-later

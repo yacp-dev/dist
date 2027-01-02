@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin libargon2_1 libgcc1 libintl8 libncursesw10 libssl3 libstdc++6 libyacurs0
+sdesc: "Yet Another Password Encryption Tool"
+ldesc: "YAPET is a text based password manager using the Blowfish
+encryption algorithm. Because of its small footprint and very few library
+dependencies, it is suited for installing on desktop and server systems alike."
+

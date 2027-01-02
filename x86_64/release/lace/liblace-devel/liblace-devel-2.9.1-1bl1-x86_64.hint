@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin-devel liblace2 pkg-config
+sdesc: "Implementation of work-stealing in C (development)"
+ldesc: "Lace is a C framework for fine-grained fork-join parallelism on
+multi-core computers."
+external-source: lace
+

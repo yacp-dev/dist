@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport 
+sdesc: "Header-only library for parsing TOML"
+ldesc: "Header-only library for parsing TOML"
+skip:
+
+homepage: https://github.com/skystrife/cpptoml
+license: MIT

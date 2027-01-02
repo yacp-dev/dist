@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport gcc-fortran libmetaphysicl-devel python3-devel swig
+sdesc: "Method of Manufactured Solutions Repository"
+ldesc: "MASA (Manufactured Analytical Solution Abstraction) is a library
+written in C++ (with C, python and Fortran90 interfaces) which provides a
+suite of manufactured solutions for the software verification of partial
+differential equation solvers in multiple dimensions."
+skip:
+
+homepage: https://github.com/manufactured-solutions/MASA
+license: LGPL-2.1-or-later

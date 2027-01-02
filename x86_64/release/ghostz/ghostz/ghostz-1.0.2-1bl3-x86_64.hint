@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libgcc1 libgomp1 libstdc++6
+sdesc: "High-speed remote homologue sequence search tool"
+ldesc: "GHOSTZ is a homology search tool which can detect remote homologues like BLAST
+and is about 200 times more efficient than BLAST by using database subsequence
+clustering. GHOSTZ outputs search results in the format similar to
+BLAST-tabular format."
+

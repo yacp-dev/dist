@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libusb1.0
+sdesc: "Open Source Library for communicating with the Lightstone USB Biometrics Widget (runtime)"
+ldesc: "This is a C-based development library for the Lightstone, a
+Biometric USB device distributed with the Journey to Wild Divine Relaxation
+Software (https://wilddivine.com/)"
+external-source: liblightstone
+

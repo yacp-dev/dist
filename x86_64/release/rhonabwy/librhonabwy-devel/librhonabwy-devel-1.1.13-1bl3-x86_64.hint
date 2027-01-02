@@ -1,0 +1,7 @@
+category: Libs
+requires: liborcania-devel librhonabwy1.1 libyder-devel pkg-config libcurl-devel libgnutls-devel libjansson-devel
+sdesc: "JWK, JWKS, JWS, JWE and JWT C library (development)"
+ldesc: "Create, modify, parse or export Json Web Keys as defined in the RFC
+7517"
+external-source: rhonabwy
+

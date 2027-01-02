@@ -1,0 +1,8 @@
+category: Net
+build-depends: cygport gettext-devel libmariadb-devel libpq-devel
+sdesc: "Next Generation DNS Server for fast and scalable sql based DNS services"
+ldesc: "Next Generation DNS Server for fast and scalable sql based DNS services"
+skip:
+
+homepage: https://sourceforge.net/projects/mydns-ng/
+license: GPL-2.0-or-later

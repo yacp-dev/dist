@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Portable implementation of CurveCP (licensing & readmes)"
+ldesc: "libcurvecpr is a low-level, networking-independent implementation
+of Daniel J. Bernstein's CurveCP."
+

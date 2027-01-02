@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libX11_6 libXtst6
+sdesc: "Library for simulating key press events under X11 (runtime)"
+ldesc: "Library for simulating key press events under X11"
+external-source: libfakekey
+

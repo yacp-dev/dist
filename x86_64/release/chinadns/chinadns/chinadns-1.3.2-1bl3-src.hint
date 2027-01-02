@@ -1,0 +1,10 @@
+category: Net
+build-depends: cygport python3
+sdesc: "Protect yourself against DNS poisoning in China"
+ldesc: "Traditional way to bypass DNS poisoning is to send all queries to
+a foreign DNS server via VPN. However some Chinese websites will get bad
+results if they have CDNs outside the country."
+skip:
+
+homepage: https://github.com/shadowsocks/ChinaDNS
+license: GPL-3.0-or-later

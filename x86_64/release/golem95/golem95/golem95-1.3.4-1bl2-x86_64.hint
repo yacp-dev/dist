@@ -1,0 +1,7 @@
+category: Science
+requires: 
+sdesc: "Golem95 One-Loop Integral Library (licensing & readmes)"
+ldesc: "The program golem95 is a package for the numerical evaluation of integrals
+and tensor form factors entering the calculation of one-loop amplitudes with
+up to six external legs, written in Fortran 95."
+

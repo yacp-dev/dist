@@ -1,0 +1,7 @@
+category: Web
+requires: cygwin libcjson1 libdynstr0 libfdzipstream2 libsodium26 libweb0
+sdesc: "Small and lightweight cloud storage written in C99 and POSIX.1-2008"
+ldesc: "slcl is a simple and lightweight implementation of a web file
+server, commonly known as cloud storage or simply cloud, written in C99 plus
+POSIX.1-2008 extensions."
+

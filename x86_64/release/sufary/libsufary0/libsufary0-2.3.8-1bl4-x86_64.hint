@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Suffix Array Library (runtime)"
+ldesc: "Suffix Array Library"
+external-source: sufary
+

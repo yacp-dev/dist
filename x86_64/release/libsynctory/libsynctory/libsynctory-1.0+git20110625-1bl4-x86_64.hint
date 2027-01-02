@@ -1,0 +1,8 @@
+category: Libs
+requires: 
+sdesc: "Library providing binary diff creation and binary patching of files (licensing & readmes)"
+ldesc: "libsynctory is a free software library implementing a rolling
+checksum algorithm of remote file synchronization similar to the one used by
+rsync and librsync. This algorithm transfers the differences between 2 files
+without needing both files on the same system."
+

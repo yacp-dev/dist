@@ -1,0 +1,7 @@
+category: Libs
+requires: libfasttext0 pkg-config
+sdesc: "Library for fast text representation and classification (development)"
+ldesc: "fastText is a library for efficient learning of word
+representations and sentence classification."
+external-source: fasttext
+

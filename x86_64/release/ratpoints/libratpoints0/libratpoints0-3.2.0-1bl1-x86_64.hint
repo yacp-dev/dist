@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libgmp10
+sdesc: "Optimized quadratic sieve algorithm (runtime)"
+ldesc: "This is a program that uses an optimized quadratic sieve algorithm
+in order to find rational points on hyperelliptic curves."
+external-source: ratpoints
+

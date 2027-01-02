@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libaxl-devel libmariadb-devel libsqlite3-devel
+sdesc: "High performance policy daemon for Postfix (utilities)"
+ldesc: "High performance policy daemon for Postfix"
+skip:
+
+homepage: https://github.com/ASPLes/valvula
+license: LGPL-2.1-or-later

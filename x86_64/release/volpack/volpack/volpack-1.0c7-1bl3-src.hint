@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport tcsh
+sdesc: "Volume rendering library (utilities)"
+ldesc: "VolPack is a portable library of fast volume rendering
+algorithms that produce high-quality images."
+skip:
+
+homepage: https://amide.sourceforge.net/packages.html
+license: BSD-3-Clause

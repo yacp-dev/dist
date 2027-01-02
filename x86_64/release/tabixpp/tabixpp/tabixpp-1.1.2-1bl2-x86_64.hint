@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libtabixpp1
+sdesc: "C++ wrapper to tabix indexer (utilities)"
+ldesc: "This is a C++ wrapper around tabix project which abstracts some of
+the details of opening and jumping in tabix-indexed files."
+

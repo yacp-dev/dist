@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Library to control the Renesas 2DDMAC via UIO (licensing & readmes)"
+ldesc: "This library is for controlling the Renesas 2DDMAC via UIO"
+

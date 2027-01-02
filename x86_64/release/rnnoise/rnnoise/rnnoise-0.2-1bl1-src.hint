@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Recurrent neural network for audio noise reduction (licensing & readmes)"
+ldesc: "RNNoise is a noise suppression library based on a recurrent neural
+network."
+skip:
+
+homepage: https://gitlab.xiph.org/xiph/rnnoise
+license: BSD-3-Clause AND BSD-2-Clause

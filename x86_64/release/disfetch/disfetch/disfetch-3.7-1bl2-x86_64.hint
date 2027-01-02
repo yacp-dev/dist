@@ -1,0 +1,5 @@
+category: Utils
+requires: bash
+sdesc: "Yet another *nix distro fetching program, but less complex"
+ldesc: "Yet another *nix distro fetching program, but less complex"
+

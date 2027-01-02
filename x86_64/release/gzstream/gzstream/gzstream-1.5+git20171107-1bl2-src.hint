@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport zlib-devel
+sdesc: "Zlib C-library in a C++ iostream (licensing & readmes)"
+ldesc: "Gzstream is a small C++ library, basically just a wrapper, that provides the
+functionality of the zlib C-library in a C++ iostream."
+skip:
+
+homepage: https://github.com/kanedo/gzstream
+license: LGPL-2.1-or-later

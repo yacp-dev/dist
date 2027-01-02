@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Nmea 0183 stream tools (runtime)"
+ldesc: "Nmea 0183 stream tools"
+external-source: libnmea
+

@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libstdc++6
+sdesc: "CRC32C implementation with support for CPU-specific acceleration instructions (runtime)"
+ldesc: "This project collects a few CRC32C implementations under an
+umbrella that dispatches to a suitable implementation based on the host
+computer's hardware capabilities."
+external-source: crc32c
+

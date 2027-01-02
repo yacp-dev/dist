@@ -1,0 +1,6 @@
+category: Libs
+requires: libstumpless2 pkg-config
+sdesc: "C logging library built for high performance and a rich feature set (development)"
+ldesc: "C logging library built for high performance and a rich feature set"
+external-source: stumpless
+

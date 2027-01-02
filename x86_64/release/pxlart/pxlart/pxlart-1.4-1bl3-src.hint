@@ -1,0 +1,8 @@
+category: Graphics
+build-depends: cygport libncurses-devel
+sdesc: "Terminal pixel art creator"
+ldesc: "A pixel art editor for the terminal written in C."
+skip:
+
+homepage: https://github.com/mananapr/pxlart
+license: MIT

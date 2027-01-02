@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libusb1.0-devel
+sdesc: "USB programmer for downloading and uploading firmware to/from USB devices"
+ldesc: "wb32-dfu-updater is a host tool used to download and upload
+firmware to/from WB32 MCU via USB."
+skip:
+
+homepage: https://github.com/WestberryTech/wb32-dfu-updater
+license: Apache-2.0

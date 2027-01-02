@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libimobiledevice-glue1.0_0 libplist2.0_12 libusb1.0
+sdesc: "Socket daemon to multiplex connections from and to iOS devices"
+ldesc: "Socket daemon to multiplex connections from and to iOS devices"
+

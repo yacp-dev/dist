@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libglib2.0-devel libxml2-devel
+sdesc: "Implementation of the progress bar simplification system (licensing & readmes)"
+ldesc: "gTask is an implementation of the progress bar simplification
+system. The intent of the project is to create an easy to use framework for
+application developers to communication the progress to certain long running
+events."
+skip:
+
+homepage: https://sourceforge.net/projects/gtask/
+license: LGPL-2.0-or-later

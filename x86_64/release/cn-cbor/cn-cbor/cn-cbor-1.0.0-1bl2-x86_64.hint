@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Constrained node implementation of CBOR in C (licensing & readmes)"
+ldesc: "Constrained node implementation of CBOR in C"
+

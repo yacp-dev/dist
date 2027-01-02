@@ -1,0 +1,12 @@
+category: Science
+build-depends: cygport cppunit
+sdesc: "Coalescent simulator for biological sequences"
+ldesc: "scrm is a coalescent simulator for biological sequences. Different to similar
+programs, it can approximate the Ancestral Recombination Graph as closely as
+needed, but still has only linear runtime cost for long sequences. It allows
+you to rapidly simulate chromosome scale sequences with essentially correct
+genetic linkage."
+skip:
+
+homepage: https://github.com/scrm/scrm
+license: GPL-3.0-or-later

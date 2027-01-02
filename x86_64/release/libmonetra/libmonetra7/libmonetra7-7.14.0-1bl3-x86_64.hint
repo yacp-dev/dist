@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libssl3
+sdesc: "Library for credit card processing through Monetra (runtime)"
+ldesc: "This is the library to allow connections to an Monetra Payment
+Processing Daemon via SSL and TCP/IP."
+external-source: libmonetra
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libboost_filesystem1.66 libboost_system1.66 libgcc1 libstdc++6 libtinyxml2_6 zlib0
+sdesc: "C++11 library for reading TMX files (runtime)"
+ldesc: "libtmx is a C++11 library for reading TMX files. TMX is a XML
+dialect used in Tiled, a tile map editor."
+external-source: libtmx
+

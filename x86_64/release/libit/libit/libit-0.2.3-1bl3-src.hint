@@ -1,0 +1,12 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Information Theory and Signal Processing Library (licensing & readmes)"
+ldesc: "libit provides easy to use yet efficient tools related to
+information theory and signal processing. It includes basic vector, matrix and
+function types, some common source, channel coding and signal processing tools
+such as quantization, entropy coding, modulation, error correcting codes,
+wavelets, etc..."
+skip:
+
+homepage: https://sourceforge.net/projects/libit/
+license: LGPL-2.0-or-later

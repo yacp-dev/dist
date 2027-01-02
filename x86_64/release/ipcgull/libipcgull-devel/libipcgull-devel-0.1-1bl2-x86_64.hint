@@ -1,0 +1,7 @@
+category: Libs
+requires: libglib2.0-devel libipcgull0 pkg-config
+sdesc: "GDBus-based IPC library for modern C++ (development)"
+ldesc: "Ipcgull is a C++ IPC library that takes advantage of modern C++17
+features to provide a simple interface for developers to handle IPC."
+external-source: ipcgull
+

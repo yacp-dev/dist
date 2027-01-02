@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libSDL2_2.0_0 lib_Foundation1
+sdesc: "Music synthesizer with SID-like instruments (runtime)"
+ldesc: "Music synthesizer with SID-like instruments, written in C. This is
+the audio engine of Bitwise Harmony: voices, voice libraries, patterns, songs,
+the synthesizer, and SDL audio playback."
+external-source: libbwsynth
+

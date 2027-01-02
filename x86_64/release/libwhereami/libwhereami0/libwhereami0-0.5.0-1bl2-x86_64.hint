@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libboost_filesystem1.66 libboost_locale1.66 libboost_regex1.66 libboost_system1.66 libgcc1 libleatherman1 libstdc++6
+sdesc: "Library to report hypervisor information from inside a VM (runtime)"
+ldesc: "Library to report hypervisor information from inside a VM"
+external-source: libwhereami
+

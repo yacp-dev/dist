@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libcurl-devel libdb-devel libiconv-devel libjson-c-devel librnp-devel libsasl2-devel libssl-devel libxml2-devel zlib-devel
+sdesc: "Mail Framework for C Language (licensing & readmes)"
+ldesc: "The purpose of this mail library is to provide a portable,
+efficient framework for different kinds of mail access: IMAP, SMTP, POP and
+NNTP."
+skip:
+
+homepage: https://github.com/dinhvh/libetpan
+license: BSD-3-Clause AND BSD-4-Clause AND BSD-Attribution-HPND-disclaimer AND Sendmail

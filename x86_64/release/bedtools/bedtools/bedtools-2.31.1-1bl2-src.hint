@@ -1,0 +1,13 @@
+category: Science
+build-depends: cygport libbz2-devel liblzma-devel zlib-devel
+sdesc: "Powerful toolset for genome arithmetic"
+ldesc: "Collectively, the bedtools utilities are a swiss-army knife of tools for a
+wide-range of genomics analysis tasks. The most widely-used tools enable
+genome arithmetic: that is, set theory on the genome. For example, bedtools
+allows one to intersect, merge, count, complement, and shuffle genomic
+intervals from multiple files in widely-used genomic file formats such as BAM,
+BED, GFF/GTF, VCF."
+skip:
+
+homepage: https://github.com/arq5x/bedtools2
+license: MIT AND BSD-3-Clause AND LGPL-2.1-or-later

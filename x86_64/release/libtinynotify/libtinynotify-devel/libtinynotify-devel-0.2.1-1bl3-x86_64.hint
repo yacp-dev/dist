@@ -1,0 +1,7 @@
+category: Libs
+requires: libdbus1-devel libtinynotify0 pkg-config
+sdesc: "Lightweight implementation of Desktop Notification Spec (development)"
+ldesc: "libtinynotify is an alternate implementation of the Desktop
+Notification Specification."
+external-source: libtinynotify
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Credid client API implementation (runtime)"
+ldesc: "Credid client API implementation"
+external-source: libcredid
+

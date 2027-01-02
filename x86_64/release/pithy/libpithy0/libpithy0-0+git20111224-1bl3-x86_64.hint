@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Fast compression / decompression library (runtime)"
+ldesc: "pithys roots can be traced back to Googles snappy compression
+library, but has diverged quite a bit."
+external-source: pithy
+

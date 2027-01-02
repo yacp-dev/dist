@@ -1,0 +1,8 @@
+category: Libs
+requires: libkokkoskernels-devel libmagistrate1 pkg-config libkokkos-devel libkokkoskernels-devel
+sdesc: "Serialization and checkpointing library for C++, with Kokkos support (development)"
+ldesc: "Magistrate is a C++ serialization and checkpointing library from
+the DARMA tasking ecosystem, supporting optional Kokkos and Kokkos Kernels
+integration."
+external-source: magistrate
+

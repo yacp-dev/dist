@@ -1,0 +1,8 @@
+category: Libs
+requires: bash libstdf0 pkg-config
+sdesc: "Library to manipulate the Standard Test Data Format (development)"
+ldesc: "The FreeSTDF project is about providing open source (free)
+resources for people out there who wish to manipulate the Standard Test Data
+Format (STDF)."
+external-source: libstdf
+

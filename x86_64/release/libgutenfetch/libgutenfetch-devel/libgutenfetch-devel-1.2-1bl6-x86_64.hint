@@ -1,0 +1,8 @@
+category: Libs
+requires: libgutenfetch0 pkg-config
+sdesc: "Project Gutenberg Library (development)"
+ldesc: "libgutenfetch is a library which provides a clean and consistent
+interface for application developers who wish to query and fetch electronic
+texts from Project Gutenberg."
+external-source: libgutenfetch
+

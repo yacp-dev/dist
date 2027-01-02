@@ -1,0 +1,10 @@
+category: Math
+build-depends: cygport check
+sdesc: "Library of fixed-point math operations and functions (licensing & readmes)"
+ldesc: "Fixmath is a library of fixed-point math operations and functions.
+It is designed to be portable, flexible and fast on platforms without
+floating-point support."
+skip:
+
+homepage: https://www.nongnu.org/fixmath/
+license: LGPL-3.0-or-later

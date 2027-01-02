@@ -1,0 +1,9 @@
+category: Libs
+requires: libsafestr2 pkg-config
+sdesc: "Safe C String Library (development)"
+ldesc: "The goal of the SafeStr library is to provide a rich
+string-handling library for C that has safe semantics yet interoperates with
+legacy library code in a straightforward manner. Additionally, porting code
+that uses standard C string handling should be straightforward."
+external-source: safestr
+

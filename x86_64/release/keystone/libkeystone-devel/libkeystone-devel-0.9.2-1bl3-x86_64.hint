@@ -1,0 +1,7 @@
+category: Libs
+requires: libkeystone0 pkg-config
+sdesc: "Keystone assembler framework (development)"
+ldesc: "Keystone is a lightweight multi-platform, multi-architecture assembler
+framework."
+external-source: keystone
+

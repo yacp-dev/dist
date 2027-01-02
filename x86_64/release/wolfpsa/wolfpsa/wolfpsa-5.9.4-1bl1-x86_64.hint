@@ -1,0 +1,6 @@
+category: Security
+requires: 
+sdesc: "PSA Crypto API engine backed by wolfCrypt (licensing & readmes)"
+ldesc: "wolfPSA is a PSA Crypto engine that implements the PSA Crypto API
+and TF-PSA-Crypto interfaces on top of wolfCrypt, wolfSSL's crypto library."
+

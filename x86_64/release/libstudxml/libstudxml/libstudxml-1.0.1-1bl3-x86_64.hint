@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Modern C++ XML API (licensing & readmes)"
+ldesc: "libstudxml is a streaming XML pull parser and streaming XML
+serializer implementation for modern, standard C++."
+

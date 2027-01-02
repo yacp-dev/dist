@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libsqlite3-devel libssl-devel libxml2-devel
+sdesc: "Free and open source implemention of Fetion protocol library (licensing & readmes)"
+ldesc: "Free and open source implemention of Fetion protocol library"
+skip:
+
+homepage: https://code.google.com/archive/p/ofetion/
+license: GPL-2.0-or-later

@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libdocopt-devel libkiwix-devel libzim-devel
+sdesc: "Command line Kiwix tools"
+ldesc: "The Kiwix tools is a collection of Kiwix related command line
+tools."
+skip:
+
+homepage: https://github.com/kiwix/kiwix-tools
+license: GPL-3.0-or-later

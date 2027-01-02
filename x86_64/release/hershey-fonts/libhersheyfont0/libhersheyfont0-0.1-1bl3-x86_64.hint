@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Hershey vector fonts library, tools, and glyphs (runtime)"
+ldesc: "Hershey vector fonts library, tools, and glyphs"
+external-source: hershey-fonts
+

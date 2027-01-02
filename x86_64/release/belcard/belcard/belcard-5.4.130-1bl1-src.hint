@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libbctoolbox-devel libbelr-devel
+sdesc: "C++ library to manipulate VCard standard format (utilities)"
+ldesc: "Belcard is a C++ library to manipulate VCard standard format."
+skip:
+
+homepage: https://github.com/BelledonneCommunications/belcard
+license: GPL-3.0-or-later

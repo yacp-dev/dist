@@ -1,0 +1,10 @@
+category: Text
+build-depends: cygport libintl-devel
+sdesc: "Converting Text to Binary and Back"
+ldesc: "The two programs are written in standard C and do not make use of
+any exotic libraries or system resources. They should compile and run on any
+POSIX-compliant system."
+skip:
+
+homepage: https://billposer.org/Software/a2b.html
+license: GPL-3.0-only AND LGPL-3.0-only

@@ -1,0 +1,6 @@
+category: Libs
+requires: libltsv4c0 pkg-config
+sdesc: "Ltsv parser in C89 (development)"
+ldesc: "ltsv (http://ltsv.org/) parser in C89."
+external-source: ltsv4c
+

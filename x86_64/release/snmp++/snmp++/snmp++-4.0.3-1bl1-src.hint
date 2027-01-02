@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libssl-devel
+sdesc: "SNMP++ API (utilities)"
+ldesc: "SNMP++ API"
+skip:
+
+homepage: https://www.agentpp.com/api/cpp/snmp_pp.html
+license: LicenseRef-SNMPpp

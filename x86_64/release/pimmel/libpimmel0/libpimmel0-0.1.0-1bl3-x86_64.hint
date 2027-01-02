@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin
+sdesc: "Stateless ad-hoc message propagation via multicast and ZMTP (runtime)"
+ldesc: "Pimmel is a simple pub-sub messaging library, much like 0mq or
+nanomsg, without all the transports they support and without the reliability
+promise."
+external-source: pimmel
+

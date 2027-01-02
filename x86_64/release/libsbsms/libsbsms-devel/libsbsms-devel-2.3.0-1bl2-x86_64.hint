@@ -1,0 +1,7 @@
+category: Libs
+requires: libsbsms10 pkg-config
+sdesc: "Library for high quality time and pitch scale modification (development)"
+ldesc: "libsbsms is a library for high quality time and pitch scale
+modification. It uses octave subband sinusoidal modeling."
+external-source: libsbsms
+

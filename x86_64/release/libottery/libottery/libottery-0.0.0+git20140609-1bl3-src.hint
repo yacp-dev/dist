@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libssl-devel
+sdesc: "Fast secure userspace pseudorandom number generator (licensing & readmes)"
+ldesc: "This project is meant to provide a drop-in replacement for the
+horrible random number generator you are using today."
+skip:
+
+homepage: https://github.com/nmathewson/libottery
+license: CC0-1.0

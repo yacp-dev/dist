@@ -1,0 +1,11 @@
+category: Devel
+build-depends: cygport 
+sdesc: "Tool to help write yacc parsers/compilers"
+ldesc: "ebnf2yacc is a tool to help write yacc parsers/compilers. It takes
+as input a grammar written in bnf (ebnf support is planned) and outputs a c++
+abstract syntax tree that supports the visitor pattern, along with a yacc
+parser that builds the tree."
+skip:
+
+homepage: https://sourceforge.net/projects/ebnf2yacc/
+license: MIT

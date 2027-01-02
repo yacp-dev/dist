@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 librfc0 libstdc++6 libxml2_2
+sdesc: "SPARQL Protocol and RDF Query Language (SPARQL) library for C++14 (runtime)"
+ldesc: "SPARQL Protocol and RDF Query Language (SPARQL) library for C++14"
+external-source: libsparql++
+

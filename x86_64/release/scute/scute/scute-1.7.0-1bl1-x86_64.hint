@@ -1,0 +1,7 @@
+category: Security
+requires: cygwin libassuan9 libgpg-error0
+sdesc: "PKCS#11 provider on top of GnuPG"
+ldesc: "Scute is a PKCS#11 provider on top of GnuPG allowing the use of
+GnuPG supported smartcards with Mozilla's Network Security Services and other
+software supporting the PKCS#11 specification."
+

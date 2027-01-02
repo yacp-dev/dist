@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "RFC8032 compatible Ed25519 implementation (runtime)"
+ldesc: "Ed25519 digital signature algorithm is described in RFC8032. This
+repository aims to provide modularized implementation of this algorithm."
+external-source: ed25519
+

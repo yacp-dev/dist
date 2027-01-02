@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Satellite orbit prediction library (licensing & readmes)"
+ldesc: "Satellite orbit prediction library"
+skip:
+
+homepage: https://github.com/la1k/libpredict
+license: GPL-2.0-or-later

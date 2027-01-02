@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libcurl-devel libjson-c-devel liboauth-devel libxml2-devel
+sdesc: "C Support Library for Twitter (licensing & readmes)"
+ldesc: "C Support Library for Twitter"
+skip:
+
+homepage: https://github.com/obriante/libtwitc
+license: LGPL-3.0-or-later

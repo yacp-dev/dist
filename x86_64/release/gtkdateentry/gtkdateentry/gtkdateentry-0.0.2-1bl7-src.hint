@@ -1,0 +1,8 @@
+category: X11
+build-depends: cygport gtk-doc libglib2.0-devel libgtk2.0-devel libgtkmaskedentry-devel
+sdesc: "Gtk+'s widget that simplifies date entry (licensing & readmes)"
+ldesc: "Gtk+ widget that simplifies date input."
+skip:
+
+homepage: https://sourceforge.net/projects/gtkdateentry/
+license: LGPL-2.0-or-later

@@ -1,0 +1,7 @@
+category: Security
+requires: cygwin libsodium26
+sdesc: "Password protected secret keeper"
+ldesc: "Secrets are encrypted and stored on disk using a key derivated from
+your master password. An agent can retain the key in memory so you don't have to
+type the password over and over."
+

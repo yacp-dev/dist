@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Serial port access library (licensing & readmes)"
+ldesc: "libserialport is a minimal, cross-platform shared library written
+in C that is intended to take care of the OS-specific details when writing
+software that uses serial ports."
+skip:
+
+homepage: https://sigrok.org/wiki/Libserialport
+license: LGPL-3.0-or-later

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Minimal mDNS resolver library (licensing & readmes)"
+ldesc: "Minimal mDNS resolver (and announcer) library."
+skip:
+
+homepage: https://github.com/videolabs/libmicrodns
+license: LGPL-2.1-or-later AND ISC

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcairo2 libccss1_6 libcroco0.6_3 libglib2.0_0 librsvg2_2 libsoup2.4_1
+sdesc: "CSS library with optional cairo and gtk support (runtime / cairo)"
+ldesc: "CSS library with optional cairo and gtk support"
+external-source: ccss
+

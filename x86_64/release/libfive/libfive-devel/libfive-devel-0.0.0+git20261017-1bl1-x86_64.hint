@@ -1,0 +1,7 @@
+category: Libs
+requires: libfive0 pkg-config
+sdesc: "Infrastructure for solid modeling (development)"
+ldesc: "libfive is a framework for solid modeling using functional
+representations."
+external-source: libfive
+

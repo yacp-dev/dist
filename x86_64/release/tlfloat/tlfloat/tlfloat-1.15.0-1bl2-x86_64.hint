@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "C++ template library for floating point operations (licensing & readmes)"
+ldesc: "This library implements C++ classes with which half, single,
+double, quadruple and octuple precision IEEE 754 floating point numbers can be
+operated."
+

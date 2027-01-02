@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Pure C implementation of Go channels (runtime)"
+ldesc: "Pure C implementation of Go channels"
+external-source: chan
+

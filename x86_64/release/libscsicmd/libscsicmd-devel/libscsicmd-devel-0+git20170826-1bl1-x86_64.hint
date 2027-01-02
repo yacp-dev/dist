@@ -1,0 +1,9 @@
+category: Libs
+requires: libscsicmd0 pkg-config
+sdesc: "Library to create SCSI commands (CDBs) and parse SCSI/ATA results (development)"
+ldesc: "A library to create SCSI commands (CDBs) and parse the results,
+also for ATA commands and results. This library doesn't deal with actually
+submitting the CDBs or getting the results from the storage device, only with
+the commands themselves."
+external-source: libscsicmd
+

@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libresource0
+sdesc: "Nemo Mobile Audio Resource API (runtime)"
+ldesc: "This library provides a way to acquire audio resources for playback
+on Nemo Mobile and Sailfish, as well as a way to get notified when audio
+resources have been released, in which case audio playback must be stopped."
+external-source: libaudioresource
+

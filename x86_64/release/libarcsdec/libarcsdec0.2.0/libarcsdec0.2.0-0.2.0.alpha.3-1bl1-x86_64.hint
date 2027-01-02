@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libarcstk0.3.1 libavcodec63 libavformat63 libavutil61 libcue2 libFLAC++11 libFLAC14 libgcc1 libsndfile1 libstdc++6 libwavpack1
+sdesc: "Audio decoder and TOC parser adapters for libarcstk (runtime)"
+ldesc: "libarcsdec provides a high-level C++17 API for sample and metadata
+input for libarcstk, offering audio decoder and TOC parser adapters for
+lossless audio formats and cuesheets."
+external-source: libarcsdec
+

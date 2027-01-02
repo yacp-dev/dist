@@ -1,0 +1,6 @@
+category: Libs
+requires: libsafec3 libsafecu8_0 perl_base pkg-config
+sdesc: "Safe C Library (development)"
+ldesc: "Safec libc extension with all C11 Annex K functions"
+external-source: safeclib
+

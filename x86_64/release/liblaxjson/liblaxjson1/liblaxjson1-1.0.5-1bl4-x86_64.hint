@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Relaxed Streaming JSON Parser C Library (runtime)"
+ldesc: "Relaxed Streaming JSON Parser C Library"
+external-source: liblaxjson
+

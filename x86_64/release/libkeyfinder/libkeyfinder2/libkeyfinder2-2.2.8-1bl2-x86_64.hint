@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libfftw3_3 libgcc1 libstdc++6
+sdesc: "Musical key detection for digital audio (runtime)"
+ldesc: "libKeyFinder can be used to estimate the musical key of digital recordings."
+external-source: libkeyfinder
+

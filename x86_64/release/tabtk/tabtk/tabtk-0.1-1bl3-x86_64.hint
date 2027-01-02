@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin zlib0
+sdesc: "Toolkit for processing TAB-delimited format"
+ldesc: "Tabtk is a fast and lightweight tool for processing TAB-delimited formats."
+

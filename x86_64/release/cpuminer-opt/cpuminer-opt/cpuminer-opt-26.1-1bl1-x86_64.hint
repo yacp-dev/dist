@@ -1,0 +1,7 @@
+category: Security
+requires: cygwin libcurl4 libgcc1 libgmp10 libjansson4
+sdesc: "Optimized multi-algorithm CPU miner"
+ldesc: "cpuminer-opt is a fork of cpuminer-multi by TPruvot with
+optimizations imported from other miners and additional optimizations by Jay D
+Dee."
+

@@ -1,0 +1,6 @@
+category: X11
+requires: cygwin-devel libGL-devel libgltools0 libGLU-devel libglut-devel pkg-config
+sdesc: "GLTools library (development)"
+ldesc: "GLTools library"
+external-source: gltools
+

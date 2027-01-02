@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Multiplatform library for serial communications over RS-232 (licensing & readmes)"
+ldesc: "Multiplatform library for serial communications over RS-232"
+

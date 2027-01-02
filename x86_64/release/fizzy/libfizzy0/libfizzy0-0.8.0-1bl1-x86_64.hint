@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Fast, deterministic, and pedantic WebAssembly interpreter written in C++ (runtime)"
+ldesc: "Fizzy aims to be a fast, deterministic, and pedantic WebAssembly
+interpreter written in C++."
+external-source: fizzy
+

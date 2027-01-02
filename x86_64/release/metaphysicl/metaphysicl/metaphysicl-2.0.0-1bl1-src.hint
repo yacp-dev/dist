@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport gcc-fortran
+sdesc: "Metaprogramming and operator-overloaded classes for numerical simulations (utilities)"
+ldesc: "MetaPhysicL provides C++ template metaprogramming and
+operator-overloaded classes for numerical simulations, including automatic
+differentiation."
+skip:
+
+homepage: https://github.com/libMesh/MetaPhysicL
+license: LGPL-2.1-only

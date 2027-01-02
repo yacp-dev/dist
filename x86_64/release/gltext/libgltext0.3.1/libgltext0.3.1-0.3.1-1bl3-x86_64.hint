@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libfreetype6 libgcc1 libGL1 libGLU1 libstdc++6
+sdesc: "OpenGL truetype font renderer (runtime)"
+ldesc: "GLText is a font rendering library for OpenGL applications usable
+from C++ applications. It uses FreeType to read and render high quality
+TrueType fonts with a minimal footprint."
+external-source: gltext
+

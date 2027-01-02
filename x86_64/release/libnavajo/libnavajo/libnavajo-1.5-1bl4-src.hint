@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libssl-devel zlib-devel
+sdesc: "Http server with local dynamic or precompiled repository containers (utilities)"
+ldesc: "Libnavajo makes it easy to run an HTTP server into your own application,
+implement dynamic pages, and include all the web pages you want (local or
+compiled into your project)"
+skip:
+
+homepage: https://github.com/titi38/libnavajo
+license: CECILL-C AND GPL-3.0-only

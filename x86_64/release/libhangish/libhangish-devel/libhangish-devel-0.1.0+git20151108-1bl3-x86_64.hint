@@ -1,0 +1,6 @@
+category: Libs
+requires: libhangish0.1 pkg-config
+sdesc: "Hangouts qt library based on Hangish (development)"
+ldesc: "Hangouts qt library based on Hangish"
+external-source: libhangish
+

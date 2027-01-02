@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libg15daemon_client-devel libg15render-devel libmpd-devel libX11-devel libXtst-devel
+sdesc: "Simple frontend for the MPD Media Player Daemon, for use with g15daemon"
+ldesc: "Simple frontend for the MPD Media Player Daemon, for use with g15daemon"
+skip:
+
+homepage: https://gitlab.com/menelkir/g15mpd
+license: GPL-2.0-or-later

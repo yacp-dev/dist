@@ -1,0 +1,6 @@
+category: Libs
+requires: libsjpeg0.1.6 pkg-config
+sdesc: "Simple jpeg encoder (development)"
+ldesc: "Simple jpeg encoder"
+external-source: sjpeg
+

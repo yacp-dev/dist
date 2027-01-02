@@ -1,0 +1,5 @@
+category: Libs
+requires: bash cygwin libgcc1 libHSPlasma0 libstdc++6
+sdesc: "Cross-platform Plasma data and network library (utilities)"
+ldesc: "libHSPlasma, the universal Plasma Game Engine library!"
+

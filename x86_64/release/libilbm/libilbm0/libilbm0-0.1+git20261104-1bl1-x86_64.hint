@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libiff0
+sdesc: "Parser library for the ILBM (runtime)"
+ldesc: "Parser library for the ILBM"
+external-source: libilbm
+

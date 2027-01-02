@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libltdl7 libopenct1
+sdesc: "Drivers for several smart card readers (utilities)"
+ldesc: "Drivers for several smart card readers"
+

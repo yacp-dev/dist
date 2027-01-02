@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C++ reflection library (licensing & readmes)"
+ldesc: "Ponder is a C++ multi-purpose reflection library. It provides an
+abstraction for most of the high-level concepts of C++: classes, enumerations,
+functions, properties."
+skip:
+
+homepage: https://github.com/billyquith/ponder
+license: MIT AND BSD-3-Clause AND BSL-1.0

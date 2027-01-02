@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libglib2.0-devel libgmp-devel libgsf1-devel libiconv-devel libssl-devel
+sdesc: "Used to break the encryption on old Microsoft Excel and Microsoft Word files"
+ldesc: "Used to break the encryption on old Microsoft Excel and Microsoft Word files"
+skip:
+
+homepage: https://github.com/GavinSmith0123/crackxls2003
+license: GPL-3.0-or-later AND BSD-3-Clause

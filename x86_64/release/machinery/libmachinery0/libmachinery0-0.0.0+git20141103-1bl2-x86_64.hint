@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Toolchain machinery for compilers, assemblers, linkers, and emulators (runtime)"
+ldesc: "Toolchain machinery for compilers, code generators, assemblers,
+linkers, and emulators."
+external-source: machinery
+

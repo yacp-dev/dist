@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libglib2.0_0 libssh4
+sdesc: "Friendly GIO wrapper for libssh (runtime)"
+ldesc: "LibGSSH wraps libssh (0.6 or newer) with GIO-like friendly
+asynchronous API."
+external-source: libgssh
+

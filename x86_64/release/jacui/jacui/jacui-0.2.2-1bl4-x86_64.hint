@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Just Another C++ User Interface Library (licensing & readmes)"
+ldesc: "jacui is intended to be a simple, lightweight, cross-platform,
+modern C++ user interface library."
+

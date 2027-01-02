@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin
+sdesc: "Essential Functions for DNA Manipulation (runtime)"
+ldesc: "The aim of this project is to unify functionality commonly found in
+bioinformatics projects working on DNA. As DNA sequences tend to be long, most
+functions are designed to be very efficient, including SIMD optimizations
+where appropriate."
+external-source: libdna
+

@@ -1,0 +1,8 @@
+category: Mail
+build-depends: cygport libssl-devel
+sdesc: "Simple pop3 mail client library (licensing & readmes)"
+ldesc: "Simple pop3 mail client library"
+skip:
+
+homepage: http://brouits.free.fr/libspopc/
+license: LGPL-2.1-or-later

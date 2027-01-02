@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "General c++ utility library (licensing & readmes)"
+ldesc: "Libgenerics is a c++ library that provides object services to analyse class
+type at runtime sharing the definitions between dynamic modules. It provides
+serialization services abstraction too. It's an absolute generic library."
+

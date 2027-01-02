@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport eigen3 gmock-devel gtest-devel
+sdesc: "A generic and efficient polygon mesh data structure (licensing & readmes)"
+ldesc: "OpenMesh is a generic and efficient data structure for representing
+and manipulating polygonal meshes."
+skip:
+
+homepage: https://www.graphics.rwth-aachen.de/software/openmesh/
+license: BSD-3-Clause

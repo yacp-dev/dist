@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport gcc-fortran libevent-devel libhwloc-devel liblapack-devel libopenmpi-devel libscalapack-devel python312-fypp zlib-devel
+sdesc: "Modern Fortran wrappers around ScaLAPACK routines (licensing & readmes)"
+ldesc: "The open source library ScalapackFx provides convenient modern
+Fortran (Fortran 2003) wrappers for the routines of the ScaLAPACK library.
+Currently mostly the routines related to diagonalization are covered."
+skip:
+
+homepage: https://github.com/dftbplus/scalapackfx
+license: BSD-2-Clause

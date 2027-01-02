@@ -1,0 +1,6 @@
+category: Libs
+requires: libsv1 pkg-config
+sdesc: "Public domain cross-platform semantic versioning in c99 (development)"
+ldesc: "Public domain cross-platform semantic versioning in c99"
+external-source: sv
+

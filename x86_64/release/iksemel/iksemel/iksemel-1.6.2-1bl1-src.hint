@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport python3-devel
+sdesc: "Fast and portable XML parser and Jabber protocol library (utilities)"
+ldesc: "An XML parser library designed for Jabber applications. It provides
+SAX and DOM APIs and is coded in ANSI C, thus highly portable."
+skip:
+
+homepage: https://github.com/Zaryob/iksemel
+license: LGPL-2.1-or-later AND GPL-3.0-or-later

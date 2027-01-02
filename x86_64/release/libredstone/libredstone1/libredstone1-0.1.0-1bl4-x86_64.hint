@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin zlib0
+sdesc: "C library for all things Minecraft (runtime)"
+ldesc: "C library for interfacing with Minecraft file formats and
+protocols"
+external-source: libredstone
+

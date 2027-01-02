@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin
+sdesc: "Information Theory and Signal Processing Library (runtime)"
+ldesc: "libit provides easy to use yet efficient tools related to
+information theory and signal processing. It includes basic vector, matrix and
+function types, some common source, channel coding and signal processing tools
+such as quantization, entropy coding, modulation, error correcting codes,
+wavelets, etc..."
+external-source: libit
+

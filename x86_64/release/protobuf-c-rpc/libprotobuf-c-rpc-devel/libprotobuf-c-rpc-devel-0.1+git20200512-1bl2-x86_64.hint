@@ -1,0 +1,8 @@
+category: Libs
+requires: libprotobuf-c-rpc0 pkg-config
+sdesc: "Protocol Buffers C RPC implementation (development)"
+ldesc: "This is protobuf-c-rpc, a library for performing RPC with
+protobuf-c. It was formerly integrated into the main protobuf-c distribution but
+has now been split out."
+external-source: protobuf-c-rpc
+

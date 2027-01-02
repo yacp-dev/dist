@@ -1,0 +1,6 @@
+category: Libs
+requires: libsemiprof1 pkg-config
+sdesc: "Simple thread safe annotation based C++ profiler (development)"
+ldesc: "Simple thread safe annotation based C++ profiler"
+external-source: semiprof
+

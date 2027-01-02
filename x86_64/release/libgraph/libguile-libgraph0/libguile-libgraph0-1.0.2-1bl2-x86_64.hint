@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgraph1 libguile2.0_22 libSDL1.2_0
+sdesc: " Turbo C's graphics.h on Linux (runtime / libguile)"
+ldesc: "libgraph is an implementation of the TurboC graphics API
+(graphics.h) on GNU/Linux using SDL. The library requires SDL for primitive
+graphics and SDL_image (to blit fonts). Functions for text display are based
+heavily on code borrowed from Karl Bartel's SFont library."
+external-source: libgraph
+

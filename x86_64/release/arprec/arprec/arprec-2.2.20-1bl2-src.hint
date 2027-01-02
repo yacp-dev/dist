@@ -1,0 +1,10 @@
+category: Math
+build-depends: cygport gcc-fortran libqd-devel
+sdesc: "C++/Fortran-90 arbitrary precision package (utilities)"
+ldesc: "ARPREC is a software package for performing arbitrary precision
+arithmetic. It consists of a revision and extension of Bailey's earlier MPFUN
+package, enhanced with special IEEE numerical techniques."
+skip:
+
+homepage: https://www.davidhbailey.com/dhbsoftware/
+license: BSD-3-Clause-LBNL

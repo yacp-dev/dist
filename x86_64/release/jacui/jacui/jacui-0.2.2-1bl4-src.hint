@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libSDL-devel libSDL_image-devel libSDL_ttf-devel
+sdesc: "Just Another C++ User Interface Library (licensing & readmes)"
+ldesc: "jacui is intended to be a simple, lightweight, cross-platform,
+modern C++ user interface library."
+skip:
+
+homepage: https://code.google.com/archive/p/jacui/
+license: MIT

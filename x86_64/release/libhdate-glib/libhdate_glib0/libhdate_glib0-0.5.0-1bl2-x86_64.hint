@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libglib2.0_0 libhdate1
+sdesc: "LibHdate Gobject bindings (runtime)"
+ldesc: "LibHdate Gobject bindings"
+external-source: libhdate-glib
+

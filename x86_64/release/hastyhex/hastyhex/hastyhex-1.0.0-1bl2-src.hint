@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Blazing fast hex dumper"
+ldesc: "HastyHex is a blazing fast hex dump utility with optional ANSI
+color output. It performs about one to two orders of magnitude faster than your
+typical implementation of hexdump or od. It's is written in plain old ANSI C,
+so you can run it literally anywhere."
+skip:
+
+homepage: https://github.com/skeeto/hastyhex
+license: Unlicense

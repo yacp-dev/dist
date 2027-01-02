@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Simple and fast OpenDDL Parser (runtime)"
+ldesc: "The OpenDDL-Parser is a small and easy to use library for
+OpenDDL-file-format-parsing. OpenDDL is the shortcut for Open Data Description
+Language, a data-declaration language introduced by Eric Lengyel."
+external-source: openddl-parser
+

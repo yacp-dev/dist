@@ -1,0 +1,7 @@
+category: Science
+requires: cygwin libbz2_1 libcurl4 libpandaseq7
+sdesc: "PAired-eND Assembler for DNA sequences (runtime / curl)"
+ldesc: "PANDASEQ is a program to align Illumina reads, optionally with PCR primers
+embedded in the sequence, and reconstruct an overlapping sequence."
+external-source: pandaseq
+

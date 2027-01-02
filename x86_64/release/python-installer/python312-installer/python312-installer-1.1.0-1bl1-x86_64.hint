@@ -1,0 +1,9 @@
+category: Python
+requires: python312
+sdesc: "Library for installing Python wheels"
+ldesc: "installer is a low-level library for installing a Python package
+from a wheel distribution. It provides the logic for unpacking a wheel,
+extensible implementations of the parts of that process, and a command line
+interface (python -m installer). It does not resolve dependencies."
+external-source: python-installer
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libsodium26
+sdesc: "Portable implementation of CurveCP (runtime)"
+ldesc: "libcurvecpr is a low-level, networking-independent implementation
+of Daniel J. Bernstein's CurveCP."
+external-source: libcurvecpr
+

@@ -1,0 +1,8 @@
+category: Libs
+requires: libnavajo1 libssl-devel pkg-config zlib-devel
+sdesc: "Http server with local dynamic or precompiled repository containers (development)"
+ldesc: "Libnavajo makes it easy to run an HTTP server into your own application,
+implement dynamic pages, and include all the web pages you want (local or
+compiled into your project)"
+external-source: libnavajo
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++14 wrapper for POSIX interfaces (runtime)"
+ldesc: "C++14 wrapper for POSIX interfaces"
+external-source: libposix++
+

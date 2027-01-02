@@ -1,0 +1,8 @@
+category: Games
+requires: libmapcraftercore2 pkg-config
+sdesc: "High Performance Minecraft Map Renderer (development)"
+ldesc: "Mapcrafter is a high performance Minecraft map renderer written in
+C++ which renders your Minecraft worlds to fancy maps viewable in any
+webbrowser."
+external-source: mapcrafter
+

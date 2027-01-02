@@ -1,0 +1,9 @@
+category: Libs
+requires: libcurl-devel libexpat-devel libkonforka-devel libopkele3 libssl-devel libtidy-devel libuuid-devel pkg-config
+sdesc: "C++ implementation of an OpenID decentralized identity system (development)"
+ldesc: "libopkele is a c++ implementation of an OpenID decentralized
+identity system.
+It provides OpenID protocol handling, leaving authentication and user
+interaction to the implementor."
+external-source: libopkele
+

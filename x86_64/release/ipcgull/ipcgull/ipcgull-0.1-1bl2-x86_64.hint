@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "GDBus-based IPC library for modern C++ (licensing & readmes)"
+ldesc: "Ipcgull is a C++ IPC library that takes advantage of modern C++17
+features to provide a simple interface for developers to handle IPC."
+

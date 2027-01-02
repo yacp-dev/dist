@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library for handling Minesweeper game logic (licensing & readmes)"
+ldesc: "Library for handling Minesweeper game logic"
+skip:
+
+homepage: https://github.com/joelekstrom/libminesweeper
+license: MIT

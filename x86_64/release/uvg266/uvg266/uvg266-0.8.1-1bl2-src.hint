@@ -1,0 +1,8 @@
+category: Video
+build-depends: cygport ffmpeg
+sdesc: "VVC encoder based on Kvazaar (utilities)"
+ldesc: "VVC encoder based on Kvazaar"
+skip:
+
+homepage: https://github.com/ultravideo/uvg266
+license: BSD-3-Clause

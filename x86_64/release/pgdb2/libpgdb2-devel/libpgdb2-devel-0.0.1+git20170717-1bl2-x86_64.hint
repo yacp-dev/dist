@@ -1,0 +1,6 @@
+category: Libs
+requires: libpgdb2_0 pkg-config
+sdesc: "C++ key/value database library (development)"
+ldesc: "C++ key/value database library"
+external-source: pgdb2
+

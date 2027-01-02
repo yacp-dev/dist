@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libcsv3 libwandio6
+sdesc: "IP metadata lookup library (runtime)"
+ldesc: "IP metadata lookup library"
+external-source: libipmeta
+

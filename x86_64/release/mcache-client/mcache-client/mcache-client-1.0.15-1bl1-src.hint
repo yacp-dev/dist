@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel libtbb-devel zlib-devel
+sdesc: "C++&Python memcache client (licensing & readmes)"
+ldesc: "C++ implementation of memcache client."
+skip:
+
+homepage: https://github.com/seznam/mcache-client
+license: LGPL-3.0-or-later AND MIT

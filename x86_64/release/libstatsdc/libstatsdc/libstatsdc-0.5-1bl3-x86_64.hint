@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C client library for the etsy/statsd daemon (licensing & readmes)"
+ldesc: "libstatsdc is a C client library to the etsy/statsd statistics
+daemon."
+

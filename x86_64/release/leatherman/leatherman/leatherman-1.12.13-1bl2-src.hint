@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel libcurl-devel gettext
+sdesc: "Collection of C++ and CMake utility libraries (licensing & readmes)"
+ldesc: "Collection of C++ and CMake utility libraries"
+skip:
+
+homepage: https://github.com/puppetlabs/leatherman
+license: Apache-2.0 AND BSL-1.0 AND MIT AND BSD-3-Clause

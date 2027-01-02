@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libxml2-devel
+sdesc: "Makes XML and HTML more amenable to classic UNIX text tools"
+ldesc: "Makes XML and HTML more amenable to classic UNIX text tools"
+skip:
+
+homepage: https://packages.debian.org/sid/source/xml2
+license: GPL-2.0-or-later

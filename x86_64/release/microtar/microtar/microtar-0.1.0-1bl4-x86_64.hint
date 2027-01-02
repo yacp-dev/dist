@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Lightweight tar library written in ANSI C (licensing & readmes)"
+ldesc: "Lightweight tar library written in ANSI C"
+

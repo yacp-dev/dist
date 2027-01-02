@@ -1,0 +1,8 @@
+category: Libs
+requires: libweb0 pkg-config
+sdesc: "Simple and lightweight web framework (development)"
+ldesc: "libweb is a simple and lightweight implementation of a web server,
+written in C99 plus POSIX.1-2008 extensions, that can be integrated into
+applications."
+external-source: libweb
+

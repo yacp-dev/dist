@@ -1,0 +1,8 @@
+category: Games
+build-depends: cygport libncurses-devel
+sdesc: "Terminal-based minesweeper"
+ldesc: "Terminal-based minesweeper"
+skip:
+
+homepage: https://github.com/jrmassoud/ncmines
+license: MIT

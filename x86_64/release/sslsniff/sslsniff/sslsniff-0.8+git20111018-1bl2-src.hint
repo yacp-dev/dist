@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport libboost-devel liblog4cpp-devel libssl-devel
+sdesc: "Tool for automated MITM attacks on SSL connections"
+ldesc: "Tool for automated MITM attacks on SSL connections"
+skip:
+
+homepage: https://github.com/moxie0/sslsniff
+license: GPL-3.0-or-later

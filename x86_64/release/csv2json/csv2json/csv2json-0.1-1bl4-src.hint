@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "C program to convert CSV files to JSON"
+ldesc: "C program to convert CSV files to JSON"
+skip:
+
+homepage: https://sourceforge.net/projects/csv2json/
+license: GPL-2.0-or-later

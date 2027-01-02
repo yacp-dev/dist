@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Terminal-emulator color palette setter written in POSIX C99"
+ldesc: "Terminal-emulator color palette setter written in POSIX C99"
+skip:
+
+homepage: https://github.com/mcpcpc/kfc
+license: MIT

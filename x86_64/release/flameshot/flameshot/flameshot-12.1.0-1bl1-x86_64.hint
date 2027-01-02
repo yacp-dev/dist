@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1 libQt5Core5 libQt5Gui5 libQtColorWidgets-Qt52_2 libstdc++6
+sdesc: "Powerful yet simple to use screenshot software"
+ldesc: "Powerful yet simple to use screenshot software"
+

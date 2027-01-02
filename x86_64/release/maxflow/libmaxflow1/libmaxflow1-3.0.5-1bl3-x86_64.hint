@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libstdc++6
+sdesc: "Software for computing mincut/maxflow in a graph (runtime)"
+ldesc: "Software for computing mincut/maxflow in a graph"
+external-source: maxflow
+

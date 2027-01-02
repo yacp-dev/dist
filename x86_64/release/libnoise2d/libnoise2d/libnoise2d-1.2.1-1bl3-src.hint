@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libxxhash-devel
+sdesc: "C++ library that is used to generate coherent noise (licensing & readmes)"
+ldesc: "2D adaption and extension of libnoise by Jason Bevins, a C++ library that is
+used to generate coherent noise."
+skip:
+
+homepage: https://github.com/planeworld/libnoise2d
+license: LGPL-2.1-or-later

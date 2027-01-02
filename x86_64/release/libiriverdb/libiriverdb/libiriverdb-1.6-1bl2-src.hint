@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libdbus1-devel libglib2.0-devel libid3tag-devel libintl-devel libvorbis-devel
+sdesc: "Library to handle database creation on iriver H100/H300 devices (utilities)"
+ldesc: "Library to handle database creation on iriver H100/H300 devices"
+skip:
+
+homepage: https://web.archive.org/web/20220529092551/http://bodgitandscarper.co.uk/libiriverdb/
+license: GPL-2.0-or-later

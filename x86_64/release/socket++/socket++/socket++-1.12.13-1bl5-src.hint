@@ -1,0 +1,10 @@
+category: Net
+build-depends: cygport 
+sdesc: "C++ interface for sockets (licensing & readmes)"
+ldesc: "Socket++ library defines a family of C++ classes that can be used
+more effectively than directly calling the underlying low-level system
+functions."
+skip:
+
+homepage: https://github.com/hstraub/socketxx
+license: LicenseRef-socketxx

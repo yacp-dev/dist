@@ -1,0 +1,9 @@
+category: Net
+build-depends: cygport bash-completion-devel libcurl-devel libjson-c-devel liboauth-devel libpcre-devel libxml2-devel libxslt
+sdesc: "Bash Twitter Idiocy"
+ldesc: "Allows you to pipe your bash input to twitter in an easy and fast
+manner to annoy the whole world."
+skip:
+
+homepage: https://github.com/gregkh/bti
+license: GPL-2.0-or-later

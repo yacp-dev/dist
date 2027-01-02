@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport gettext-devel libcurl-devel libintl-devel
+sdesc: "Project Gutenberg Library (licensing & readmes)"
+ldesc: "libgutenfetch is a library which provides a clean and consistent
+interface for application developers who wish to query and fetch electronic
+texts from Project Gutenberg."
+skip:
+
+homepage: https://sourceforge.net/projects/libgutenfetch/
+license: GPL-2.0-or-later

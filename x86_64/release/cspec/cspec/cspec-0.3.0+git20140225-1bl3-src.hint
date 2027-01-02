@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Behavior driven development in C (licensing & readmes)"
+ldesc: "CSpec is a Behaviour-driven Development
+(https://behaviour-driven.org/) framework for C."
+skip:
+
+homepage: https://github.com/arnaudbrejeon/cspec
+license: LGPL-3.0-or-later

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Library to Read/Write Compressed E00 Files (utilities)"
+ldesc: "E00compr is an ANSI C library that reads and writes Arc/Info
+compressed E00 files."
+skip:
+
+homepage: http://avce00.maptools.org/e00compr/
+license: MIT

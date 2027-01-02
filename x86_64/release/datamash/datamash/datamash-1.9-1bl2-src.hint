@@ -1,0 +1,9 @@
+category: Math
+build-depends: cygport gettext-devel libintl-devel
+sdesc: "Command-line program for basic numeric, textual and statistical operations"
+ldesc: "GNU Datamash is a command-line program which performs basic numeric,textual
+and statistical operations on input textual data files."
+skip:
+
+homepage: https://www.gnu.org/software/datamash/
+license: GPL-3.0-or-later AND BSD-3-Clause

@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Neofetch but with nekos"
+ldesc: "Neofetch but with nekos"
+skip:
+
+homepage: https://github.com/BBaoVanC/nekofetch
+license: GPL-3.0-only

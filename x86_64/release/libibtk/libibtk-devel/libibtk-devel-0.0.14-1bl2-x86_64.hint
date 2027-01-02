@@ -1,0 +1,6 @@
+category: Libs
+requires: libibtk0 pkg-config
+sdesc: "Insomnia's Basic ToolKit (development)"
+ldesc: "Insomnia's Basic ToolKit"
+external-source: libibtk
+

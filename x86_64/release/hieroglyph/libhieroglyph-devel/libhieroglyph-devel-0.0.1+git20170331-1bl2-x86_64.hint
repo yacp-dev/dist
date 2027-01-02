@@ -1,0 +1,8 @@
+category: Libs
+requires: libglib2.0-devel libhieroglyph0 pkg-config
+sdesc: "PostScript rendering library (development)"
+ldesc: "Hieroglyph is a PostScript rendering library with the own
+PostScript interpreter, supporting the pluggable I/O devices and the
+extensions."
+external-source: hieroglyph
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Fast, modern C++ DSP framework (licensing & readmes)"
+ldesc: "Fast, modern C++ DSP framework"
+

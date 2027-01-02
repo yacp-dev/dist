@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libcoap3-openssl3
+sdesc: "C-Implementation of CoAP (utilities)"
+ldesc: "libcoap implements a lightweight application-protocol for devices
+that are constrained their resources such as computing power, RF range,
+memory, bandwith, or network packet sizes. This protocol, CoAP was
+standardized in the IETF as RFC 7252."
+

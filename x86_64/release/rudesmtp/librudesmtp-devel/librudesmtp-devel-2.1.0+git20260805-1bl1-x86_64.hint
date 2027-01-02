@@ -1,0 +1,6 @@
+category: Libs
+requires: librudesmtp2 librudesocket-devel pkg-config
+sdesc: "C++ SMTP Client (development)"
+ldesc: "C++ SMTP Client"
+external-source: rudesmtp
+

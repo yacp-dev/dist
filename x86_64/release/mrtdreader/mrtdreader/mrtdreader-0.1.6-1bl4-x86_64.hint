@@ -1,0 +1,12 @@
+category: Libs
+requires: cygwin libmrtd0 libnfc5
+sdesc: "Machine-readable travel document reader (utilities)"
+ldesc: "Machine-readable travel documents such as passports nowadays
+usually contain an RFID chip for storing various data. This library provides
+useful functions for reading out the data from these documents. This version of
+the library supports the Basic Access Control (BAC). It uses several
+cryptographic functions from either libgcrypt or libtomcrypt (depending on
+compile-time options) in order to do the necessary decryption of the content of
+the MRTDs. The key for the BAC-scheme is derived from the Machine-readable zone
+(MRZ) which is printed on the MRTD."
+

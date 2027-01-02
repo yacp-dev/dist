@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Tool for concatenating fasta alignments for supermatrix phylogenetic analyses"
+ldesc: "Tool for concatenating fasta alignments for supermatrix phylogenetic analyses"
+skip:
+
+homepage: https://github.com/ChrisCreevey/catsequences
+license: GPL-3.0-or-later

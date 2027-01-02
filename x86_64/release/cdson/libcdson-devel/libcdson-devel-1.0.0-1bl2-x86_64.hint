@@ -1,0 +1,8 @@
+category: Libs
+requires: libcdson1 pkg-config
+sdesc: "C library for the DSON data serialization format, for humans (development)"
+ldesc: "A pure C parsing and serialization library for the DSON data
+serialization format, for humans. cdson is believed to have complete spec
+coverage, though as with any project, there may still be bugs."
+external-source: cdson
+

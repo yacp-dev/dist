@@ -1,0 +1,11 @@
+category: Text
+build-depends: cygport 
+sdesc: "Text file colorizer using powerful regular expressions"
+ldesc: "Supercat is a program that colorizes text based on matching regular
+expressions/strings/characters. Supercat supports html output as well as
+standard ASCII text. Unlike some text-colorizing programs that exist, Supercat
+does not require you to have to be a programmer to make colorization rules."
+skip:
+
+homepage: https://supercat.nosredna.net/
+license: GPL-3.0-or-later

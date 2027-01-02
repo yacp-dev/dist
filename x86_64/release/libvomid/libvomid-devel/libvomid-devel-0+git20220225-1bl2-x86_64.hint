@@ -1,0 +1,6 @@
+category: Libs
+requires: libvomid0 pkg-config
+sdesc: "Cross-platform MIDI file manipulation and I/O library with microtonal tunings (development)"
+ldesc: "Cross-platform MIDI file manipulation and I/O library with microtonal tunings"
+external-source: libvomid
+

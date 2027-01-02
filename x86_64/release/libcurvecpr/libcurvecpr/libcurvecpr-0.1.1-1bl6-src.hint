@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check libsodium-devel
+sdesc: "Portable implementation of CurveCP (licensing & readmes)"
+ldesc: "libcurvecpr is a low-level, networking-independent implementation
+of Daniel J. Bernstein's CurveCP."
+skip:
+
+homepage: https://github.com/impl/libcurvecpr
+license: CC0-1.0

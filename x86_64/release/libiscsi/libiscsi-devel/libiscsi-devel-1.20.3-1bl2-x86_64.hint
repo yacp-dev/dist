@@ -1,0 +1,7 @@
+category: Libs
+requires: libiscsi11 pkg-config
+sdesc: "iscsi client library and utilities (development)"
+ldesc: "Libiscsi is a client-side library to implement the iSCSI protocol that can be
+used to access the resources of an iSCSI target."
+external-source: libiscsi
+

@@ -1,0 +1,7 @@
+category: Interpreters
+requires: libqjs0 pkg-config
+sdesc: "QuickJS, the Next Generation: a mighty JavaScript engine (development)"
+ldesc: "QuickJS is a small and embeddable JavaScript engine. It aims to
+support the latest ECMAScript specification."
+external-source: quickjs-ng
+

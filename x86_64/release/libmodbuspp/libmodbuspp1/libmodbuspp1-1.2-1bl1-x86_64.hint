@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libmodbus5 libstdc++6
+sdesc: "Much more than a C++ wrapper for libmodbus (runtime)"
+ldesc: "libmodbuspp is a C++ library on top of libmodbus to implement
+MODBUS clients and servers over RTU (serial) and TCP (Ethernet) communications."
+external-source: libmodbuspp
+

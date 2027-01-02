@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgsl19
+sdesc: "C library of generic data structures and bioinformatics algorithms (runtime)"
+ldesc: "C library of generic data structures and bioinformatics algorithms"
+external-source: libbios
+

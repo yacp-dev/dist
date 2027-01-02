@@ -1,0 +1,8 @@
+category: Libs
+requires: libhayai1 pkg-config
+sdesc: "C++ benchmarking framework inspired by the googletest framework (development)"
+ldesc: "hayai is a C++ framework for writing benchmarks for pieces of code along the
+lines of the normal approach for unit testing using frameworks such as
+googletest."
+external-source: hayai
+

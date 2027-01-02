@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Suffix Array Library (utilities)"
+ldesc: "Suffix Array Library"
+skip:
+
+homepage: https://ta2o.net/tools/sufary/

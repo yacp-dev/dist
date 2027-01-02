@@ -1,0 +1,11 @@
+category: Net
+build-depends: cygport 
+sdesc: "Bullet Cache / MultiDomain Cache Daemon (utilities)"
+ldesc: "Bullet cache is an innovative solution to Web application cache
+problems. Where other cache servers fail by not providing the application enough
+control over its data, Bullet cache offers a unique interface which enables
+complex interactions between the application and its cached data."
+skip:
+
+homepage: https://sourceforge.net/projects/mdcached/
+license: BSD-2-Clause AND BSD-3-Clause AND MIT AND CC-BY-ND-3.0

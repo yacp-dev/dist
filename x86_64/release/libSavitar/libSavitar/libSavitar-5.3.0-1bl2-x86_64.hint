@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++ implementation of 3mf loading with SIP python bindings (licensing & readmes)"
+ldesc: "libSavitar is a c++ implementation of 3mf loading with SIP python
+bindings."
+

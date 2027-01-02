@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libssl-devel
+sdesc: "Lightweight serious irc lib + icat example application (utilities)"
+ldesc: "Lightweight serious irc lib + icat example application"
+skip:
+
+homepage: https://github.com/fstd/libsrsirc
+license: BSD-3-Clause

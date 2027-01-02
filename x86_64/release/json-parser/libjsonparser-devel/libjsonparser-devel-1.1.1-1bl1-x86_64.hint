@@ -1,0 +1,7 @@
+category: Libs
+requires: libjsonparser1 pkg-config
+sdesc: "Very low footprint DOM-style JSON parser (development)"
+ldesc: "Very low footprint DOM-style JSON parser written in portable C89
+(sometimes referred to as ANSI C)."
+external-source: json-parser
+

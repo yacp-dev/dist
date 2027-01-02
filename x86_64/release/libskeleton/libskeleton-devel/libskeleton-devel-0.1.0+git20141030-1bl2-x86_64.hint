@@ -1,0 +1,11 @@
+category: Audio
+requires: libogg-devel libskeleton0 pkg-config
+sdesc: "Library for reading and writing Ogg skeleton data (development)"
+ldesc: "Ogg Skeleton provides structuring information for multitrack Ogg
+files. It is compatible with Ogg Theora and provides extra clues for
+synchronization and content negotiation such as language selection. Skeleton
+bitstream version 3.2 or above specifies an indexing method for Ogg segments.
+The index headers of the skeleton bitstream provide an index of periodic
+keyframes for every content stream in an Ogg segment."
+external-source: libskeleton
+

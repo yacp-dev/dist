@@ -1,0 +1,9 @@
+category: Security
+build-depends: cygport libpkcs11-helper-devel
+sdesc: "PKCS11 data object manipulator"
+ldesc: "pkcs11-data is a tool to manipulate data objects resides on PKCS11
+enabled devices."
+skip:
+
+homepage: https://github.com/alonbl/pkcs11-data
+license: GPL-2.0-or-later

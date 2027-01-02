@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin libaws-cpp-sdk0 libddbsh0 libgcc1 libreadline8 libstdc++6
+sdesc: "Command line client (shell) for AWS DynamoDB (utilities)"
+ldesc: "ddbsh is a simple CLI for DynamoDB modeled on isql, and the MySQL
+CLIs. ddbsh is open source. For more information about this, see the Licensing
+section below."
+

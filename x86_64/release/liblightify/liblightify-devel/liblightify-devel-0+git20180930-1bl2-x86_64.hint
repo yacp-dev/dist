@@ -1,0 +1,6 @@
+category: Libs
+requires: liblightify0 pkg-config
+sdesc: "Library to control OSRAM Lightify (development)"
+ldesc: "Library to control OSRAM Lightify"
+external-source: liblightify
+

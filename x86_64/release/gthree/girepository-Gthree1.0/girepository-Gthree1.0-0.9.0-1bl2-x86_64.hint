@@ -1,0 +1,6 @@
+category: Libs
+requires: girepository-cairo1.0 girepository-GdkPixbuf2.0 girepository-GLib2.0 girepository-Graphene1.0 girepository-Gtk3.0 libglib2.0-devel libgthree1_0
+sdesc: "GObject/Gtk+ port of three.js (GObject Introspection data)"
+ldesc: "GObject/Gtk+ port of three.js"
+external-source: gthree
+

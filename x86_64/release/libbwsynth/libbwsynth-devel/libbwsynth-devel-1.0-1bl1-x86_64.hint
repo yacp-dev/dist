@@ -1,0 +1,8 @@
+category: Libs
+requires: libbwsynth1 libSDL2-devel lib_Foundation-devel pkg-config
+sdesc: "Music synthesizer with SID-like instruments (development)"
+ldesc: "Music synthesizer with SID-like instruments, written in C. This is
+the audio engine of Bitwise Harmony: voices, voice libraries, patterns, songs,
+the synthesizer, and SDL audio playback."
+external-source: libbwsynth
+

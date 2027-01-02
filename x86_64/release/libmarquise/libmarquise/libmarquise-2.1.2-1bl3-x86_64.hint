@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "Library for queueing and sending datapoints to Vaultaire (licensing & readmes)"
+ldesc: "libmarquise is a small C library for writing data frames to
+vaultaire. It writes frames to a spool file which is then read by the
+Marquise daemon."
+

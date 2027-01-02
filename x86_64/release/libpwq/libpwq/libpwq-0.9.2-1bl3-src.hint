@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "POSIX threads workqueue library (licensing & readmes)"
+ldesc: "libpthread_workqueue - a POSIX threads workqueue library"
+skip:
+
+homepage: https://github.com/mheily/libpwq
+license: BSD-2-Clause

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libimobiledevice-glue1.0-devel libplist2.0-devel libusb1.0-devel
+sdesc: "Socket daemon to multiplex connections from and to iOS devices"
+ldesc: "Socket daemon to multiplex connections from and to iOS devices"
+skip:
+
+homepage: https://github.com/libimobiledevice/usbmuxd
+license: (GPL-2.0-only OR GPL-3.0-only) AND LGPL-2.1-or-later

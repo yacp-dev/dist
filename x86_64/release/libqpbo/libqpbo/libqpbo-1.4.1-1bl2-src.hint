@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "QPBO implementation (licensing & readmes)"
+ldesc: "QPBO implementation"
+skip:
+
+homepage: https://github.com/fgrsnau/libqpbo
+license: GPL-3.0-or-later

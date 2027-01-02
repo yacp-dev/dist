@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libgfortran5 libminpack1 libquadmath0
+sdesc: "Library which implements robust statistical estimates (runtime)"
+ldesc: "Library which implements robust statistical estimates"
+external-source: oakleaf
+

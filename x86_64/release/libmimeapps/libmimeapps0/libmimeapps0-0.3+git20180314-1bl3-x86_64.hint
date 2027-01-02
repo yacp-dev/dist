@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Library of Association between MIME types and applications (runtime)"
+ldesc: "Library of Association between MIME types and applications"
+external-source: libmimeapps
+

@@ -1,0 +1,8 @@
+category: Devel
+build-depends: cygport bison flex
+sdesc: "C refactoring tool"
+ldesc: "Ironout is a C refactoring tool."
+skip:
+
+homepage: https://sourceforge.net/projects/ironout.berlios/
+license: GPL-3.0-or-later

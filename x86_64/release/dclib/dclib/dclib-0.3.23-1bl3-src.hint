@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport gettext-devel libbz2-devel libiconv-devel libssl1.0-devel libxml2-devel zlib-devel
+sdesc: "Library of classes supporting valknut (licensing & readmes)"
+ldesc: "dclib is a library of classes supporting valknut, a client for the
+Direct Connect network protocol. In addition to the protocol support there is
+storage of various user data, such as a database of shareable items and lists
+of items to download."
+skip:
+
+homepage: https://sourceforge.net/projects/wxdcgui/
+license: GPL-2.0-or-later

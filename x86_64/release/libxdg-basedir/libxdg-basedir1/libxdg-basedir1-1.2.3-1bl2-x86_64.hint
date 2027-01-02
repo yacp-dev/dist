@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Implementation of the XDG Base Directory specifications (runtime)"
+ldesc: "Implementation of the XDG Base Directory specifications"
+external-source: libxdg-basedir
+

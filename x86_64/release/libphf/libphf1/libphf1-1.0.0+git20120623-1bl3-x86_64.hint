@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Minimal perfect hash library (runtime)"
+ldesc: "Minimal perfect hash library"
+external-source: libphf
+

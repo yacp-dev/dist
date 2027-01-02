@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gettext-devel libcerror-devel libclocale-devel libcnotify-devel libuna-devel
+sdesc: "Library for cross-platform C system functions (licensing & readmes)"
+ldesc: "libcsystem is a library for cross-platform C system functions."
+skip:
+
+homepage: https://github.com/libyal/libcsystem
+license: LGPL-3.0-or-later

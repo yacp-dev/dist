@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Parser for argv that works similarly to getopt (licensing & readmes)"
+ldesc: "Parser for argv that works similarly to getopt"
+

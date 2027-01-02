@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libigraph-devel
+sdesc: "Compute rank-width decompositions of graphs (utilities)"
+ldesc: "Compute rank-width decompositions of graphs"
+skip:
+
+homepage: https://sourceforge.net/projects/rankwidth/
+license: GPL-2.0-or-later

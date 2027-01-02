@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Implementation of the XML 1.0 standard specification (runtime)"
+ldesc: "Implementation of the XML 1.0 standard specification"
+external-source: libaxl
+

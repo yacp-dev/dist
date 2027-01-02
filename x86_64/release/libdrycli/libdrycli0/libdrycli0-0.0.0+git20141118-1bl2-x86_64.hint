@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Command-line interface (CLI) library for C++14 (runtime)"
+ldesc: "Command-line interface (CLI) library for C++14"
+external-source: libdrycli
+

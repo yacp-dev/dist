@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libhdcd1
+sdesc: "HDCD decoder library (utilities)"
+ldesc: "A stand-alone library for High Definition Compatible Digital (HDCD)
+decoding and analysis based on foo_hdcd and ffmpeg's af_hdcd."
+

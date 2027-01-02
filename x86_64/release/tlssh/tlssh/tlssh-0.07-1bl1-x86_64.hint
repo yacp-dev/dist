@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libgcc1 libmonotonic_clock0.01_0 libssl3 libstdc++6
+sdesc: "TLS Shell"
+ldesc: "Like SSH, but built as a simple layer on top of SSL/TLS.
+Authentication uses client certificates only, never usernames or passwords."
+

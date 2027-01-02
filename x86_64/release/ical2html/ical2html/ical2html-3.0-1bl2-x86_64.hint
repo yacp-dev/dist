@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libical2
+sdesc: "iCalendar file to HTML file converter"
+ldesc: "iCalendar file to HTML file converter"
+

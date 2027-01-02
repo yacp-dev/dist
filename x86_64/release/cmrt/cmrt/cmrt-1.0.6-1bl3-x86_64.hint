@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "C for Media Runtime (licensing & readmes)"
+ldesc: "Media GPU kernel manager for Intel G45 & HD Graphics family.
+Allows to interface between Intel GPU's driver and a host program through a
+high level language."
+

@@ -1,0 +1,11 @@
+category: Audio
+build-depends: cygport libSDL3-devel libserialport-devel
+sdesc: "Cross-platform M8 tracker headless client"
+ldesc: "m8c is a remote display client for the Dirtywave M8 Tracker. It
+mirrors the M8's display, enables keyboard/gamepad control, and can route audio
+to your computer. On Cygwin, serial ports cannot be listed: pass the M8's port
+with --dev /dev/ttySN."
+skip:
+
+homepage: https://github.com/laamaa/m8c
+license: MIT AND CC-BY-SA-3.0 AND Zlib

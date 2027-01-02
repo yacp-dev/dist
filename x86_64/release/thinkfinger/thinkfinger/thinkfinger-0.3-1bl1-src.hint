@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport libusb-devel
+sdesc: "Driver for the UPEK/SGS Thomson Microelectronics fingerprint reader (utilities)"
+ldesc: "ThinkFinger is a driver for the UPEK/SGS Thomson Microelectronics
+fingerprint reader (USB ID 0483:2016) found in Dell, IBM/Lenovo, and Toshiba
+laptops. It provides libthinkfinger and the tf-tool utility for acquiring and
+verifying fingerprints."
+skip:
+
+homepage: https://sourceforge.net/projects/thinkfinger/
+license: GPL-2.0-or-later

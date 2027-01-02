@@ -1,0 +1,6 @@
+category: Libs
+requires: libaxc0 libgcrypt-devel libglib2.0-devel libsignal-protocol-c-devel libsqlite3-devel pkg-config
+sdesc: "Client lib for libsignal-protocol-c (development)"
+ldesc: "Client lib for libsignal-protocol-c"
+external-source: axc
+

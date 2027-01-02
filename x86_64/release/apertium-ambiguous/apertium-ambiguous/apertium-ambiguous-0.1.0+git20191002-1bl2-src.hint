@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport libicu-devel libpugixml-devel
+sdesc: "Allow old apertium transfer rules to be ambiguous"
+ldesc: "Allow old apertium transfer rules to be ambiguous"
+skip:
+
+homepage: https://github.com/sevilaybayatli/apertium-ambiguous
+license: GPL-3.0-only

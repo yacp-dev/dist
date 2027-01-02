@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6 libwreport3 python312
+sdesc: "C++ library and applications to work with weather reports (python312 bindings)"
+ldesc: "wreport is a C++ library for working with weather reports."
+external-source: wreport
+

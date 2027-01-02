@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "C++ library for communicating with a RabbitMQ message broker (runtime)"
+ldesc: "AMQP-CPP is a C++ library for communicating with a RabbitMQ
+message broker. The library can be used to parse incoming data from a RabbitMQ
+server, and to generate frames that can be sent to a RabbitMQ server."
+external-source: amqp-cpp
+

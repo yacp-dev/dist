@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Foreign function interface (FFI) for the AWS Common Runtime (CRT) libraries (licensing & readmes)"
+ldesc: "Foreign function interface (FFI) for the AWS Common Runtime (CRT)
+libraries."
+

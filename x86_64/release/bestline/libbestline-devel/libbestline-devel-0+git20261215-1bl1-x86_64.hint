@@ -1,0 +1,6 @@
+category: Libs
+requires: libbestline0 pkg-config
+sdesc: "ANSI Standard X3.64 Teletypewriter Command Session Library (development)"
+ldesc: "ANSI Standard X3.64 Teletypewriter Command Session Library"
+external-source: bestline
+

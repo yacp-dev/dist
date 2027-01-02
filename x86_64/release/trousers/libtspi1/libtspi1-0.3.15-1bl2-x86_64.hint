@@ -1,0 +1,6 @@
+category: Security
+requires: cygwin libiconv2 libssl3
+sdesc: "TCG Software Stack implementation (runtime)"
+ldesc: "TCG Software Stack implementation"
+external-source: trousers
+

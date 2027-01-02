@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin
+sdesc: "Indent output from subprocess"
+ldesc: "When you prefix a command with 'ind', every line that the program
+outputs can be prefixed and postfixed by a short string. Ind works best with
+normal line-based programs."
+

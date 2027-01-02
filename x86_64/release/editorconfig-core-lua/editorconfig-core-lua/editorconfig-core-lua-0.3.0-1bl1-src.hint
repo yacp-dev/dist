@@ -1,0 +1,11 @@
+category: Lua
+build-depends: cygport libeditorconfig-devel liblua-devel lua lua-lfs
+sdesc: "EditorConfig Core bindings for Lua"
+ldesc: "EditorConfig Lua Core provides the same functionality as the
+EditorConfig C Core library. EditorConfig makes it easy to maintain the correct
+coding style when switching between different text editors and between different
+projects."
+skip:
+
+homepage: https://github.com/editorconfig/editorconfig-core-lua
+license: BSD-2-Clause

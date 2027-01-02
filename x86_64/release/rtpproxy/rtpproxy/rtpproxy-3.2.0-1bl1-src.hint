@@ -1,0 +1,12 @@
+category: Net
+build-depends: cygport libbcg729-devel libg722-devel libgsm-devel libsndfile-devel
+sdesc: "High-performance software proxy server for RTP streams"
+ldesc: "The RTPproxy is a high-performance software proxy for RTP streams
+that can work together with SER or OpenSER. Originally created for handling NAT
+scenarios it can also act as a generic media relay as well as gateway RTP
+sessions between IPv4 and IPv6 networks. RTPproxy was developed by Maxim Sobolev
+and now is being actively maintained by the Sippy Software, Inc."
+skip:
+
+homepage: https://www.rtpproxy.org/
+license: BSD-2-Clause AND BSD-1-Clause AND MIT

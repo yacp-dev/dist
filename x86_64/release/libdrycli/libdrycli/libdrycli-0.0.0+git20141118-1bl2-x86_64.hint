@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Command-line interface (CLI) library for C++14 (licensing & readmes)"
+ldesc: "Command-line interface (CLI) library for C++14"
+

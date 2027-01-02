@@ -1,0 +1,6 @@
+category: Libs
+requires: libclassad1 pkg-config
+sdesc: "Classified Advertisements (used by HTCondor Central Manager) (development)"
+ldesc: "Classified Advertisements (used by HTCondor Central Manager)"
+external-source: classads
+

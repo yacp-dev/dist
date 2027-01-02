@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libarchive-devel libcurl-devel libsqlite3-devel zlib-devel
+sdesc: "Lightweight, permissively-licensed package manager"
+ldesc: "packdude is a lightweight, permissively-licensed package manager
+for Linux (https://www.kernel.org/) distributions."
+skip:
+
+homepage: https://github.com/dimkr/packdude
+license: BSD-2-Clause

@@ -1,0 +1,15 @@
+category: Net
+build-depends: cygport libevent-devel libkrb5-devel libpcre2-devel
+sdesc: "Kerberos-authenticated command execution (utilities)"
+ldesc: "remctl is a client/server application that supports remote
+execution of specific commands, using Kerberos GSS-API for authentication and
+confidentiality. Which commands a given user can execute is controlled by a
+configuration file and ACL files and can be easily tightly limited, unlike with
+rsh. The mapping of command to backend program is done by the configuration
+file, which allows some additional flexibility compared to ssh command
+restrictions and works with Kerberos authentications rather than being limited
+to public key authentications."
+skip:
+
+homepage: https://www.eyrie.org/~eagle/software/remctl/
+license: MIT AND ISC AND FSFAP

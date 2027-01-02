@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport CUnit
+sdesc: "C library for parsing Intel HEX files (licensing & readmes)"
+ldesc: "C library for parsing Intel HEX files"
+skip:
+
+homepage: https://github.com/martin-helmich/libcintelhex
+license: LGPL-3.0-or-later

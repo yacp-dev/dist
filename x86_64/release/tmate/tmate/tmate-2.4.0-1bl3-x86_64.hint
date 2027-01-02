@@ -1,0 +1,5 @@
+category: Net
+requires: cygwin libevent2.1_7 libmsgpack-c2 libncursesw10 libssh4
+sdesc: "Instant Terminal Sharing"
+ldesc: "Tmate is a fork of tmux. It provides an instant pairing solution."
+

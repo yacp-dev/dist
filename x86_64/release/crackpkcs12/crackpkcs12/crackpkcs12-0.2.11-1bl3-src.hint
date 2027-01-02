@@ -1,0 +1,9 @@
+category: Security
+build-depends: cygport libssl-devel
+sdesc: "Multithreaded program to crack PKCS12 files"
+ldesc: "crackpkcs12 is a tool to audit PKCS12 files passwords (extension
+.p12 or .pfx). It's written in C and uses openssl library."
+skip:
+
+homepage: https://sourceforge.net/projects/crackpkcs12/
+license: GPL-3.0-or-later

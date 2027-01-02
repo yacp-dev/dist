@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libusb1.0-devel
+sdesc: "Usermode driver and associated tools for airspy (utilities)"
+ldesc: "Usermode driver and associated tools for airspy"
+skip:
+
+homepage: https://airspy.com/
+license: GPL-2.0-or-later AND BSD-3-Clause AND MIT

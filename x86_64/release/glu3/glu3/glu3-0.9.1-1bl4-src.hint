@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libGL-devel
+sdesc: "Utility library for OpenGL (licensing & readmes)"
+ldesc: "Utility library for OpenGL"
+skip:
+
+homepage: https://cgit.freedesktop.org/glu3/
+license: MIT

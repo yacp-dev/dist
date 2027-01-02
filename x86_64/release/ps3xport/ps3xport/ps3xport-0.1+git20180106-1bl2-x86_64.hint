@@ -1,0 +1,7 @@
+category: Archive
+requires: cygwin
+sdesc: "PS3 Backup Manipulation Tool"
+ldesc: "PS3xport is a utility for manipulating PS3 Backup archives. It can
+create a fully working backup from scratch, as well as extract files from
+existing backups or rename, delete or add new files to an existing backup."
+

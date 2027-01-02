@@ -1,0 +1,10 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Deliberately simple workload generator for POSIX systems"
+ldesc: "stress is a deliberately simple workload generator for POSIX
+systems. It imposes a configurable amount of CPU, memory, I/O, and disk stress
+on the system."
+skip:
+
+homepage: https://github.com/resurrecting-open-source-projects/stress
+license: GPL-2.0-or-later

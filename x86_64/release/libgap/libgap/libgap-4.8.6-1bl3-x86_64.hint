@@ -1,0 +1,7 @@
+category: Libs
+requires: 
+sdesc: "C library version of the GAP kernel (licensing & readmes)"
+ldesc: "LibGAP is essentially a fork of the upstream GAP kernel. It is developed in
+its own repository at https://bitbucket.org/vbraun/libgap. This is also where
+the spkg metadata is tracked."
+

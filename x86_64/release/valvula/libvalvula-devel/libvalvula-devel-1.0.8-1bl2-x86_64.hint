@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin-devel libaxl-devel libvalvula0 pkg-config
+sdesc: "High performance policy daemon for Postfix (development)"
+ldesc: "High performance policy daemon for Postfix"
+external-source: valvula
+

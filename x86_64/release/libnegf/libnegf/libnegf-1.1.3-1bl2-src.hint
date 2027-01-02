@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gcc-fortran libevent-devel libhwloc-devel liblapack-devel libmpifx-devel libopenmpi-devel zlib-devel
+sdesc: "General library for Non Equilibrium Green's Functions (licensing & readmes)"
+ldesc: "libNEGF is a general library for Non Equilibrium Green's Functions."
+skip:
+
+homepage: https://github.com/libnegf/libnegf
+license: LGPL-3.0-or-later

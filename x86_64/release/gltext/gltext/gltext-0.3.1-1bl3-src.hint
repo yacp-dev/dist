@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libfreetype-devel libGL-devel libGLU-devel
+sdesc: "OpenGL truetype font renderer (licensing & readmes)"
+ldesc: "GLText is a font rendering library for OpenGL applications usable
+from C++ applications. It uses FreeType to read and render high quality
+TrueType fonts with a minimal footprint."
+skip:
+
+homepage: https://sourceforge.net/projects/gltext/
+license: LGPL-2.0-or-later

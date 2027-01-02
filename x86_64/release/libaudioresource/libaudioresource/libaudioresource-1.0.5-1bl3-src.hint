@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libresource-devel
+sdesc: "Nemo Mobile Audio Resource API (licensing & readmes)"
+ldesc: "This library provides a way to acquire audio resources for playback
+on Nemo Mobile and Sailfish, as well as a way to get notified when audio
+resources have been released, in which case audio playback must be stopped."
+skip:
+
+homepage: https://github.com/nemomobile/libaudioresource
+license: LGPL-2.1-or-later

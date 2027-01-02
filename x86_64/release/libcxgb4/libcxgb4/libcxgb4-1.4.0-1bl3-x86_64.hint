@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libibverbs1
+sdesc: "Userspace driver for the Chelsio T4/T5 iWARP RNICs"
+ldesc: "libcxgb4 is a userspace driver for the Chelsio T4/T5 iWARP RNICs.
+It works as a plug-in module for libibverbs that allows programs to use Chelsio
+RNICs directly from userspace."
+

@@ -1,0 +1,6 @@
+category: Science
+requires: cygwin libgcc1 liblbfgs1 libstdc++6
+sdesc: "Collection of machine-learning algorithms for classification"
+ldesc: "Classias is a collection of machine learning algorithms for
+classification."
+

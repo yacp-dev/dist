@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport flex gettext-devel libbz2-devel libgnutls-devel libiconv-devel libidn2-devel libintl-devel liblzma-devel libnghttp2-devel libpsl-devel libunistring-devel zlib-devel
+sdesc: "Multithreaded metalink/file/website downloader (like Wget) and C library (utilities)"
+ldesc: "This is a multithreaded Wget-like tool and library written in C."
+skip:
+
+homepage: https://github.com/rockdaboot/mget
+license: GPL-3.0-or-later AND LGPL-3.0-or-later AND BSD-4-Clause

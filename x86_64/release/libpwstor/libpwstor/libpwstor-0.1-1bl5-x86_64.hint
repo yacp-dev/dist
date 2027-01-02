@@ -1,0 +1,8 @@
+category: Security
+requires: cygwin libpwstor0
+sdesc: "Password storage library for C programmers (utilities)"
+ldesc: "libpwstor is a library implementing a password storage format for C
+programmers. This format provides a reasonable level of security by utilizing
+SHA-256 in addition to a random salt to mitigate dictionary and rainbow table
+attacks."
+

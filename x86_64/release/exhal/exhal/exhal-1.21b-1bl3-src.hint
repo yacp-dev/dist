@@ -1,0 +1,10 @@
+category: Archive
+build-depends: cygport 
+sdesc: "Compression and decompression tools for HAL Laboratory NES/SNES/GB games"
+ldesc: "exhal and inhal are tools designed to decompress and
+recompress/insert data used by several NES, SNES and Game Boy games developed
+by HAL Laboratory."
+skip:
+
+homepage: https://github.com/devinacker/exhal
+license: MIT

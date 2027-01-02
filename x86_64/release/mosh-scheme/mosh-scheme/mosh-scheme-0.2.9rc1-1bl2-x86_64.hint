@@ -1,0 +1,6 @@
+category: Scheme
+requires: cygwin libgcc1 libgmp10 libonig5 libssl3 libstdc++6
+sdesc: "Free and fast interpreter for Scheme as specified in the R6RS"
+ldesc: "Mosh is a free and fast interpreter for Scheme as specified in the
+R6RS. The current release of Mosh supports all of the features R6RS."
+

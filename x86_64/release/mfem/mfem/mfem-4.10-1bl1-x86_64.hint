@@ -1,0 +1,8 @@
+category: Libs
+requires: 
+sdesc: "Lightweight, general, scalable C++ library for finite element methods (licensing & readmes)"
+ldesc: "MFEM is a modular parallel C++ library for finite element methods.
+Its goal is to enable high-performance scalable finite element discretization
+research and application development on a wide variety of platforms, ranging
+from laptops to supercomputers."
+

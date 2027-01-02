@@ -1,0 +1,7 @@
+category: Net
+requires: cygwin libintl8 libssl3
+sdesc: "Light command line download accelerator"
+ldesc: "Axel tries to accelerate the downloading process by using multiple
+connections for one file, similar to DownThemAll and other famous programs.
+It can also use multiple mirrors for one download."
+

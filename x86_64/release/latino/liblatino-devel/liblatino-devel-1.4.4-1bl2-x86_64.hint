@@ -1,0 +1,6 @@
+category: Interpreters
+requires: liblatino1 pkg-config
+sdesc: "Lenguaje de programación de código abierto para latinos y de habla hispana (development)"
+ldesc: "Lenguaje de programación de código abierto para latinos y de habla hispana"
+external-source: latino
+

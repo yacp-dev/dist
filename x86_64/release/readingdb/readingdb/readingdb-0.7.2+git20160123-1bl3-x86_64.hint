@@ -1,0 +1,6 @@
+category: Database
+requires: cygwin libdb18.1 libprotobuf-c1 zlib0
+sdesc: "Time-series database"
+ldesc: "Readingdb is a time-series database designed for efficiency and
+speed."
+

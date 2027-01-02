@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Small unix tool for evaluating reverse polish notation expressions"
+ldesc: "Small unix tool for evaluating reverse polish notation expressions"
+skip:
+
+homepage: https://github.com/akinhet/rpxe
+license: MIT

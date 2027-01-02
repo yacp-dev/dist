@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Platform Indendent Code for Amazon Kinesis Video Streams (runtime)"
+ldesc: "Platform Indendent Code for Amazon Kinesis Video Streams"
+external-source: amazon-kinesis-video-streams-pic
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libMdHtml++0 libQt5Core5 libQt5Gui5 libstdc++6
+sdesc: "Library for converting markdown to html (licensing & readmes)"
+ldesc: "This library provides the possibility to create the easy-to-use markdown
+documents and convert them to HTML documents."
+

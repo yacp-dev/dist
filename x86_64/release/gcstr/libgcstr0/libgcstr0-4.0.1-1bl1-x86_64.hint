@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgc1
+sdesc: "Safe garbage collected strings for C, inspired by Go (runtime)"
+ldesc: "Safe garbage collected strings for C, inspired by Go"
+external-source: gcstr
+

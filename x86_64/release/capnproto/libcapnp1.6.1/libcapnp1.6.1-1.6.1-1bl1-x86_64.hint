@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libssl3 libstdc++6 zlib0
+sdesc: "Cap'n Proto serialization/RPC system (runtime)"
+ldesc: "Cap'n Proto is an insanely fast data interchange format and
+capability-based RPC system. Think JSON, except binary. Or think Protocol
+Buffers, except faster. In fact, in benchmarks, Cap'n Proto is INFINITY TIMES
+faster than Protocol Buffers."
+external-source: capnproto
+

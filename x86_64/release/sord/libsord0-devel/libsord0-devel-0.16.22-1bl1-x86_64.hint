@@ -1,0 +1,6 @@
+category: Libs
+requires: libserd0-devel libsord0_0 libzix0-devel pkg-config
+sdesc: "Lightweight C library for storing RDF statements in memory (development)"
+ldesc: "Sord is a lightweight C library for storing RDF statements in memory."
+external-source: sord
+

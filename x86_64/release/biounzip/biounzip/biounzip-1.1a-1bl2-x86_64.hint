@@ -1,0 +1,5 @@
+category: Archive
+requires: cygwin zlib0
+sdesc: "Unpacks BioZip archives"
+ldesc: "Unpacks BioZip archives"
+

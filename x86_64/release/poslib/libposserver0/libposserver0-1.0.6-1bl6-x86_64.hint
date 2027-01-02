@@ -1,0 +1,9 @@
+category: Libs
+requires: cygwin libgcc1 libposlib0 libstdc++6
+sdesc: "C++ library for applications using the Domain Name System (runtime / server)"
+ldesc: "Poslib is the C++ library for applications using the Domain Name
+System that is used by all Posadis tools, including the Posadis DNS server and
+the Zoneedit and Dnsquery tools. It consists of a library for creating client
+applications using DNS, and a server library for DNS servers."
+external-source: poslib
+

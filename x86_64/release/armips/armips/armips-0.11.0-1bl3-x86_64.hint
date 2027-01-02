@@ -1,0 +1,5 @@
+category: Devel
+requires: cygwin libgcc1 libintl8 libstdc++6
+sdesc: "Assembler for various ARM and MIPS platforms"
+ldesc: "Assembler for various ARM and MIPS platforms"
+

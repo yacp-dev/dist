@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libuiomux1
+sdesc: "Library to control the Renesas 2DDMAC via UIO (runtime)"
+ldesc: "This library is for controlling the Renesas 2DDMAC via UIO"
+external-source: libtddmac
+

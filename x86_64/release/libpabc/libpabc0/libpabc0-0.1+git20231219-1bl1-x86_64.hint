@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libb64_0 libjansson4 librelic0
+sdesc: "C implementation of BBS+ blind signatures using BLS12-381 (runtime)"
+ldesc: "C implementation of BBS+ blind signatures using BLS12-381"
+external-source: libpabc
+

@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libQt5Core-devel libQt5Sql-devel
+sdesc: "C++ Qt ORM and ODM library (licensing & readmes)"
+ldesc: "QxOrm library is an Object Relational Mapping (ORM) and Object
+Document Mapper (ODM) database library for C++ Qt developers."
+skip:
+
+homepage: https://github.com/QxOrm/QxOrm
+license: GPL-3.0-or-later AND BSD-3-Clause

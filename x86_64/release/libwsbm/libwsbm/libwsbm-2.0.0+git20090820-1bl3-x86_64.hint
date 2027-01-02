@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "General-purpose user-space buffer manager (licensing & readmes)"
+ldesc: "General-purpose user-space buffer manager"
+

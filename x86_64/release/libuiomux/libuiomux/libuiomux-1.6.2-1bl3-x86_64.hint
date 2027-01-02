@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libuiomux1
+sdesc: "Conflict manager for system resources, including UIO devices (utilities)"
+ldesc: "UIOMux multiplexes access to named resources, including devices
+which are available via UIO."
+

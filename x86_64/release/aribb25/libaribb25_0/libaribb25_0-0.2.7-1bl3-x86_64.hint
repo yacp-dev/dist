@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libpcsclite1
+sdesc: "Basic implementation of the ARIB STD-B25 public standard (runtime)"
+ldesc: "Basic implementation of the ARIB STD-B25 public standard."
+external-source: aribb25
+

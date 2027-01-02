@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libcriterion-devel
+sdesc: "Expressive regular expression library (licensing & readmes)"
+ldesc: "rationL is a lightweight and quick regular expression (regexp)
+dynamic library written in C."
+skip:
+
+homepage: https://github.com/TheNaturLFoundation/rationL
+license: GPL-3.0-or-later

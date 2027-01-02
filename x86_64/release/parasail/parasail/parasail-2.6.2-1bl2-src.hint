@@ -1,0 +1,7 @@
+category: Libs
+build-depends: cygport zlib-devel
+sdesc: "Pairwise Sequence Alignment Library (utilities)"
+ldesc: "Pairwise Sequence Alignment Library"
+skip:
+
+homepage: https://github.com/jeffdaily/parasail

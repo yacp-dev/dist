@@ -1,0 +1,6 @@
+category: Libs
+requires: libGLU3_0 pkg-config
+sdesc: "Utility library for OpenGL (development)"
+ldesc: "Utility library for OpenGL"
+external-source: glu3
+

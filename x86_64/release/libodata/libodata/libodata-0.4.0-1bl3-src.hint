@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport libboost-devel libcurl-devel libdb-devel libglog-devel libgtest-devel libtinyxml2-devel
+sdesc: "Access to products stored in Copernicus Data Hub (licensing & readmes)"
+ldesc: "Library provides access to products stored in Copernicus Data Hub.
+It creates virtual filesystem containing product archives and also content of
+those archives. Information retrieved from data hub is cached in local
+database."
+skip:
+
+homepage: https://github.com/sustr4/libodata
+license: Apache-2.0

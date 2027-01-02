@@ -1,0 +1,6 @@
+category: Libs
+requires: libccoin0 pkg-config
+sdesc: "Bitcoin library in C, SPV wallet & more (development)"
+ldesc: "Tiny bitcoin library, with lightweight client and utils."
+external-source: picocoin
+

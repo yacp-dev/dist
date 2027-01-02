@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libsnmp++40 libstdc++6
+sdesc: "SNMP agent API for C++ based on SNMP++ (runtime)"
+ldesc: "AGENT++ is a multithreaded C++ API for building SNMP v1/v2c/v3
+agents on top of SNMP++."
+external-source: agent++
+

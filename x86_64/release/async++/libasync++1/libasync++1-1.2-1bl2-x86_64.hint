@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Concurrency framework for C++11 (runtime)"
+ldesc: "Async++ is a lightweight concurrency framework for C++11. The
+concept was inspired by the Microsoft PPL library and the N3428 C++ standard
+proposal."
+external-source: async++
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libMXF++1 libMXF-devel pkg-config
+sdesc: "C++ wrapper library for libMXF (development)"
+ldesc: "C++ wrapper library for libMXF"
+external-source: libMXF++
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Infrastructure for solid modeling (licensing & readmes)"
+ldesc: "libfive is a framework for solid modeling using functional
+representations."
+

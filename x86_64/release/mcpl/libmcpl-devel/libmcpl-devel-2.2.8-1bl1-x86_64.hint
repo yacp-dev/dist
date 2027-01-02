@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libmcpl2 pkg-config zlib-devel
+sdesc: "Monte Carlo Particle Lists (development)"
+ldesc: "MCPL is a binary format for lists of particle state information,
+used to interchange or reuse particles between various Monte Carlo simulation
+applications."
+external-source: mcpl
+

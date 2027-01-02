@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libaws-c-auth1.2 libaws-c-common1.0 libaws-c-http1.3 libaws-c-io1.1 libaws-c-s3_1.5
+sdesc: "C99 library implementation for communicating with the S3 service (utilities)"
+ldesc: "C99 library implementation for communicating with the S3 service"
+

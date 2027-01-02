@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Check an ASCII text file for invalid characters"
+ldesc: "Check an ASCII text file for invalid characters"
+skip:
+
+homepage: https://github.com/bourne-again/chkascii
+license: BSD-2-Clause

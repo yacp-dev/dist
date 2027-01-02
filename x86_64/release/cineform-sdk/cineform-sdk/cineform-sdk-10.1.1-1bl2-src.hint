@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libuuid-devel
+sdesc: "GoPro® CineForm video codec SDK (licensing & readmes)"
+ldesc: "GoPro® CineForm video codec SDK"
+skip:
+
+homepage: https://github.com/gopro/cineform-sdk
+license: Apache-2.0 OR MIT

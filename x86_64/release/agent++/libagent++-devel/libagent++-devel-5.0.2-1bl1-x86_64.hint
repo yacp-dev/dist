@@ -1,0 +1,7 @@
+category: Libs
+requires: libagent++50 libsnmp++-devel pkg-config
+sdesc: "SNMP agent API for C++ based on SNMP++ (development)"
+ldesc: "AGENT++ is a multithreaded C++ API for building SNMP v1/v2c/v3
+agents on top of SNMP++."
+external-source: agent++
+

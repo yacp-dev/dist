@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libpcre-devel
+sdesc: "Classified Advertisements (used by HTCondor Central Manager)"
+ldesc: "Classified Advertisements (used by HTCondor Central Manager)"
+skip:
+
+homepage: https://research.cs.wisc.edu/htcondor/classad/
+license: Apache-2.0

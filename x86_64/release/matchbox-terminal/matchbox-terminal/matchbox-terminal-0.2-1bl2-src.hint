@@ -1,0 +1,8 @@
+category: X11
+build-depends: cygport libglib2.0-devel libgtk3-devel libvte2.91-devel
+sdesc: "Matchbox Terminal"
+ldesc: "Matchbox Terminal"
+skip:
+
+homepage: https://git.yoctoproject.org/matchbox-terminal/
+license: GPL-2.0-or-later

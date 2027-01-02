@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Chronic-Dev Team Common Code (runtime)"
+ldesc: "Chronic-Dev Team Common Code"
+external-source: libchronic
+

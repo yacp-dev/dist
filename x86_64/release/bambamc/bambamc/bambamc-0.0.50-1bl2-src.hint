@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport zlib-devel
+sdesc: "Runtime library for reading and writing BAM (genome alignment) files (licensing & readmes)"
+ldesc: "Runtime library for reading and writing BAM (genome alignment) files"
+skip:
+
+homepage: https://github.com/gt1/bambamc
+license: GPL-3.0-or-later

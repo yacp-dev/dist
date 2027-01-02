@@ -1,0 +1,11 @@
+category: Net
+build-depends: cygport libncurses-devel
+sdesc: "Color Bandwidth Meter - display in real time the network traffic speed"
+ldesc: "CBM (Color Bandwidth Meter) is a small curses-based program that
+displays the traffic currently flowing through the network devices, with
+receive, transmit and total speeds and their peaks. It is useful for measuring
+the speed of a link or monitoring your connections."
+skip:
+
+homepage: https://github.com/resurrecting-open-source-projects/cbm
+license: GPL-2.0-only

@@ -1,0 +1,5 @@
+category: Math
+requires: cygwin libgfortran5
+sdesc: "Commandline wrapper around the TURBOMOLE define program"
+ldesc: "Commandline wrapper around the TURBOMOLE define program"
+

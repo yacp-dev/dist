@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Cross-platform MIDI file manipulation and I/O library with microtonal tunings (runtime)"
+ldesc: "Cross-platform MIDI file manipulation and I/O library with microtonal tunings"
+external-source: libvomid
+

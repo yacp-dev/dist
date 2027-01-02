@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin libgcc1 libinklevel5 libQtCore4 libQtGui4 libstdc++6
+sdesc: "Simple printer ink level monitor based on libinklevel and Qt4"
+ldesc: "QInk is a simple printer ink level monitor based on libinklevel
+and Qt4. It supports printers attached via parallel port or USB for brands
+supported by libinklevel."
+

@@ -1,0 +1,10 @@
+category: Security
+build-depends: cygport libmariadb-devel libpq-devel libpq5 libssl-devel libxml2-devel openldap-devel
+sdesc: "Easy-to-use high-level library for PKI-enabled applications (utilities)"
+ldesc: "LibPKI is an easy-to-use high-level library for PKI-enabled
+applications. It provides support for X.509 certificates, CRLs, OCSP, SCEP,
+EST, CMC, PRQP, PKCS#11 HSMs, and LDAP/HTTP/file URLs on top of OpenSSL."
+skip:
+
+homepage: https://github.com/openca/libpki
+license: LicenseRef-OpenCA

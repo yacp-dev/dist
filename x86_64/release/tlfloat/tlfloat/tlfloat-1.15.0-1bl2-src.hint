@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libmpfr-devel
+sdesc: "C++ template library for floating point operations (licensing & readmes)"
+ldesc: "This library implements C++ classes with which half, single,
+double, quadruple and octuple precision IEEE 754 floating point numbers can be
+operated."
+skip:
+
+homepage: https://github.com/shibatch/tlfloat
+license: BSL-1.0

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Multiplatform library for serial communications over RS-232 (runtime)"
+ldesc: "Multiplatform library for serial communications over RS-232"
+external-source: librs232
+

@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libiconv-devel libtasn1-devel
+sdesc: "lib Defective SMb (utilities)"
+ldesc: "lib Defective SMb (libDSM) is a SMB protocol client implementation
+in pure old C, with a lot less features than Samba but with a much simpler, and
+a more permissive license (currently LGPL + proprietary)."
+skip:
+
+homepage: https://github.com/videolabs/libdsm
+license: LGPL-2.1-or-later AND ISC AND bcrypt-Solar-Designer AND LicenseRef-Whistle

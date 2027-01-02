@@ -1,0 +1,7 @@
+category: Libs
+requires: libtmx0_0 pkg-config
+sdesc: "C++11 library for reading TMX files (development)"
+ldesc: "libtmx is a C++11 library for reading TMX files. TMX is a XML
+dialect used in Tiled, a tile map editor."
+external-source: libtmx
+

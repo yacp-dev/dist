@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaspell15 libferite1
+sdesc: "Ferite aspell module"
+ldesc: "This package wraps the aspell library providing a mechanism for
+spell checking within ferite."
+

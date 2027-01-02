@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Very small data compression library (utilities)"
+ldesc: "LibLZF is a very small data compression library. It consists of only two .c
+and two .h files and is very easy to incorporate into your own programs. The
+compression algorithm is very, very fast, yet still written in portable C."
+skip:
+
+homepage: https://oldhome.schmorp.de/marc/liblzf.html
+license: BSD-2-Clause OR GPL-2.0-or-later

@@ -1,0 +1,6 @@
+category: Libs
+requires: libaws-c-iot1.0 pkg-config libaws-c-mqtt-devel
+sdesc: "C99 implementation of AWS IoT cloud services integration with devices (development)"
+ldesc: "C99 implementation of AWS IoT cloud services integration with devices"
+external-source: aws-c-iot
+

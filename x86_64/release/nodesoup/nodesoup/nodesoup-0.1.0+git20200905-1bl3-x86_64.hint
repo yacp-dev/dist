@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Force-directed graph layout with Fruchterman-Reingold (licensing & readmes)"
+ldesc: "Force-directed graph layout with Fruchterman-Reingold"
+

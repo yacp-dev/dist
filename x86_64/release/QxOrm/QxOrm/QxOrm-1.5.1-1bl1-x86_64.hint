@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "C++ Qt ORM and ODM library (licensing & readmes)"
+ldesc: "QxOrm library is an Object Relational Mapping (ORM) and Object
+Document Mapper (ODM) database library for C++ Qt developers."
+

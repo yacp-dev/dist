@@ -1,0 +1,7 @@
+category: Libs
+requires: libcurl-devel librestclient-cpp1 pkg-config
+sdesc: "C++ client for making HTTP/REST requests (development)"
+ldesc: "This is a simple REST client for C++. It wraps libcurl for HTTP
+requests."
+external-source: restclient-cpp
+

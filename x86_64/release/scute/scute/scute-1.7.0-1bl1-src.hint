@@ -1,0 +1,10 @@
+category: Security
+build-depends: cygport ImageMagick gnupg2 libassuan-devel libgpg-error-devel texinfo
+sdesc: "PKCS#11 provider on top of GnuPG"
+ldesc: "Scute is a PKCS#11 provider on top of GnuPG allowing the use of
+GnuPG supported smartcards with Mozilla's Network Security Services and other
+software supporting the PKCS#11 specification."
+skip:
+
+homepage: https://gnupg.org/software/scute/
+license: LGPL-2.1-or-later

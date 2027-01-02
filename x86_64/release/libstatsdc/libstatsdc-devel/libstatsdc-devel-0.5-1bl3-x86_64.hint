@@ -1,0 +1,7 @@
+category: Libs
+requires: libstatsdc0 pkg-config
+sdesc: "C client library for the etsy/statsd daemon (development)"
+ldesc: "libstatsdc is a C client library to the etsy/statsd statistics
+daemon."
+external-source: libstatsdc
+

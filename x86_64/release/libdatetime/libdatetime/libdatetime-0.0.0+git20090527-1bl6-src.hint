@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport autoconf-archive cppunit
+sdesc: "C++ library for handling dates and times (licensing & readmes)"
+ldesc: "This class knows nothing about timezones or the like. It simply
+calculates the date and time of a timestamp passed (or vice-versa)."
+skip:
+
+homepage: https://repo.or.cz/w/libdatetime.git
+license: ISC

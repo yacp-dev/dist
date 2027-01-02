@@ -1,0 +1,5 @@
+category: Security
+requires: cygwin
+sdesc: "Offline Windows NT Password & Registry Editor"
+ldesc: "Offline Windows NT Password & Registry Editor"
+

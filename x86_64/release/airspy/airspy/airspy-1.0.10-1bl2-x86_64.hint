@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libairspy0
+sdesc: "Usermode driver and associated tools for airspy (utilities)"
+ldesc: "Usermode driver and associated tools for airspy"
+

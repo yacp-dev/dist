@@ -1,0 +1,6 @@
+category: Video
+requires: libkvazaar7 pkg-config
+sdesc: "Open-source HEVC encoder (development)"
+ldesc: "Open-source HEVC encoder"
+external-source: kvazaar
+

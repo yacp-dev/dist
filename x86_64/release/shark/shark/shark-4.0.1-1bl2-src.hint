@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport libboost-devel liblapack-devel
+sdesc: "Machine leaning library (utilities)"
+ldesc: "Shark is a fast, modular, general open-source C++ machine learning library."
+skip:
+
+homepage: https://github.com/Shark-ML/Shark
+license: LGPL-3.0-or-later

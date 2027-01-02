@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport ferite libferite-devel libpcre-devel
+sdesc: "Ferite template module"
+ldesc: "Ferite template module"
+skip:
+
+homepage: https://sourceforge.net/projects/ferite/
+license: LGPL-2.1-only

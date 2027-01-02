@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libkpathsea-devel
+sdesc: "Tools for OpenType, multiple-master, and Type 1 fonts"
+ldesc: "LCDF Typetools comprises several programs for manipulating
+PostScript Type 1, Type 1 Multiple Master, OpenType, and TrueType fonts."
+skip:
+
+homepage: https://github.com/kohler/lcdf-typetools
+license: GPL-2.0-or-later

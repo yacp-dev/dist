@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "Detect tRNA and tmRNA genes in contigs"
+ldesc: "Detect tRNA and tmRNA genes in contigs"
+skip:
+
+homepage: https://www.trna.se/ARAGORN/
+license: GPL-3.0-or-later

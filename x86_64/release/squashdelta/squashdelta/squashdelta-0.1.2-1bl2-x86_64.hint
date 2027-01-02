@@ -1,0 +1,5 @@
+category: Utils
+requires: cygwin libgcc1 liblz4_1 liblzo2_2 libstdc++6 xdelta3
+sdesc: "Create efficient deltas (patches) between two SquashFS images"
+ldesc: "Create efficient deltas (patches) between two SquashFS images"
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "MIDI play library with OPN2 (YM2612) emulator (runtime)"
+ldesc: "libOPNMIDI is a free MIDI to WAV conversion library with OPN2
+(YM2612) emulation."
+external-source: libOPNMIDI
+

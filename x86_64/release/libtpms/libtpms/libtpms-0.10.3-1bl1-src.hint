@@ -1,0 +1,11 @@
+category: Security
+build-depends: cygport gettext-devel libssl-devel
+sdesc: "Library provides software emulation of a Trusted Platform Module (TPM) (licensing & readmes)"
+ldesc: "Libtpms is a library that targets the integration of TPM functionality into
+hypervisors, primarily into Qemu. Libtpms provides a very narrow public API
+for this purpose so that integration is possible. Only the minimum of
+necessary APIs are made publicly available."
+skip:
+
+homepage: https://github.com/stefanberger/libtpms
+license: BSD-3-Clause

@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin
+sdesc: "Free implementation of the tiger hash algorithm (runtime)"
+ldesc: "Freetiger is an implementation of the tiger hash algorithm made
+looking only at the tiger reference paper (thus ignoring the reference code
+until a working implementation was made). It also includes a modified version
+of the main program included with the tiger reference implementation which
+was used for benchmarking purposes."
+external-source: freetiger
+

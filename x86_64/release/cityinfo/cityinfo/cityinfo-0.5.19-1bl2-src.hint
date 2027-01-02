@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgconf2-devel libglib2.0-devel libintl-devel
+sdesc: "Cityinfo library allows to get some informations about cities (licensing & readmes)"
+ldesc: "Cityinfo library allows to get some informations about set of
+cities from all over the world."
+skip:
+
+homepage: https://github.com/maemo-leste/cityinfo
+license: LGPL-2.1-or-later

@@ -1,0 +1,8 @@
+category: Libs
+requires: girepository-GLib2.0 libglib2.0-devel
+sdesc: "Wrapper on top of SQLite with a GObject-based interface (GObject Introspection data)"
+ldesc: "SQLHeavy is a wrapper on top of SQLite with a GObject-based
+interface, providing very nice APIs for C and Vala, GObject Introspection
+support, and additional functionality not present in SQLite."
+external-source: sqlheavy
+

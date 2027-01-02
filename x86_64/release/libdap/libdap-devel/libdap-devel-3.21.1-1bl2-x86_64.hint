@@ -1,0 +1,6 @@
+category: Libs
+requires: bash libdap27 libxml2-devel pkg-config
+sdesc: "Implementation of DAP 2.0 and DAP4.0 (development)"
+ldesc: "A C++ SDK which contains an implementation of DAP 2.0 and DAP4.0."
+external-source: libdap
+

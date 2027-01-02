@@ -1,0 +1,6 @@
+category: Libs
+requires: libshbeu2 pkg-config
+sdesc: "Library for controlling Renesas SH-Mobile BEU (Blend/Overlay) hardware (development)"
+ldesc: "Library for controlling Renesas SH-Mobile BEU (Blend/Overlay) hardware"
+external-source: libshbeu
+

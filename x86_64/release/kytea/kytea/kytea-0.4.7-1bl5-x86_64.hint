@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libkytea0 libstdc++6
+sdesc: "Kyoto Text Analysis Toolkit (utilities)"
+ldesc: "It is a general toolkit developed for analyzing text, with a focus
+on Japanese, Chinese and other languages requiring word or morpheme
+segmentation."
+

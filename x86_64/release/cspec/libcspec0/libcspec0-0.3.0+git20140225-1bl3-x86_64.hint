@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin
+sdesc: "Behavior driven development in C (runtime)"
+ldesc: "CSpec is a Behaviour-driven Development
+(https://behaviour-driven.org/) framework for C."
+external-source: cspec
+

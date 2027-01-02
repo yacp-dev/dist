@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libbenchmark-devel libgmock-devel libgtest-devel
+sdesc: "Advanced library for randomization, hashing and statistical analysis (licensing & readmes)"
+ldesc: "Libchaos is a computing library written in the C++ language to help
+with the development of software for scientific research. The library tries to
+be as general as possible, modern and easy-to-use."
+skip:
+
+homepage: https://github.com/maciejczyzewski/libchaos
+license: BSD-2-Clause

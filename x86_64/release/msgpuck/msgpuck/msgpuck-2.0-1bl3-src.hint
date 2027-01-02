@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple and efficient MsgPack binary serialization library (licensing & readmes)"
+ldesc: "Simple and efficient MsgPack binary serialization library"
+skip:
+
+homepage: https://github.com/rtsisyk/msgpuck
+license: BSD-2-Clause

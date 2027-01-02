@@ -1,0 +1,9 @@
+category: Devel
+build-depends: cygport gtk-doc intltool libcairo-devel libgdk_pixbuf2.0-devel libglib2.0-devel libgstreamer1.0-devel libgtk2.0-devel libintl-devel libpango1.0-devel libsoup2.4-devel
+sdesc: "Unit Testing Framework for C and C++ (utilities)"
+ldesc: "Cutter is a Unit Testing Framework for C and C++. Cutter's interface is easy
+to write, easy to debug your code and fun to run tests."
+skip:
+
+homepage: https://github.com/clear-code/cutter
+license: LGPL-3.0-or-later

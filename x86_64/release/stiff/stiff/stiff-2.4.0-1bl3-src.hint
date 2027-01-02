@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport libtiff-devel
+sdesc: "Convert scientific FITS images to the TIFF format"
+ldesc: "STIFF is a program that converts scientific FITS images to the more popular
+TIFF format for illustration purposes."
+skip:
+
+homepage: https://github.com/astromatic/stiff
+license: GPL-3.0-or-later

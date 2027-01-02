@@ -1,0 +1,7 @@
+category: Libs
+requires: bash cygwin libgcc1 libRCSSCLangParser18 libRCSSConfParser18 libRCSSGZ1 libRCSSNet1 libstdc++6 zlib0
+sdesc: "Robocup 2D Soccer Simulation Server (utilities)"
+ldesc: "The RoboCup Soccer Simulator Server (rcssserver) is a research and
+educational tool for mutli-agent systems and artificial intelligence. It
+allows 11 simulated autonomous robotic players to play soccer (football)."
+

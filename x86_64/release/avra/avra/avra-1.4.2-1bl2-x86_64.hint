@@ -1,0 +1,6 @@
+category: Devel
+requires: cygwin
+sdesc: "Assembler for the Atmel AVR microcontroller family"
+ldesc: "AVRA is an assembler for Atmel AVR microcontrollers, and it is
+almost compatible with Atmel's own assembler, AVRASM32. AVRA is written in C99."
+

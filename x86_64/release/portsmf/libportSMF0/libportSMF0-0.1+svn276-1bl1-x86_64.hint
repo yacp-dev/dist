@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Portable library for reading/writing Standard MIDI Files (runtime)"
+ldesc: "PortSMF is Port Standard MIDI File, a cross-platform, C++ library
+for reading and writing Standard MIDI Files."
+external-source: portsmf
+

@@ -1,0 +1,6 @@
+category: Games
+requires: cygwin libncursesw10
+sdesc: "Open source clone of Skifree"
+ldesc: "GNUSki is an open source clone of Skifree, the old Windows game. It
+currently uses NCurses for graphics."
+

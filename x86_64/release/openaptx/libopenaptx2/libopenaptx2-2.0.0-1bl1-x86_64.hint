@@ -1,0 +1,10 @@
+category: Libs
+requires: cygwin libavcodec63 libavutil61
+sdesc: "Reverse-engineered apt-X audio codec (runtime)"
+ldesc: "This project is for research purposes only. Without a proper
+license private and commercial usage might be a case of a patent infringement.
+If you are looking for a library, which can be installed and used legally
+(commercial, private and educational usage), go to the Qualcomm® aptX™ homepage
+and contact Qualcomm customer service."
+external-source: openaptx
+

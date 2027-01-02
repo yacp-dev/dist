@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Fork from google pinyin on android (licensing & readmes)"
+ldesc: "Fork from google pinyin on android"
+skip:
+
+homepage: https://code.google.com/archive/p/libgooglepinyin/
+license: Apache-2.0

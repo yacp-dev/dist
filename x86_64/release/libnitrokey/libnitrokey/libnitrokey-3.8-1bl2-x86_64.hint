@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Communicate with Nitrokey devices (licensing & readmes)"
+ldesc: "libnitrokey is a project to communicate with Nitrokey Pro and Storage devices
+in a clean and easy manner."
+

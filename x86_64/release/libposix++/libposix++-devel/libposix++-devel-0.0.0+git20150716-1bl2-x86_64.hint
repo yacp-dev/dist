@@ -1,0 +1,6 @@
+category: Libs
+requires: libposix++0 pkg-config
+sdesc: "C++14 wrapper for POSIX interfaces (development)"
+ldesc: "C++14 wrapper for POSIX interfaces"
+external-source: libposix++
+

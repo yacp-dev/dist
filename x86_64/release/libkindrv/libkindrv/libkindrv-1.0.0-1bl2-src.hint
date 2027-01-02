@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libboost-devel libusb1.0-devel
+sdesc: "Driver for controlling robotic arms by Kinova (licensing & readmes)"
+ldesc: "This driver allows to navigate robotic arms by Kinova. It supports
+different modes for arm navigation and finger control."
+skip:
+
+homepage: https://github.com/fawkesrobotics/libkindrv
+license: LGPL-3.0-or-later

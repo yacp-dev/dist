@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libibverbs1
+sdesc: "Chelsio T3 iWARP HCA Userspace Driver"
+ldesc: "Chelsio T3 iWARP HCA Userspace Driver"
+

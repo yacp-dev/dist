@@ -1,0 +1,6 @@
+category: Libs
+requires: libflowtuple0 pkg-config
+sdesc: "C library to read corsaro v2 flowtuple files (development)"
+ldesc: "C library to read corsaro v2 flowtuple files"
+external-source: libflowtuple
+

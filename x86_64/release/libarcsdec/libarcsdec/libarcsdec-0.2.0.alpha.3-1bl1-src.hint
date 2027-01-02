@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport bison flac-devel flex libCatch2-devel libarcstk-devel libavcodec-devel libavformat-devel libavutil-devel libcue-devel libsndfile-devel libwavpack-devel pkg-config
+sdesc: "Audio decoder and TOC parser adapters for libarcstk (licensing & readmes)"
+ldesc: "libarcsdec provides a high-level C++17 API for sample and metadata
+input for libarcstk, offering audio decoder and TOC parser adapters for
+lossless audio formats and cuesheets."
+skip:
+
+homepage: https://codeberg.org/tristero/libarcsdec
+license: MIT

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcairo2 libgeotiff5 libjpeg8 libpng16 libtiff7 libxml2_2
+sdesc: "Graphics canvas for GIS rendering (runtime)"
+ldesc: "libgaiagraphics is an open source library supporting common-utility raster
+handling methods."
+external-source: libgaiagraphics
+

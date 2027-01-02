@@ -1,0 +1,6 @@
+category: Libs
+requires: libgeohash-zhicheng0 pkg-config
+sdesc: "Geohash C implementation (development)"
+ldesc: "Geohash C implementation"
+external-source: geohash-zhicheng
+

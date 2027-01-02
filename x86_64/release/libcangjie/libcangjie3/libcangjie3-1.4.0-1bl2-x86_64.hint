@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libsqlite3_0
+sdesc: "Library implementing the Cangjie input method (runtime)"
+ldesc: "This is a C library implementing the Cangjie input method."
+external-source: libcangjie
+

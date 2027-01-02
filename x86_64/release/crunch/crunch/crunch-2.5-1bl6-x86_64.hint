@@ -1,0 +1,6 @@
+category: Archive
+requires: cygwin
+sdesc: "Compress or expand files with crunch 2.x format"
+ldesc: "Crunch (un)compresses files with crunch 2.x format (an ancient CP/M
+format)."
+

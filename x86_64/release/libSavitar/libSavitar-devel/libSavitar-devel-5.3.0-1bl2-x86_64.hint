@@ -1,0 +1,7 @@
+category: Libs
+requires: libSavitar5 pkg-config
+sdesc: "C++ implementation of 3mf loading with SIP python bindings (development)"
+ldesc: "libSavitar is a c++ implementation of 3mf loading with SIP python
+bindings."
+external-source: libSavitar
+

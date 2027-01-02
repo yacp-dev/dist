@@ -1,0 +1,8 @@
+category: Libs
+requires: girepository-Gda5.0 girepository-GLib2.0 girepository-x11 libglib2.0-devel libmidgard2_12
+sdesc: "Base library of the Midgard Content Repository (GObject Introspection data)"
+ldesc: "Midgard2 is an Open Source Content Repository. It provides an
+object-oriented and replicated environment for building data-intensive
+applications for both web and the desktop."
+external-source: midgard-core
+

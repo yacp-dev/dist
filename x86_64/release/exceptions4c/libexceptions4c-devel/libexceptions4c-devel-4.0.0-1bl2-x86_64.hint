@@ -1,0 +1,7 @@
+category: Libs
+requires: libexceptions4c0 pkg-config
+sdesc: "Exception handling framework for C (development)"
+ldesc: "Bring the power of exceptions to your C applications with this tiny, portable
+library."
+external-source: exceptions4c
+

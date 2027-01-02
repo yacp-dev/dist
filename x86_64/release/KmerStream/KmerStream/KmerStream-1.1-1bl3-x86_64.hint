@@ -1,0 +1,5 @@
+category: Science
+requires: cygwin libgcc1 libstdc++6 python3 zlib0
+sdesc: "Streaming algorithm for computing kmer statistics for massive genomics datasets"
+ldesc: "Streaming algorithm for computing kmer statistics for massive genomics datasets"
+

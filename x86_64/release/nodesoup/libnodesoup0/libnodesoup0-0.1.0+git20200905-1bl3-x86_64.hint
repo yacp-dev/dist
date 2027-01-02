@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Force-directed graph layout with Fruchterman-Reingold (runtime)"
+ldesc: "Force-directed graph layout with Fruchterman-Reingold"
+external-source: nodesoup
+

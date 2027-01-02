@@ -1,0 +1,7 @@
+category: Libs
+requires: liblz4-devel libXISF0 pkg-config zlib-devel
+sdesc: "Library to load and write XISF format from PixInsight (development)"
+ldesc: "LibXISF is a C++ library that can read and write XISF files
+produced by PixInsight. It implements the XISF 1.0 specification."
+external-source: libXISF
+

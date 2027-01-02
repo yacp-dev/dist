@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libcurl-devel libglib2.0-devel libid3-devel libxml2-devel
+sdesc: "Command-line podcast downloader"
+ldesc: "castget is a simple, command-line based RSS enclosure downloader.
+It is primarily intended for automatic, unattended downloading of podcasts."
+skip:
+
+homepage: https://castget.johndal.com/
+license: LGPL-2.1-or-later

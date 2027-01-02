@@ -1,0 +1,10 @@
+category: Web
+build-depends: cygport liboggz-devel
+sdesc: "Stream ingress HTTP server"
+ldesc: "Sighttpd is an HTTP streaming server designed for distributing
+realtime input. It is particularly useful for making camera streams available
+to multiple clients, and has been designed for embedded systems use."
+skip:
+
+homepage: https://github.com/kfish/sighttpd
+license: LGPL-2.0-or-later AND BSD-3-Clause

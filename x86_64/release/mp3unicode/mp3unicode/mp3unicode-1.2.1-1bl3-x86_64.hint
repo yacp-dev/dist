@@ -1,0 +1,6 @@
+category: Audio
+requires: cygwin libgcc1 libiconv2 libstdc++6 libtag2
+sdesc: "Command-line utility to convert ID3 tags in mp3 files between encodings"
+ldesc: "MP3Unicode is a command line utility to convert ID3 tags in mp3
+files between different encodings."
+

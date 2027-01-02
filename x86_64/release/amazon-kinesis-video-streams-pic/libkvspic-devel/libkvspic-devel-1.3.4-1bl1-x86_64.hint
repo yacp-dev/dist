@@ -1,0 +1,6 @@
+category: Libs
+requires: libkvspic0 pkg-config
+sdesc: "Platform Indendent Code for Amazon Kinesis Video Streams (development)"
+ldesc: "Platform Indendent Code for Amazon Kinesis Video Streams"
+external-source: amazon-kinesis-video-streams-pic
+

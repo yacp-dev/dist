@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libcurl4 libjansson4
+sdesc: "DNSDB API Client, C Version"
+ldesc: "This is a pure C99 program that accesses passive DNS database
+systems."
+

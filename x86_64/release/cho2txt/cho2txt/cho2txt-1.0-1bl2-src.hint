@@ -1,0 +1,8 @@
+category: Text
+build-depends: cygport 
+sdesc: "Extract lyrics from chordpro files"
+ldesc: "Extract lyrics from chordpro files"
+skip:
+
+homepage: https://github.com/devnibo/cho2txt
+license: ISC

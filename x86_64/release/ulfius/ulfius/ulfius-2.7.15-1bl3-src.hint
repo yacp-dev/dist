@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport check gnutls libcurl-devel libgnutls-devel libjansson-devel libmicrohttpd-devel liborcania-devel libsubunit-devel libyder-devel zlib-devel
+sdesc: "HTTP Framework for REST Applications in C (utilities)"
+ldesc: "HTTP Framework for REST API in C, using JSON or not, with websockets or not,
+with streaming data or not."
+skip:
+
+homepage: https://github.com/babelouest/ulfius
+license: LGPL-2.1-or-later AND MIT

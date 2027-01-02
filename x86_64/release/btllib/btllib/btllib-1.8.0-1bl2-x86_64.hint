@@ -1,0 +1,5 @@
+category: Libs
+requires: cygwin libbtllib1 libgcc1 libgomp1 libsdsl3 libstdc++6
+sdesc: "Bioinformatics Technology Lab common code library (licensing & readmes)"
+ldesc: "Bioinformatics Technology Lab common code library"
+

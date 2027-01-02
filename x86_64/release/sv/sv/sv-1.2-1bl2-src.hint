@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Public domain cross-platform semantic versioning in c99 (licensing & readmes)"
+ldesc: "Public domain cross-platform semantic versioning in c99"
+skip:
+
+homepage: https://github.com/uael/sv
+license: Unlicense

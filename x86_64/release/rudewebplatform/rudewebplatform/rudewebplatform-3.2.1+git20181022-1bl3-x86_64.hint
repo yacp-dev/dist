@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C++ Web Framework used by rudeserver (licensing & readmes)"
+ldesc: "C++ Web Framework used by rudeserver"
+

@@ -1,0 +1,8 @@
+category: Libs
+requires: libxlnt1.7.0 pkg-config
+sdesc: "Cross-platform user-friendly xlsx library for C++11+ (development)"
+ldesc: "xlnt is a modern C++ library (requiring C++11 or above) for
+manipulating spreadsheets in memory and reading/writing them from/to XLSX
+(Microsoft Excel) files as described in ECMA-376 5th edition."
+external-source: xlnt
+

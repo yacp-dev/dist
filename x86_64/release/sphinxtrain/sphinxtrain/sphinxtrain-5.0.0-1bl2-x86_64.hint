@@ -1,0 +1,7 @@
+category: Text
+requires: cygwin liblapack0 perl perl_base python3
+sdesc: "Acoustic model training tools"
+ldesc: "This is SphinxTrain, Carnegie Mellon University's open source
+acoustic model trainer. This directory contains the scripts and instructions
+necessary for building models for the CMU Sphinx Recognizer."
+

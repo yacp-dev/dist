@@ -1,0 +1,8 @@
+category: Libs
+requires: libtlfloat1 pkg-config
+sdesc: "C++ template library for floating point operations (development)"
+ldesc: "This library implements C++ classes with which half, single,
+double, quadruple and octuple precision IEEE 754 floating point numbers can be
+operated."
+external-source: tlfloat
+

@@ -1,0 +1,11 @@
+category: Net
+build-depends: cygport curl docbook-xml45 docbook-xsl libgcrypt-devel libgpg-error-devel libicu-devel libxml2-devel libxslt-devel libyaz-devel yaz
+sdesc: "Metasearching middleware webservice"
+ldesc: "Pazpar2 is a high-performance, user interface-independent, data
+model-independent metasearching middleware webservice featuring merging,
+relevance ranking, record sorting, and faceted results. It is the engine
+behind our hosted MasterKey metasearch solution."
+skip:
+
+homepage: https://www.indexdata.com/resources/software/pazpar2/
+license: GPL-2.0-or-later

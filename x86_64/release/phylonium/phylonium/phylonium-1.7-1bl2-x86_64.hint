@@ -1,0 +1,8 @@
+category: Science
+requires: cygwin libdivsufsort64_3 libgcc1 libgomp1 libstdc++6
+sdesc: "Fast and Accurate Estimation of Evolutionary Distances"
+ldesc: "This is the phylonium program for estimating the evolutionary distances
+between closely related genomes. It is much faster than alignment based
+approaches for phylogeny reconstruction and usually more accurate than
+competing alignment-free methods."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: libswd0 pkg-config
+sdesc: "CeDeROM's Serial Wire Debug Open Library (development)"
+ldesc: "CeDeROM's Serial Wire Debug Open Library"
+external-source: libswd
+

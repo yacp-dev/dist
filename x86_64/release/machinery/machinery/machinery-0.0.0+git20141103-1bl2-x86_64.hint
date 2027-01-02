@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Toolchain machinery for compilers, assemblers, linkers, and emulators (licensing & readmes)"
+ldesc: "Toolchain machinery for compilers, code generators, assemblers,
+linkers, and emulators."
+

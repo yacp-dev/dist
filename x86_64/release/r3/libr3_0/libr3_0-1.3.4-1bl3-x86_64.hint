@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcgraph8 libgvc7 libjson-c5 libpcre1
+sdesc: "High-performance path dispatching library (runtime)"
+ldesc: "R3 is an URL router library with high performance, thus, it's
+implemented in C. It compiles your route paths into a prefix trie."
+external-source: r3
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: librremove0 pkg-config
+sdesc: "Recursive Remove Library (development)"
+ldesc: "Simple library to recursively delete non-empty directories"
+external-source: rremove
+

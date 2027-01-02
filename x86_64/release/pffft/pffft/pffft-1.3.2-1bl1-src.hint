@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Pretty Fast FFT (PFFFT) library (licensing & readmes)"
+ldesc: "PFFFT does 1D Fast Fourier Transforms of single and double
+precision real and complex vectors. It is fast, correct, and small. This is a
+fork of Julien Pommier's original library, adding double precision, further SIMD
+backends, a C++ wrapper and CMake support."
+skip:
+
+homepage: https://github.com/marton78/pffft
+license: NCL AND BSD-3-Clause

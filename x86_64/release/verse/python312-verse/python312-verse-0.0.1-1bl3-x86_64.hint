@@ -1,0 +1,6 @@
+category: Net
+requires: cygwin libverse0.0.1 python312
+sdesc: "Network protocol for real-time sharing between graphical applications (python312 bindings)"
+ldesc: "Network protocol for real-time sharing between graphical applications"
+external-source: verse
+

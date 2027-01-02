@@ -1,0 +1,5 @@
+category: Devel
+requires: cygwin
+sdesc: "Partial Preprocessor for C"
+ldesc: "Partial Preprocessor for C"
+

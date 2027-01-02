@@ -1,0 +1,6 @@
+category: Libs
+requires: libstatsd1 pkg-config
+sdesc: "Cpp client for the Etsy StatsD server (development)"
+ldesc: "Cpp client for the Etsy StatsD server"
+external-source: statsd-cpp
+

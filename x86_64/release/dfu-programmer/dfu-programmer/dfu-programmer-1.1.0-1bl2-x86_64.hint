@@ -1,0 +1,9 @@
+category: Utils
+requires: cygwin libusb1.0
+sdesc: "Device firmware update (DFU) based USB programmer for Atmel chips"
+ldesc: "dfu-programmer is an implementation of the Device Firmware Upgrade
+class USB driver that enables firmware upgrades for various USB enabled (with
+the correct bootloader) Atmel chips. This program was created because the Atmel
+'FLIP' program for flashing devices does not support flashing via USB on Linux,
+and because standard DFU loaders do not work for Atmel's chips."
+

@@ -1,0 +1,7 @@
+category: Libs
+requires: libcurvecpr-devel libcurvecpr-glib1 libglib2.0-devel pkg-config
+sdesc: "GLib bindings for libcurvecpr (development)"
+ldesc: "libcurvecpr-glib builds on libcurvecpr to provide a working
+C-language example implementation of CurveCP."
+external-source: libcurvecpr-glib
+

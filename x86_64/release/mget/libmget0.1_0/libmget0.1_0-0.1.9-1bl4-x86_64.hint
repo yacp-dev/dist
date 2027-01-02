@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libbz2_1 libgnutls30 libiconv2 libidn2_0 libintl8 liblzma5 libpsl5 libunistring5 zlib0
+sdesc: "Multithreaded metalink/file/website downloader (like Wget) and C library (runtime)"
+ldesc: "This is a multithreaded Wget-like tool and library written in C."
+external-source: mget
+

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Very small JSON parser written in C (licensing & readmes)"
+ldesc: "Very small JSON parser written in C"
+skip:
+
+homepage: https://github.com/thestr4ng3r/nxjson
+license: LGPL-3.0-or-later

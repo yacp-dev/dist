@@ -1,0 +1,6 @@
+category: Libs
+requires: libmaia1
+sdesc: "XML-RPC lib for Qt (development)"
+ldesc: "libmaia is a easy-to-use XML-RPC library for Qt"
+external-source: libmaia
+

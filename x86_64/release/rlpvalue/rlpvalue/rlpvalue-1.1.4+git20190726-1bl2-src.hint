@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libargp-devel libunivalue-devel
+sdesc: "Ethereum RLP value stream C++ library (licensing & readmes)"
+ldesc: "A universal value class for use with Ethereum RLP
+encoding/decoding."
+skip:
+
+homepage: https://github.com/bloq/rlpvalue
+license: MIT

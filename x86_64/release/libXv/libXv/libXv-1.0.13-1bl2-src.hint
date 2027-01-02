@@ -1,0 +1,8 @@
+category: X11
+build-depends: cygport libX11-devel libXext-devel videoproto xorg-util-macros xorgproto
+sdesc: "X.Org libXv component (licensing & readmes)"
+ldesc: "X.Org libXv component"
+skip:
+
+homepage: https://www.x.org/
+license: MIT

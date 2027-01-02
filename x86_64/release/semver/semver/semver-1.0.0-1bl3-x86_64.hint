@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Semantic version parser and serializer written in ANSI C (licensing & readmes)"
+ldesc: "Semantic version v2.0 parser and render written in ANSI C with zero
+dependencies."
+

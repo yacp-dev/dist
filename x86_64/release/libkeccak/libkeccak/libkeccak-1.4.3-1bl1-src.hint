@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Keccak-family hashing library (licensing & readmes)"
+ldesc: "libkeccak is a bit-oriented lanewise implementation of the Keccak-family with
+support for extend output size, state marshalling, algorithm tuning with
+implicit parameters, secure erasure of sensitive data, and HMAC."
+skip:
+
+homepage: https://codeberg.org/maandree/libkeccak
+license: ISC

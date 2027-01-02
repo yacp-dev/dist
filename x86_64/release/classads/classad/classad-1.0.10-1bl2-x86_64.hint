@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libclassad1 libgcc1 libstdc++6
+sdesc: "Classified Advertisements (used by HTCondor Central Manager) (licensing & readmes)"
+ldesc: "Classified Advertisements (used by HTCondor Central Manager)"
+external-source: classads
+

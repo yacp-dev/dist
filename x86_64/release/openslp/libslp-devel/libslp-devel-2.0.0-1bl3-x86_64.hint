@@ -1,0 +1,8 @@
+category: Libs
+requires: libslp1 pkg-config
+sdesc: "Open-source implementation of the IETF Service Location Protocol (development)"
+ldesc: "The OpenSLP project is an effort to develop an open-source
+implementation of the IETF Service Location Protocol suitable for commercial
+and non-commercial application."
+external-source: openslp
+

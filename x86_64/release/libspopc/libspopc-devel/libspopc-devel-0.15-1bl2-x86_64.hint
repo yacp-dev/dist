@@ -1,0 +1,6 @@
+category: Mail
+requires: libspopc0 pkg-config
+sdesc: "Simple pop3 mail client library (development)"
+ldesc: "Simple pop3 mail client library"
+external-source: libspopc
+

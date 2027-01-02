@@ -1,0 +1,6 @@
+category: Libs
+requires: libdoge1 pkg-config
+sdesc: "Library for integrating doge into C/C++ applications (development)"
+ldesc: "Library for integrating doge into C/C++ applications"
+external-source: libdoge
+

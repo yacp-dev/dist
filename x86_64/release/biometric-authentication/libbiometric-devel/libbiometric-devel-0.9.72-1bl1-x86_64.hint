@@ -1,0 +1,8 @@
+category: Security
+requires: libbiometric0 pkg-config
+sdesc: "Biometric authentication framework (development)"
+ldesc: "A biometric identification framework. It provides a unified D-Bus
+interface for applications, used for various kinds of biometric identification
+and authentication."
+external-source: biometric-authentication
+

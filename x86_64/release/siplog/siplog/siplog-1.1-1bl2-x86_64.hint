@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Multi-threaded library for low-latency/high-volume SIP logging (licensing & readmes)"
+ldesc: "Multi-threaded library for low-latency/high-volume SIP logging"
+

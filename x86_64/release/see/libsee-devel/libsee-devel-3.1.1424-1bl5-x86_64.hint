@@ -1,0 +1,6 @@
+category: Interpreters
+requires: bash libgc-devel libpcre-devel libsee1 pkg-config
+sdesc: "Simple ECMAScript Engine (development)"
+ldesc: "A full JavaScript interpreter and runtime library in C."
+external-source: see
+

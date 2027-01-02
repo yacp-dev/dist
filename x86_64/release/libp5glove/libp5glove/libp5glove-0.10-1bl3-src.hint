@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libGL-devel libGLU-devel libglut-devel libusb-devel
+sdesc: "Essential Reality P5 Glove Driver (utilities)"
+ldesc: "The Essential Reality P5 Data Glove is a USB device that reports
+5 finger positions, and 8 X/Y/Z IR locations."
+skip:
+
+homepage: https://github.com/ezrec/libp5glove
+license: LGPL-2.1-or-later

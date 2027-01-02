@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgnurl4
+sdesc: "Micro fork of libcurl (utilities)"
+ldesc: "libgnurl is a micro fork of libcurl. The goal of libgnurl is to
+support only HTTP and HTTPS (and only HTTP 1.x) with a single crypto backend
+(GnuTLS) to ensure a small footprint and uniform experience for developers
+regardless of how libcurl was compiled."
+

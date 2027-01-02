@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libncurses-devel
+sdesc: "Visual binary diff, visually compare binary files"
+ldesc: "Visual Binary Diff (VBinDiff) displays files in hex & ASCII and can
+highlight the differences between 2 files."
+skip:
+
+homepage: https://www.cjmweb.net/vbindiff/
+license: GPL-2.0-or-later

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libMXF-devel
+sdesc: "C++ wrapper library for libMXF (licensing & readmes)"
+ldesc: "C++ wrapper library for libMXF"
+skip:
+
+homepage: https://github.com/BBC-archive/libMXFpp
+license: BSD-3-Clause AND MIT

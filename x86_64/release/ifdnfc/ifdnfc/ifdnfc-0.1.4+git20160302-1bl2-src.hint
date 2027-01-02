@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libnfc-devel libpcsclite-devel pcsc-lite pkg-config
+sdesc: "PC/SC IFD Handler"
+ldesc: "Aim of this project is to bring PC/SC support for all readers
+supported by libnfc."
+skip:
+
+homepage: https://github.com/nfc-tools/ifdnfc
+license: GPL-3.0-or-later

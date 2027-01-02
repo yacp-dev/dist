@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libgmock-devel libgtest-devel libpugixml-devel
+sdesc: "C++ implementation of 3mf loading with SIP python bindings (licensing & readmes)"
+ldesc: "libSavitar is a c++ implementation of 3mf loading with SIP python
+bindings."
+skip:
+
+homepage: https://github.com/Ultimaker/libSavitar
+license: LGPL-3.0-only

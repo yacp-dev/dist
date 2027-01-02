@@ -1,0 +1,7 @@
+category: Net
+requires: libgrive0 pkg-config
+sdesc: "Open source Linux client for Google Drive (development)"
+ldesc: "Grive can be considered still beta quality. It simply downloads all
+the files in your Google Drive into the current directory."
+external-source: grive
+

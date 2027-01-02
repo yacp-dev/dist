@@ -1,0 +1,11 @@
+category: Libs
+requires: libopa1 pkg-config
+sdesc: "Portable library for atomic operations (development)"
+ldesc: "The goal of this project is to provide an open source,
+highly-portable library that provides atomic primitives (and related
+constructs) for high performance, concurrent software. This project is a
+collaboration between the Mathematics and Computer Science (MCS) division at
+Argonne National Laboratory (ANL) and the HDF Group. The code was originally
+derived from work on the MPICH2 project."
+external-source: openpa
+

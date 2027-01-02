@@ -1,0 +1,6 @@
+category: Libs
+requires: libopencsd1
+sdesc: "CoreSight trace stream decoder developed openly (development)"
+ldesc: "CoreSight trace stream decoder developed openly"
+external-source: opencsd
+

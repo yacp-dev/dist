@@ -1,0 +1,9 @@
+category: Science
+requires: cygwin libgcc1 libgomp1 libstdc++6
+sdesc: "Accurate Correction of Errors"
+ldesc: "ACE corrects substitution errors in an Illumina archive using a
+k-mer trie. It uses multiple cores when available, requiring OpenMP. ACE has
+should be be compiled on any Linux and Mac OS X system in which g++ and OpenMP
+are available. It receives the genome length and the name of input and output
+files."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: liblaxjson1 pkg-config
+sdesc: "Relaxed Streaming JSON Parser C Library (development)"
+ldesc: "Relaxed Streaming JSON Parser C Library"
+external-source: liblaxjson
+

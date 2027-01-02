@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libgmock-devel libgtest-devel
+sdesc: "Assembly Constraints and Multibody Dynamics code (licensing & readmes)"
+ldesc: "Assembly Constraints and Multibody Dynamics code"
+skip:
+
+homepage: https://github.com/Ondsel-Development/OndselSolver
+license: LGPL-2.1-or-later

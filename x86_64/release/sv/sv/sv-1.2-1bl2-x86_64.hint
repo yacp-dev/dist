@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Public domain cross-platform semantic versioning in c99 (licensing & readmes)"
+ldesc: "Public domain cross-platform semantic versioning in c99"
+

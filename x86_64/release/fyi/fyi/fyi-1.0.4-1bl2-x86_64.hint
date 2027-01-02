@@ -1,0 +1,7 @@
+category: Devel
+requires: cygwin libdbus1_3
+sdesc: "Command line utility and notify-send alternative to send desktop notifications"
+ldesc: "FYI (for your information) is a command line utility to send
+desktop notifications to the user via a notification daemon implementing XDG
+desktop notifications."
+

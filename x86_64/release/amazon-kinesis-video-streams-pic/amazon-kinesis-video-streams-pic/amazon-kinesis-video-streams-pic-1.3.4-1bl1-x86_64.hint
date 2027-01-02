@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Platform Indendent Code for Amazon Kinesis Video Streams (licensing & readmes)"
+ldesc: "Platform Indendent Code for Amazon Kinesis Video Streams"
+

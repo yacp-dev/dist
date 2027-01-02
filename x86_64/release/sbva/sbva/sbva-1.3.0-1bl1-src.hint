@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport eigen3
+sdesc: "Structured BVA CNF rewriter (utilities)"
+ldesc: "SBVA is a tool for reducing SAT formulas using structured bounded
+variable addition. Read the SAT'23 paper: Effective Auxiliary Variables via
+Structured Reencoding (preprint)"
+skip:
+
+homepage: https://github.com/meelgroup/sbva
+license: MIT AND BSD-2-Clause

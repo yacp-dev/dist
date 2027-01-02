@@ -1,0 +1,9 @@
+category: Net
+requires: bash cygwin libssl3
+sdesc: "Passive web application security assessment tool"
+ldesc: "A semi-automated, largely passive web application security audit
+tool, optimized for an accurate and sensitive detection, and automatic
+annotation, of potential problems and security-relevant design patterns based
+on the observation of existing, user-initiated traffic in complex web 2.0
+environments."
+

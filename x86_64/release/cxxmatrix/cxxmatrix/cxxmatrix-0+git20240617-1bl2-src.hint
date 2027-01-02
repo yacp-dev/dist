@@ -1,0 +1,11 @@
+category: Utils
+build-depends: cygport 
+sdesc: "Matrix Reloaded in Terminals"
+ldesc: "I wrote a simple terminal program of Matrix digital rain. A part of
+the purpose of this program is to test the performance of terminal emulators.
+Another purpose is just for fun. Enjoy it with fast terminals (e.g., urxvt,
+alacritty, terminology, etc.)!"
+skip:
+
+homepage: https://github.com/akinomyoga/cxxmatrix
+license: MIT

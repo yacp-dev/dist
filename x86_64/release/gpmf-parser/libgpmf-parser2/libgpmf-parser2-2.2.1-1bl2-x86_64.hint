@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin
+sdesc: "Parser for GPMF™ formatted telemetry data used within GoPro® cameras (runtime)"
+ldesc: "Parser for GPMF™ formatted telemetry data used within GoPro® cameras"
+external-source: gpmf-parser
+

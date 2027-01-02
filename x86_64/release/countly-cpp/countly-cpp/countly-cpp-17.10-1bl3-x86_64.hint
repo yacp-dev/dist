@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Lightweight C++ library for Countly (licensing & readmes)"
+ldesc: "countly-cpp is a lightweight C++ library for Countly."
+

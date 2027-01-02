@@ -1,0 +1,9 @@
+category: Database
+build-depends: cygport autoconf-archive curl libevent-devel libyajl-devel pkgconf
+sdesc: "Fast persistent NoSQL database with an HTTP/JSON interface"
+ldesc: "Pincaster is an in-memory, persistent data store for geographic
+data and key/dictionnary pairs, with replication and a HTTP/JSON interface."
+skip:
+
+homepage: https://github.com/jedisct1/Pincaster
+license: ISC

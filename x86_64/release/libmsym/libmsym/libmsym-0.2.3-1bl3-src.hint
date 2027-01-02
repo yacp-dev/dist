@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport 
+sdesc: "C library dealing with point group symmetry in molecules (licensing & readmes)"
+ldesc: "libmsym is a C library dealing with point group symmetry in molecules."
+skip:
+
+homepage: https://github.com/mcodev31/libmsym
+license: MIT

@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgmp10 libmpfr6
+sdesc: "Software Carry-Save Multiple-Precision Library (runtime)"
+ldesc: "Software Carry-Save (SCS) Library, a fast and lightweight
+multiple-precision library."
+external-source: scslib
+

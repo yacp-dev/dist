@@ -1,0 +1,9 @@
+category: Science
+build-depends: cygport liblbfgs-devel
+sdesc: "Collection of machine-learning algorithms for classification"
+ldesc: "Classias is a collection of machine learning algorithms for
+classification."
+skip:
+
+homepage: https://www.chokkan.org/software/classias/
+license: BSD-3-Clause AND Zlib

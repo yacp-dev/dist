@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C99 implementation of the vnd.amazon.eventstream content-type (licensing & readmes)"
+ldesc: "C99 implementation of the vnd.amazon.eventstream content-type"
+

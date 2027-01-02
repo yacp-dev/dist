@@ -1,0 +1,8 @@
+category: Games
+requires: cygwin libbz2_1 libgcc1 libgomp1 libmng2 libogg0 libpng16 libSDL2_2.0_0 libSDL2_image2.0_0 libSDL2_mixer2.0_0 libstdc++6 libtheora1 libtoluapp0 libvorbis0 lua5.1 zlib0
+sdesc: "Free cross-platform real-time strategy gaming engine"
+ldesc: "Stratagus is a free cross-platform real-time strategy gaming
+engine. It includes support for playing over the internet/LAN, or playing a
+computer opponent. The engine is configurable and can be used to create games
+with a wide-range of features specific to your needs."
+

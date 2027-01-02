@@ -1,0 +1,8 @@
+category: Science
+requires: libboost-devel libhdf5-devel libmcnptools5 pkg-config hdf5 libaec-devel libboost-devel libhdf5-devel zlib-devel
+sdesc: "C++ library, utilities, and Python bindings for MCNP (development)"
+ldesc: "MCNPTools is a C++ software library with SWIG-generated Python
+bindings and utility programs for reading and manipulating output files from
+the MCNP (Monte Carlo N-Particle) radiation transport code."
+external-source: mcnptools
+

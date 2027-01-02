@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Short read de novo assembler using de Bruijn graphs"
+ldesc: "Short read de novo assembler using de Bruijn graphs"
+skip:
+
+homepage: https://github.com/dzerbino/velvet
+license: GPL-2.0-or-later AND BSD-2-Clause

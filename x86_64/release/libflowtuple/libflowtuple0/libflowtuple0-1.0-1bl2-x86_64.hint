@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libwandio6
+sdesc: "C library to read corsaro v2 flowtuple files (runtime)"
+ldesc: "C library to read corsaro v2 flowtuple files"
+external-source: libflowtuple
+

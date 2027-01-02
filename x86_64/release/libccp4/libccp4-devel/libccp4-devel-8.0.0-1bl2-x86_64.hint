@@ -1,0 +1,6 @@
+category: Libs
+requires: libccp4_0 libmmdb2-devel pkg-config
+sdesc: "Collaborative Computational Project No. 4 (development)"
+ldesc: "Collaborative Computational Project No. 4"
+external-source: libccp4
+

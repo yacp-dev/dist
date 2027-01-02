@@ -1,0 +1,7 @@
+category: Database
+requires: cygwin libjsmn0 libJudy1 libtraildb0 libxxhash0
+sdesc: "Efficient tool for storing and querying series of events (utilities)"
+ldesc: "TrailDB is an efficient tool for storing and querying series of
+events. This repository contains the core C library and the tdb command line
+tool."
+

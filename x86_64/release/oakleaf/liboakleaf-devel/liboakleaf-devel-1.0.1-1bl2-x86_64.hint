@@ -1,0 +1,6 @@
+category: Libs
+requires: liboakleaf1 pkg-config
+sdesc: "Library which implements robust statistical estimates (development)"
+ldesc: "Library which implements robust statistical estimates"
+external-source: oakleaf
+

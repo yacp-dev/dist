@@ -1,0 +1,9 @@
+category: Math
+build-depends: cygport bison flex
+sdesc: "Command line util for doing hex/dec/oct/bin math quickly"
+ldesc: "There was always a loophole when it came to a need to covert
+between hexadecimal / decimal / octal / binary."
+skip:
+
+homepage: https://github.com/vapier/pcalc
+license: GPL-2.0-or-later

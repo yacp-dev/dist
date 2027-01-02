@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libX11_6 libXtst6
+sdesc: "Command to stop your computer from going to sleep or locking screen"
+ldesc: "Terminal-based command for Linux to stop your computer from
+going to sleep (or locking the screen) until the command is stopped"
+

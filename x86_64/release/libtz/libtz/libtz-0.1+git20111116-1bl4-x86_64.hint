@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Timezone handling for C (licensing & readmes)"
+ldesc: "Library for handling time in different timezones. Based on Arthur
+David Olson tzcode."
+

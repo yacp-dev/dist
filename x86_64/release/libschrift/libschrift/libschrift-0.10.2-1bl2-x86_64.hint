@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "Lightweight TrueType font rendering library (licensing & readmes)"
+ldesc: "libschrift is a lightweight TrueType font rendering library."
+

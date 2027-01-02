@@ -1,0 +1,7 @@
+category: Math
+requires: cygwin libgdk_pixbuf2.0_0 libglib2.0_0 libgtk2.0_0 libpango1.0_0
+sdesc: "Mathematical programming environment"
+ldesc: "This is the GTK+ port of euler, a program for quicly and
+interactively computing with real and complex numbers and matrices. It features
+advanced graphics capabilities and a simple programming language."
+

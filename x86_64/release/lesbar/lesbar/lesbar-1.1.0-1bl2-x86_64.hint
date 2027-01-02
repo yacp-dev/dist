@@ -1,0 +1,6 @@
+category: Utils
+requires: cygwin libcairo2 libglib2.0_0 libpango1.0_0 libX11_6
+sdesc: "Markup language for status bars"
+ldesc: "lesbar is a programming language agnostic view layer for creating
+desktop widgets and status bars."
+

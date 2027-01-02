@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libX11-devel
+sdesc: "Insomnia's Basic ToolKit (licensing & readmes)"
+ldesc: "Insomnia's Basic ToolKit"
+skip:
+
+homepage: https://salsa.debian.org/debian/libibtk
+license: GPL-2.0-or-later

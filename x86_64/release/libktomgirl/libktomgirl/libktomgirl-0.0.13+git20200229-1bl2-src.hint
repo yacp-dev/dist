@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libboost-devel libpcre-devel libsigc2.0-devel libxml2-devel
+sdesc: "Library the provides Tomboy like capabilities into an application (licensing & readmes)"
+ldesc: "Library the provides Tomboy like capabilities into an application"
+skip:
+
+homepage: https://github.com/fredollinger/libktomgirl
+license: GPL-3.0-only AND GPL-3.0-or-later AND MIT

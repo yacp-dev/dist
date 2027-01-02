@@ -1,0 +1,6 @@
+category: Text
+requires: cygwin libraptor2_0 librasqal3 librdf0
+sdesc: "Lightweight RDF triplestore"
+ldesc: "RedStore is a lightweight RDF triplestore written in C using the
+Redland library."
+

@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin liblilv0_0 libsndfile1
+sdesc: "LV2 host library (licensing & readmes)"
+ldesc: "Lilv is a C library to make the use of LV2 plugins as simple as
+possible for applications."
+

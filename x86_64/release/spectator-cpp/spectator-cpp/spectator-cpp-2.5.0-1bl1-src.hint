@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libboost-devel libgmock-devel libgtest-devel libspdlog-devel
+sdesc: "Basic Spectator library for instrumenting C++ applications (licensing & readmes)"
+ldesc: "Simple library for instructing code to record dimensional
+time series."
+skip:
+
+homepage: https://github.com/Netflix/spectator-cpp
+license: Apache-2.0

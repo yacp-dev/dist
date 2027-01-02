@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport 
+sdesc: "C implementation of a Sass compiler (licensing & readmes)"
+ldesc: "Libsass is a C/C++ port of the Sass CSS precompiler. The original
+version was written in Ruby, but this version is meant for efficiency and
+portability."
+skip:
+
+homepage: https://github.com/sass/libsass
+license: MIT AND BSL-1.0

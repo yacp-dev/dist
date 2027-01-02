@@ -1,0 +1,8 @@
+category: X11
+build-depends: cygport libICE-devel libSM-devel libX11-devel libXext-devel libXpm-devel
+sdesc: "Minimalistic window manager"
+ldesc: "Oroborus basically is a really minimalistic window manager."
+skip:
+
+homepage: https://web.archive.org/web/20191129172107/https://www.oroborus.org/
+license: GPL-2.0-or-later

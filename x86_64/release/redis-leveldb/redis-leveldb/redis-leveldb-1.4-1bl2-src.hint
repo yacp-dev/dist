@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libev-devel libgmp-devel libleveldb-devel
+sdesc: "Redis-protocol compatible frontend to google's leveldb"
+ldesc: "Redis-protocol compatible frontend to google's leveldb"
+skip:
+
+homepage: https://github.com/KDr2/redis-leveldb
+license: MIT

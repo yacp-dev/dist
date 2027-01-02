@@ -1,0 +1,7 @@
+category: Utils
+requires: cygwin libcjson1 liblz4_1 libmbedcrypto5
+sdesc: "Tool to manipulate common file formats for the Nintendo Switch"
+ldesc: "hactool is a tool to view information about, decrypt, and extract
+common file formats for the Nintendo Switch, especially Nintendo Content
+Archives."
+

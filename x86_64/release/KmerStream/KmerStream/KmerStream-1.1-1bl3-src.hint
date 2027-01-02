@@ -1,0 +1,7 @@
+category: Science
+build-depends: cygport zlib-devel
+sdesc: "Streaming algorithm for computing kmer statistics for massive genomics datasets"
+ldesc: "Streaming algorithm for computing kmer statistics for massive genomics datasets"
+skip:
+
+homepage: https://github.com/pmelsted/KmerStream

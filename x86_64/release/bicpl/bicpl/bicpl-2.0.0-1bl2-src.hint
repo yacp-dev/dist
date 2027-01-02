@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libminc-devel
+sdesc: "The Brain Imaging Centre Programming Library (licensing & readmes)"
+ldesc: "This library comprises a set of functions for manipulating volumes,
+objects such as polygons and lines, some basic geometry, and some general
+programming utilities."
+skip:
+
+homepage: https://github.com/BIC-MNI/bicpl
+license: LicenseRef-bicpl AND GPL-3.0-only

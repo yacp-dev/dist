@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libdynamite0
+sdesc: "PKWARE Data Compression decompressor tool and library (utilities)"
+ldesc: "Dynamite is a tool and library for decompressing data compressed
+with PKWARE Data Compression Library and it was created from the specification
+provided by a post in the comp.compression newsgroup."
+

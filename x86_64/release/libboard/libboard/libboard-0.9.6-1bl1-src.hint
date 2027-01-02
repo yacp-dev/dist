@@ -1,0 +1,10 @@
+category: Libs
+build-depends: cygport libMagick-devel
+sdesc: "A vector graphics C++ library to produce EPS, SVG, and FIG files (licensing & readmes)"
+ldesc: "The board library is expected to allow the drawing of simple
+vector graphics using the C++ language, eventually exporting them as
+Encapsulated Postscript, SVG, or Xfig files."
+skip:
+
+homepage: https://github.com/c-koi/libboard
+license: LGPL-3.0-or-later

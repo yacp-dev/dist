@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libgcc1 libmpir23 libstdc++6
+sdesc: "Multiple Precision Integers and Rationals (runtime / C++)"
+ldesc: "MPIR is an open source multiprecision integer (bignum) library
+forked from the GMP (GNU Multi Precision) project. It consists of much code
+from past GMP releases, in combination with much original contributed code."
+external-source: mpir
+

@@ -1,0 +1,8 @@
+category: Science
+build-depends: cygport gnuplot-base libX11-devel libpopt-devel
+sdesc: "X application which can simulate crystal growth of 2-dimensional hard spheres"
+ldesc: "X application which can simulate crystal growth of 2-dimensional hard spheres"
+skip:
+
+homepage: https://sourceforge.net/projects/loto/
+license: GPL-3.0-or-later

@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Lightweight CGI Library (utilities)"
+ldesc: "This library provides a simple and lightweight interface to the
+Common Gateway Interface (CGI) for C and C++ programs. Its purpose is to
+provide an easy to use interface to CGI for fast CGI programs written in the
+C or C++ programming language."
+skip:
+
+homepage: https://www.infodrom.org/projects/cgilib/
+license: GPL-2.0-or-later

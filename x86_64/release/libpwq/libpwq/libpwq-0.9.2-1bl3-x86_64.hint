@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "POSIX threads workqueue library (licensing & readmes)"
+ldesc: "libpthread_workqueue - a POSIX threads workqueue library"
+

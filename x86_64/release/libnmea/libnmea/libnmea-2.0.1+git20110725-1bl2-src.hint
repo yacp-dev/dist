@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Nmea 0183 stream tools (licensing & readmes)"
+ldesc: "Nmea 0183 stream tools"
+skip:
+
+homepage: https://github.com/jons/libnmea
+license: CC-BY-SA-3.0

@@ -1,0 +1,8 @@
+category: Security
+build-depends: cygport 
+sdesc: "Reads a passphrase and prints a hash"
+ldesc: "Reads a passphrase and prints a hash"
+skip:
+
+homepage: https://www.paranoiacs.org/~sluskyb/
+license: GPL-2.0-or-later

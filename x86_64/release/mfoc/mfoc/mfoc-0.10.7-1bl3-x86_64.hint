@@ -1,0 +1,6 @@
+category: Security
+requires: cygwin libnfc5
+sdesc: "Mifare Classic Offline Cracker"
+ldesc: "MFOC is an open source implementation of offline nested attack by
+Nethemba."
+

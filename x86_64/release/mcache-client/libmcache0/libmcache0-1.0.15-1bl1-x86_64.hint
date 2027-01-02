@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libboost_system1.66 libgcc1 libstdc++6 zlib0
+sdesc: "C++&Python memcache client (runtime)"
+ldesc: "C++ implementation of memcache client."
+external-source: mcache-client
+

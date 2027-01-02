@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libGL-devel libGLU-devel libfreetype-devel
+sdesc: "OpenGL text rendering library (utilities)"
+ldesc: "libdrawtext is a simple library for fast anti-aliased text
+rendering in OpenGL."
+skip:
+
+homepage: https://github.com/jtsiomb/libdrawtext
+license: LGPL-3.0-or-later AND LicenseRef-Public-Domain

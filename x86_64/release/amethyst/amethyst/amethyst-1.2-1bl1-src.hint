@@ -1,0 +1,10 @@
+category: Text
+build-depends: cygport libQt5Core-devel
+sdesc: "Macro-based text document processor"
+ldesc: "Amethyst is a macro-based text document processor that allows you
+to write documents using a simple, generic syntax and convert them to plain
+text, HTML, rich text, Unix manual page, or Mediawiki source format."
+skip:
+
+homepage: https://git.skyjake.fi/skyjake/amethyst
+license: GPL-3.0-or-later

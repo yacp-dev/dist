@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "C library of generic data structures and bioinformatics algorithms (licensing & readmes)"
+ldesc: "C library of generic data structures and bioinformatics algorithms"
+

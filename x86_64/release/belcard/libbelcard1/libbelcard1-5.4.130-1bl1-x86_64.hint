@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libbctoolbox1 libbelr1 libgcc1 libstdc++6
+sdesc: "C++ library to manipulate VCard standard format (runtime)"
+ldesc: "Belcard is a C++ library to manipulate VCard standard format."
+external-source: belcard
+

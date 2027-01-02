@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcprime-core4 libgcc1 libQt5Core5 libQt5Gui5 libstdc++6
+sdesc: "Library for bookmarking, saving recent activites, managing settings of CoreApps (runtime / widgets)"
+ldesc: "Library for bookmarking, saving recent activites, managing settings
+for CuboCore Application Suite."
+external-source: libcprime
+

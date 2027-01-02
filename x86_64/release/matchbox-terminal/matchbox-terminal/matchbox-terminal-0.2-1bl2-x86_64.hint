@@ -1,0 +1,5 @@
+category: X11
+requires: cygwin libglib2.0_0 libgtk3_0 libvte2.91_0
+sdesc: "Matchbox Terminal"
+ldesc: "Matchbox Terminal"
+

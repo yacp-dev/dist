@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcc1 libstdc++6
+sdesc: "Cpp client for the Etsy StatsD server (runtime)"
+ldesc: "Cpp client for the Etsy StatsD server"
+external-source: statsd-cpp
+

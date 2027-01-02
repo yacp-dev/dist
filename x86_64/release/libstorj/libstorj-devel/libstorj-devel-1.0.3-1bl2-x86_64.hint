@@ -1,0 +1,7 @@
+category: Libs
+requires: libcurl-devel libjson-c-devel libnettle-devel libstorj0 libuv-devel pkg-config
+sdesc: "Client library and CLI for encrypted file transfer on the Storj network (development)"
+ldesc: "Asynchronous multi-platform C client library and CLI for encrypted
+file transfer on the Storj network."
+external-source: libstorj
+

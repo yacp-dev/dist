@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libgcrypt20 libglib2.0_0 libsignal-protocol-c2 libsqlite3_0
+sdesc: "Client lib for libsignal-protocol-c (runtime)"
+ldesc: "Client lib for libsignal-protocol-c"
+external-source: axc
+

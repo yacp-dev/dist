@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport gmock-devel gtest-devel
+sdesc: "Platform Indendent Code for Amazon Kinesis Video Streams (licensing & readmes)"
+ldesc: "Platform Indendent Code for Amazon Kinesis Video Streams"
+skip:
+
+homepage: https://github.com/awslabs/amazon-kinesis-video-streams-pic
+license: Apache-2.0

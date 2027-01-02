@@ -1,0 +1,6 @@
+category: Audio
+requires: cygwin liburiparser1
+sdesc: "Fast Audio Playlist Generator"
+ldesc: "It is a tool to generate list of audio files (Wav, MP3, Ogg, etc)
+in various formats (M3U, PLS, HTML, etc)."
+

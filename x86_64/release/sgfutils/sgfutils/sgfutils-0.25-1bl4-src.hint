@@ -1,0 +1,8 @@
+category: Utils
+build-depends: cygport libiconv-devel libssl-devel
+sdesc: "Collection of command-line utilities to work with SGF files"
+ldesc: "Collection of command-line utilities to work with SGF files"
+skip:
+
+homepage: https://homepages.cwi.nl/~aeb/go/sgfutils/html/sgfutils.html
+license: GPL-2.0-or-later

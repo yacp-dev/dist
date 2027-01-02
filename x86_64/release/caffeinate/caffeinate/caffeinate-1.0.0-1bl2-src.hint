@@ -1,0 +1,9 @@
+category: Utils
+build-depends: cygport libX11-devel libXtst-devel xorg-server-extra
+sdesc: "Command to stop your computer from going to sleep or locking screen"
+ldesc: "Terminal-based command for Linux to stop your computer from
+going to sleep (or locking the screen) until the command is stopped"
+skip:
+
+homepage: https://github.com/garsaud/caffeinate
+license: GPL-3.0-or-later

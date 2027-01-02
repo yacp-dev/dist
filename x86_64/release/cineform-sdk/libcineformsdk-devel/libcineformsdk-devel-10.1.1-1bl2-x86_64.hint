@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin-devel libcineformsdk10 libuuid-devel pkg-config
+sdesc: "GoPro® CineForm video codec SDK (development)"
+ldesc: "GoPro® CineForm video codec SDK"
+external-source: cineform-sdk
+

@@ -1,0 +1,10 @@
+category: Text
+build-depends: cygport 
+sdesc: "Boosting Algorithm for Classification of Trees"
+ldesc: "BACT is a machine learning tool for labeled orderd trees. The
+important characteristic is that the input example x is represented not in a
+numerical feature vector (bag-of-words) but in a labeled ordered tree."
+skip:
+
+homepage: http://chasen.org/~taku/software/bact/
+license: GPL-2.0-or-later

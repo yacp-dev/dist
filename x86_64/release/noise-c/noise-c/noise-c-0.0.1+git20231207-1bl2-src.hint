@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport bison flex libsodium-devel libssl-devel zlib-devel
+sdesc: "Plain C implementation of the Noise protocol (utilities)"
+ldesc: "Noise-C is a plain C implementation of the Noise Protocol,
+intended as a reference implementation."
+skip:
+
+homepage: https://github.com/rweather/noise-c
+license: MIT

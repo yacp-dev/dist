@@ -1,0 +1,6 @@
+category: Libs
+requires: 
+sdesc: "Library for fast spherical harmonic transforms (licensing & readmes)"
+ldesc: "Library for fast spherical harmonic transforms, see
+https://arxiv.org/abs/1303.4945"
+

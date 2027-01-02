@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Simple bitset library in C (licensing & readmes)"
+ldesc: "Simple bitset library in C"
+skip:
+
+homepage: https://github.com/lemire/cbitset
+license: Apache-2.0

@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport librudesocket-devel libssl-devel
+sdesc: "C++ SMTP Client (licensing & readmes)"
+ldesc: "C++ SMTP Client"
+skip:
+
+homepage: https://github.com/mflood/rudesmtp
+license: GPL-2.0-or-later

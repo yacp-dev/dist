@@ -1,0 +1,6 @@
+category: Libs
+requires: libnxjson0 pkg-config
+sdesc: "Very small JSON parser written in C (development)"
+ldesc: "Very small JSON parser written in C"
+external-source: nxjson
+

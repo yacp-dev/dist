@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libcurvecpr1 libglib2.0_0
+sdesc: "GLib bindings for libcurvecpr (runtime)"
+ldesc: "libcurvecpr-glib builds on libcurvecpr to provide a working
+C-language example implementation of CurveCP."
+external-source: libcurvecpr-glib
+

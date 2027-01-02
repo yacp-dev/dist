@@ -1,0 +1,6 @@
+category: Libs
+requires: libcsystem1 pkg-config
+sdesc: "Library for cross-platform C system functions (development)"
+ldesc: "libcsystem is a library for cross-platform C system functions."
+external-source: libcsystem
+

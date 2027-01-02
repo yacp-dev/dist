@@ -1,0 +1,9 @@
+category: Libs
+build-depends: cygport libdbus1-devel
+sdesc: "Playback management client API (licensing & readmes)"
+ldesc: "libplayback is a client API that allows an application to declare
+its playback state."
+skip:
+
+homepage: https://github.com/maemo-leste/libplayback
+license: LGPL-2.1-only

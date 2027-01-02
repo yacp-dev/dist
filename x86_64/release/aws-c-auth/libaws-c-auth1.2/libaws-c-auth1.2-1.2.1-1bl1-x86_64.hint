@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libaws-c-cal1.0 libaws-c-common1.0 libaws-c-http1.3 libaws-c-io1.1 libaws-c-sdkutils1.0
+sdesc: "C99 library implementation of AWS client-side authentication (runtime)"
+ldesc: "C99 library implementation of AWS client-side authentication"
+external-source: aws-c-auth
+

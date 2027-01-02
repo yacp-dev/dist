@@ -1,0 +1,8 @@
+category: Libs
+build-depends: cygport libgtest-devel
+sdesc: "C++ Library for SEXP (S-expressions) (utilities)"
+ldesc: "This is a C++ library for working with S-Expressions."
+skip:
+
+homepage: https://github.com/rnpgp/sexpp
+license: MIT

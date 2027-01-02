@@ -1,0 +1,6 @@
+category: Libs
+requires: libtyranny1 libyaml-devel pkg-config
+sdesc: "Implementation of the missing half of libyaml (development)"
+ldesc: "Implementation of the missing half of libyaml"
+external-source: libtyranny
+

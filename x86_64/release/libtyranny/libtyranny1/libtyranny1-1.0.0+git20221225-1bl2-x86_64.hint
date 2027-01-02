@@ -1,0 +1,6 @@
+category: Libs
+requires: cygwin libyaml0_2
+sdesc: "Implementation of the missing half of libyaml (runtime)"
+ldesc: "Implementation of the missing half of libyaml"
+external-source: libtyranny
+

@@ -1,0 +1,5 @@
+category: Libs
+requires: 
+sdesc: "GObject bindings & introspection data for the ITL library (licensing & readmes)"
+ldesc: "GObject bindings & introspection data for the ITL library."
+

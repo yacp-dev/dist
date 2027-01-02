@@ -1,0 +1,8 @@
+category: Libs
+requires: cygwin libclFFT2 libOpenCL1 pkg-config libOpenCL-devel
+sdesc: "Software library containing FFT functions written in OpenCL (development)"
+ldesc: "clFFT is a software library containing FFT functions written in
+OpenCL. In addition to GPU devices, the library also supports running on CPU
+devices to facilitate debugging and heterogeneous programming."
+external-source: clFFT
+
