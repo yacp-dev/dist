@@ -47,6 +47,10 @@
 #   - with --source: a doc file with an extension (README.md) that cygport
 #     skips because the same name without one (README) exists, and DOCS
 #     doesn't name it
+#   - with --source: a build file passes -Wl,-z,..., which Cygwin's PE
+#     linker rejects (unrecognized option '-z'). A line naming CYGWIN, or
+#     one the .src.patch removes, is taken as handled; a guard elsewhere
+#     (if(LINUX), a link check) is not seen, so read the line
 #
 # Usage:
 #   recipe_lint.sh --recipe foo-1.2.3-1bl1.cygport [--source DIR] [--old-version V]
@@ -77,6 +81,7 @@ pv="${rest##*-}"
 LINT_PKGDIR="$pkgdir" LINT_PV="$pv" LINT_OLD_PV="$old_version" LINT_SOURCE="$source_dir" \
   perl -CSD -Mutf8 - "$recipe" <<'EOF'
 use strict; use warnings;
+use File::Find;
 my ($recipe) = @ARGV;
 my ($pkgdir, $pv, $old_pv, $src) = @ENV{qw(LINT_PKGDIR LINT_PV LINT_OLD_PV LINT_SOURCE)};
 open my $fh, "<:encoding(UTF-8)", $recipe or die "$recipe: $!";
@@ -429,6 +434,42 @@ if ($src ne "") {
     warn_("cygport installs the extensionless file and skips " . join(", ", @skipped) . " -- if it is real documentation (not a copy or boilerplate), add it to DOCS");
   } else {
     ok_("Recipe: no doc file is shadowed by one without an extension");
+  }
+}
+
+# ELF-only -z linker options in the build files.
+if ($src ne "") {
+  my %removed;
+  for my $p (@patches) {
+    open my $ph, "<:raw", $p or next;
+    while (my $l = <$ph>) {
+      next unless $l =~ /^-(?!-- )(.*)$/;
+      (my $t = $1) =~ s/^\s+|\s+$//g;
+      $removed{$t} = 1;
+    }
+    close $ph;
+  }
+  my @z;
+  find({ no_chdir => 1, wanted => sub {
+    return unless -f $_ && m{(?:^|/)(?:CMakeLists\.txt|[^/]+\.cmake|(?:GNU)?[Mm]akefile(?:\.(?:am|in))?|[^/]+\.mk|configure\.(?:ac|in)|meson\.build)$};
+    open my $bh, "<:raw", $_ or return;
+    (my $rel = $_) =~ s{^\Q$src\E/*}{};
+    my $n = 0;
+    while (my $l = <$bh>) {
+      $n++;
+      next unless $l =~ /-Wl,(?:[^\s"']*,)?-z\b/;
+      (my $t = $l) =~ s/^\s+|\s+$//g;
+      next if $t =~ /^(?:#|dnl\b)/ || $t =~ /CYGWIN/i || $removed{$t};
+      push @z, "$rel:$n";
+    }
+    close $bh;
+  } }, $src);
+  if (@z) {
+    @z = sort @z;
+    my @shown = @z[0 .. ($#z < 4 ? $#z : 4)];
+    warn_("the build files pass -Wl,-z,... (" . join(", ", @shown) . (@z > 5 ? ", ..." : "") . "), which Cygwin\x27s linker rejects -- unless a guard keeps it off Cygwin, leave it out in the .src.patch (references/porting/compile-link.md)");
+  } else {
+    ok_("Recipe: no unguarded -Wl,-z linker option in the build files");
   }
 }
 EOF

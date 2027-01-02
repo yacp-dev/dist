@@ -142,3 +142,14 @@ second image with its imports unresolved.
   that isn't installed.
 - Fix: link the program with a `.def` file holding
   `NAME "<installed>.exe"`.
+
+## `ld: unrecognized option '-z'`
+
+The build passes ELF linker options (`-Wl,-z,defs`, `-z,now`, `-z,relro`,
+...), which the PE linker doesn't accept.
+
+- Look for: `-Wl,-z` in the build files (`recipe_lint.sh --source` warns).
+- Fix: leave them out on Cygwin where the build adds them (CMake:
+  `$<NOT:$<PLATFORM_ID:CYGWIN>>`, or `if(NOT CYGWIN)`), in the
+  `.src.patch`. When they come from `LDFLAGS` or a variable the recipe can
+  set, override that instead.
